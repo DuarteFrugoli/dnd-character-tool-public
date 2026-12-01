@@ -1,0 +1,302 @@
+{
+  "Alert": {
+    "name": "Allerta",
+    "description": "Aggiungi il tuo Bonus di Competenza ai tiri di Iniziativa. Subito dopo aver tirato l'Iniziativa, puoi scambiare il tuo risultato con quello di un alleato consenziente nello stesso combattimento, purché nessuno dei due sia Incapacitato."
+  },
+  "Magic Initiate": {
+    "name": "Iniziato alla Magia",
+    "description": "Scegli la lista di incantesimi del Chierico, Druido o Mago. Impara due trucchetti e prepara un incantesimo di livello 1 da quella lista. Scegli Intelligenza, Saggezza o Carisma per questi incantesimi. Puoi lanciare l'incantesimo di livello 1 una volta senza slot per Riposo Lungo oppure usando uno slot. Quando sali di livello, puoi sostituire un incantesimo scelto con un altro dello stesso livello e della stessa lista. Ogni nuova scelta di questo talento deve usare una lista diversa."
+  },
+  "Savage Attacker": {
+    "name": "Attaccante Selvaggio",
+    "description": "Una volta per turno, quando colpisci con un'arma, tira due volte i suoi dadi di danno e usa uno dei due risultati."
+  },
+  "Skilled": {
+    "name": "Abile",
+    "description": "Ottieni competenza in tre abilità, strumenti o una combinazione dei due. Puoi scegliere questo talento più volte."
+  },
+  "Ability Score Improvement": {
+    "name": "Aumento dei punteggi di caratteristica",
+    "description": "Aumenta un punteggio di caratteristica di 2 oppure due punteggi di 1 ciascuno, fino a un massimo di 20. Puoi scegliere questo talento più volte."
+  },
+  "Grappler": {
+    "name": "Lottatore",
+    "description": "Aumenta Forza o Destrezza di 1, fino a un massimo di 20. Una volta per turno, un Colpo Senz'Armi effettuato come parte dell'azione Attaccare può infliggere danni e afferrare insieme. Hai Vantaggio agli attacchi contro le creature che stai afferrando; spostare una creatura afferrata della tua taglia o più piccola non costa movimento aggiuntivo."
+  },
+  "Archery": {
+    "name": "Tiro con l'Arco",
+    "description": "Ottieni un bonus di +2 ai tiri per colpire con armi a distanza."
+  },
+  "Defense": {
+    "name": "Difesa",
+    "description": "Ottieni +1 alla Classe Armatura mentre indossi un'armatura leggera, media o pesante."
+  },
+  "Great Weapon Fighting": {
+    "name": "Combattere con Armi Possenti",
+    "description": "Quando tiri i danni di un attacco con arma da mischia impugnando con entrambe le mani un'arma a Due Mani o Versatile, considera ogni risultato di 1 o 2 su un dado di danno come un 3."
+  },
+  "Two-Weapon Fighting": {
+    "name": "Combattere con Due Armi",
+    "description": "Quando la proprietà Leggera ti concede un attacco aggiuntivo, aggiungi il tuo modificatore di caratteristica ai danni di quell'attacco se non è già incluso."
+  },
+  "Boon of Combat Prowess": {
+    "name": "Dono dell'Abilità in Combattimento",
+    "description": "Aumenta un punteggio di caratteristica di 1, fino a un massimo di 30. Quando un tiro per colpire manca il bersaglio, puoi farlo colpire; recuperi questo beneficio all'inizio del tuo turno successivo."
+  },
+  "Boon of Dimensional Travel": {
+    "name": "Dono del Viaggio Dimensionale",
+    "description": "Aumenta un punteggio di caratteristica di 1, fino a un massimo di 30. Subito dopo aver effettuato l'azione Attaccare o Magia, puoi teletrasportarti fino a {{distance:30ft}} in uno spazio libero che riesci a vedere."
+  },
+  "Boon of Fate": {
+    "name": "Dono del Destino",
+    "description": "Aumenta un punteggio di caratteristica di 1, fino a un massimo di 30. Quando tu o una creatura entro {{distance:60ft}} superate o fallite una Prova di D20, tira 2d4 e applica il totale come bonus o penalità al tiro. Recuperi l'uso quando tiri l'Iniziativa o termini un Riposo Breve o Lungo."
+  },
+  "Boon of Irresistible Offense": {
+    "name": "Dono dell'Offensiva Irresistibile",
+    "description": "Aumenta Forza o Destrezza di 1, fino a un massimo di 30. I tuoi danni contundenti, perforanti e taglienti ignorano la Resistenza. Con un 20 naturale a un tiro per colpire, infliggi danni aggiuntivi dello stesso tipo dell'attacco pari al punteggio di caratteristica aumentato da questo talento."
+  },
+  "Boon of Spell Recall": {
+    "name": "Dono del Recupero degli Incantesimi",
+    "description": "Aumenta Intelligenza, Saggezza o Carisma di 1, fino a un massimo di 30. Ogni volta che lanci un incantesimo con uno slot di livello da 1 a 4, tira 1d4; se il risultato corrisponde al livello dello slot, questo non viene speso."
+  },
+  "Boon of the Night Spirit": {
+    "name": "Dono dello Spirito Notturno",
+    "description": "Aumenta un punteggio di caratteristica di 1, fino a un massimo di 30. In Luce Fioca o nell'Oscurità puoi diventare Invisibile con un'Azione Bonus finché non effettui un'azione, un'Azione Bonus o una Reazione. In tali condizioni di luce hai Resistenza a tutti i danni tranne quelli psichici e radiosi."
+  },
+  "Boon of Truesight": {
+    "name": "Dono della Vista Pura",
+    "description": "Aumenta un punteggio di caratteristica di 1, fino a un massimo di 30. Ottieni Vista Pura entro {{distance:60ft}}."
+  },
+  "Crafter": {
+    "name": "Artigiano",
+    "description": "Ottieni competenza con tre diversi strumenti da artigiano della lista di Fabbricazione Rapida. Gli oggetti non magici che acquisti ti costano il 20% in meno. Al termine di un Riposo Lungo, puoi usare uno di questi strumenti per fabbricare un semplice oggetto di equipaggiamento associato, come una scala, una pala o una lampada; si sfalda al termine del tuo prossimo Riposo Lungo."
+  },
+  "Healer": {
+    "name": "Guaritore",
+    "description": "Con una borsa del guaritore, effettua l’azione Utilizzare e consumane un utilizzo per curare una creatura entro {{distance:5ft}}. La creatura può spendere un Dado Vita: lo tiri tu, e recupera Punti Ferita pari al risultato più il tuo Bonus di Competenza. Quando tiri dadi per ripristinare Punti Ferita con un incantesimo o questo talento, puoi ritirare qualsiasi dado con risultato 1 e devi usare il nuovo risultato."
+  },
+  "Lucky": {
+    "name": "Fortunato",
+    "description": "Hai Punti Fortuna pari al tuo Bonus di Competenza e li recuperi tutti al termine di un Riposo Lungo. Spendine uno per avere Vantaggio a un Test di D20 o imporre Svantaggio a un tiro per colpire effettuato contro di te."
+  },
+  "Musician": {
+    "name": "Musicista",
+    "description": "Ottieni competenza con tre strumenti musicali a tua scelta. Al termine di un Riposo Breve o Lungo, puoi suonarne uno e concedere Ispirazione Eroica agli alleati che sentono la musica, fino a un numero pari al tuo Bonus di Competenza."
+  },
+  "Tavern Brawler": {
+    "name": "Lottatore della Taverna",
+    "description": "Il tuo Colpo Senz’Armi può infliggere danni Contundenti pari a 1d4 + il tuo modificatore di Forza. Puoi ritirare un risultato di 1 su quel dado e devi usare il nuovo risultato. Hai competenza con le armi improvvisate. Una volta per turno, quando colpisci una creatura con un Colpo Senz’Armi come parte dell’azione Attacco, puoi anche spingerla di {{distance:5ft}} in linea retta lontano da te."
+  },
+  "Tough": {
+    "name": "Robusto",
+    "description": "Il tuo massimo di Punti Ferita aumenta del doppio del tuo livello del personaggio quando ottieni questo talento e di altri 2 ogni volta che ottieni un ulteriore livello del personaggio."
+  },
+  "Blind Fighting": {
+    "name": "Combattere alla Cieca",
+    "description": "Hai Vista Cieca con una portata di {{distance:10ft}}."
+  },
+  "Dueling": {
+    "name": "Duello",
+    "description": "Mentre impugni un’arma da Mischia in una mano e nessun’altra arma, ottieni un bonus di +2 ai tiri per i danni con quell’arma."
+  },
+  "Interception": {
+    "name": "Intercettazione",
+    "description": "Quando una creatura che puoi vedere colpisce con un tiro per colpire un’altra creatura entro {{distance:5ft}} da te, puoi usare una Reazione per ridurre i danni subiti dal bersaglio di 1d10 + il tuo Bonus di Competenza. Devi impugnare uno Scudo o un’arma Semplice o da Guerra."
+  },
+  "Protection": {
+    "name": "Protezione",
+    "description": "Mentre impugni uno Scudo, quando una creatura che puoi vedere attacca un bersaglio diverso da te entro {{distance:5ft}} da te, puoi usare una Reazione per imporre Svantaggio a quel tiro per colpire e a tutti gli altri tiri per colpire contro il bersaglio fino all’inizio del tuo prossimo turno, purché tu rimanga entro {{distance:5ft}} da esso."
+  },
+  "Thrown Weapon Fighting": {
+    "name": "Combattere con Armi da Lancio",
+    "description": "Quando colpisci con un tiro per colpire a distanza usando un’arma con la proprietà Lancio, ottieni un bonus di +2 al tiro per i danni."
+  },
+  "Unarmed Fighting": {
+    "name": "Combattere Senz’Armi",
+    "description": "Quando colpisci con un Colpo Senz’Armi, puoi infliggere danni Contundenti pari a 1d6 + il tuo modificatore di Forza al posto dei danni normali, oppure 1d8 + il tuo modificatore di Forza se non impugni armi né Scudo mentre attacchi. All’inizio di ciascuno dei tuoi turni, puoi infliggere 1d4 danni Contundenti a una creatura che hai Afferrato."
+  },
+  "Actor": {
+    "name": "Attore",
+    "description": "Aumenta Carisma di 1, fino a un massimo di 20. Mentre sei camuffato da una persona reale o immaginaria, hai Vantaggio alle prove di Carisma (Inganno o Intrattenere) per spacciarti per lei. Puoi imitare la voce o i suoni di una creatura che hai ascoltato per almeno 1 minuto; chi ti ascolta può riconoscere l'imitazione con una prova di Saggezza (Intuizione) contro una CD pari a 8 + il tuo modificatore di Carisma + il tuo Bonus di Competenza."
+  },
+  "Athlete": {
+    "name": "Atleta",
+    "description": "Aumenta Forza o Destrezza di 1, fino a un massimo di 20. Ottieni una Velocità di Scalata pari alla tua Velocità. Rialzarti dalla condizione Prono ti costa solo {{distance:5ft}} di movimento, e puoi effettuare un salto in lungo o in alto con rincorsa dopo esserti mosso di soli {{distance:5ft}}."
+  },
+  "Charger": {
+    "name": "Carica",
+    "description": "Aumenta Forza o Destrezza di 1, fino a un massimo di 20. Quando effettui l'azione Scattare, la tua Velocità aumenta di {{distance:10ft}} per quell'azione. Una volta per turno, se ti muovi di almeno {{distance:10ft}} in linea retta verso un bersaglio e poi lo colpisci con un attacco in mischia come parte dell'azione Attaccare, scegli se infliggere 1d8 danni aggiuntivi oppure, se non supera la tua taglia di più di una categoria, spingerlo fino a {{distance:10ft}} lontano da te."
+  },
+  "Chef": {
+    "name": "Cuoco",
+    "description": "Aumenta Costituzione o Saggezza di 1, fino a un massimo di 20, e ottieni competenza con gli Utensili da cucina. Durante un Riposo Breve, puoi cucinare per un numero di creature fino a 4 + il tuo Bonus di Competenza; ciascuna di esse che spende Dadi Vita durante quel riposo recupera 1d8 Punti Ferita aggiuntivi. Con 1 ora di lavoro o al termine di un Riposo Lungo, puoi preparare un numero di spuntini pari al tuo Bonus di Competenza, che durano 8 ore; una creatura può mangiarne uno come Azione Bonus per ottenere Punti Ferita Temporanei pari al tuo Bonus di Competenza."
+  },
+  "Crossbow Expert": {
+    "name": "Esperto di Balestre",
+    "description": "Aumenta Destrezza di 1, fino a un massimo di 20. Ignori la proprietà Ricarica delle balestre e puoi caricarne una senza una mano libera. Trovarti entro {{distance:5ft}} da un nemico non ti impone Svantaggio ai tiri per colpire con le balestre. Quando effettui l'attacco aggiuntivo della proprietà Leggera con una Balestra a Mano, aggiungi il tuo modificatore di caratteristica ai danni se non lo fai già."
+  },
+  "Crusher": {
+    "name": "Frantumatore",
+    "description": "Aumenta Forza o Costituzione di 1, fino a un massimo di 20. Una volta per turno, quando colpisci una creatura infliggendole danni Contundenti, puoi spostarla di {{distance:5ft}} in uno spazio non occupato, purché non superi la tua taglia di più di una categoria. Quando ottieni un Colpo Critico che infligge danni Contundenti, i tiri per colpire contro quella creatura hanno Vantaggio fino all'inizio del tuo turno successivo."
+  },
+  "Defensive Duelist": {
+    "name": "Duellante Difensivo",
+    "description": "Aumenta Destrezza di 1, fino a un massimo di 20. Mentre impugni un'arma con la proprietà Accurata, quando una creatura ti colpisce con un attacco in mischia, puoi usare una Reazione per aggiungere il tuo Bonus di Competenza alla tua Classe Armatura, facendo eventualmente mancare l'attacco. Il bonus si applica contro gli attacchi in mischia fino all'inizio del tuo turno successivo."
+  },
+  "Dual Wielder": {
+    "name": "Combattente con Due Armi",
+    "description": "Aumenta Forza o Destrezza di 1, fino a un massimo di 20. Quando effettui l'azione Attaccare e attacchi con un'arma Leggera, puoi effettuare un attacco aggiuntivo come Azione Bonus più tardi in quel turno con un'altra arma da mischia priva della proprietà A Due Mani; non aggiungi il tuo modificatore di caratteristica ai danni di quell'attacco, a meno che sia negativo. Puoi estrarre o riporre due di queste armi quando potresti estrarne o riporne una."
+  },
+  "Durable": {
+    "name": "Durevole",
+    "description": "Aumenta Costituzione di 1, fino a un massimo di 20. Hai Vantaggio ai Tiri Salvezza contro Morte. Come Azione Bonus, puoi spendere un Dado Vita, tirarlo e recuperare un numero di Punti Ferita pari al risultato."
+  },
+  "Elemental Adept": {
+    "name": "Adepto Elementale",
+    "description": "Aumenta Intelligenza, Saggezza o Carisma di 1, fino a un massimo di 20. Scegli Acido, Freddo, Fuoco, Fulmine o Tuono. I tuoi incantesimi ignorano la Resistenza a quel tipo di danno e, quando tiri danni di quel tipo per un incantesimo, puoi considerare qualsiasi risultato di 1 su un dado di danno come un 2. Puoi scegliere questo talento più volte, selezionando ogni volta un tipo di danno diverso."
+  },
+  "Fey Touched": {
+    "name": "Toccato dalle Fate",
+    "description": "Aumenta Intelligenza, Saggezza o Carisma di 1, fino a un massimo di 20. Hai sempre preparati Passo velato e un incantesimo di Divinazione o Ammaliamento di livello 1 a tua scelta. Puoi lanciare ciascuno di essi una volta senza spendere uno slot incantesimo, recuperando quell'utilizzo al termine di un Riposo Lungo, e puoi anche lanciarli usando slot incantesimo. La caratteristica aumentata da questo talento è la tua caratteristica da incantatore per questi incantesimi."
+  },
+  "Great Weapon Master": {
+    "name": "Maestro delle Armi Possenti",
+    "description": "Aumenta Forza di 1, fino a un massimo di 20. Quando colpisci una creatura con un'arma Pesante come parte dell'azione Attaccare, l'attacco infligge danni aggiuntivi pari al tuo Bonus di Competenza. Subito dopo aver ottenuto un Colpo Critico con un'arma da mischia o aver ridotto una creatura a 0 Punti Ferita con una di queste armi, puoi effettuare un attacco con la stessa arma come Azione Bonus."
+  },
+  "Heavily Armored": {
+    "name": "Addestramento nelle Armature Pesanti",
+    "description": "Aumenta Costituzione o Forza di 1, fino a un massimo di 20. Ottieni addestramento nelle armature Pesanti."
+  },
+  "Heavy Armor Master": {
+    "name": "Maestro delle Armature Pesanti",
+    "description": "Aumenta Costituzione o Forza di 1, fino a un massimo di 20. Mentre indossi un'armatura Pesante, i danni Contundenti, Perforanti e Taglienti di un attacco che ti colpisce sono ridotti di un ammontare pari al tuo Bonus di Competenza."
+  },
+  "Inspiring Leader": {
+    "name": "Leader Ispiratore",
+    "description": "Aumenta Saggezza o Carisma di 1, fino a un massimo di 20. Al termine di un Riposo Breve o Lungo, puoi tenere un'esibizione ispiratrice: fino a sei alleati, tra cui puoi includere te stesso, entro {{distance:30ft}} che vi assistono ottengono Punti Ferita Temporanei pari al tuo livello del personaggio + il modificatore della caratteristica aumentata da questo talento."
+  },
+  "Keen Mind": {
+    "name": "Mente Acuta",
+    "description": "Aumenta Intelligenza di 1, fino a un massimo di 20. Scegli Arcani, Storia, Investigazione, Natura o Religione: ottieni competenza in quell'abilità, oppure Maestria se hai già competenza in essa. Puoi effettuare l'azione Studiare come Azione Bonus."
+  },
+  "Lightly Armored": {
+    "name": "Addestramento nelle Armature Leggere",
+    "description": "Aumenta Forza o Destrezza di 1, fino a un massimo di 20. Ottieni addestramento nelle armature Leggere e negli Scudi."
+  },
+  "Mage Slayer": {
+    "name": "Uccisore di Maghi",
+    "description": "Aumenta Forza o Destrezza di 1, fino a un massimo di 20. Quando infliggi danni a una creatura che si sta concentrando, essa ha Svantaggio al tiro salvezza per mantenere la Concentrazione. Quando fallisci un tiro salvezza di Intelligenza, Saggezza o Carisma, puoi invece superarlo; dopo averlo fatto, non puoi usare di nuovo questo beneficio finché non termini un Riposo Breve o Lungo."
+  },
+  "Martial Weapon Training": {
+    "name": "Addestramento nelle Armi da Guerra",
+    "description": "Aumenta Forza o Destrezza di 1, fino a un massimo di 20. Ottieni competenza nelle armi da guerra."
+  },
+  "Medium Armor Master": {
+    "name": "Maestro delle Armature Medie",
+    "description": "Aumenta Forza o Destrezza di 1, fino a un massimo di 20. Mentre indossi un'armatura Media, puoi aggiungere fino a 3, anziché 2, alla tua Classe Armatura grazie alla Destrezza, se la tua Destrezza è pari o superiore a 16."
+  },
+  "Moderately Armored": {
+    "name": "Addestramento nelle Armature Medie",
+    "description": "Aumenta Forza o Destrezza di 1, fino a un massimo di 20. Ottieni addestramento nelle armature Medie."
+  },
+  "Mounted Combatant": {
+    "name": "Combattente in Sella",
+    "description": "Aumenta Forza, Destrezza o Saggezza di 1, fino a un massimo di 20. Mentre sei in sella, hai Vantaggio ai tiri per colpire contro una creatura non in sella entro {{distance:5ft}} dalla tua cavalcatura e di almeno una categoria di taglia inferiore a essa. Se la tua cavalcatura effettua un tiro salvezza di Destrezza per subire solo metà dei danni, non subisce danni se lo supera e ne subisce la metà se lo fallisce, mentre la cavalchi e nessuno dei due è Incapacitato. Mentre sei in sella e non sei Incapacitato, puoi fare in modo che un attacco che colpisce la tua cavalcatura colpisca invece te."
+  },
+  "Observant": {
+    "name": "Osservatore",
+    "description": "Aumenta Intelligenza o Saggezza di 1, fino a un massimo di 20. Scegli Intuizione, Investigazione o Percezione: ottieni competenza in quell'abilità, oppure Maestria se hai già competenza in essa. Puoi effettuare l'azione Cercare come Azione Bonus."
+  },
+  "Piercer": {
+    "name": "Perforatore",
+    "description": "Aumenta Forza o Destrezza di 1, fino a un massimo di 20. Una volta per turno, quando colpisci una creatura con un attacco che infligge danni Perforanti, puoi ritirare uno dei suoi dadi di danno e devi usare il nuovo risultato. Quando ottieni un Colpo Critico che infligge danni Perforanti, tiri un dado di danno aggiuntivo per i danni Perforanti extra."
+  },
+  "Poisoner": {
+    "name": "Avvelenatore",
+    "description": "Aumenta Destrezza o Intelligenza di 1, fino a un massimo di 20, e ottieni competenza con il Kit dell'avvelenatore. I danni da Veleno che infliggi ignorano la Resistenza ai danni da Veleno. Con 1 ora di lavoro e 50 MO di materiali, puoi preparare un numero di dosi di veleno pari al tuo Bonus di Competenza. Come Azione Bonus, puoi ricoprire un'arma o una munizione con una dose per 1 minuto o finché non infligge danni; una creatura colpita effettua un tiro salvezza di Costituzione contro una CD pari a 8 + il modificatore della caratteristica aumentata da questo talento + il tuo Bonus di Competenza e, se lo fallisce, subisce 2d8 danni da Veleno ed è Avvelenata fino alla fine del tuo turno successivo."
+  },
+  "Polearm Master": {
+    "name": "Maestro delle Armi ad Asta",
+    "description": "Aumenta Forza o Destrezza di 1, fino a un massimo di 20. Subito dopo aver effettuato l'azione Attaccare con un Bastone Ferrato, una Lancia o un'arma con le proprietà Pesante e Portata, puoi effettuare un attacco come Azione Bonus con l'estremità opposta dell'arma, che infligge danni Contundenti con un dado di danno d4. Mentre impugni una di queste armi, puoi usare una Reazione per effettuare un attacco in mischia contro una creatura che entra nella tua portata."
+  },
+  "Resilient": {
+    "name": "Resiliente",
+    "description": "Aumenta di 1 un punteggio di caratteristica in cui non hai competenza nei tiri salvezza, fino a un massimo di 20. Ottieni competenza nei tiri salvezza di quella caratteristica."
+  },
+  "Ritual Caster": {
+    "name": "Incantatore Rituale",
+    "description": "Aumenta Intelligenza, Saggezza o Carisma di 1, fino a un massimo di 20. Scegli un numero di incantesimi di livello 1 con il descrittore Rituale pari al tuo Bonus di Competenza; li hai sempre preparati e puoi lanciarli con qualsiasi slot incantesimo di cui disponi, usando la caratteristica aumentata da questo talento. Ogni volta che il tuo Bonus di Competenza aumenta, puoi aggiungere un altro incantesimo di questo tipo. Una volta per Riposo Lungo, puoi lanciare un incantesimo Rituale preparato con il suo normale tempo di lancio senza spendere uno slot incantesimo."
+  },
+  "Sentinel": {
+    "name": "Sentinella",
+    "description": "Aumenta Forza o Destrezza di 1, fino a un massimo di 20. Subito dopo che una creatura entro {{distance:5ft}} da te effettua l'azione Disimpegnarsi o colpisce con un attacco un bersaglio diverso da te, puoi effettuare un Attacco di Opportunità contro di essa. Quando colpisci una creatura con un Attacco di Opportunità, la sua Velocità diventa 0 per il resto del turno in corso."
+  },
+  "Shadow Touched": {
+    "name": "Toccato dalle Ombre",
+    "description": "Aumenta Intelligenza, Saggezza o Carisma di 1, fino a un massimo di 20. Hai sempre preparati Invisibilità e un incantesimo di Illusione o Necromanzia di livello 1 a tua scelta. Puoi lanciare ciascuno di essi una volta senza spendere uno slot incantesimo, recuperando quell'utilizzo al termine di un Riposo Lungo, e puoi anche lanciarli usando slot incantesimo. La caratteristica aumentata da questo talento è la tua caratteristica da incantatore per questi incantesimi."
+  },
+  "Sharpshooter": {
+    "name": "Tiratore Scelto",
+    "description": "Aumenta Destrezza di 1, fino a un massimo di 20. I tuoi attacchi con armi a distanza ignorano la Mezza Copertura e i Tre Quarti di Copertura. Trovarti entro {{distance:5ft}} da un nemico non ti impone Svantaggio ai tiri per colpire con armi a distanza, e attaccare a gittata lunga non impone loro Svantaggio."
+  },
+  "Shield Master": {
+    "name": "Maestro dello Scudo",
+    "description": "Aumenta Forza di 1, fino a un massimo di 20. Una volta per turno, quando colpisci una creatura entro {{distance:5ft}} con un attacco in mischia come parte dell'azione Attaccare, puoi darle un colpo di Scudo: effettua un tiro salvezza di Forza contro una CD pari a 8 + il tuo modificatore di Forza + il tuo Bonus di Competenza oppure viene spinta di {{distance:5ft}} o cade Prona, a tua scelta. Mentre impugni uno Scudo, se un effetto ti consente di effettuare un tiro salvezza di Destrezza per subire metà dei danni, puoi usare una Reazione per non subire danni se lo superi."
+  },
+  "Skill Expert": {
+    "name": "Esperto nelle Abilità",
+    "description": "Aumenta un punteggio di caratteristica a tua scelta di 1, fino a un massimo di 20. Ottieni competenza in un'abilità a tua scelta e Maestria in un'abilità in cui hai competenza ma non hai ancora Maestria."
+  },
+  "Skulker": {
+    "name": "Furtivo",
+    "description": "Aumenta Destrezza di 1, fino a un massimo di 20. Hai Vista Cieca con una portata di {{distance:10ft}}. Hai Vantaggio alle prove di Destrezza (Furtività) effettuate come parte dell'azione Nascondersi durante il combattimento. Se effettui un tiro per colpire mentre sei nascosto e manchi il bersaglio, l'attacco non rivela la tua posizione."
+  },
+  "Slasher": {
+    "name": "Laceratore",
+    "description": "Aumenta Forza o Destrezza di 1, fino a un massimo di 20. Una volta per turno, quando colpisci una creatura con un attacco che infligge danni Taglienti, puoi ridurre la sua Velocità di {{distance:10ft}} fino all'inizio del tuo turno successivo. Quando ottieni un Colpo Critico che infligge danni Taglienti, il bersaglio ha Svantaggio ai tiri per colpire fino all'inizio del tuo turno successivo."
+  },
+  "Speedy": {
+    "name": "Veloce",
+    "description": "Aumenta Destrezza o Costituzione di 1, fino a un massimo di 20. La tua Velocità aumenta di {{distance:10ft}}. Quando effettui l'azione Scattare nel tuo turno, il Terreno Difficile non ti costa movimento aggiuntivo per il resto di quel turno. Gli Attacchi di Opportunità contro di te hanno Svantaggio."
+  },
+  "Spell Sniper": {
+    "name": "Cecchino Magico",
+    "description": "Aumenta Intelligenza, Saggezza o Carisma di 1, fino a un massimo di 20. I tuoi attacchi con incantesimo ignorano la Mezza Copertura e i Tre Quarti di Copertura, e trovarti entro {{distance:5ft}} da un nemico non ti impone Svantaggio ai tiri per colpire con incantesimo. Un incantesimo con gittata di almeno {{distance:10ft}} che richiede un tiro per colpire aumenta la propria gittata di {{distance:60ft}}."
+  },
+  "Telekinetic": {
+    "name": "Telecinetico",
+    "description": "Aumenta Intelligenza, Saggezza o Carisma di 1, fino a un massimo di 20. Apprendi Mano magica e puoi lanciarlo senza componenti Verbali o Somatiche; puoi rendere la mano Invisibile, e sia la gittata dell'incantesimo sia la distanza massima a cui la mano può trovarsi da te aumentano di {{distance:30ft}} ciascuna. Come Azione Bonus, puoi spingere una creatura che puoi vedere entro {{distance:30ft}}: effettua un tiro salvezza di Forza contro una CD pari a 8 + il modificatore della caratteristica aumentata da questo talento + il tuo Bonus di Competenza oppure viene spostata di {{distance:5ft}} verso di te o in direzione opposta. La caratteristica aumentata è la tua caratteristica da incantatore per questo talento."
+  },
+  "Telepathic": {
+    "name": "Telepatico",
+    "description": "Aumenta Intelligenza, Saggezza o Carisma di 1, fino a un massimo di 20. Puoi parlare telepaticamente a qualsiasi creatura che puoi vedere entro {{distance:60ft}}; essa ti comprende solo se conosce la lingua che usi e non può rispondere telepaticamente. Hai sempre preparato Individuazione dei pensieri e puoi lanciarlo una volta senza slot incantesimo né componenti, recuperando quell'utilizzo al termine di un Riposo Lungo; puoi anche lanciarlo usando slot incantesimo. La caratteristica aumentata da questo talento è la tua caratteristica da incantatore per esso."
+  },
+  "War Caster": {
+    "name": "Incantatore da Guerra",
+    "description": "Aumenta Intelligenza, Saggezza o Carisma di 1, fino a un massimo di 20. Hai Vantaggio ai tiri salvezza di Costituzione per mantenere la Concentrazione. Quando una creatura provoca un tuo Attacco di Opportunità uscendo dalla tua portata, puoi usare una Reazione per lanciare un incantesimo su di essa al posto dell'attacco, purché l'incantesimo abbia un tempo di lancio di un'azione e bersagli solo quella creatura. Puoi eseguire le componenti Somatiche degli incantesimi mentre impugni armi o uno Scudo."
+  },
+  "Weapon Master": {
+    "name": "Maestro d'Armi",
+    "description": "Aumenta Forza o Destrezza di 1, fino a un massimo di 20. Puoi usare la proprietà di maestria di un tipo di arma semplice o da guerra a tua scelta in cui hai competenza. Ogni volta che termini un Riposo Lungo, puoi cambiare il tipo di arma."
+  },
+  "Boon of Energy Resistance": {
+    "name": "Dono della Resistenza alle Energie",
+    "description": "Aumenta un punteggio di caratteristica di 1, fino a un massimo di 30. Hai Resistenza a due tipi di danno a tua scelta tra Acido, Freddo, Fuoco, Fulmine, Necrotico, Veleno, Psichico, Radiante e Tuono; puoi cambiarli ogni volta che termini un Riposo Lungo. Quando subisci danni di uno di quei tipi, puoi usare una Reazione per dirigere danni dello stesso tipo verso un'altra creatura che puoi vedere entro {{distance:60ft}} e che non sia dietro Copertura Totale: essa effettua un tiro salvezza di Destrezza contro una CD pari a 8 + il tuo modificatore di Costituzione + il tuo Bonus di Competenza e, se lo fallisce, subisce danni di quel tipo pari a 2d12 + il tuo modificatore di Costituzione."
+  },
+  "Boon of Fortitude": {
+    "name": "Dono della Tempra",
+    "description": "Aumenta un punteggio di caratteristica di 1, fino a un massimo di 30. Il tuo massimo di Punti Ferita aumenta di 40. Ogni volta che recuperi Punti Ferita, puoi recuperare Punti Ferita aggiuntivi pari al tuo modificatore di Costituzione; dopo averlo fatto, non puoi usare di nuovo questo beneficio fino all'inizio del tuo turno successivo."
+  },
+  "Boon of Recovery": {
+    "name": "Dono del Recupero",
+    "description": "Aumenta un punteggio di caratteristica di 1, fino a un massimo di 30. Quando dovresti essere ridotto a 0 Punti Ferita, puoi invece rimanere a 1 Punto Ferita e recuperare Punti Ferita pari alla metà del tuo massimo di Punti Ferita; dopo averlo fatto, non puoi usare di nuovo questo beneficio finché non termini un Riposo Lungo. Hai anche una riserva di dieci d10: come Azione Bonus, puoi spenderne un numero qualsiasi, tirarli e recuperare Punti Ferita pari al totale. Recuperi tutti i dadi spesi al termine di un Riposo Lungo."
+  },
+  "Boon of Skill": {
+    "name": "Dono delle Abilità",
+    "description": "Aumenta un punteggio di caratteristica di 1, fino a un massimo di 30. Ottieni competenza in tutte le abilità e Maestria in un'abilità a tua scelta in cui non la possiedi già."
+  },
+  "Boon of Speed": {
+    "name": "Dono della Velocità",
+    "description": "Aumenta un punteggio di caratteristica di 1, fino a un massimo di 30. Come Azione Bonus, puoi effettuare l'azione Disimpegnarsi, che pone anche fine alla condizione Afferrato su di te. La tua Velocità aumenta di {{distance:30ft}}."
+  }
+}

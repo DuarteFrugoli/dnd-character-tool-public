@@ -1,0 +1,1791 @@
+{
+  "Ape": {
+    "name": "Scimmia",
+    "actions": {
+      "fist": {
+        "name": "Pugno",
+        "description": "Attacco con arma da mischia: +5 al tiro per colpire, portata {{distance:5ft}}, un bersaglio. Colpito: 6 (1d6 + 3) danni contundenti."
+      },
+      "rock": {
+        "name": "Roccia",
+        "description": "Attacco con arma a distanza: +5 al tiro per colpire, gittata {{distance:25/50ft}}, un bersaglio. Colpito: 6 (1d6 + 3) danni contundenti."
+      },
+      "multiattack": {
+        "name": "Multiattacco",
+        "description": "La scimmia effettua due attacchi con il pugno."
+      }
+    }
+  },
+  "Axe Beak": {
+    "name": "Becco d'ascia",
+    "actions": {
+      "beak": {
+        "name": "Becco",
+        "description": "Attacco con arma da mischia: +4 al tiro per colpire, portata {{distance:5ft}}, un bersaglio. Colpito: 6 (1d8 + 2) danni taglienti."
+      }
+    }
+  },
+  "Baboon": {
+    "name": "Babbuino",
+    "actions": {
+      "bite": {
+        "name": "Morso",
+        "description": "Attacco con arma da mischia: +1 al tiro per colpire, portata {{distance:5ft}}, un bersaglio. Colpito: 1 (1d4 - 1) danno perforante."
+      }
+    },
+    "traits": {
+      "pack_tactics": {
+        "name": "Tattiche del branco",
+        "description": "Il babbuino ha vantaggio a un tiro per colpire contro una creatura se almeno uno dei suoi alleati si trova entro {{distance:5ft}} dalla creatura e non è incapacitato."
+      }
+    }
+  },
+  "Badger": {
+    "name": "Tasso",
+    "actions": {
+      "bite": {
+        "name": "Morso",
+        "description": "Attacco con arma da mischia: +2 al tiro per colpire, portata {{distance:5ft}}, un bersaglio. Colpito: 1 danno perforante."
+      }
+    },
+    "traits": {
+      "keen_smell": {
+        "name": "Olfatto acuto",
+        "description": "Il tasso ha vantaggio alle prove di Saggezza (Percezione) basate sull'olfatto."
+      }
+    }
+  },
+  "Bat": {
+    "name": "Pipistrello",
+    "actions": {
+      "bite": {
+        "name": "Morso",
+        "description": "Attacco con arma da mischia: +0 al tiro per colpire, portata {{distance:5ft}}, una creatura. Colpito: 1 danno perforante."
+      }
+    },
+    "traits": {
+      "echolocation": {
+        "name": "Ecolocalizzazione",
+        "description": "Il pipistrello non può usare la vista cieca mentre è assordato."
+      },
+      "keen_hearing": {
+        "name": "Udito acuto",
+        "description": "Il pipistrello ha vantaggio alle prove di Saggezza (Percezione) basate sull'udito."
+      }
+    }
+  },
+  "Black Bear": {
+    "name": "Orso nero",
+    "actions": {
+      "bite": {
+        "name": "Morso",
+        "description": "Attacco con arma da mischia: +4 al tiro per colpire, portata {{distance:5ft}}, un bersaglio. Colpito: 5 (1d6 + 2) danni perforanti."
+      },
+      "claws": {
+        "name": "Artigli",
+        "description": "Attacco con arma da mischia: +4 al tiro per colpire, portata {{distance:5ft}}, un bersaglio. Colpito: 7 (2d4 + 2) danni taglienti."
+      },
+      "multiattack": {
+        "name": "Multiattacco",
+        "description": "L'orso effettua due attacchi: uno con il morso e uno con gli artigli."
+      }
+    },
+    "traits": {
+      "keen_smell": {
+        "name": "Olfatto acuto",
+        "description": "L'orso ha vantaggio alle prove di Saggezza (Percezione) basate sull'olfatto."
+      }
+    }
+  },
+  "Blood Hawk": {
+    "name": "Falco sanguinario",
+    "actions": {
+      "beak": {
+        "name": "Becco",
+        "description": "Attacco con arma da mischia: +4 al tiro per colpire, portata {{distance:5ft}}, un bersaglio. Colpito: 4 (1d4 + 2) danni perforanti."
+      }
+    },
+    "traits": {
+      "keen_sight": {
+        "name": "Vista acuta",
+        "description": "Il falco ha vantaggio alle prove di Saggezza (Percezione) basate sulla vista."
+      },
+      "pack_tactics": {
+        "name": "Tattiche del branco",
+        "description": "Il falco ha vantaggio a un tiro per colpire contro una creatura se almeno uno dei suoi alleati si trova entro {{distance:5ft}} dalla creatura e non è incapacitato."
+      }
+    }
+  },
+  "Boar": {
+    "name": "Cinghiale",
+    "actions": {
+      "tusk": {
+        "name": "Zanna",
+        "description": "Attacco con arma da mischia: +3 al tiro per colpire, portata {{distance:5ft}}, un bersaglio. Colpito: 4 (1d6 + 1) danni taglienti."
+      }
+    },
+    "traits": {
+      "charge": {
+        "name": "Carica",
+        "description": "Se il cinghiale si muove di almeno {{distance:20ft}} in linea retta verso un bersaglio e poi lo colpisce con un attacco di zanna nello stesso turno, il bersaglio subisce 3 (1d6) danni taglienti extra. Se il bersaglio è una creatura, deve superare un tiro salvezza su Forza con CD 11 o cadere prono."
+      },
+      "relentless": {
+        "name": "Implacabile",
+        "description": "Se il cinghiale subisce 7 danni o meno che lo ridurrebbero a 0 punti ferita, viene invece ridotto a 1 punto ferita."
+      }
+    }
+  },
+  "Brown Bear": {
+    "name": "Orso bruno",
+    "actions": {
+      "bite": {
+        "name": "Morso",
+        "description": "Attacco con arma da mischia: +6 al tiro per colpire, portata {{distance:5ft}}, un bersaglio. Colpito: 8 (1d8 + 4) danni perforanti."
+      },
+      "claws": {
+        "name": "Artigli",
+        "description": "Attacco con arma da mischia: +6 al tiro per colpire, portata {{distance:5ft}}, un bersaglio. Colpito: 11 (2d6 + 4) danni taglienti."
+      },
+      "multiattack": {
+        "name": "Multiattacco",
+        "description": "L'orso effettua due attacchi: uno con il morso e uno con gli artigli."
+      }
+    },
+    "traits": {
+      "keen_smell": {
+        "name": "Olfatto acuto",
+        "description": "L'orso ha vantaggio alle prove di Saggezza (Percezione) basate sull'olfatto."
+      }
+    }
+  },
+  "Camel": {
+    "name": "Cammello",
+    "actions": {
+      "bite": {
+        "name": "Morso",
+        "description": "Attacco con arma da mischia: +5 al tiro per colpire, portata {{distance:5ft}}, un bersaglio. Colpito: 2 (1d4) danni contundenti."
+      }
+    }
+  },
+  "Cat": {
+    "name": "Gatto",
+    "actions": {
+      "claws": {
+        "name": "Artigli",
+        "description": "Attacco con arma da mischia: +0 al tiro per colpire, portata {{distance:5ft}}, un bersaglio. Colpito: 1 danno tagliente."
+      }
+    },
+    "traits": {
+      "keen_smell": {
+        "name": "Olfatto acuto",
+        "description": "Il gatto ha vantaggio alle prove di Saggezza (Percezione) basate sull'olfatto."
+      }
+    }
+  },
+  "Constrictor Snake": {
+    "name": "Serpente costrittore",
+    "actions": {
+      "bite": {
+        "name": "Morso",
+        "description": "Attacco con arma da mischia: +4 al tiro per colpire, portata {{distance:5ft}}, una creatura. Colpito: 5 (1d6 + 2) danni perforanti."
+      },
+      "constrict": {
+        "name": "Stritolare",
+        "description": "Attacco con arma da mischia: +4 al tiro per colpire, portata {{distance:5ft}}, una creatura. Colpito: 6 (1d8 + 2) danni contundenti e il bersaglio è afferrato (CD 14 per sfuggire). Finché la presa non termina, la creatura è trattenuta e il serpente non può stritolare un altro bersaglio."
+      }
+    }
+  },
+  "Crab": {
+    "name": "Granchio",
+    "actions": {
+      "claw": {
+        "name": "Artiglio",
+        "description": "Attacco con arma da mischia: +0 al tiro per colpire, portata {{distance:5ft}}, un bersaglio. Colpito: 1 danno contundente."
+      }
+    },
+    "traits": {
+      "amphibious": {
+        "name": "Anfibio",
+        "description": "Il granchio può respirare sia aria che acqua."
+      }
+    }
+  },
+  "Crocodile": {
+    "name": "Coccodrillo",
+    "actions": {
+      "bite": {
+        "name": "Morso",
+        "description": "Attacco con arma da mischia: +4 al tiro per colpire, portata {{distance:5ft}}, una creatura. Colpito: 7 (1d10 + 2) danni perforanti e il bersaglio è afferrato (CD 12 per sfuggire). Finché la presa non termina, il bersaglio è trattenuto e il coccodrillo non può mordere un altro bersaglio."
+      }
+    },
+    "traits": {
+      "hold_breath": {
+        "name": "Trattenere il respiro",
+        "description": "Il coccodrillo può trattenere il respiro per 15 minuti."
+      }
+    }
+  },
+  "Deer": {
+    "name": "Cervo",
+    "actions": {
+      "bite": {
+        "name": "Morso",
+        "description": "Attacco con arma da mischia: +2 al tiro per colpire, portata {{distance:5ft}}, un bersaglio. Colpito: 2 (1d4) danni perforanti."
+      }
+    }
+  },
+  "Dire Wolf": {
+    "name": "Lupo crudele",
+    "actions": {
+      "bite": {
+        "name": "Morso",
+        "description": "Attacco con arma da mischia: +5 al tiro per colpire, portata {{distance:5ft}}, un bersaglio. Colpito: 10 (2d6 + 3) danni perforanti. Se il bersaglio è una creatura, deve superare un tiro salvezza su Forza con CD 13 o cadere prono."
+      }
+    },
+    "traits": {
+      "keen_hearing_and_smell": {
+        "name": "Udito e olfatto acuti",
+        "description": "Il lupo ha vantaggio alle prove di Saggezza (Percezione) basate sull'udito o sull'olfatto."
+      },
+      "pack_tactics": {
+        "name": "Tattiche del branco",
+        "description": "Il lupo ha vantaggio a un tiro per colpire contro una creatura se almeno uno dei suoi alleati si trova entro {{distance:5ft}} dalla creatura e non è incapacitato."
+      }
+    }
+  },
+  "Draft Horse": {
+    "name": "Cavallo da tiro",
+    "actions": {
+      "hooves": {
+        "name": "Zoccoli",
+        "description": "Attacco con arma da mischia: +6 al tiro per colpire, portata {{distance:5ft}}, un bersaglio. Colpito: 9 (2d4 + 4) danni contundenti."
+      }
+    }
+  },
+  "Eagle": {
+    "name": "Aquila",
+    "actions": {
+      "talons": {
+        "name": "Grinfie",
+        "description": "Attacco con arma da mischia: +4 al tiro per colpire, portata {{distance:5ft}}, un bersaglio. Colpito: 4 (1d4 + 2) danni taglienti."
+      }
+    },
+    "traits": {
+      "keen_sight": {
+        "name": "Vista acuta",
+        "description": "L'aquila ha vantaggio alle prove di Saggezza (Percezione) basate sulla vista."
+      }
+    }
+  },
+  "Elk": {
+    "name": "Alce",
+    "actions": {
+      "ram": {
+        "name": "Testata",
+        "description": "Attacco con arma da mischia: +5 al tiro per colpire, portata {{distance:5ft}}, un bersaglio. Colpito: 6 (1d6 + 3) danni contundenti."
+      },
+      "hooves": {
+        "name": "Zoccoli",
+        "description": "Attacco con arma da mischia: +5 al tiro per colpire, portata {{distance:5ft}}, una creatura prona. Colpito: 8 (2d4 + 3) danni contundenti."
+      }
+    },
+    "traits": {
+      "charge": {
+        "name": "Carica",
+        "description": "Se l'alce si muove di almeno {{distance:20ft}} in linea retta verso un bersaglio e poi lo colpisce con un attacco di Testata nello stesso turno, il bersaglio subisce 7 (2d6) danni extra. Se il bersaglio è una creatura, deve superare un tiro salvezza su Forza con CD 13 o cadere prono."
+      }
+    }
+  },
+  "Flying Snake": {
+    "name": "Serpente volante",
+    "actions": {
+      "bite": {
+        "name": "Morso",
+        "description": "Attacco con arma da mischia: +6 al tiro per colpire, portata {{distance:5ft}}, un bersaglio. Colpito: 1 danno perforante più 7 (3d4) danni da veleno."
+      }
+    },
+    "traits": {
+      "flyby": {
+        "name": "Volo radente",
+        "description": "Il serpente non provoca attacchi di opportunità quando esce volando dalla portata di un nemico."
+      }
+    }
+  },
+  "Frog": {
+    "name": "Rana",
+    "traits": {
+      "amphibious": {
+        "name": "Anfibio",
+        "description": "La rana può respirare sia aria che acqua."
+      },
+      "standing_leap": {
+        "name": "Salto da fermo",
+        "description": "Il salto in lungo della rana arriva fino a {{distance:10ft}} e il suo salto in alto fino a {{distance:5ft}}, con o senza rincorsa."
+      }
+    }
+  },
+  "Giant Badger": {
+    "name": "Tasso gigante",
+    "actions": {
+      "bite": {
+        "name": "Morso",
+        "description": "Attacco con arma da mischia: +3 al tiro per colpire, portata {{distance:5ft}}, un bersaglio. Colpito: 4 (1d6 + 1) danni perforanti."
+      },
+      "claws": {
+        "name": "Artigli",
+        "description": "Attacco con arma da mischia: +3 al tiro per colpire, portata {{distance:5ft}}, un bersaglio. Colpito: 6 (2d4 + 1) danni taglienti."
+      },
+      "multiattack": {
+        "name": "Multiattacco",
+        "description": "Il tasso effettua due attacchi: uno con il morso e uno con gli artigli."
+      }
+    },
+    "traits": {
+      "keen_smell": {
+        "name": "Olfatto acuto",
+        "description": "Il tasso ha vantaggio alle prove di Saggezza (Percezione) basate sull'olfatto."
+      }
+    }
+  },
+  "Giant Bat": {
+    "name": "Pipistrello gigante",
+    "actions": {
+      "bite": {
+        "name": "Morso",
+        "description": "Attacco con arma da mischia: +4 al tiro per colpire, portata {{distance:5ft}}, una creatura. Colpito: 5 (1d6 + 2) danni perforanti."
+      }
+    },
+    "traits": {
+      "echolocation": {
+        "name": "Ecolocalizzazione",
+        "description": "Il pipistrello non può usare la vista cieca mentre è assordato."
+      },
+      "keen_hearing": {
+        "name": "Udito acuto",
+        "description": "Il pipistrello ha vantaggio alle prove di Saggezza (Percezione) basate sull'udito."
+      }
+    }
+  },
+  "Giant Centipede": {
+    "name": "Centopiedi gigante",
+    "actions": {
+      "bite": {
+        "name": "Morso",
+        "description": "Attacco con arma da mischia: +4 al tiro per colpire, portata {{distance:5ft}}, una creatura. Colpito: 4 (1d4 + 2) danni perforanti e il bersaglio deve superare un tiro salvezza su Costituzione con CD 11 o subire 10 (3d6) danni da veleno. Se i danni da veleno riducono il bersaglio a 0 punti ferita, il bersaglio è stabile ma avvelenato per 1 ora, anche dopo aver recuperato punti ferita, ed è paralizzato finché è avvelenato in questo modo."
+      }
+    }
+  },
+  "Giant Crab": {
+    "name": "Granchio gigante",
+    "actions": {
+      "claw": {
+        "name": "Artiglio",
+        "description": "Attacco con arma da mischia: +3 al tiro per colpire, portata {{distance:5ft}}, un bersaglio. Colpito: 4 (1d6 + 1) danni contundenti e il bersaglio è afferrato (CD 11 per sfuggire). Il granchio ha due chele, ognuna delle quali può afferrare un solo bersaglio."
+      }
+    },
+    "traits": {
+      "amphibious": {
+        "name": "Anfibio",
+        "description": "Il granchio può respirare sia aria che acqua."
+      }
+    }
+  },
+  "Giant Eagle": {
+    "name": "Aquila gigante",
+    "actions": {
+      "beak": {
+        "name": "Becco",
+        "description": "Attacco con arma da mischia: +5 al tiro per colpire, portata {{distance:5ft}}, un bersaglio. Colpito: 6 (1d6 + 3) danni perforanti."
+      },
+      "talons": {
+        "name": "Grinfie",
+        "description": "Attacco con arma da mischia: +5 al tiro per colpire, portata {{distance:5ft}}, un bersaglio. Colpito: 10 (2d6 + 3) danni taglienti."
+      },
+      "multiattack": {
+        "name": "Multiattacco",
+        "description": "L'aquila effettua due attacchi: uno con il becco e uno con le grinfie."
+      }
+    },
+    "traits": {
+      "keen_sight": {
+        "name": "Vista acuta",
+        "description": "L'aquila ha vantaggio alle prove di Saggezza (Percezione) basate sulla vista."
+      }
+    },
+    "languages": [
+      "Aquila gigante, comprende il Comune e l'Auran ma non sa parlarli"
+    ]
+  },
+  "Giant Fire Beetle": {
+    "name": "Scarabeo di fuoco gigante",
+    "actions": {
+      "bite": {
+        "name": "Morso",
+        "description": "Attacco con arma da mischia: +1 al tiro per colpire, portata {{distance:5ft}}, un bersaglio. Colpito: 2 (1d6 - 1) danni taglienti."
+      }
+    },
+    "traits": {
+      "illumination": {
+        "name": "Illuminazione",
+        "description": "Lo scarabeo emette luce intensa in un raggio di {{distance:10ft}} e luce fioca per altri {{distance:10ft}}."
+      }
+    }
+  },
+  "Giant Frog": {
+    "name": "Rana gigante",
+    "actions": {
+      "bite": {
+        "name": "Morso",
+        "description": "Attacco con arma da mischia: +3 al tiro per colpire, portata {{distance:5ft}}, un bersaglio. Colpito: 4 (1d6 + 1) danni perforanti e il bersaglio è afferrato (CD 11 per sfuggire). Finché la presa non termina, il bersaglio è trattenuto e la rana non può mordere un altro bersaglio."
+      },
+      "swallow": {
+        "name": "Inghiottire",
+        "description": "La rana effettua un attacco con il morso contro un bersaglio di taglia Piccola o inferiore che sta afferrando. Se l'attacco colpisce, il bersaglio viene inghiottito e la presa termina. Il bersaglio inghiottito è accecato e trattenuto, ha copertura totale contro attacchi e altri effetti provenienti dall'esterno della rana e subisce 5 (2d4) danni da acido all'inizio di ogni turno della rana. La rana può avere inghiottito un solo bersaglio alla volta."
+      }
+    },
+    "traits": {
+      "amphibious": {
+        "name": "Anfibio",
+        "description": "La rana può respirare sia aria che acqua."
+      },
+      "standing_leap": {
+        "name": "Salto da fermo",
+        "description": "Il salto in lungo della rana arriva fino a {{distance:20ft}} e il suo salto in alto fino a {{distance:10ft}}, con o senza rincorsa."
+      }
+    }
+  },
+  "Giant Goat": {
+    "name": "Capra gigante",
+    "actions": {
+      "ram": {
+        "name": "Testata",
+        "description": "Attacco con arma da mischia: +5 al tiro per colpire, portata {{distance:5ft}}, un bersaglio. Colpito: 8 (2d4 + 3) danni contundenti."
+      }
+    },
+    "traits": {
+      "charge": {
+        "name": "Carica",
+        "description": "Se la capra si muove di almeno {{distance:20ft}} in linea retta verso un bersaglio e poi lo colpisce con un attacco di Testata nello stesso turno, il bersaglio subisce 5 (2d4) danni contundenti extra. Se il bersaglio è una creatura, deve superare un tiro salvezza su Forza con CD 13 o cadere prono."
+      },
+      "sure_footed": {
+        "name": "Piede fermo",
+        "description": "La capra ha vantaggio ai tiri salvezza su Forza e Destrezza effettuati contro effetti che la farebbero cadere prona."
+      }
+    }
+  },
+  "Giant Hyena": {
+    "name": "Iena gigante",
+    "actions": {
+      "bite": {
+        "name": "Morso",
+        "description": "Attacco con arma da mischia: +5 al tiro per colpire, portata {{distance:5ft}}, un bersaglio. Colpito: 10 (2d6 + 3) danni perforanti."
+      }
+    },
+    "traits": {
+      "rampage": {
+        "name": "Furia devastante",
+        "description": "Quando la iena riduce una creatura a 0 punti ferita con un attacco in mischia nel suo turno, può usare un'azione bonus per muoversi fino a metà della sua velocità ed effettuare un attacco con il morso."
+      }
+    }
+  },
+  "Giant Lizard": {
+    "name": "Lucertola gigante",
+    "actions": {
+      "bite": {
+        "name": "Morso",
+        "description": "Attacco con arma da mischia: +4 al tiro per colpire, portata {{distance:5ft}}, un bersaglio. Colpito: 6 (1d8 + 2) danni perforanti."
+      }
+    }
+  },
+  "Giant Octopus": {
+    "name": "Polpo gigante",
+    "actions": {
+      "tentacles": {
+        "name": "Tentacoli",
+        "description": "Attacco con arma da mischia: +5 al tiro per colpire, portata {{distance:15ft}}, un bersaglio. Colpito: 10 (2d6 + 3) danni contundenti. Se il bersaglio è una creatura, è afferrato (CD 16 per sfuggire). Finché la presa non termina, il bersaglio è trattenuto e il polpo non può usare i tentacoli contro un altro bersaglio."
+      },
+      "ink_cloud": {
+        "name": "Nube d'inchiostro",
+        "description": "Se il polpo è sott'acqua, una nube d'inchiostro di raggio {{distance:20ft}} si espande tutto intorno a lui. L'area è fortemente oscurata per 1 minuto, anche se una corrente significativa può disperdere l'inchiostro. Dopo aver rilasciato l'inchiostro, il polpo può usare l'azione Scatto come azione bonus."
+      }
+    },
+    "traits": {
+      "hold_breath": {
+        "name": "Trattenere il respiro",
+        "description": "Fuori dall'acqua, il polpo può trattenere il respiro per 1 ora."
+      },
+      "underwater_camouflage": {
+        "name": "Mimetismo subacqueo",
+        "description": "Il polpo ha vantaggio alle prove di Destrezza (Furtività) effettuate sott'acqua."
+      },
+      "water_breathing": {
+        "name": "Respirare sott'acqua",
+        "description": "Il polpo può respirare solo sott'acqua."
+      }
+    }
+  },
+  "Giant Owl": {
+    "name": "Gufo gigante",
+    "actions": {
+      "talons": {
+        "name": "Grinfie",
+        "description": "Attacco con arma da mischia: +3 al tiro per colpire, portata {{distance:5ft}}, un bersaglio. Colpito: 8 (2d6 + 1) danni taglienti."
+      }
+    },
+    "traits": {
+      "flyby": {
+        "name": "Volo radente",
+        "description": "Il gufo non provoca attacchi di opportunità quando esce volando dalla portata di un nemico."
+      },
+      "keen_hearing_and_sight": {
+        "name": "Udito e vista acuti",
+        "description": "Il gufo ha vantaggio alle prove di Saggezza (Percezione) basate sull'udito o sulla vista."
+      }
+    },
+    "languages": [
+      "Gufo gigante, comprende il Comune, l'Elfico e il Silvano ma non sa parlarli"
+    ]
+  },
+  "Giant Poisonous Snake": {
+    "name": "Serpente velenoso gigante",
+    "actions": {
+      "bite": {
+        "name": "Morso",
+        "description": "Attacco con arma da mischia: +6 al tiro per colpire, portata {{distance:10ft}}, un bersaglio. Colpito: 6 (1d4 + 4) danni perforanti e il bersaglio deve effettuare un tiro salvezza su Costituzione con CD 11, subendo 10 (3d6) danni da veleno se lo fallisce, o la metà di quei danni se lo supera."
+      }
+    }
+  },
+  "Giant Rat": {
+    "name": "Ratto gigante",
+    "actions": {
+      "bite": {
+        "name": "Morso",
+        "description": "Attacco con arma da mischia: +4 al tiro per colpire, portata {{distance:5ft}}, un bersaglio. Colpito: 4 (1d4 + 2) danni perforanti."
+      }
+    },
+    "traits": {
+      "keen_smell": {
+        "name": "Olfatto acuto",
+        "description": "Il ratto ha vantaggio alle prove di Saggezza (Percezione) basate sull'olfatto."
+      },
+      "pack_tactics": {
+        "name": "Tattiche del branco",
+        "description": "Il ratto ha vantaggio a un tiro per colpire contro una creatura se almeno uno dei suoi alleati si trova entro {{distance:5ft}} dalla creatura e non è incapacitato."
+      }
+    }
+  },
+  "Giant Sea Horse": {
+    "name": "Cavalluccio marino gigante",
+    "actions": {
+      "ram": {
+        "name": "Testata",
+        "description": "Attacco con arma da mischia: +3 al tiro per colpire, portata {{distance:5ft}}, un bersaglio. Colpito: 4 (1d6 + 1) danni contundenti."
+      }
+    },
+    "traits": {
+      "charge": {
+        "name": "Carica",
+        "description": "Se il cavalluccio marino si muove di almeno {{distance:20ft}} in linea retta verso un bersaglio e poi lo colpisce con un attacco di Testata nello stesso turno, il bersaglio subisce 7 (2d6) danni contundenti extra. Se il bersaglio è una creatura, deve superare un tiro salvezza su Forza con CD 11 o cadere prono."
+      },
+      "water_breathing": {
+        "name": "Respirare sott'acqua",
+        "description": "Il cavalluccio marino può respirare solo sott'acqua."
+      }
+    }
+  },
+  "Giant Spider": {
+    "name": "Ragno gigante",
+    "actions": {
+      "bite": {
+        "name": "Morso",
+        "description": "Attacco con arma da mischia: +5 al tiro per colpire, portata {{distance:5ft}}, una creatura. Colpito: 7 (1d8 + 3) danni perforanti e il bersaglio deve effettuare un tiro salvezza su Costituzione con CD 11, subendo 9 (2d8) danni da veleno se lo fallisce, o la metà di quei danni se lo supera. Se i danni da veleno riducono il bersaglio a 0 punti ferita, il bersaglio è stabile ma avvelenato per 1 ora, anche dopo aver recuperato punti ferita, ed è paralizzato finché è avvelenato in questo modo."
+      },
+      "web": {
+        "name": "Ragnatela",
+        "description": "Attacco con arma a distanza: +5 al tiro per colpire, gittata {{distance:30/60ft}}, una creatura. Colpito: il bersaglio è trattenuto dalla ragnatela. Con un'azione, il bersaglio trattenuto può effettuare una prova di Forza con CD 12, liberandosi dalla ragnatela se la supera. La ragnatela può anche essere attaccata e distrutta (CA 10; pf 5; vulnerabilità ai danni da fuoco; immunità ai danni contundenti, da veleno e psichici)."
+      }
+    },
+    "traits": {
+      "spider_climb": {
+        "name": "Movimenti del ragno",
+        "description": "Il ragno può arrampicarsi su superfici difficili, anche a testa in giù sui soffitti, senza dover effettuare una prova di caratteristica."
+      },
+      "web_sense": {
+        "name": "Senso della ragnatela",
+        "description": "Finché è a contatto con una ragnatela, il ragno conosce la posizione esatta di qualsiasi altra creatura a contatto con la stessa ragnatela."
+      },
+      "web_walker": {
+        "name": "Camminare sulle ragnatele",
+        "description": "Il ragno ignora le restrizioni al movimento causate dalle ragnatele."
+      }
+    }
+  },
+  "Giant Toad": {
+    "name": "Rospo gigante",
+    "actions": {
+      "bite": {
+        "name": "Morso",
+        "description": "Attacco con arma da mischia: +4 al tiro per colpire, portata {{distance:5ft}}, un bersaglio. Colpito: 7 (1d10 + 2) danni perforanti più 5 (1d10) danni da veleno e il bersaglio è afferrato (CD 13 per sfuggire). Finché la presa non termina, il bersaglio è trattenuto e il rospo non può mordere un altro bersaglio."
+      },
+      "swallow": {
+        "name": "Inghiottire",
+        "description": "Il rospo effettua un attacco con il morso contro un bersaglio di taglia Media o inferiore che sta afferrando. Se l'attacco colpisce, il bersaglio viene inghiottito e la presa termina. Il bersaglio inghiottito è accecato e trattenuto, ha copertura totale contro attacchi e altri effetti provenienti dall'esterno del rospo e subisce 10 (3d6) danni da acido all'inizio di ogni turno del rospo. Il rospo può avere inghiottito un solo bersaglio alla volta."
+      }
+    },
+    "traits": {
+      "amphibious": {
+        "name": "Anfibio",
+        "description": "Il rospo può respirare sia aria che acqua."
+      },
+      "standing_leap": {
+        "name": "Salto da fermo",
+        "description": "Il salto in lungo del rospo arriva fino a {{distance:20ft}} e il suo salto in alto fino a {{distance:10ft}}, con o senza rincorsa."
+      }
+    }
+  },
+  "Giant Vulture": {
+    "name": "Avvoltoio gigante",
+    "actions": {
+      "beak": {
+        "name": "Becco",
+        "description": "Attacco con arma da mischia: +4 al tiro per colpire, portata {{distance:5ft}}, un bersaglio. Colpito: 7 (2d4 + 2) danni perforanti."
+      },
+      "talons": {
+        "name": "Grinfie",
+        "description": "Attacco con arma da mischia: +4 al tiro per colpire, portata {{distance:5ft}}, un bersaglio. Colpito: 9 (2d6 + 2) danni taglienti."
+      },
+      "multiattack": {
+        "name": "Multiattacco",
+        "description": "L'avvoltoio effettua due attacchi: uno con il becco e uno con le grinfie."
+      }
+    },
+    "traits": {
+      "keen_sight_and_smell": {
+        "name": "Vista e olfatto acuti",
+        "description": "L'avvoltoio ha vantaggio alle prove di Saggezza (Percezione) basate sulla vista o sull'olfatto."
+      },
+      "pack_tactics": {
+        "name": "Tattiche del branco",
+        "description": "L'avvoltoio ha vantaggio a un tiro per colpire contro una creatura se almeno uno dei suoi alleati si trova entro {{distance:5ft}} dalla creatura e non è incapacitato."
+      }
+    },
+    "languages": [
+      "comprende il Comune ma non sa parlarlo"
+    ]
+  },
+  "Giant Wasp": {
+    "name": "Vespa gigante",
+    "actions": {
+      "sting": {
+        "name": "Pungiglione",
+        "description": "Attacco con arma da mischia: +4 al tiro per colpire, portata {{distance:5ft}}, una creatura. Colpito: 5 (1d6 + 2) danni perforanti e il bersaglio deve effettuare un tiro salvezza su Costituzione con CD 11, subendo 10 (3d6) danni da veleno se lo fallisce, o la metà di quei danni se lo supera. Se i danni da veleno riducono il bersaglio a 0 punti ferita, il bersaglio è stabile ma avvelenato per 1 ora, anche dopo aver recuperato punti ferita, ed è paralizzato finché è avvelenato in questo modo."
+      }
+    }
+  },
+  "Giant Weasel": {
+    "name": "Donnola gigante",
+    "actions": {
+      "bite": {
+        "name": "Morso",
+        "description": "Attacco con arma da mischia: +5 al tiro per colpire, portata {{distance:5ft}}, un bersaglio. Colpito: 5 (1d4 + 3) danni perforanti."
+      }
+    },
+    "traits": {
+      "keen_hearing_and_smell": {
+        "name": "Udito e olfatto acuti",
+        "description": "La donnola ha vantaggio alle prove di Saggezza (Percezione) basate sull'udito o sull'olfatto."
+      }
+    }
+  },
+  "Giant Wolf Spider": {
+    "name": "Ragno lupo gigante",
+    "actions": {
+      "bite": {
+        "name": "Morso",
+        "description": "Attacco con arma da mischia: +3 al tiro per colpire, portata {{distance:5ft}}, una creatura. Colpito: 4 (1d6 + 1) danni perforanti e il bersaglio deve effettuare un tiro salvezza su Costituzione con CD 11, subendo 7 (2d6) danni da veleno se lo fallisce, o la metà di quei danni se lo supera. Se i danni da veleno riducono il bersaglio a 0 punti ferita, il bersaglio è stabile ma avvelenato per 1 ora, anche dopo aver recuperato punti ferita, ed è paralizzato finché è avvelenato in questo modo."
+      }
+    },
+    "traits": {
+      "spider_climb": {
+        "name": "Movimenti del ragno",
+        "description": "Il ragno può arrampicarsi su superfici difficili, anche a testa in giù sui soffitti, senza dover effettuare una prova di caratteristica."
+      },
+      "web_sense": {
+        "name": "Senso della ragnatela",
+        "description": "Finché è a contatto con una ragnatela, il ragno conosce la posizione esatta di qualsiasi altra creatura a contatto con la stessa ragnatela."
+      },
+      "web_walker": {
+        "name": "Camminare sulle ragnatele",
+        "description": "Il ragno ignora le restrizioni al movimento causate dalle ragnatele."
+      }
+    }
+  },
+  "Goat": {
+    "name": "Capra",
+    "actions": {
+      "ram": {
+        "name": "Testata",
+        "description": "Attacco con arma da mischia: +3 al tiro per colpire, portata {{distance:5ft}}, un bersaglio. Colpito: 3 (1d4 + 1) danni contundenti."
+      }
+    },
+    "traits": {
+      "charge": {
+        "name": "Carica",
+        "description": "Se la capra si muove di almeno {{distance:20ft}} in linea retta verso un bersaglio e poi lo colpisce con un attacco di Testata nello stesso turno, il bersaglio subisce 2 (1d4) danni contundenti extra. Se il bersaglio è una creatura, deve superare un tiro salvezza su Forza con CD 10 o cadere prono."
+      },
+      "sure_footed": {
+        "name": "Piede fermo",
+        "description": "La capra ha vantaggio ai tiri salvezza su Forza e Destrezza effettuati contro effetti che la farebbero cadere prona."
+      }
+    }
+  },
+  "Hawk": {
+    "name": "Falco",
+    "actions": {
+      "talons": {
+        "name": "Grinfie",
+        "description": "Attacco con arma da mischia: +5 al tiro per colpire, portata {{distance:5ft}}, un bersaglio. Colpito: 1 danno tagliente."
+      }
+    },
+    "traits": {
+      "keen_sight": {
+        "name": "Vista acuta",
+        "description": "Il falco ha vantaggio alle prove di Saggezza (Percezione) basate sulla vista."
+      }
+    }
+  },
+  "Hyena": {
+    "name": "Iena",
+    "actions": {
+      "bite": {
+        "name": "Morso",
+        "description": "Attacco con arma da mischia: +2 al tiro per colpire, portata {{distance:5ft}}, un bersaglio. Colpito: 3 (1d6) danni perforanti."
+      }
+    },
+    "traits": {
+      "pack_tactics": {
+        "name": "Tattiche del branco",
+        "description": "La iena ha vantaggio a un tiro per colpire contro una creatura se almeno uno dei suoi alleati si trova entro {{distance:5ft}} dalla creatura e non è incapacitato."
+      }
+    }
+  },
+  "Jackal": {
+    "name": "Sciacallo",
+    "actions": {
+      "bite": {
+        "name": "Morso",
+        "description": "Attacco con arma da mischia: +1 al tiro per colpire, portata {{distance:5ft}}, un bersaglio. Colpito: 1 (1d4 - 1) danno perforante."
+      }
+    },
+    "traits": {
+      "keen_hearing_and_smell": {
+        "name": "Udito e olfatto acuti",
+        "description": "Lo sciacallo ha vantaggio alle prove di Saggezza (Percezione) basate sull'udito o sull'olfatto."
+      },
+      "pack_tactics": {
+        "name": "Tattiche del branco",
+        "description": "Lo sciacallo ha vantaggio a un tiro per colpire contro una creatura se almeno uno dei suoi alleati si trova entro {{distance:5ft}} dalla creatura e non è incapacitato."
+      }
+    }
+  },
+  "Lion": {
+    "name": "Leone",
+    "actions": {
+      "bite": {
+        "name": "Morso",
+        "description": "Attacco con arma da mischia: +5 al tiro per colpire, portata {{distance:5ft}}, un bersaglio. Colpito: 7 (1d8 + 3) danni perforanti."
+      },
+      "claw": {
+        "name": "Artiglio",
+        "description": "Attacco con arma da mischia: +5 al tiro per colpire, portata {{distance:5ft}}, un bersaglio. Colpito: 6 (1d6 + 3) danni taglienti."
+      }
+    },
+    "traits": {
+      "keen_smell": {
+        "name": "Olfatto acuto",
+        "description": "Il leone ha vantaggio alle prove di Saggezza (Percezione) basate sull'olfatto."
+      },
+      "pack_tactics": {
+        "name": "Tattiche del branco",
+        "description": "Il leone ha vantaggio a un tiro per colpire contro una creatura se almeno uno dei suoi alleati si trova entro {{distance:5ft}} dalla creatura e non è incapacitato."
+      },
+      "pounce": {
+        "name": "Balzo",
+        "description": "Se il leone si muove di almeno {{distance:20ft}} in linea retta verso una creatura e poi la colpisce con un attacco di artiglio nello stesso turno, il bersaglio deve superare un tiro salvezza su Forza con CD 13 o cadere prono. Se il bersaglio è prono, il leone può effettuare contro di esso un attacco con il morso come azione bonus."
+      },
+      "running_leap": {
+        "name": "Salto con rincorsa",
+        "description": "Con una rincorsa di {{distance:10ft}}, il leone può effettuare un salto in lungo fino a {{distance:25ft}}."
+      }
+    }
+  },
+  "Lizard": {
+    "name": "Lucertola",
+    "actions": {
+      "bite": {
+        "name": "Morso",
+        "description": "Attacco con arma da mischia: +0 al tiro per colpire, portata {{distance:5ft}}, un bersaglio. Colpito: 1 danno perforante."
+      }
+    }
+  },
+  "Mastiff": {
+    "name": "Mastino",
+    "actions": {
+      "bite": {
+        "name": "Morso",
+        "description": "Attacco con arma da mischia: +3 al tiro per colpire, portata {{distance:5ft}}, un bersaglio. Colpito: 4 (1d6 + 1) danni perforanti. Se il bersaglio è una creatura, deve superare un tiro salvezza su Forza con CD 11 o cadere prono."
+      }
+    },
+    "traits": {
+      "keen_hearing_and_smell": {
+        "name": "Udito e olfatto acuti",
+        "description": "Il mastino ha vantaggio alle prove di Saggezza (Percezione) basate sull'udito o sull'olfatto."
+      }
+    }
+  },
+  "Mule": {
+    "name": "Mulo",
+    "actions": {
+      "hooves": {
+        "name": "Zoccoli",
+        "description": "Attacco con arma da mischia: +2 al tiro per colpire, portata {{distance:5ft}}, un bersaglio. Colpito: 4 (1d4 + 2) danni contundenti."
+      }
+    },
+    "traits": {
+      "beast_of_burden": {
+        "name": "Bestia da soma",
+        "description": "Il mulo è considerato un animale di taglia Grande ai fini della determinazione della sua capacità di trasporto."
+      },
+      "sure_footed": {
+        "name": "Piede fermo",
+        "description": "Il mulo ha vantaggio ai tiri salvezza su Forza e Destrezza effettuati contro effetti che lo farebbero cadere prono."
+      }
+    }
+  },
+  "Octopus": {
+    "name": "Polpo",
+    "actions": {
+      "tentacles": {
+        "name": "Tentacoli",
+        "description": "Attacco con arma da mischia: +4 al tiro per colpire, portata {{distance:5ft}}, un bersaglio. Colpito: 1 danno contundente e il bersaglio è afferrato (CD 10 per sfuggire). Finché la presa non termina, il polpo non può usare i tentacoli contro un altro bersaglio."
+      },
+      "ink_cloud": {
+        "name": "Nube d'inchiostro",
+        "description": "Se il polpo è sott'acqua, una nube d'inchiostro di raggio {{distance:5ft}} si espande tutto intorno a lui. L'area è fortemente oscurata per 1 minuto, anche se una corrente significativa può disperdere l'inchiostro. Dopo aver rilasciato l'inchiostro, il polpo può usare l'azione Scatto come azione bonus."
+      }
+    },
+    "traits": {
+      "hold_breath": {
+        "name": "Trattenere il respiro",
+        "description": "Fuori dall'acqua, il polpo può trattenere il respiro per 30 minuti."
+      },
+      "underwater_camouflage": {
+        "name": "Mimetismo subacqueo",
+        "description": "Il polpo ha vantaggio alle prove di Destrezza (Furtività) effettuate sott'acqua."
+      },
+      "water_breathing": {
+        "name": "Respirare sott'acqua",
+        "description": "Il polpo può respirare solo sott'acqua."
+      }
+    }
+  },
+  "Owl": {
+    "name": "Gufo",
+    "actions": {
+      "talons": {
+        "name": "Grinfie",
+        "description": "Attacco con arma da mischia: +3 al tiro per colpire, portata {{distance:5ft}}, un bersaglio. Colpito: 1 danno tagliente."
+      }
+    },
+    "traits": {
+      "flyby": {
+        "name": "Volo radente",
+        "description": "Il gufo non provoca attacchi di opportunità quando esce volando dalla portata di un nemico."
+      },
+      "keen_hearing_and_sight": {
+        "name": "Udito e vista acuti",
+        "description": "Il gufo ha vantaggio alle prove di Saggezza (Percezione) basate sull'udito o sulla vista."
+      }
+    }
+  },
+  "Panther": {
+    "name": "Pantera",
+    "actions": {
+      "bite": {
+        "name": "Morso",
+        "description": "Attacco con arma da mischia: +4 al tiro per colpire, portata {{distance:5ft}}, un bersaglio. Colpito: 5 (1d6 + 2) danni perforanti."
+      },
+      "claw": {
+        "name": "Artiglio",
+        "description": "Attacco con arma da mischia: +4 al tiro per colpire, portata {{distance:5ft}}, un bersaglio. Colpito: 4 (1d4 + 2) danni taglienti."
+      }
+    },
+    "traits": {
+      "keen_smell": {
+        "name": "Olfatto acuto",
+        "description": "La pantera ha vantaggio alle prove di Saggezza (Percezione) basate sull'olfatto."
+      },
+      "pounce": {
+        "name": "Balzo",
+        "description": "Se la pantera si muove di almeno {{distance:20ft}} in linea retta verso una creatura e poi la colpisce con un attacco di artiglio nello stesso turno, il bersaglio deve superare un tiro salvezza su Forza con CD 12 o cadere prono. Se il bersaglio è prono, la pantera può effettuare contro di esso un attacco con il morso come azione bonus."
+      }
+    }
+  },
+  "Poisonous Snake": {
+    "name": "Serpente velenoso",
+    "actions": {
+      "bite": {
+        "name": "Morso",
+        "description": "Attacco con arma da mischia: +5 al tiro per colpire, portata {{distance:5ft}}, un bersaglio. Colpito: 1 danno perforante e il bersaglio deve effettuare un tiro salvezza su Costituzione con CD 10, subendo 5 (2d4) danni da veleno se lo fallisce, o la metà di quei danni se lo supera."
+      }
+    }
+  },
+  "Pony": {
+    "name": "Pony",
+    "actions": {
+      "hooves": {
+        "name": "Zoccoli",
+        "description": "Attacco con arma da mischia: +4 al tiro per colpire, portata {{distance:5ft}}, un bersaglio. Colpito: 7 (2d4 + 2) danni contundenti."
+      }
+    }
+  },
+  "Quipper": {
+    "name": "Quipper",
+    "actions": {
+      "bite": {
+        "name": "Morso",
+        "description": "Attacco con arma da mischia: +5 al tiro per colpire, portata {{distance:5ft}}, un bersaglio. Colpito: 1 danno perforante."
+      }
+    },
+    "traits": {
+      "blood_frenzy": {
+        "name": "Frenesia sanguinaria",
+        "description": "Il quipper ha vantaggio ai tiri per colpire in mischia contro qualsiasi creatura che non abbia tutti i suoi punti ferita."
+      },
+      "water_breathing": {
+        "name": "Respirare sott'acqua",
+        "description": "Il quipper può respirare solo sott'acqua."
+      }
+    }
+  },
+  "Rat": {
+    "name": "Ratto",
+    "actions": {
+      "bite": {
+        "name": "Morso",
+        "description": "Attacco con arma da mischia: +0 al tiro per colpire, portata {{distance:5ft}}, un bersaglio. Colpito: 1 danno perforante."
+      }
+    },
+    "traits": {
+      "keen_smell": {
+        "name": "Olfatto acuto",
+        "description": "Il ratto ha vantaggio alle prove di Saggezza (Percezione) basate sull'olfatto."
+      }
+    }
+  },
+  "Raven": {
+    "name": "Corvo",
+    "actions": {
+      "beak": {
+        "name": "Becco",
+        "description": "Attacco con arma da mischia: +4 al tiro per colpire, portata {{distance:5ft}}, un bersaglio. Colpito: 1 danno perforante."
+      }
+    },
+    "traits": {
+      "mimicry": {
+        "name": "Imitazione",
+        "description": "Il corvo può imitare semplici suoni che ha udito, come una persona che sussurra, un neonato che piange o un animale che squittisce. Una creatura che sente i suoni può capire che si tratta di imitazioni superando una prova di Saggezza (Intuizione) con CD 10."
+      }
+    }
+  },
+  "Reef Shark": {
+    "name": "Squalo della barriera",
+    "actions": {
+      "bite": {
+        "name": "Morso",
+        "description": "Attacco con arma da mischia: +4 al tiro per colpire, portata {{distance:5ft}}, un bersaglio. Colpito: 6 (1d8 + 2) danni perforanti."
+      }
+    },
+    "traits": {
+      "pack_tactics": {
+        "name": "Tattiche del branco",
+        "description": "Lo squalo ha vantaggio a un tiro per colpire contro una creatura se almeno uno dei suoi alleati si trova entro {{distance:5ft}} dalla creatura e non è incapacitato."
+      },
+      "water_breathing": {
+        "name": "Respirare sott'acqua",
+        "description": "Lo squalo può respirare solo sott'acqua."
+      }
+    }
+  },
+  "Riding Horse": {
+    "name": "Cavallo da sella",
+    "actions": {
+      "hooves": {
+        "name": "Zoccoli",
+        "description": "Attacco con arma da mischia: +5 al tiro per colpire, portata {{distance:5ft}}, un bersaglio. Colpito: 8 (2d4 + 3) danni contundenti."
+      }
+    }
+  },
+  "Scorpion": {
+    "name": "Scorpione",
+    "actions": {
+      "sting": {
+        "name": "Pungiglione",
+        "description": "Attacco con arma da mischia: +2 al tiro per colpire, portata {{distance:5ft}}, una creatura. Colpito: 1 danno perforante e il bersaglio deve effettuare un tiro salvezza su Costituzione con CD 9, subendo 4 (1d8) danni da veleno se lo fallisce, o la metà di quei danni se lo supera."
+      }
+    }
+  },
+  "Sea Horse": {
+    "name": "Cavalluccio marino",
+    "traits": {
+      "water_breathing": {
+        "name": "Respirare sott'acqua",
+        "description": "Il cavalluccio marino può respirare solo sott'acqua."
+      }
+    }
+  },
+  "Spider": {
+    "name": "Ragno",
+    "actions": {
+      "bite": {
+        "name": "Morso",
+        "description": "Attacco con arma da mischia: +4 al tiro per colpire, portata {{distance:5ft}}, una creatura. Colpito: 1 danno perforante e il bersaglio deve superare un tiro salvezza su Costituzione con CD 9 o subire 2 (1d4) danni da veleno."
+      }
+    },
+    "traits": {
+      "spider_climb": {
+        "name": "Movimenti del ragno",
+        "description": "Il ragno può arrampicarsi su superfici difficili, anche a testa in giù sui soffitti, senza dover effettuare una prova di caratteristica."
+      },
+      "web_sense": {
+        "name": "Senso della ragnatela",
+        "description": "Finché è a contatto con una ragnatela, il ragno conosce la posizione esatta di qualsiasi altra creatura a contatto con la stessa ragnatela."
+      },
+      "web_walker": {
+        "name": "Camminare sulle ragnatele",
+        "description": "Il ragno ignora le restrizioni al movimento causate dalle ragnatele."
+      }
+    }
+  },
+  "Stirge": {
+    "name": "Stirge",
+    "actions": {
+      "blood_drain": {
+        "name": "Risucchio di sangue",
+        "description": "Attacco con arma da mischia: +5 al tiro per colpire, portata {{distance:5ft}}, una creatura. Colpito: 5 (1d4 + 3) danni perforanti e lo stirge si aggrappa al bersaglio. Mentre è aggrappato, lo stirge non effettua attacchi. Invece, all'inizio di ogni turno dello stirge, il bersaglio perde 5 (1d4 + 3) punti ferita a causa della perdita di sangue."
+      }
+    }
+  },
+  "Swarm of Bats": {
+    "name": "Sciame di pipistrelli",
+    "actions": {
+      "bites": {
+        "name": "Morsi",
+        "description": "Attacco con arma da mischia: +4 al tiro per colpire, portata {{distance:0ft}}, una creatura nello spazio dello sciame. Colpito: 5 (2d4) danni perforanti, o 2 (1d4) danni perforanti se lo sciame ha la metà dei suoi punti ferita o meno."
+      }
+    },
+    "traits": {
+      "echolocation": {
+        "name": "Ecolocalizzazione",
+        "description": "Lo sciame non può usare la vista cieca mentre è assordato."
+      },
+      "keen_hearing": {
+        "name": "Udito acuto",
+        "description": "Lo sciame ha vantaggio alle prove di Saggezza (Percezione) basate sull'udito."
+      },
+      "swarm": {
+        "name": "Sciame",
+        "description": "Lo sciame può occupare lo spazio di un'altra creatura e viceversa, e può muoversi attraverso qualsiasi apertura abbastanza grande da far passare un pipistrello Minuscolo. Lo sciame non può recuperare punti ferita né ottenere punti ferita temporanei."
+      }
+    }
+  },
+  "Swarm of Insects": {
+    "name": "Sciame di insetti",
+    "actions": {
+      "bites": {
+        "name": "Morsi",
+        "description": "Attacco con arma da mischia: +3 al tiro per colpire, portata {{distance:0ft}}, un bersaglio nello spazio dello sciame. Colpito: 10 (4d4) danni perforanti, o 5 (2d4) danni perforanti se lo sciame ha la metà dei suoi punti ferita o meno."
+      }
+    },
+    "traits": {
+      "swarm": {
+        "name": "Sciame",
+        "description": "Lo sciame può occupare lo spazio di un'altra creatura e viceversa, e può muoversi attraverso qualsiasi apertura abbastanza grande da far passare un insetto Minuscolo. Lo sciame non può recuperare punti ferita né ottenere punti ferita temporanei."
+      }
+    }
+  },
+  "Swarm of Quippers": {
+    "name": "Sciame di quipper",
+    "actions": {
+      "bites": {
+        "name": "Morsi",
+        "description": "Attacco con arma da mischia: +5 al tiro per colpire, portata {{distance:0ft}}, una creatura nello spazio dello sciame. Colpito: 14 (4d6) danni perforanti, o 7 (2d6) danni perforanti se lo sciame ha la metà dei suoi punti ferita o meno."
+      }
+    },
+    "traits": {
+      "blood_frenzy": {
+        "name": "Frenesia sanguinaria",
+        "description": "Lo sciame ha vantaggio ai tiri per colpire in mischia contro qualsiasi creatura che non abbia tutti i suoi punti ferita."
+      },
+      "swarm": {
+        "name": "Sciame",
+        "description": "Lo sciame può occupare lo spazio di un'altra creatura e viceversa, e può muoversi attraverso qualsiasi apertura abbastanza grande da far passare un quipper Minuscolo. Lo sciame non può recuperare punti ferita né ottenere punti ferita temporanei."
+      },
+      "water_breathing": {
+        "name": "Respirare sott'acqua",
+        "description": "Lo sciame può respirare solo sott'acqua."
+      }
+    }
+  },
+  "Swarm of Rats": {
+    "name": "Sciame di ratti",
+    "actions": {
+      "bites": {
+        "name": "Morsi",
+        "description": "Attacco con arma da mischia: +2 al tiro per colpire, portata {{distance:0ft}}, un bersaglio nello spazio dello sciame. Colpito: 7 (2d6) danni perforanti, o 3 (1d6) danni perforanti se lo sciame ha la metà dei suoi punti ferita o meno."
+      }
+    },
+    "traits": {
+      "keen_smell": {
+        "name": "Olfatto acuto",
+        "description": "Lo sciame ha vantaggio alle prove di Saggezza (Percezione) basate sull'olfatto."
+      },
+      "swarm": {
+        "name": "Sciame",
+        "description": "Lo sciame può occupare lo spazio di un'altra creatura e viceversa, e può muoversi attraverso qualsiasi apertura abbastanza grande da far passare un ratto Minuscolo. Lo sciame non può recuperare punti ferita né ottenere punti ferita temporanei."
+      }
+    }
+  },
+  "Swarm of Ravens": {
+    "name": "Sciame di corvi",
+    "actions": {
+      "beaks": {
+        "name": "Beccate",
+        "description": "Attacco con arma da mischia: +4 al tiro per colpire, portata {{distance:5ft}}, un bersaglio nello spazio dello sciame. Colpito: 7 (2d6) danni perforanti, o 3 (1d6) danni perforanti se lo sciame ha la metà dei suoi punti ferita o meno."
+      }
+    },
+    "traits": {
+      "swarm": {
+        "name": "Sciame",
+        "description": "Lo sciame può occupare lo spazio di un'altra creatura e viceversa, e può muoversi attraverso qualsiasi apertura abbastanza grande da far passare un corvo Minuscolo. Lo sciame non può recuperare punti ferita né ottenere punti ferita temporanei."
+      }
+    }
+  },
+  "Tiger": {
+    "name": "Tigre",
+    "actions": {
+      "bite": {
+        "name": "Morso",
+        "description": "Attacco con arma da mischia: +5 al tiro per colpire, portata {{distance:5ft}}, un bersaglio. Colpito: 8 (1d10 + 3) danni perforanti."
+      },
+      "claw": {
+        "name": "Artiglio",
+        "description": "Attacco con arma da mischia: +5 al tiro per colpire, portata {{distance:5ft}}, un bersaglio. Colpito: 7 (1d8 + 3) danni taglienti."
+      }
+    },
+    "traits": {
+      "keen_smell": {
+        "name": "Olfatto acuto",
+        "description": "La tigre ha vantaggio alle prove di Saggezza (Percezione) basate sull'olfatto."
+      },
+      "pounce": {
+        "name": "Balzo",
+        "description": "Se la tigre si muove di almeno {{distance:20ft}} in linea retta verso una creatura e poi la colpisce con un attacco di artiglio nello stesso turno, il bersaglio deve superare un tiro salvezza su Forza con CD 13 o cadere prono. Se il bersaglio è prono, la tigre può effettuare contro di esso un attacco con il morso come azione bonus."
+      }
+    }
+  },
+  "Vulture": {
+    "name": "Avvoltoio",
+    "actions": {
+      "beak": {
+        "name": "Becco",
+        "description": "Attacco con arma da mischia: +2 al tiro per colpire, portata {{distance:5ft}}, un bersaglio. Colpito: 2 (1d4) danni perforanti."
+      }
+    },
+    "traits": {
+      "keen_sight_and_smell": {
+        "name": "Vista e olfatto acuti",
+        "description": "L'avvoltoio ha vantaggio alle prove di Saggezza (Percezione) basate sulla vista o sull'olfatto."
+      },
+      "pack_tactics": {
+        "name": "Tattiche del branco",
+        "description": "L'avvoltoio ha vantaggio a un tiro per colpire contro una creatura se almeno uno dei suoi alleati si trova entro {{distance:5ft}} dalla creatura e non è incapacitato."
+      }
+    }
+  },
+  "Warhorse": {
+    "name": "Cavallo da guerra",
+    "actions": {
+      "hooves": {
+        "name": "Zoccoli",
+        "description": "Attacco con arma da mischia: +6 al tiro per colpire, portata {{distance:5ft}}, un bersaglio. Colpito: 11 (2d6 + 4) danni contundenti."
+      }
+    },
+    "traits": {
+      "trampling_charge": {
+        "name": "Carica travolgente",
+        "description": "Se il cavallo si muove di almeno {{distance:20ft}} in linea retta verso una creatura e poi la colpisce con un attacco di zoccoli nello stesso turno, il bersaglio deve superare un tiro salvezza su Forza con CD 14 o cadere prono. Se il bersaglio è prono, il cavallo può effettuare contro di esso un altro attacco con gli zoccoli come azione bonus."
+      }
+    }
+  },
+  "Weasel": {
+    "name": "Donnola",
+    "actions": {
+      "bite": {
+        "name": "Morso",
+        "description": "Attacco con arma da mischia: +5 al tiro per colpire, portata {{distance:5ft}}, un bersaglio. Colpito: 1 danno perforante."
+      }
+    },
+    "traits": {
+      "keen_hearing_and_smell": {
+        "name": "Udito e olfatto acuti",
+        "description": "La donnola ha vantaggio alle prove di Saggezza (Percezione) basate sull'udito o sull'olfatto."
+      }
+    }
+  },
+  "Wolf": {
+    "name": "Lupo",
+    "actions": {
+      "bite": {
+        "name": "Morso",
+        "description": "Attacco con arma da mischia: +4 al tiro per colpire, portata {{distance:5ft}}, un bersaglio. Colpito: 7 (2d4 + 2) danni perforanti. Se il bersaglio è una creatura, deve superare un tiro salvezza su Forza con CD 11 o cadere prono."
+      }
+    },
+    "traits": {
+      "keen_hearing_and_smell": {
+        "name": "Udito e olfatto acuti",
+        "description": "Il lupo ha vantaggio alle prove di Saggezza (Percezione) basate sull'udito o sull'olfatto."
+      },
+      "pack_tactics": {
+        "name": "Tattiche del branco",
+        "description": "Il lupo ha vantaggio ai tiri per colpire contro una creatura se almeno uno dei suoi alleati si trova entro {{distance:5ft}} dalla creatura e non è incapacitato."
+      }
+    }
+  },
+  "Air Elemental": {
+    "name": "Elementale dell'Aria",
+    "traits": {
+      "air_form": {
+        "name": "Forma d'Aria",
+        "description": "L'elementale può entrare nello spazio di una creatura ostile e fermarvisi. Può attraversare uno spazio largo appena {{distance:1in}} senza stringersi."
+      },
+      "nonmagical_resistance": {
+        "name": "Resistenza ai Danni Non Magici",
+        "description": "L'elementale ha resistenza ai danni contundenti, perforanti e taglienti degli attacchi non magici."
+      }
+    },
+    "actions": {
+      "multiattack": {
+        "name": "Multiattacco",
+        "description": "L'elementale effettua due attacchi di schianto."
+      },
+      "slam": {
+        "name": "Schianto",
+        "description": "Attacco in mischia con arma: +8 al tiro per colpire, portata {{distance:5ft|short}}, un bersaglio. Colpito: 14 (2d8 + 5) danni contundenti."
+      },
+      "whirlwind": {
+        "name": "Turbine",
+        "description": "Ogni creatura nello spazio dell'elementale effettua un tiro salvezza su Forza con CD 13. Se fallisce, subisce 15 (3d8 + 2) danni contundenti, viene scagliata fino a {{distance:20ft}} in una direzione casuale e cade prona. Se urta un oggetto, come un muro o il terreno, subisce 3 (1d6) danni contundenti per ogni {{distance:10ft}} percorsi. Se viene scagliata contro un'altra creatura, questa deve superare un tiro salvezza su Destrezza con CD 13 o subire gli stessi danni e cadere prona. Un successo nel tiro salvezza iniziale dimezza i danni contundenti e impedisce lo spostamento e la caduta."
+      }
+    }
+  },
+  "Earth Elemental": {
+    "name": "Elementale della Terra",
+    "traits": {
+      "earth_glide": {
+        "name": "Scorrere nella Terra",
+        "description": "L'elementale può scavare attraverso terra e pietra non magiche e non lavorate, senza disturbare il materiale che attraversa."
+      },
+      "siege_monster": {
+        "name": "Mostro da Assedio",
+        "description": "L'elementale infligge danni doppi agli oggetti e alle strutture."
+      },
+      "nonmagical_resistance": {
+        "name": "Resistenza ai Danni Non Magici",
+        "description": "L'elementale ha resistenza ai danni contundenti, perforanti e taglienti degli attacchi non magici."
+      }
+    },
+    "actions": {
+      "multiattack": {
+        "name": "Multiattacco",
+        "description": "L'elementale effettua due attacchi di schianto."
+      },
+      "slam": {
+        "name": "Schianto",
+        "description": "Attacco in mischia con arma: +8 al tiro per colpire, portata {{distance:10ft|short}}, un bersaglio. Colpito: 14 (2d8 + 5) danni contundenti."
+      }
+    }
+  },
+  "Elephant": {
+    "name": "Elefante",
+    "traits": {
+      "trampling_charge": {
+        "name": "Carica Travolgente",
+        "description": "Se la creatura si muove di almeno {{distance:20ft}} in linea retta verso un bersaglio e poi lo colpisce con un attacco di incornata nello stesso turno, il bersaglio deve superare un tiro salvezza su Forza con CD 12 o cadere prono. Se è prono, la creatura può effettuare un attacco di pestone contro di esso come azione bonus."
+      }
+    },
+    "actions": {
+      "gore": {
+        "name": "Zanne",
+        "description": "Attacco in mischia con arma: +8 al tiro per colpire, portata {{distance:5ft|short}}, un bersaglio. Colpito: 19 (3d8 + 6) danni perforanti."
+      },
+      "stomp": {
+        "name": "Pestone",
+        "description": "Attacco in mischia con arma: +8 al tiro per colpire, portata {{distance:5ft|short}}, una creatura prona. Colpito: 22 (3d10 + 6) danni contundenti."
+      }
+    }
+  },
+  "Fire Elemental": {
+    "name": "Elementale del Fuoco",
+    "traits": {
+      "fire_form": {
+        "name": "Forma di Fuoco",
+        "description": "L'elementale può attraversare uno spazio largo appena {{distance:1in}} senza stringersi. Una creatura che lo tocca o lo colpisce con un attacco in mischia mentre si trova entro {{distance:5ft}} da esso subisce 5 (1d10) danni da fuoco. L'elementale può anche entrare nello spazio di una creatura ostile e fermarvisi. La prima volta che entra nello spazio di una creatura in un turno, essa subisce 5 (1d10) danni da fuoco e prende fuoco; finché qualcuno non usa un'azione per spegnere le fiamme, subisce 5 (1d10) danni da fuoco all'inizio di ogni suo turno."
+      },
+      "illumination": {
+        "name": "Illuminazione",
+        "description": "L'elementale emette luce intensa in un raggio di {{distance:30ft|adj}} e luce fioca per ulteriori {{distance:30ft}}."
+      },
+      "water_susceptibility": {
+        "name": "Suscettibilità all'Acqua",
+        "description": "Per ogni {{distance:5ft}} che percorre nell'acqua, o per ogni gallone d'acqua che gli viene versato addosso, l'elementale subisce 1 danno da freddo."
+      },
+      "nonmagical_resistance": {
+        "name": "Resistenza ai Danni Non Magici",
+        "description": "L'elementale ha resistenza ai danni contundenti, perforanti e taglienti degli attacchi non magici."
+      }
+    },
+    "actions": {
+      "multiattack": {
+        "name": "Multiattacco",
+        "description": "L'elementale effettua due attacchi di tocco."
+      },
+      "touch": {
+        "name": "Tocco",
+        "description": "Attacco in mischia con arma: +6 al tiro per colpire, portata {{distance:5ft|short}}, un bersaglio. Colpito: 10 (2d6 + 3) danni da fuoco. Se il bersaglio è una creatura o un oggetto infiammabile, prende fuoco. Finché una creatura non usa un'azione per spegnere le fiamme, il bersaglio subisce 5 (1d10) danni da fuoco all'inizio di ogni suo turno."
+      }
+    }
+  },
+  "Giant Boar": {
+    "name": "Cinghiale Gigante",
+    "traits": {
+      "charge": {
+        "name": "Carica",
+        "description": "Se la creatura si muove di almeno {{distance:20ft}} in linea retta verso un bersaglio e poi lo colpisce con il suo attacco di carica nello stesso turno, il bersaglio subisce 7 (2d6) danni taglienti extra. Se è una creatura, deve superare un tiro salvezza su Forza con CD 13 o cadere prono."
+      },
+      "relentless": {
+        "name": "Implacabile",
+        "description": "Se il cinghiale subisce 10 danni o meno che lo ridurrebbero a 0 punti ferita, viene invece ridotto a 1 punto ferita."
+      }
+    },
+    "actions": {
+      "tusk": {
+        "name": "Zanne",
+        "description": "Attacco in mischia con arma: +5 al tiro per colpire, portata {{distance:5ft|short}}, un bersaglio. Colpito: 10 (2d6 + 3) danni taglienti."
+      }
+    }
+  },
+  "Giant Constrictor Snake": {
+    "name": "Serpente Stritolatore Gigante",
+    "actions": {
+      "bite": {
+        "name": "Morso",
+        "description": "Attacco in mischia con arma: +6 al tiro per colpire, portata {{distance:10ft|short}}, una creatura. Colpito: 11 (2d6 + 4) danni perforanti."
+      },
+      "constrict": {
+        "name": "Stritolamento",
+        "description": "Attacco in mischia con arma: +6 al tiro per colpire, portata {{distance:5ft|short}}, una creatura. Colpito: 13 (2d8 + 4) danni contundenti, e il bersaglio è afferrato (CD 16 per sfuggire). Finché dura la lotta, è trattenuto e il serpente non può stritolare un altro bersaglio."
+      }
+    }
+  },
+  "Giant Crocodile": {
+    "name": "Coccodrillo Gigante",
+    "traits": {
+      "hold_breath": {
+        "name": "Trattenere il Fiato",
+        "description": "La creatura può trattenere il fiato per 30 minuti."
+      }
+    },
+    "actions": {
+      "multiattack": {
+        "name": "Multiattacco",
+        "description": "Il coccodrillo effettua due attacchi: uno con il morso e uno con la coda."
+      },
+      "bite": {
+        "name": "Morso",
+        "description": "Attacco in mischia con arma: +8 al tiro per colpire, portata {{distance:5ft|short}}, un bersaglio. Colpito: 21 (3d10 + 5) danni perforanti, e il bersaglio è afferrato (CD 16 per sfuggire). Finché dura la lotta, è trattenuto e il coccodrillo non può mordere un altro bersaglio."
+      },
+      "tail": {
+        "name": "Coda",
+        "description": "Attacco in mischia con arma: +8 al tiro per colpire, portata {{distance:10ft|short}}, un bersaglio non afferrato dal coccodrillo. Colpito: 14 (2d8 + 5) danni contundenti. Se il bersaglio è una creatura, deve superare un tiro salvezza su Forza con CD 16 o cadere prono."
+      }
+    }
+  },
+  "Giant Elk": {
+    "name": "Alce Gigante",
+    "traits": {
+      "charge": {
+        "name": "Carica",
+        "description": "Se la creatura si muove di almeno {{distance:20ft}} in linea retta verso un bersaglio e poi lo colpisce con il suo attacco di carica nello stesso turno, il bersaglio subisce 7 (2d6) danni extra. Se è una creatura, deve superare un tiro salvezza su Forza con CD 14 o cadere prono."
+      }
+    },
+    "actions": {
+      "ram": {
+        "name": "Incornata",
+        "description": "Attacco in mischia con arma: +6 al tiro per colpire, portata {{distance:10ft|short}}, un bersaglio. Colpito: 11 (2d6 + 4) danni contundenti."
+      },
+      "hooves": {
+        "name": "Zoccoli",
+        "description": "Attacco in mischia con arma: +6 al tiro per colpire, portata {{distance:5ft|short}}, una creatura prona. Colpito: 22 (4d8 + 4) danni contundenti. Il raro e maestoso alce gigante è spesso considerato il presagio di un evento importante, come la nascita di un re. Le leggende narrano di dei che assumono questa forma visitando il Piano Materiale. Molte culture credono quindi che cacciare queste creature attiri la collera divina."
+      }
+    }
+  },
+  "Giant Scorpion": {
+    "name": "Scorpione Gigante",
+    "actions": {
+      "multiattack": {
+        "name": "Multiattacco",
+        "description": "Lo scorpione effettua tre attacchi: due con le chele e uno con il pungiglione."
+      },
+      "claw": {
+        "name": "Chele",
+        "description": "Attacco in mischia con arma: +4 al tiro per colpire, portata {{distance:5ft|short}}, un bersaglio. Colpito: 6 (1d8 + 2) danni contundenti, e il bersaglio è afferrato (CD 12 per sfuggire). Lo scorpione ha due chele, ognuna delle quali può afferrare un solo bersaglio."
+      },
+      "sting": {
+        "name": "Pungiglione",
+        "description": "Attacco in mischia con arma: +4 al tiro per colpire, portata {{distance:5ft|short}}, una creatura. Colpito: 7 (1d10 + 2) danni perforanti, e il bersaglio effettua un tiro salvezza su Costituzione con CD 12, subendo 22 (4d10) danni da veleno se fallisce, o metà se riesce."
+      }
+    }
+  },
+  "Giant Shark": {
+    "name": "Squalo Gigante",
+    "traits": {
+      "blood_frenzy": {
+        "name": "Frenesia di Sangue",
+        "description": "Lo squalo ha vantaggio ai tiri per colpire in mischia contro le creature che non possiedono tutti i loro punti ferita."
+      },
+      "water_breathing": {
+        "name": "Respirare Sott’Acqua",
+        "description": "Lo squalo può respirare solo sott'acqua."
+      }
+    },
+    "actions": {
+      "bite": {
+        "name": "Morso",
+        "description": "Attacco in mischia con arma: +9 al tiro per colpire, portata {{distance:5ft|short}}, un bersaglio. Colpito: 22 (3d10 + 6) danni perforanti. Uno squalo gigante è lungo {{distance:30ft}} e vive normalmente negli oceani profondi. Privo di paura, attacca qualsiasi cosa incroci il suo cammino, comprese balene e navi."
+      }
+    }
+  },
+  "Hunter Shark": {
+    "name": "Squalo Cacciatore",
+    "traits": {
+      "blood_frenzy": {
+        "name": "Frenesia di Sangue",
+        "description": "Lo squalo ha vantaggio ai tiri per colpire in mischia contro le creature che non possiedono tutti i loro punti ferita."
+      },
+      "water_breathing": {
+        "name": "Respirare Sott’Acqua",
+        "description": "Lo squalo può respirare solo sott'acqua."
+      }
+    },
+    "actions": {
+      "bite": {
+        "name": "Morso",
+        "description": "Attacco in mischia con arma: +6 al tiro per colpire, portata {{distance:5ft|short}}, un bersaglio. Colpito: 13 (2d8 + 4) danni perforanti. Più piccolo di uno squalo gigante ma più grande e feroce di uno squalo dei coralli, lo squalo cacciatore vive in acque profonde. Di solito caccia da solo, anche se più esemplari possono nutrirsi nella stessa area. Un adulto è lungo da {{distance:15ft|num}} a {{distance:20ft}}."
+      }
+    }
+  },
+  "Imp": {
+    "name": "Imp",
+    "traits": {
+      "shapechanger": {
+        "name": "Mutaforma",
+        "description": "L'imp può usare un'azione per trasformarsi in un ratto (velocità {{distance:20ft|short}}), un corvo ({{distance:20ft|short}}, volare {{distance:60ft|short}}) o un ragno ({{distance:20ft|short}}, scalare {{distance:20ft|short}}), oppure tornare alla sua vera forma. Le statistiche restano identiche, tranne le velocità indicate. L'equipaggiamento indossato o trasportato non si trasforma. Se muore, torna alla sua vera forma."
+      },
+      "devil_s_sight": {
+        "name": "Vista del Diavolo",
+        "description": "L'oscurità magica non ostacola la scurovisione dell'imp."
+      },
+      "magic_resistance": {
+        "name": "Resistenza alla Magia",
+        "description": "La creatura ha vantaggio ai tiri salvezza contro incantesimi e altri effetti magici."
+      },
+      "conditional_damage_resistance": {
+        "name": "Resistenza ai Danni",
+        "description": "L'imp ha resistenza ai danni contundenti, perforanti e taglienti degli attacchi non magici che non sono argentati."
+      }
+    },
+    "actions": {
+      "sting_bite_in_beast_form": {
+        "name": "Pungiglione (Morso in Forma di Bestia)",
+        "description": "Attacco in mischia con arma: +5 al tiro per colpire, portata {{distance:5ft|short}}, un bersaglio. Colpito: 5 (1d4 + 3) danni perforanti, e il bersaglio effettua un tiro salvezza su Costituzione con CD 11, subendo 10 (3d6) danni da veleno se fallisce, o metà se riesce."
+      },
+      "invisibility": {
+        "name": "Invisibilità",
+        "description": "L'imp diventa magicamente invisibile finché non attacca o la sua concentrazione non termina, come se si concentrasse su un incantesimo. Anche l'equipaggiamento indossato o trasportato diventa invisibile."
+      }
+    }
+  },
+  "Killer Whale": {
+    "name": "Orca Assassina",
+    "traits": {
+      "echolocation": {
+        "name": "Ecolocalizzazione",
+        "description": "L'orca non può usare la vista cieca mentre è assordata."
+      },
+      "hold_breath": {
+        "name": "Trattenere il Fiato",
+        "description": "La creatura può trattenere il fiato per 30 minuti."
+      },
+      "keen_hearing": {
+        "name": "Udito Acuto",
+        "description": "La creatura ha vantaggio alle prove di Saggezza (Percezione) basate sull'udito."
+      }
+    },
+    "actions": {
+      "bite": {
+        "name": "Morso",
+        "description": "Attacco in mischia con arma: +6 al tiro per colpire, portata {{distance:5ft|short}}, un bersaglio. Colpito: 21 (5d6 + 4) danni perforanti."
+      }
+    }
+  },
+  "Mammoth": {
+    "name": "Mammut",
+    "traits": {
+      "trampling_charge": {
+        "name": "Carica Travolgente",
+        "description": "Se la creatura si muove di almeno {{distance:20ft}} in linea retta verso un bersaglio e poi lo colpisce con un attacco di incornata nello stesso turno, il bersaglio deve superare un tiro salvezza su Forza con CD 18 o cadere prono. Se è prono, la creatura può effettuare un attacco di pestone contro di esso come azione bonus."
+      }
+    },
+    "actions": {
+      "gore": {
+        "name": "Zanne",
+        "description": "Attacco in mischia con arma: +10 al tiro per colpire, portata {{distance:10ft|short}}, un bersaglio. Colpito: 25 (4d8 + 7) danni perforanti."
+      },
+      "stomp": {
+        "name": "Pestone",
+        "description": "Attacco in mischia con arma: +10 al tiro per colpire, portata {{distance:5ft|short}}, una creatura prona. Colpito: 29 (4d10 + 7) danni contundenti. Il mammut assomiglia a un elefante dal folto pelo e dalle lunghe zanne. Più robusto e feroce degli elefanti comuni, vive in climi che vanno dal subartico al subtropicale."
+      }
+    }
+  },
+  "Plesiosaurus": {
+    "name": "Plesiosauro",
+    "traits": {
+      "hold_breath": {
+        "name": "Trattenere il Fiato",
+        "description": "La creatura può trattenere il fiato per 1 ora."
+      }
+    },
+    "actions": {
+      "bite": {
+        "name": "Morso",
+        "description": "Attacco in mischia con arma: +6 al tiro per colpire, portata {{distance:10ft|short}}, un bersaglio. Colpito: 14 (3d6 + 4) danni perforanti."
+      }
+    }
+  },
+  "Polar Bear": {
+    "name": "Orso Polare",
+    "traits": {
+      "keen_smell": {
+        "name": "Olfatto Acuto",
+        "description": "La creatura ha vantaggio alle prove di Saggezza (Percezione) basate sull'olfatto."
+      }
+    },
+    "actions": {
+      "multiattack": {
+        "name": "Multiattacco",
+        "description": "L'orso effettua due attacchi: uno con il morso e uno con gli artigli."
+      },
+      "bite": {
+        "name": "Morso",
+        "description": "Attacco in mischia con arma: +7 al tiro per colpire, portata {{distance:5ft|short}}, un bersaglio. Colpito: 9 (1d8 + 5) danni perforanti."
+      },
+      "claws": {
+        "name": "Artigli",
+        "description": "Attacco in mischia con arma: +7 al tiro per colpire, portata {{distance:5ft|short}}, un bersaglio. Colpito: 12 (2d6 + 5) danni taglienti."
+      }
+    }
+  },
+  "Pseudodragon": {
+    "name": "Pseudodrago",
+    "traits": {
+      "keen_senses": {
+        "name": "Sensi Acuti",
+        "description": "Lo pseudodrago ha vantaggio alle prove di Saggezza (Percezione) basate sulla vista, sull'udito o sull'olfatto."
+      },
+      "magic_resistance": {
+        "name": "Resistenza alla Magia",
+        "description": "La creatura ha vantaggio ai tiri salvezza contro incantesimi e altri effetti magici."
+      },
+      "limited_telepathy": {
+        "name": "Telepatia Limitata",
+        "description": "Lo pseudodrago può comunicare magicamente idee, emozioni e immagini semplici tramite telepatia a qualsiasi creatura entro {{distance:100ft}} che comprenda una lingua."
+      }
+    },
+    "actions": {
+      "bite": {
+        "name": "Morso",
+        "description": "Attacco in mischia con arma: +4 al tiro per colpire, portata {{distance:5ft|short}}, un bersaglio. Colpito: 4 (1d4 + 2) danni perforanti."
+      },
+      "sting": {
+        "name": "Pungiglione",
+        "description": "Attacco in mischia con arma: +4 al tiro per colpire, portata {{distance:5ft|short}}, una creatura. Colpito: 4 (1d4 + 2) danni perforanti, e il bersaglio deve superare un tiro salvezza su Costituzione con CD 11 o essere avvelenato per 1 ora. Se fallisce di 5 o più, cade privo di sensi per la stessa durata, finché non subisce danni o un'altra creatura usa un'azione per scuoterlo e svegliarlo."
+      }
+    }
+  },
+  "Quasit": {
+    "name": "Quasit",
+    "traits": {
+      "shapechanger": {
+        "name": "Mutaforma",
+        "description": "Il quasit può usare un'azione per trasformarsi in un pipistrello (velocità {{distance:10ft|short}}, volare {{distance:40ft|short}}), un centopiedi ({{distance:40ft|short}}, scalare {{distance:40ft|short}}) o un rospo ({{distance:40ft|short}}, nuotare {{distance:40ft|short}}), oppure tornare alla sua vera forma. Le statistiche restano identiche, tranne le velocità indicate. L'equipaggiamento indossato o trasportato non si trasforma. Se muore, torna alla sua vera forma."
+      },
+      "magic_resistance": {
+        "name": "Resistenza alla Magia",
+        "description": "La creatura ha vantaggio ai tiri salvezza contro incantesimi e altri effetti magici."
+      },
+      "nonmagical_damage_resistance": {
+        "name": "Resistenza ai Danni Non Magici",
+        "description": "Il quasit ha resistenza ai danni contundenti, perforanti e taglienti degli attacchi non magici."
+      }
+    },
+    "actions": {
+      "claws_bite_in_beast_form": {
+        "name": "Artigli (Morso in Forma di Bestia)",
+        "description": "Attacco in mischia con arma: +4 al tiro per colpire, portata {{distance:5ft|short}}, un bersaglio. Colpito: 5 (1d4 + 3) danni perforanti, e il bersaglio deve superare un tiro salvezza su Costituzione con CD 10 o subire 5 (2d4) danni da veleno ed essere avvelenato per 1 minuto. Il bersaglio può ripetere il tiro salvezza alla fine di ogni suo turno, terminando l’effetto su di sé in caso di successo."
+      },
+      "scare": {
+        "name": "Spaventare",
+        "description": "Una creatura scelta dal quasit entro {{distance:20ft}} deve superare un tiro salvezza su Saggezza con CD 10 o essere spaventata per 1 minuto. Può ripetere il tiro salvezza alla fine di ogni suo turno, con svantaggio se il quasit è nella sua linea di vista, terminando l’effetto su di sé in caso di successo."
+      },
+      "invisibility": {
+        "name": "Invisibilità",
+        "description": "Il quasit diventa magicamente invisibile finché non attacca, usa Spaventare o la sua concentrazione termina, come se si concentrasse su un incantesimo. Anche l’equipaggiamento indossato o trasportato diventa invisibile."
+      }
+    }
+  },
+  "Rhinoceros": {
+    "name": "Rinoceronte",
+    "traits": {
+      "charge": {
+        "name": "Carica",
+        "description": "Se la creatura si muove di almeno {{distance:20ft}} in linea retta verso un bersaglio e poi lo colpisce con il suo attacco di carica nello stesso turno, il bersaglio subisce 9 (2d8) danni contundenti extra. Se è una creatura, deve superare un tiro salvezza su Forza con CD 15 o cadere prono."
+      }
+    },
+    "actions": {
+      "gore": {
+        "name": "Corno",
+        "description": "Attacco in mischia con arma: +7 al tiro per colpire, portata {{distance:5ft|short}}, un bersaglio. Colpito: 14 (2d8 + 5) danni contundenti."
+      }
+    }
+  },
+  "Saber-Toothed Tiger": {
+    "name": "Tigre dai Denti a Sciabola",
+    "traits": {
+      "keen_smell": {
+        "name": "Olfatto Acuto",
+        "description": "La creatura ha vantaggio alle prove di Saggezza (Percezione) basate sull'olfatto."
+      },
+      "pounce": {
+        "name": "Balzo",
+        "description": "Se la creatura si muove di almeno {{distance:20ft}} in linea retta verso un bersaglio e poi lo colpisce con un attacco di artigli nello stesso turno, il bersaglio deve superare un tiro salvezza su Forza con CD 14 o cadere prono. Se è prono, la creatura può effettuare un attacco di morso contro di esso come azione bonus."
+      }
+    },
+    "actions": {
+      "bite": {
+        "name": "Morso",
+        "description": "Attacco in mischia con arma: +6 al tiro per colpire, portata {{distance:5ft|short}}, un bersaglio. Colpito: 10 (1d10 + 5) danni perforanti."
+      },
+      "claw": {
+        "name": "Artigli",
+        "description": "Attacco in mischia con arma: +6 al tiro per colpire, portata {{distance:5ft|short}}, un bersaglio. Colpito: 12 (2d6 + 5) danni taglienti."
+      }
+    }
+  },
+  "Sprite": {
+    "name": "Spiritello",
+    "actions": {
+      "longsword": {
+        "name": "Spada Lunga",
+        "description": "Attacco in mischia con arma: +2 al tiro per colpire, portata {{distance:5ft|short}}, un bersaglio. Colpito: 1 danno tagliente."
+      },
+      "shortbow": {
+        "name": "Arco Corto",
+        "description": "Attacco a distanza con arma: +6 al tiro per colpire, gittata {{distance:40/160ft|short}}, un bersaglio. Colpito: 1 danno perforante, e il bersaglio deve superare un tiro salvezza su Costituzione con CD 10 o essere avvelenato per 1 minuto. Se il risultato del tiro salvezza è 5 o inferiore, il bersaglio avvelenato cade privo di sensi per la stessa durata, finché non subisce danni o un'altra creatura usa un'azione per scuoterlo e svegliarlo."
+      },
+      "heart_sight": {
+        "name": "Vista del Cuore",
+        "description": "Lo spiritello tocca una creatura e ne conosce magicamente lo stato emotivo attuale. Se il bersaglio fallisce un tiro salvezza su Carisma con CD 10, lo spiritello ne conosce anche l’allineamento. Celestiali, immondi e non morti falliscono automaticamente il tiro salvezza."
+      },
+      "invisibility": {
+        "name": "Invisibilità",
+        "description": "Lo spiritello diventa magicamente invisibile finché non attacca, lancia un incantesimo o la sua concentrazione termina, come se si concentrasse su un incantesimo. Anche l’equipaggiamento indossato o trasportato diventa invisibile."
+      }
+    }
+  },
+  "Swarm of Poisonous Snakes": {
+    "name": "Sciame di Serpenti Velenosi",
+    "traits": {
+      "swarm": {
+        "name": "Sciame",
+        "description": "Lo sciame può occupare lo spazio di un'altra creatura e viceversa. Può attraversare qualsiasi apertura abbastanza grande per un serpente di taglia Minuscola. Non può recuperare punti ferita né ottenere punti ferita temporanei."
+      }
+    },
+    "actions": {
+      "bites": {
+        "name": "Morsi",
+        "description": "Attacco in mischia con arma: +6 al tiro per colpire, portata {{distance:0ft|short}}, una creatura nello spazio dello sciame. Colpito: 7 (2d6) danni perforanti, oppure 3 (1d6) danni perforanti se lo sciame ha metà dei suoi punti ferita o meno. Il bersaglio effettua un tiro salvezza su Costituzione con CD 10, subendo 14 (4d6) danni da veleno se fallisce, o metà se riesce."
+      }
+    }
+  },
+  "Triceratops": {
+    "name": "Triceratopo",
+    "traits": {
+      "trampling_charge": {
+        "name": "Carica Travolgente",
+        "description": "Se la creatura si muove di almeno {{distance:20ft}} in linea retta verso un bersaglio e poi lo colpisce con un attacco di incornata nello stesso turno, il bersaglio deve superare un tiro salvezza su Forza con CD 13 o cadere prono. Se è prono, la creatura può effettuare un attacco di pestone contro di esso come azione bonus."
+      }
+    },
+    "actions": {
+      "gore": {
+        "name": "Corno",
+        "description": "Attacco in mischia con arma: +9 al tiro per colpire, portata {{distance:5ft|short}}, un bersaglio. Colpito: 24 (4d8 + 6) danni perforanti."
+      },
+      "stomp": {
+        "name": "Pestone",
+        "description": "Attacco in mischia con arma: +9 al tiro per colpire, portata {{distance:5ft|short}}, una creatura prona. Colpito: 22 (3d10 + 6) danni contundenti."
+      }
+    }
+  },
+  "Water Elemental": {
+    "name": "Elementale dell'Acqua",
+    "traits": {
+      "water_form": {
+        "name": "Forma d'Acqua",
+        "description": "L'elementale può entrare nello spazio di una creatura ostile e fermarvisi. Può attraversare uno spazio largo appena {{distance:1in}} senza stringersi."
+      },
+      "freeze": {
+        "name": "Congelamento",
+        "description": "Se l'elementale subisce danni da freddo, congela parzialmente; la sua velocità si riduce di {{distance:20ft}} fino alla fine del suo turno successivo."
+      },
+      "nonmagical_resistance": {
+        "name": "Resistenza ai Danni Non Magici",
+        "description": "L'elementale ha resistenza ai danni contundenti, perforanti e taglienti degli attacchi non magici."
+      }
+    },
+    "actions": {
+      "multiattack": {
+        "name": "Multiattacco",
+        "description": "L'elementale effettua due attacchi di schianto."
+      },
+      "slam": {
+        "name": "Schianto",
+        "description": "Attacco in mischia con arma: +7 al tiro per colpire, portata {{distance:5ft|short}}, un bersaglio. Colpito: 13 (2d8 + 4) danni contundenti."
+      },
+      "whelm": {
+        "name": "Travolgere",
+        "description": "Ogni creatura nello spazio dell'elementale effettua un tiro salvezza su Forza con CD 15. Se fallisce, subisce 13 (2d8 + 4) danni contundenti. Se è di taglia Grande o inferiore, è anche afferrata (CD 14 per sfuggire). Finché dura la lotta, è trattenuta e non può respirare, a meno che non respiri sott'acqua. Se riesce nel tiro salvezza, viene spinta fuori dallo spazio dell'elementale. Esso può afferrare una creatura Grande o fino a due Medie o più piccole alla volta. All'inizio di ogni turno dell'elementale, ogni bersaglio afferrato subisce 13 (2d8 + 4) danni contundenti. Una creatura entro {{distance:5ft}} può usare un'azione ed effettuare con successo una prova di Forza con CD 14 per estrarre una creatura o un oggetto."
+      }
+    }
+  }
+}

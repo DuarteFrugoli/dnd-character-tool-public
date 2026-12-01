@@ -1,0 +1,882 @@
+{
+  "Barbarian": {
+    "Path of the Berserker": {
+      "Frenzy": {
+        "name": "Raserei",
+        "description": "Sobald du diesen Pfad auf der 3. Stufe wählst, kannst du in Raserei geraten, wenn du in Kampfrausch verfällst. Tust du das, kannst du für die Dauer deines Kampfrauschs in jedem deiner Züge nach diesem als Bonusaktion einen einzelnen Nahkampf-Waffenangriff ausführen. Wenn dein Kampfrausch endet, erleidest du eine Stufe Erschöpfung."
+      },
+      "Mindless Rage": {
+        "name": "Gedankenloser Kampfrausch",
+        "description": "Ab der 6. Stufe kannst du während deines Kampfrauschs weder bezaubert noch verängstigt werden. Bist du bezaubert oder verängstigt, wenn du in Kampfrausch verfällst, ist der Effekt für die Dauer des Kampfrauschs ausgesetzt."
+      },
+      "Intimidating Presence": {
+        "name": "Einschüchternde Präsenz",
+        "description": "Ab der 10. Stufe kannst du deine Aktion nutzen, um jemanden mit deiner bedrohlichen Präsenz zu verängstigen. Wähle eine Kreatur im Umkreis von {{distance:30ft|dat}} um dich, die du sehen kannst. Wenn die Kreatur dich sehen oder hören kann, muss ihr ein Weisheitsrettungswurf gelingen (SG = 8 + dein Übungsbonus + dein Charismamodifikator), sonst ist sie bis zum Ende deines nächsten Zugs vor dir verängstigt. In den folgenden Zügen kannst du deine Aktion nutzen, um die Dauer bis zum Ende deines nächsten Zugs zu verlängern. Der Effekt endet, wenn die Kreatur ihren Zug außerhalb der Sichtlinie oder mehr als {{distance:60ft}} von dir entfernt beendet."
+      },
+      "Retaliation": {
+        "name": "Vergeltung",
+        "description": "Wenn du ab der 14. Stufe Schaden von einer Kreatur im Umkreis von {{distance:5ft|dat}} um dich erleidest, kannst du deine Reaktion nutzen, um einen Nahkampf-Waffenangriff gegen diese Kreatur auszuführen."
+      }
+    },
+    "Path of the Totem Warrior": {
+      "Spirit Seeker": {
+        "name": "Geistersucher",
+        "description": "Ihr Weg ist ein Weg, der die Harmonie mit der natürlichen Welt anstrebt. Auf der 3. Stufe erhältst du die Fähigkeit, die Zauber „Tiersinn“ und „Mit Tieren sprechen“ zu wirken, allerdings nur als Rituale."
+      },
+      "Totem Spirit": {
+        "name": "Totemgeist",
+        "description": "Wähle auf dieser Stufe unabhängig ein Tier; es muss nicht mit deinen früheren Entscheidungen übereinstimmen.\n\nBär: Im Kampfrausch hast du Resistenz gegen jeden Schaden außer psychischem Schaden.\n\nAdler: Im Kampfrausch ohne schwere Rüstung haben Gelegenheitsangriffe gegen dich Nachteil, und du kannst die Spurtaktion als Bonusaktion ausführen.\n\nWolf: Im Kampfrausch haben Verbündete Vorteil auf Nahkampfangriffe gegen feindliche Kreaturen innerhalb von {{distance:5ft}} um dich."
+      },
+      "Aspect of the Beast": {
+        "name": "Aspekt des Tieres",
+        "description": "Wähle auf dieser Stufe unabhängig ein Tier; es muss nicht mit deinen früheren Entscheidungen übereinstimmen.\n\nBär: Deine Traglast verdoppelt sich. Du hast Vorteil auf Stärkewürfe, um Gegenstände zu schieben, zu ziehen, zu heben oder zu zerbrechen.\n\nAdler: Du siehst bis zu {{distance:1mi}} weit ohne Schwierigkeiten und erkennst feine Einzelheiten wie aus {{distance:100ft}} Entfernung. Dämmriges Licht behindert keine sichtbasierten Wahrnehmungswürfe mehr.\n\nWolf: Du kannst bei schnellem Reisetempo Spuren verfolgen und dich bei normalem Reisetempo heimlich bewegen."
+      },
+      "Spirit Walker": {
+        "name": "Geisterwanderer",
+        "description": "Du kannst den Zauber Zwiesprache mit der Natur wirken, aber nur als Ritual. Wenn du das tust, erscheint eine spirituelle Version eines deiner Totemtiere, um dir die gesuchten Informationen zu übermitteln."
+      },
+      "Totemic Attunement": {
+        "name": "Totem-Einstimmung",
+        "description": "Wähle auf dieser Stufe unabhängig ein Tier; es muss nicht mit deinen früheren Entscheidungen übereinstimmen.\n\nBär: Im Kampfrausch haben feindliche Kreaturen innerhalb von {{distance:5ft}} Nachteil auf Angriffe gegen andere Ziele. Kreaturen, die gegen Furcht immun sind oder dich weder sehen noch hören können, sind nicht betroffen.\n\nAdler: Im Kampfrausch erhältst du eine Flugbewegungsrate in Höhe deiner Schrittbewegungsrate. Beendest du deinen Zug in der Luft, fällst du, sofern dich kein anderer Effekt oben hält.\n\nWolf: Im Kampfrausch kannst du eine große oder kleinere Kreatur, die du mit einem Nahkampf-Waffenangriff getroffen hast, mit einer Bonusaktion zu Boden werfen."
+      }
+    }
+  },
+  "Bard": {
+    "College of Lore": {
+      "Bonus Proficiencies": {
+        "name": "Zusätzliche Fertigkeiten",
+        "description": "Wenn du auf der 3. Stufe dem Kolleg des Wissens beitrittst, erhältst du Übung in drei Fertigkeiten deiner Wahl."
+      },
+      "Cutting Words": {
+        "name": "Schneidende Worte",
+        "description": "Wenn eine Kreatur, die du im Umkreis von {{distance:60ft|dat}} sehen kannst, auf der 3. Stufe einen Angriffswurf, einen Attributswurf oder einen Schadenswurf ausführt, kannst du deine Reaktion nutzen, um eine Anwendung von Bardischer Inspiration zu verbrauchen, indem du den Würfel würfelst und die Zahl vom Würfelwurf der Kreatur abziehst. Die Kreatur ist immun, wenn sie dich nicht hören kann oder immun gegen Verzauberung ist."
+      },
+      "Additional Magical Secrets": {
+        "name": "Zusätzliche magische Geheimnisse",
+        "description": "Auf der 6. Stufe lernst du zwei Zauber deiner Wahl aus einer beliebigen Klasse. Ein gewählter Zauber muss einen Grad haben, den du wirken kannst. Die gewählten Zauber zählen für dich als Bardenzauber, aber nicht zur Anzahl der Bardenzauber, die du kennst."
+      },
+      "Peerless Skill": {
+        "name": "Unvergleichliches Können",
+        "description": "Ab der 14. Stufe kannst du bei einem Attributswurf eine Anwendung von Bardischer Inspiration verbrauchen. Wirf einen Würfel für Bardische Inspiration und addiere die gewürfelte Zahl zu deinem Attributswurf. Du kannst dies tun, nachdem du gewürfelt hast, aber bevor die SL dir mitteilt, ob du erfolgreich bist oder scheiterst."
+      }
+    },
+    "College of Valor": {
+      "Bonus Proficiencies": {
+        "name": "Zusätzliche Übungen",
+        "description": "Wenn du auf der 3. Stufe dem Kolleg der Tapferkeit beitrittst, erhältst du Übung im Umgang mit mittelschweren Rüstungen, Schilden und Kampfwaffen."
+      },
+      "Combat Inspiration": {
+        "name": "Kampfinspiration",
+        "description": "Ebenfalls auf der 3. Stufe kann eine Kreatur mit einem bardischen Inspirationswürfel von dir diesen Würfel würfeln und die Zahl zu einem Waffenschadenswurf addieren, den sie gerade gemacht hat. Wenn alternativ ein Angriffswurf gegen die Kreatur durchgeführt wird, kann sie ihre Reaktion nutzen, um den Würfel zu werfen und die Zahl zu ihrer AC gegen diesen Angriff hinzuzufügen, nachdem sie den Wurf gesehen hat, aber bevor sie weiß, ob sie trifft."
+      },
+      "Extra Attack": {
+        "name": "Zusätzlicher Angriff",
+        "description": "Ab der 6. Stufe kannst du zweimal statt einmal angreifen, wenn du in deinem Zug die Angriffsaktion ausführst."
+      },
+      "Battle Magic": {
+        "name": "Kampfmagie",
+        "description": "Ab der 14. Stufe kannst du, wenn du deine Aktion nutzt, um einen Bardenzauber zu wirken, als Bonusaktion einen Waffenangriff ausführen."
+      }
+    }
+  },
+  "Cleric": {
+    "Knowledge Domain": {
+      "Blessings of Knowledge": {
+        "name": "Segen des Wissens",
+        "description": "Auf der 1. Stufe lernst du zwei Sprachen deiner Wahl. Außerdem wirst du in zwei der folgenden Fertigkeiten geübt: Arkane Kunde, Geschichte, Natur oder Religion. Dein Übungsbonus wird bei jedem Attributswurf verdoppelt, bei dem du eine dieser Fertigkeiten einsetzt."
+      },
+      "Channel Divinity: Knowledge of the Ages": {
+        "name": "Göttliche Macht fokussieren: Wissen der Zeitalter",
+        "description": "Ab der 2. Stufe kannst du Göttliche Macht fokussieren, um eine göttliche Wissensquelle anzuzapfen. Als Aktion wählst du eine Fertigkeit oder ein Werkzeug. 10 Minuten lang bist du in der gewählten Fertigkeit oder mit dem gewählten Werkzeug geübt."
+      },
+      "Channel Divinity: Read Thoughts": {
+        "name": "Göttliche Macht fokussieren: Gedanken lesen",
+        "description": "Auf der 6. Stufe kannst du Göttliche Macht fokussieren, um die Gedanken einer Kreatur zu lesen. Du wirkst Gedanken wahrnehmen (der Rettungswurf-SG entspricht deinem Zauberrettungswurf-SG als Kleriker), ohne dass ein Zauberplatz oder Komponenten erforderlich sind. Ein Ziel, dessen Rettungswurf misslingt, ist dann 1 Minute lang von dir bezaubert oder bis du ihm Schaden zufügst."
+      },
+      "Potent Spellcasting": {
+        "name": "Kraftvolles Zauberwirken",
+        "description": "Ab der 8. Stufe addierst du deinen Weisheitsmodifikator zum Schaden, den du mit einem beliebigen Kleriker-Zaubertrick verursachst."
+      },
+      "Visions of the Past": {
+        "name": "Visionen der Vergangenheit",
+        "description": "Ab der 17. Stufe kannst du Visionen der Vergangenheit heraufbeschwören, die sich auf einen Gegenstand beziehen, den du hältst, oder auf deine unmittelbare Umgebung. Du verbringst mindestens 1 Minute mit Meditation und Gebet und empfängst dann traumartige, verschwommene Visionen jüngster Ereignisse. Du kannst auf diese Weise eine Anzahl von Minuten meditieren, die deinem Weisheitswert entspricht, und musst während dieser Zeit die Konzentration aufrechterhalten."
+      }
+    },
+    "Life Domain": {
+      "Bonus Proficiency": {
+        "name": "Zusätzliche Übung",
+        "description": "Wenn du diese Domäne auf der 1. Stufe wählst, erhältst du Übung im Umgang mit schweren Rüstungen."
+      },
+      "Disciple of Life": {
+        "name": "Jünger des Lebens",
+        "description": "Ebenfalls ab der 1. Stufe sind deine Heilzauber wirksamer. Immer wenn du einen Zauber des 1. Grades oder höher verwendest, um einer Kreatur Trefferpunkte zurückzugeben, erhält die Kreatur zusätzliche Trefferpunkte in Höhe von 2 + dem Grad des Zaubers zurück."
+      },
+      "Channel Divinity: Preserve Life": {
+        "name": "Göttliche Macht fokussieren: Leben bewahren",
+        "description": "Ab der 2. Stufe präsentierst du als Aktion dein heiliges Symbol und rufst heilende Energie hervor, die eine Anzahl an Trefferpunkten wiederherstellen kann, die dem Fünffachen deiner Klerikerstufe entspricht. Wähle beliebige Kreaturen im Umkreis von {{distance:30ft|dat}} um dich und teile diese Trefferpunkte unter ihnen auf. Dieses Merkmal kann eine Kreatur höchstens auf die Hälfte ihres Trefferpunktemaximums heilen."
+      },
+      "Blessed Healer": {
+        "name": "Gesegneter Heiler",
+        "description": "Ab der 6. Stufe heilen die Heilzauber, die du auf andere wirkst, auch dich. Wenn du einen Zauber der 1. Stufe oder höher wirkst, der einer anderen Kreatur als dir Trefferpunkte wiederherstellt, erhältst du Trefferpunkte in Höhe von 2 + der Stufe des Zaubers zurück."
+      },
+      "Divine Strike": {
+        "name": "Göttlicher Schlag",
+        "description": "Auf der 8. Stufe kannst du einmal in jedem deiner Züge, wenn du eine Kreatur mit einem Waffenangriff triffst, bewirken, dass der Angriff dem Ziel zusätzlich 1W8 gleißenden Schaden zufügt. Wenn du die 14. Stufe erreichst, steigt der zusätzliche Schaden auf 2W8."
+      },
+      "Supreme Healing": {
+        "name": "Höchste Heilung",
+        "description": "Wenn du ab der 17. Stufe normalerweise einen oder mehrere Würfel werfen würdest, um mit einem Zauber Trefferpunkte wiederherzustellen, verwendest du stattdessen für jeden Würfel die höchstmögliche Zahl. Statt beispielsweise 2W6 Trefferpunkte wiederherzustellen, stellst du 12 wieder her."
+      }
+    },
+    "Light Domain": {
+      "Bonus Cantrip": {
+        "name": "Zusätzlicher Zaubertrick",
+        "description": "Wenn du diese Domäne auf der 1. Stufe wählst, erhältst du den Zaubertrick Licht, sofern du ihn noch nicht kennst."
+      },
+      "Warding Flare": {
+        "name": "Schützendes Aufleuchten",
+        "description": "Ebenfalls auf der 1. Stufe kannst du, wenn du von einer Kreatur im Umkreis von {{distance:30ft|dat}} um dich angegriffen wirst, die du sehen kannst, deine Reaktion nutzen, um dem Angriffswurf Nachteil aufzuerlegen, indem vor dem Angreifer Licht aufflackert. Du kannst dieses Merkmal so oft einsetzen, wie es deinem Weisheitsmodifikator entspricht (mindestens einmal), und erhältst bei einer langen Rast alle Anwendungen zurück."
+      },
+      "Channel Divinity: Radiance of the Dawn": {
+        "name": "Göttliche Macht fokussieren: Glanz der Morgenröte",
+        "description": "Ab der 2. Stufe präsentierst du als Aktion dein heiliges Symbol, und jegliche magische Dunkelheit im Umkreis von {{distance:30ft|dat}} um dich wird vertrieben. Außerdem muss jede feindliche Kreatur im Umkreis von {{distance:30ft|dat}} einen Konstitutionsrettungswurf ausführen. Bei einem misslungenen Rettungswurf erleidet sie gleißenden Schaden in Höhe von 2W10 + deiner Klerikerstufe, bei einem Erfolg die Hälfte."
+      },
+      "Improved Flare": {
+        "name": "Verbessertes Aufleuchten",
+        "description": "Ab der 6. Stufe kannst du dein Merkmal „Schützendes Aufleuchten“ auch einsetzen, wenn eine Kreatur im Umkreis von {{distance:30ft|dat}} um dich, die du sehen kannst, eine andere Kreatur als dich angreift."
+      },
+      "Potent Spellcasting": {
+        "name": "Kraftvolles Zauberwirken",
+        "description": "Ab der 8. Stufe addierst du deinen Weisheitsmodifikator zum Schaden, den du mit einem Kleriker-Zaubertrick verursachst."
+      },
+      "Corona of Light": {
+        "name": "Korona des Lichts",
+        "description": "Ab der 17. Stufe kannst du mit deiner Aktion eine Aura aus Sonnenlicht aktivieren, die 1 Minute lang anhält oder bis du sie aufhebst. Du verbreitest in einem Radius von {{distance:60ft|dat}} helles Licht und weitere {{distance:30ft}} dämmriges Licht. Deine Feinde im hellen Licht sind bei Rettungswürfen gegen jeden Zauber, der Feuer- oder gleißenden Schaden verursacht, im Nachteil."
+      }
+    },
+    "Nature Domain": {
+      "Acolyte of Nature": {
+        "name": "Akolyth der Natur",
+        "description": "Auf der 1. Stufe lernst du einen Druiden-Zaubertrick deiner Wahl. Außerdem wirst du in einer der folgenden Fertigkeiten geübt: Umgang mit Tieren, Natur oder Überleben."
+      },
+      "Bonus Proficiency": {
+        "name": "Zusätzliche Übung",
+        "description": "Ebenfalls auf der 1. Stufe erhältst du Übung im Umgang mit schweren Rüstungen."
+      },
+      "Channel Divinity: Charm Animals and Plants": {
+        "name": "Göttliche Macht fokussieren: Tiere und Pflanzen bezaubern",
+        "description": "Ab der 2. Stufe zeigst du als Aktion dein heiliges Symbol und rufst den Namen deiner Gottheit an. Jedes Tier und jede Pflanzenkreatur, die dich innerhalb von {{distance:30ft|dat}} sehen kann, muss einen Weisheitsrettungswurf ablegen. Bei einem Misserfolg ist die Kreatur 1 Minute lang oder bis sie Schaden erleidet von dir bezaubert."
+      },
+      "Dampen Elements": {
+        "name": "Elemente dämpfen",
+        "description": "Ab der 6. Stufe kannst du, wenn du oder eine Kreatur innerhalb von {{distance:30ft|dat}} um dich Säure-, Kälte-, Feuer-, Blitz- oder Schallschaden erleidet, deine Reaktion nutzen, um der Kreatur Resistenz gegen genau diesen Schaden zu gewähren."
+      },
+      "Divine Strike": {
+        "name": "Göttlicher Schlag",
+        "description": "Auf der 8. Stufe kannst du einmal in jedem deiner Züge, wenn du eine Kreatur mit einem Waffenangriff triffst, dem Ziel mit dem Angriff zusätzlich 1W8 Kälte-, Feuer- oder Blitzschaden (nach deiner Wahl) zufügen. Wenn du die 14. Stufe erreichst, steigt der zusätzliche Schaden auf 2W8."
+      },
+      "Master of Nature": {
+        "name": "Meister der Natur",
+        "description": "Auf der 17. Stufe erhältst du die Fähigkeit, Tiere und Pflanzenkreaturen zu befehligen. Solange Kreaturen durch dein Merkmal „Tiere und Pflanzen bezaubern“ bezaubert sind, kannst du in deinem Zug als Bonusaktion mündlich befehlen, was jede dieser Kreaturen in ihrem nächsten Zug tun wird."
+      }
+    },
+    "Tempest Domain": {
+      "Bonus Proficiencies": {
+        "name": "Zusätzliche Übungen",
+        "description": "Auf der 1. Stufe erhältst du Übung im Umgang mit Kampfwaffen und schweren Rüstungen."
+      },
+      "Wrath of the Storm": {
+        "name": "Zorn des Sturms",
+        "description": "Ebenfalls auf der 1. Stufe kannst du, wenn dich eine Kreatur innerhalb von {{distance:5ft|dat}} um dich, die du sehen kannst, mit einem Angriff trifft, deine Reaktion nutzen, um die Kreatur zu einem Geschicklichkeitsrettungswurf zu zwingen. Bei einem misslungenen Rettungswurf erleidet sie 2W8 Blitz- oder Schallschaden (nach deiner Wahl), bei einem Erfolg die Hälfte. Du kannst dieses Merkmal so oft einsetzen, wie es deinem Weisheitsmodifikator entspricht (mindestens einmal), und erhältst bei einer langen Rast alle Anwendungen zurück."
+      },
+      "Channel Divinity: Destructive Wrath": {
+        "name": "Göttliche Macht fokussieren: Zerstörerischer Zorn",
+        "description": "Ab der 2. Stufe kannst du, wenn du Blitz- oder Schallschaden würfelst, Göttliche Macht fokussieren, um maximalen Schaden zu verursachen, statt zu würfeln."
+      },
+      "Thunderbolt Strike": {
+        "name": "Donnerschlag",
+        "description": "Wenn du auf der 6. Stufe einer großen oder kleineren Kreatur Blitzschaden zufügst, kannst du sie auch bis zu {{distance:10ft}} von dir wegschieben."
+      },
+      "Divine Strike": {
+        "name": "Göttlicher Schlag",
+        "description": "Auf der 8. Stufe kannst du einmal in jedem deiner Züge, wenn du eine Kreatur mit einem Waffenangriff triffst, dem Ziel mit dem Angriff zusätzlich 1W8 Schallschaden zufügen. Wenn du die 14. Stufe erreichst, steigt der zusätzliche Schaden auf 2W8."
+      },
+      "Stormborn": {
+        "name": "Sturmgeboren",
+        "description": "Auf der 17. Stufe hast du eine Flugbewegungsrate in Höhe deiner aktuellen Bewegungsrate zu Fuß, solange du dich nicht unter der Erde oder in Innenräumen befindest."
+      }
+    },
+    "Trickery Domain": {
+      "Blessing of the Trickster": {
+        "name": "Segen des Tricksters",
+        "description": "Wenn du diese Domäne auf der 1. Stufe wählst, kannst du mit deiner Aktion eine andere willige Kreatur als dich selbst berühren, um ihr bei Geschicklichkeitswürfen (Heimlichkeit) Vorteil zu verschaffen. Dieser Segen dauert 1 Stunde oder bis du dieses Merkmal erneut einsetzt."
+      },
+      "Channel Divinity: Invoke Duplicity": {
+        "name": "Göttliche Macht fokussieren: Duplizität hervorrufen",
+        "description": "Ab der 2. Stufe erschaffst du als Aktion ein perfektes illusorisches Duplikat von dir selbst, das 1 Minute lang anhält. Die Illusion erscheint in einem freien Bereich, den du innerhalb von {{distance:30ft|dat}} um dich sehen kannst. Als Bonusaktion in deinem Zug kannst du die Illusion bis zu {{distance:30ft}} weit bewegen. Du kannst Zauber wirken, als befändest du dich im Bereich der Illusion, musst aber deine eigenen Sinne nutzen."
+      },
+      "Channel Divinity: Cloak of Shadows": {
+        "name": "Göttliche Macht fokussieren: Umhang der Schatten",
+        "description": "Ab der 6. Stufe wirst du als Aktion bis zum Ende deines nächsten Zugs unsichtbar. Du wirst sichtbar, wenn du angreifst oder einen Zauber wirkst."
+      },
+      "Divine Strike": {
+        "name": "Göttlicher Schlag",
+        "description": "Auf der 8. Stufe kannst du einmal in jedem deiner Züge, wenn du eine Kreatur mit einem Waffenangriff triffst, dem Ziel mit dem Angriff zusätzlich 1W8 Giftschaden zufügen. Wenn du die 14. Stufe erreichst, steigt der zusätzliche Schaden auf 2W8."
+      },
+      "Improved Duplicity": {
+        "name": "Verbesserte Duplizität",
+        "description": "Auf der 17. Stufe kannst du mit „Duplizität hervorrufen“ bis zu vier Duplikate von dir selbst statt nur einem erschaffen. Als Bonusaktion in deinem Zug kannst du beliebig viele davon bis zu {{distance:30ft}} weit bewegen, bis zu einer maximalen Entfernung von {{distance:120ft|dat}}."
+      }
+    },
+    "War Domain": {
+      "Bonus Proficiencies": {
+        "name": "Zusätzliche Übungen",
+        "description": "Auf der 1. Stufe erhältst du Übung im Umgang mit Kampfwaffen und schweren Rüstungen."
+      },
+      "War Priest": {
+        "name": "Kriegspriester",
+        "description": "Ab der 1. Stufe kannst du, wenn du die Aktion Angriff ausführst, als Bonusaktion einen Waffenangriff ausführen. Du kannst dieses Merkmal so oft einsetzen, wie es deinem Weisheitsmodifikator entspricht (mindestens einmal), und erhältst bei einer langen Rast alle Anwendungen zurück."
+      },
+      "Channel Divinity: Guided Strike": {
+        "name": "Göttliche Macht fokussieren: Geführter Schlag",
+        "description": "Ab der 2. Stufe kannst du bei einem Angriffswurf Göttliche Macht fokussieren, um einen Bonus von +10 auf den Wurf zu erhalten. Du triffst diese Wahl, bevor oder nachdem du den Wurf gesehen hast, aber bevor irgendwelche Effekte eintreten."
+      },
+      "Channel Divinity: War God's Blessing": {
+        "name": "Göttliche Macht fokussieren: Segen des Kriegsgottes",
+        "description": "Wenn auf der 6. Stufe eine Kreatur in einem Umkreis von {{distance:30ft|dat}} um dich einen Angriffswurf ausführt, kannst du mit deiner Reaktion Göttliche Macht fokussieren, um dieser Kreatur einen Bonus von +10 auf den Wurf zu gewähren."
+      },
+      "Divine Strike": {
+        "name": "Göttlicher Schlag",
+        "description": "Auf der 8. Stufe kannst du einmal in jedem deiner Züge, wenn du eine Kreatur mit einem Waffenangriff triffst, mit dem Angriff zusätzlich 1W8 Schaden derselben Art verursachen, die die Waffe verursacht. Wenn du die 14. Stufe erreichst, steigt der zusätzliche Schaden auf 2W8."
+      },
+      "Avatar of Battle": {
+        "name": "Avatar der Schlacht",
+        "description": "Mit der 17. Stufe erlangst du Resistenz gegen Wucht-, Stich- und Hiebschaden durch nichtmagische Waffen."
+      }
+    }
+  },
+  "Druid": {
+    "Circle of the Land": {
+      "Bonus Cantrip": {
+        "name": "Zusätzlicher Zaubertrick",
+        "description": "Wenn du diesen Zirkel auf der 2. Stufe wählst, lernst du einen zusätzlichen Druiden-Zaubertrick deiner Wahl."
+      },
+      "Natural Recovery": {
+        "name": "Natürliche Erholung",
+        "description": "Ab der 2. Stufe kannst du während einer kurzen Rast verbrauchte Zauberplätze auswählen, die du zurückerhältst. Die Zauberplätze können zusammen höchstens einen Grad haben, der der Hälfte deiner Druidenstufe (aufgerundet) entspricht, und keiner davon darf vom 6. Grad oder höher sein. Du kannst dieses Merkmal erst wieder einsetzen, wenn du eine lange Rast beendet hast."
+      },
+      "Land's Stride": {
+        "name": "Schritt des Landes",
+        "description": "Ab der 6. Stufe kostet dich das Bewegen durch nichtmagisches schwieriges Gelände keine zusätzliche Bewegung. Sie können auch durch nichtmagische Pflanzen hindurchgehen, ohne von ihnen verlangsamt zu werden und ohne Schaden durch sie zu erleiden, wenn sie Dornen, Stacheln oder eine ähnliche Gefahr haben."
+      },
+      "Nature's Ward": {
+        "name": "Schutz der Natur",
+        "description": "Wenn du die 10. Stufe erreichst, kannst du weder von Elementaren noch von Feenwesen bezaubert oder verängstigt werden, und du bist immun gegen Gift und Krankheiten."
+      },
+      "Nature's Sanctuary": {
+        "name": "Zuflucht der Natur",
+        "description": "Wenn du die 14. Stufe erreicht hast und ein Tier oder eine Pflanzenkreatur dich angreift, muss diese Kreatur einen Weisheitsrettungswurf gegen deinen Druiden-Zauberrettungswurf-SG ablegen. Bei einem misslungenen Rettungswurf muss die Kreatur ein anderes Ziel wählen, sonst verfehlt der Angriff automatisch."
+      },
+      "Circle Spells": {
+        "name": "Zirkelzauber",
+        "description": "Wähle Arktis, Küste, Wüste, Wald, Grasland, Gebirge, Sumpf oder Unterreich. Auf Druidenstufe 3, 5, 7 und 9 erhältst du die Zauber des Geländes. Diese sind stets vorbereitet und zählen nicht gegen dein Vorbereitungslimit, auch wenn sie nicht auf der Druidenzauberliste stehen."
+      }
+    },
+    "Circle of the Moon": {
+      "Combat Wild Shape": {
+        "name": "Wilde Form im Kampf",
+        "description": "Wenn du diesen Zirkel auf der 2. Stufe wählst, erhältst du die Fähigkeit, Wilde Form in deinem Zug als Bonusaktion statt als Aktion einzusetzen. Außerdem kannst du, während du durch Wilde Form verwandelt bist, als Bonusaktion einen Zauberplatz verbrauchen, um 1W8 Trefferpunkte pro Grad des verbrauchten Zauberplatzes zurückzuerhalten."
+      },
+      "Circle Forms": {
+        "name": "Zirkelformen",
+        "description": "Die Riten deines Zirkels verleihen dir die Fähigkeit, dich in gefährlichere Tierformen zu verwandeln. Ab der 2. Stufe kannst du dich mit Wilder Form in ein Tier mit einem Herausforderungsgrad von bis zu 1 verwandeln. Ab der 6. Stufe kannst du dich in ein Tier mit einem Herausforderungsgrad von bis zu einem Drittel deiner Druidenstufe (abgerundet) verwandeln."
+      },
+      "Primal Strike": {
+        "name": "Urschlag",
+        "description": "Ab der 6. Stufe gelten deine Angriffe in Tierform als magisch, um Resistenz und Immunität gegen nichtmagische Angriffe und nichtmagischen Schaden zu überwinden."
+      },
+      "Elemental Wild Shape": {
+        "name": "Elementare Wilde Form",
+        "description": "Auf der 10. Stufe kannst du zwei Anwendungen von Wilde Form gleichzeitig verbrauchen, um dich in einen Luftelementar, einen Erdelementar, einen Feuerelementar oder einen Wasserelementar zu verwandeln."
+      },
+      "Thousand Forms": {
+        "name": "Tausend Formen",
+        "description": "Mit der 14. Stufe hast du gelernt, deine körperliche Gestalt mithilfe von Magie auf subtilere Weise zu verändern. Du kannst den Zauber Selbstverwandlung nach Belieben wirken."
+      }
+    }
+  },
+  "Fighter": {
+    "Champion": {
+      "Improved Critical": {
+        "name": "Verbesserter kritischer Treffer",
+        "description": "Ab der 3. Stufe, wenn du diesen Archetyp wählst, erzielen deine Waffenangriffe bei einem Wurfergebnis von 19 oder 20 einen kritischen Treffer."
+      },
+      "Remarkable Athlete": {
+        "name": "Bemerkenswerter Athlet",
+        "description": "Ab der 7. Stufe kannst du die Hälfte deines Übungsbonus (aufgerundet) zu jedem Stärke-, Geschicklichkeits- oder Konstitutionswurf hinzufügen, der deinen Übungsbonus nicht bereits nutzt. Außerdem erhöht sich bei einem Weitsprung mit Anlauf die Weite, die du zurücklegen kannst, um {{distance:1ft}} × deinen Stärkemodifikator."
+      },
+      "Additional Fighting Style": {
+        "name": "Zusätzlicher Kampfstil",
+        "description": "Auf der 10. Stufe kannst du eine zweite Option aus dem Klassenmerkmal Kampfstil wählen."
+      },
+      "Superior Critical": {
+        "name": "Überlegener kritischer Treffer",
+        "description": "Ab der 15. Stufe erzielen deine Waffenangriffe bei einem Wurfergebnis von 18, 19 oder 20 einen kritischen Treffer."
+      },
+      "Survivor": {
+        "name": "Überlebender",
+        "description": "Auf der 18. Stufe erhältst du zu Beginn jedes deiner Züge Trefferpunkte in Höhe von 5 + deinem Konstitutionsmodifikator zurück, wenn du nicht mehr als die Hälfte deiner Trefferpunkte übrig hast. Du erhältst diesen Nutzen nicht, wenn du 0 Trefferpunkte hast."
+      }
+    },
+    "Battle Master": {
+      "Combat Superiority": {
+        "name": "Kampfüberlegenheit",
+        "description": "Wenn du diesen Archetyp auf der 3. Stufe wählst, lernst du Manöver, die durch besondere Überlegenheitswürfel (W8) angetrieben werden. Du lernst drei Manöver deiner Wahl und hast vier Überlegenheitswürfel. Du erhältst alle verbrauchten Überlegenheitswürfel zurück, wenn du eine kurze oder lange Rast beendest. Rettungswurf-SG = 8 + Übungsbonus + Stärke- oder Geschicklichkeitsmodifikator (nach deiner Wahl). Auf der 7., 10. und 15. Stufe lernst du je zwei weitere Manöver."
+      },
+      "Student of War": {
+        "name": "Student des Krieges",
+        "description": "Auf der 3. Stufe erhältst du Übung im Umgang mit einer Art von Handwerkszeug deiner Wahl."
+      },
+      "Know Your Enemy": {
+        "name": "Kenne deinen Feind",
+        "description": "Wenn du ab der 7. Stufe mindestens 1 Minute damit verbringst, eine andere Kreatur außerhalb des Kampfes zu beobachten oder mit ihr zu interagieren, sagt dir der DM, ob die Kreatur dir in Bezug auf zwei der folgenden Eigenschaften deiner Wahl gleichwertig, überlegen oder unterlegen ist: Stärke, Geschicklichkeit, Konstitution, Rüstungsklasse, aktuelle Trefferpunkte, Gesamtklassenstufen, Kämpferklassenstufen."
+      },
+      "Improved Combat Superiority": {
+        "name": "Verbesserte Kampfüberlegenheit",
+        "description": "Auf der 10. Stufe werden deine Überlegenheitswürfel zu W10. Auf der 18. Stufe werden sie zu W12."
+      },
+      "Relentless": {
+        "name": "Unerbittlich",
+        "description": "Ab der 15. Stufe erhältst du 1 Überlegenheitswürfel zurück, wenn du Initiative würfelst und keine Überlegenheitswürfel mehr übrig hast."
+      }
+    },
+    "Eldritch Knight": {
+      "Spellcasting": {
+        "name": "Zauberwirken",
+        "description": "Wenn du die 3. Stufe erreichst, ergänzt du dein kriegerisches Können um die Fähigkeit, Zauber zu wirken. Intelligenz ist dein Zauberattribut für deine Magierzauber. Du kennst zwei Magier-Zaubertricks und drei Magierzauber des 1. Grades, von denen mindestens zwei aus den Schulen der Abschwörung oder Evokation stammen müssen."
+      },
+      "Weapon Bond": {
+        "name": "Waffenbindung",
+        "description": "Ebenfalls auf der 3. Stufe lernst du ein Ritual, das eine magische Verbindung zwischen dir und einer Waffe herstellt. Du führst das Ritual über 1 Stunde hinweg durch. Danach kann dir diese Waffe nicht mehr durch Entwaffnen abgenommen werden, es sei denn, du bist handlungsunfähig. Befindet sie sich auf derselben Existenzebene, kannst du sie als Bonusaktion in deinem Zug herbeirufen, woraufhin sie sich sofort in deine Hand teleportiert."
+      },
+      "War Magic": {
+        "name": "Kriegsmagie",
+        "description": "Ab der 7. Stufe kannst du, wenn du deine Aktion nutzt, um einen Zaubertrick zu wirken, als Bonusaktion einen Waffenangriff ausführen."
+      },
+      "Eldritch Strike": {
+        "name": "Mystischer Schlag",
+        "description": "Wenn du auf der 10. Stufe eine Kreatur mit einem Waffenangriff triffst, hat diese Kreatur beim nächsten Rettungswurf, den sie ausführt, einen Nachteil gegenüber einem Zauber, den du vor dem Ende deines nächsten Zuges wirkst."
+      },
+      "Arcane Charge": {
+        "name": "Arkaner Ansturm",
+        "description": "Mit der 15. Stufe erhältst du die Fähigkeit, dich bis zu {{distance:30ft}} weit zu einem unbesetzten Raum zu teleportieren, den du sehen kannst, wenn du deinen Tatendrang einsetzt. Du kannst dich vor oder nach der zusätzlichen Aktion teleportieren."
+      },
+      "Improved War Magic": {
+        "name": "Verbesserte Kriegsmagie",
+        "description": "Ab der 18. Stufe kannst du, wenn du deine Aktion nutzt, um einen Zauber zu wirken, als Bonusaktion einen Waffenangriff ausführen."
+      }
+    }
+  },
+  "Monk": {
+    "Way of the Open Hand": {
+      "Open Hand Technique": {
+        "name": "Technik der offenen Hand",
+        "description": "Ab der 3. Stufe, wenn du diese Tradition wählst, kannst du jedes Mal, wenn du eine Kreatur mit einem der durch deinen Schlaghagel gewährten Angriffe triffst, ihr einen der folgenden Effekte auferlegen: Sie muss einen Geschicklichkeitsrettungswurf bestehen, sonst wird sie zu Boden geworfen; sie muss einen Stärkerettungswurf ablegen – misslingt er, kannst du sie bis zu {{distance:15ft}} weit wegstoßen; oder sie kann bis zum Ende deines nächsten Zugs keine Reaktionen ausführen."
+      },
+      "Wholeness of Body": {
+        "name": "Unversehrtheit des Körpers",
+        "description": "Auf der 6. Stufe erhältst du die Fähigkeit, dich selbst zu heilen. Als Aktion kannst du Trefferpunkte in Höhe des Dreifachen deiner Mönchsstufe zurückerhalten. Du musst eine lange Rast beenden, bevor du dieses Merkmal erneut einsetzen kannst."
+      },
+      "Tranquility": {
+        "name": "Gelassenheit",
+        "description": "Ab der 11. Stufe erhältst du am Ende einer langen Rast die Wirkung des Zaubers Heiligtum, die bis zum Beginn deiner nächsten langen Rast anhält. Der Rettungswurf-SG beträgt 8 + dein Weisheitsmodifikator + dein Übungsbonus."
+      },
+      "Quivering Palm": {
+        "name": "Bebende Handfläche",
+        "description": "Wenn du auf der 17. Stufe eine Kreatur mit einem waffenlosen Schlag triffst, kannst du 3 Ki-Punkte ausgeben, um in ihrem Körper unmerkliche Vibrationen auszulösen, die so viele Tage anhalten, wie deine Mönchsstufe beträgt. Mit deiner Aktion kannst du sie beenden. Die Kreatur muss einen Konstitutionsrettungswurf ablegen: Bei einem Misserfolg sinken ihre Trefferpunkte auf 0, bei einem Erfolg erleidet sie 10W10 nekrotischen Schaden."
+      }
+    },
+    "Way of Shadow": {
+      "Shadow Arts": {
+        "name": "Schattenkünste",
+        "description": "Wenn du diese Tradition auf der 3. Stufe wählst, kannst du dein Ki einsetzen, um die Wirkung bestimmter Zauber nachzuahmen. Als Aktion kannst du 2 Ki-Punkte ausgeben, um Dunkelheit, Dunkelsicht, Spurloses Gehen oder Stille zu wirken, ohne Materialkomponenten bereitzustellen. Außerdem erhältst du den Zaubertrick Kleine Illusion, falls du ihn noch nicht kennst."
+      },
+      "Shadow Step": {
+        "name": "Schattenschritt",
+        "description": "Wenn du dich auf der 6. Stufe in dämmrigem Licht oder Dunkelheit befindest, kannst du dich als Bonusaktion bis zu {{distance:60ft}} weit in einen freien Bereich teleportieren, den du sehen kannst und der ebenfalls in dämmrigem Licht oder Dunkelheit liegt. Du bist dann beim ersten Nahkampfangriff, den du vor dem Ende des Zugs ausführst, im Vorteil."
+      },
+      "Cloak of Shadows": {
+        "name": "Umhang der Schatten",
+        "description": "Wenn du dich ab der 11. Stufe in einem Bereich mit dämmrigem Licht oder Dunkelheit befindest, kannst du deine Aktion nutzen, um unsichtbar zu werden. Du bleibst unsichtbar, bis du einen Angriff ausführst, einen Zauber wirkst oder dich in einem Bereich mit hellem Licht befindest."
+      },
+      "Opportunist": {
+        "name": "Opportunist",
+        "description": "Auf der 17. Stufe kannst du immer dann, wenn eine Kreatur in einem Umkreis von {{distance:5ft|dat}} um dich von einem Angriff einer anderen Kreatur als dir getroffen wird, deine Reaktion nutzen, um einen Nahkampfangriff gegen diese Kreatur durchzuführen."
+      }
+    },
+    "Way of the Four Elements": {
+      "Disciple of the Elements": {
+        "name": "Jünger der Elemente",
+        "description": "Elementare Einstimmung: Auf Mönchsstufe 3 bekannt, ohne eine Disziplinwahl zu verbrauchen. Beeinflusse mit einer Aktion elementare Kräfte innerhalb von {{distance:30ft}}: einen kurzen, harmlosen Sinneseffekt erzeugen; eine Kerze, Fackel oder ein kleines Lagerfeuer entzünden oder löschen; bis zu 1 Pfund unbelebtes Material für 1 Stunde erwärmen oder abkühlen; oder Erde, Feuer, Wasser oder Nebel in einem Würfel mit {{distance:1ft|adj}} Kantenlänge für 1 Minute formen. Keine Ki-Kosten.\n\nMaximaler Ki-Einsatz zum Wirken eines Zaubers, einschließlich Verstärkung: Stufen 5-8: 3; 9-12: 4; 13-16: 5; 17-20: 6.\n\nAtem des Winters: 6 Ki-Punkte: Wirke Kältekegel.\n\nGriff des Nordwinds: 3 Ki-Punkte: Wirke Person festhalten.\n\nVerteidigung des ewigen Berges: 5 Ki-Punkte: Wirke Steinhaut nur auf dich selbst.\n\nFänge der Feuerschlange: Angriffsaktion: Für 1 Ki-Punkt steigt die Reichweite deiner waffenlosen Angriffe in diesem Zug um {{distance:10ft}}; Treffer verursachen Feuerschaden. Bei jedem Treffer kannst du 1 weiteren Ki-Punkt für +1d10 Feuerschaden ausgeben.\n\nFaust der vier Donner: 2 Ki-Punkte: Wirke Donnerwoge.\n\nFaust der ungebrochenen Luft: Aktion, 2 Ki-Punkte, Ziel innerhalb von {{distance:30ft}}: Stärkerettungswurf. Bei einem Fehlschlag erleidet das Ziel 3d10 Wuchtschaden, wird bis zu {{distance:20ft}} weggestoßen und zu Boden geworfen. Bei Erfolg erleidet es halben Schaden und wird weder bewegt noch zu Boden geworfen. Jeder zusätzliche Ki-Punkt erhöht den Schaden um 1d10.\n\nFlammen des Phönix: 4 Ki-Punkte: Wirke Feuerball.\n\nGong des Gipfels: 3 Ki-Punkte: Wirke Zerschmettern.\n\nNebelgestalt: 4 Ki-Punkte: Wirke Gasförmige Gestalt nur auf dich selbst.\n\nDen Wind reiten: 4 Ki-Punkte: Wirke Fliegen nur auf dich selbst.\n\nFluss der hungrigen Flamme: 5 Ki-Punkte: Wirke Feuerwand.\n\nAnsturm der Sturmgeister: 2 Ki-Punkte: Wirke Windstoß.\n\nDen fließenden Fluss formen: Aktion, 1 Ki-Punkt: Forme Wasser oder Eis innerhalb von {{distance:120ft}} in einem Bereich von bis zu {{distance:30ft}} Seitenlänge. Du kannst Wasser gefrieren lassen, Eis auftauen oder umformen; Höhenänderungen dürfen die halbe Ausdehnung des Bereichs nicht überschreiten. Du kannst keine Kreaturen einschließen oder verletzen.\n\nFegender Aschenschlag: 2 Ki-Punkte: Wirke Brennende Hände.\n\nWasserpeitsche: Aktion, 2 Ki-Punkte, sichtbares Ziel innerhalb von {{distance:30ft}}: Geschicklichkeitsrettungswurf. Bei einem Fehlschlag erleidet es 3d10 Wuchtschaden und wird nach deiner Wahl zu Boden geworfen oder bis zu {{distance:25ft}} herangezogen. Bei Erfolg erleidet es halben Schaden und wird weder bewegt noch zu Boden geworfen. Jeder zusätzliche Ki-Punkt erhöht den Schaden um 1d10.\n\nWelle der rollenden Erde: 6 Ki-Punkte: Wirke Steinwand."
+      },
+      "Additional Elemental Disciplines": {
+        "name": "Zusätzliche Elementardisziplinen",
+        "description": "Lerne eine zusätzliche Elementardisziplin, deren Mönchsstufenanforderung du erfüllst. Du kannst auch eine bekannte Disziplin ersetzen. Elementare Einstimmung bleibt bekannt, sofern sie nicht nach dieser Regel ersetzt wird."
+      }
+    }
+  },
+  "Paladin": {
+    "Oath of Devotion": {
+      "Channel Divinity: Sacred Weapon": {
+        "name": "Göttliche Macht fokussieren: Heilige Waffe",
+        "description": "Als Aktion kannst du Göttliche Macht fokussieren, um eine Waffe, die du in der Hand hältst, mit positiver Energie zu erfüllen. 1 Minute lang addierst du deinen Charisma-Modifikator zu Angriffswürfen mit dieser Waffe (mindestens +1). Die Waffe strahlt außerdem helles Licht in einem Radius von {{distance:20ft|dat}} und gedämpftes Licht in einem Radius von {{distance:20ft|dat}} darüber hinaus aus. Wenn die Waffe nicht bereits magisch ist, wird sie für die Dauer magisch."
+      },
+      "Channel Divinity: Turn the Unholy": {
+        "name": "Göttliche Macht fokussieren: Unheilige vertreiben",
+        "description": "Als Aktion zeigst du dein heiliges Symbol und sprichst mit Göttliche Macht fokussieren ein Gebet, das Unholde und Untote tadelt. Jeder Unhold oder Untote, der dich innerhalb von {{distance:30ft|dat}} sehen oder hören kann, muss einen Weisheitsrettungswurf ablegen. Bei einem Misserfolg wird die Kreatur 1 Minute lang oder bis sie Schaden erleidet vertrieben."
+      },
+      "Aura of Devotion": {
+        "name": "Aura der Hingabe",
+        "description": "Ab der 7. Stufe können du und befreundete Kreaturen innerhalb von {{distance:10ft|dat}} um dich nicht bezaubert werden, solange du bei Bewusstsein bist. Auf der 18. Stufe erhöht sich die Reichweite dieser Aura auf {{distance:30ft}}."
+      },
+      "Purity of Spirit": {
+        "name": "Reinheit des Geistes",
+        "description": "Ab der 15. Stufe stehst du immer unter der Wirkung des Zaubers Schutz vor Gutem und Bösem."
+      },
+      "Holy Nimbus": {
+        "name": "Heiliger Nimbus",
+        "description": "Auf der 20. Stufe kannst du als Aktion eine Aura aus Sonnenlicht ausstrahlen. 1 Minute lang strahlt helles Licht in einem Radius von {{distance:30ft|dat}} von dir aus und dämmriges Licht weitere {{distance:30ft}} darüber hinaus. Immer wenn eine feindliche Kreatur ihren Zug im hellen Licht beginnt, erleidet sie 10 gleißenden Schaden. Außerdem bist du bei Rettungswürfen gegen Zauber von Unholden oder Untoten im Vorteil. Sobald du dieses Merkmal eingesetzt hast, kannst du es erst wieder einsetzen, wenn du eine lange Rast beendet hast."
+      }
+    },
+    "Oath of the Ancients": {
+      "Channel Divinity: Nature's Wrath": {
+        "name": "Göttliche Macht fokussieren: Zorn der Natur",
+        "description": "Als Aktion kannst du Spektralranken aufsteigen lassen und nach einer Kreatur in einem Umkreis von {{distance:10ft|dat}} um dich greifen, die du sehen kannst. Der Kreatur muss ein Kraft- oder Geschicklichkeitsrettungswurf (nach Wahl) gelingen oder sie wird zurückgehalten. Während die Kreatur von den Ranken zurückgehalten wird, wiederholt sie den Rettungswurf am Ende jedes ihrer Züge. Bei Erfolg befreit es sich und die Ranken verschwinden."
+      },
+      "Channel Divinity: Turn the Faithless": {
+        "name": "Göttliche Macht fokussieren: Treulose vertreiben",
+        "description": "Als Aktion präsentierst du dein heiliges Symbol und jedes Feenwesen und jeder Unhold im Umkreis von {{distance:30ft|dat}} um dich, das oder der dich hören kann, muss einen Weisheitsrettungswurf ablegen. Bei einem fehlgeschlagenen Rettungswurf wird die Kreatur für 1 Minute oder bis sie Schaden erleidet, vertrieben."
+      },
+      "Aura of Warding": {
+        "name": "Aura der Abwehr",
+        "description": "Ab der 7. Stufe lastet die uralte Magie so stark auf dir, dass sie einen unheimlichen Schutzzauber bildet. Du und befreundete Kreaturen im Umkreis von {{distance:10ft|dat}} um dich herum sind resistent gegen Schaden durch Zauber. Mit der 18. Stufe erhöht sich die Reichweite dieser Aura auf {{distance:30ft}}."
+      },
+      "Undying Sentinel": {
+        "name": "Unsterblicher Wächter",
+        "description": "Wenn du ab der 15. Stufe auf 0 Trefferpunkte reduziert und nicht sofort getötet wirst, kannst du dich dafür entscheiden, stattdessen auf 1 Trefferpunkt zu sinken. Sobald du diese Fähigkeit eingesetzt hast, kannst du sie erst wieder einsetzen, wenn du eine lange Rast beendet hast. Außerdem leidest du nicht unter den Gebrechen des hohen Alters und kannst nicht magisch gealtert werden."
+      },
+      "Elder Champion": {
+        "name": "Uralter Champion",
+        "description": "Auf der 20. Stufe nimmst du als Aktion für 1 Minute die Gestalt einer uralten Naturgewalt an. Du erhältst folgende Vorteile: Zu Beginn jedes deiner Züge erhältst du 10 Trefferpunkte zurück; Immer wenn du einen Paladin-Zauber mit einer Zauberzeit von 1 Aktion wirkst, kannst du ihn stattdessen mit einer Bonusaktion wirken; Feindliche Kreaturen im Umkreis von {{distance:10ft|dat}} um dich herum haben einen Nachteil bei Rettungswürfen gegen deine Paladin-Zauber und Göttliche Macht fokussieren-Optionen."
+      }
+    },
+    "Oath of Vengeance": {
+      "Channel Divinity: Abjure Enemy": {
+        "name": "Göttliche Macht fokussieren: Feind verdammen",
+        "description": "Als Aktion zeigst du dein heiliges Symbol und sprichst mit Göttliche Macht fokussieren ein Gebet der Anklage. Wähle eine Kreatur innerhalb von {{distance:60ft|dat}} um dich, die du sehen kannst. Diese Kreatur muss einen Weisheitsrettungswurf ablegen. Unholde und Untote sind bei diesem Rettungswurf im Nachteil. Bei einem misslungenen Rettungswurf ist die Kreatur 1 Minute lang oder bis sie Schaden erleidet verängstigt. Solange sie verängstigt ist, beträgt ihre Bewegungsrate 0, und sie kann von keinem Bonus auf ihre Bewegungsrate profitieren."
+      },
+      "Channel Divinity: Vow of Enmity": {
+        "name": "Göttliche Macht fokussieren: Gelübde der Feindschaft",
+        "description": "Als Bonusaktion kannst du Göttliche Macht fokussieren, um ein Gelübde der Feindschaft gegen eine Kreatur abzulegen, die du in einem Umkreis von {{distance:10ft|dat}} um dich herum sehen kannst. Du erhältst einen Vorteil bei Angriffswürfen gegen die Kreatur für 1 Minute oder bis sie auf 0 Trefferpunkte sinkt oder bewusstlos wird."
+      },
+      "Relentless Avenger": {
+        "name": "Unerbittlicher Rächer",
+        "description": "Wenn du ab der 7. Stufe eine Kreatur mit einem Gelegenheitsangriff triffst, kannst du dich unmittelbar nach dem Angriff und als Teil derselben Reaktion bis zur Hälfte deiner Geschwindigkeit bewegen. Diese Bewegung provoziert keine Gelegenheitsangriffe."
+      },
+      "Soul of Vengeance": {
+        "name": "Seele der Rache",
+        "description": "Ab der 15. Stufe kannst du, wenn eine Kreatur unter der Wirkung deines Gelübdes der Feindschaft einen Angriff ausführt, deine Reaktion nutzen, um einen Nahkampfwaffenangriff gegen diese Kreatur auszuführen, sofern sie sich in Reichweite befindet."
+      },
+      "Avenging Angel": {
+        "name": "Racheengel",
+        "description": "Auf der 20. Stufe nimmst du als Aktion 1 Minute lang die Gestalt eines engelhaften Rächers an. Flügel sprießen aus deinem Rücken und verleihen dir eine Fluggeschwindigkeit von {{distance:60ft|dat}}. Du strahlst eine Aura der Bedrohung in einem Radius von {{distance:30ft|dat}} aus – wenn eine gegnerische Kreatur zum ersten Mal die Aura betritt oder dort ihren Zug beginnt, muss ihr ein Weisheitsrettungswurf gelingen, sonst verspürt sie 1 Minute lang oder bis sie Schaden erleidet, Angst vor dir."
+      }
+    }
+  },
+  "Ranger": {
+    "Hunter": {
+      "Hunter's Prey": {
+        "name": "Beute des Jägers",
+        "description": "Auf der 3. Stufe erhältst du eines der folgenden Merkmale deiner Wahl. Kolosstöter: Wenn du eine Kreatur mit einem Waffenangriff triffst, erleidet sie zusätzlich 1W8 Schaden, falls sie unter ihrem Trefferpunktemaximum liegt. Du kannst diesen zusätzlichen Schaden nur einmal pro Zug zufügen. Riesentöter: Wenn dich eine große oder größere Kreatur innerhalb von {{distance:5ft|dat}} um dich mit einem Angriff trifft oder verfehlt, kannst du unmittelbar danach mit deiner Reaktion diese Kreatur angreifen. Hordenbrecher: Einmal in jedem deiner Züge, wenn du einen Waffenangriff ausführst, kannst du einen weiteren Angriff mit derselben Waffe gegen eine andere Kreatur ausführen, die sich innerhalb von {{distance:5ft|dat}} um das ursprüngliche Ziel befindet."
+      },
+      "Defensive Tactics": {
+        "name": "Verteidigungstaktiken",
+        "description": "Auf der 7. Stufe erhältst du eines der folgenden Merkmale. Der Horde entkommen: Gelegenheitsangriffe gegen dich erfolgen im Nachteil. Verteidigung gegen Mehrfachangriffe: Wenn dich eine Kreatur mit einem Angriff trifft, erhältst du für den Rest des Zugs einen Bonus von +4 auf deine RK gegen alle weiteren Angriffe dieser Kreatur. Stählerner Wille: Du bist bei Rettungswürfen gegen den Zustand Verängstigt im Vorteil."
+      },
+      "Multiattack": {
+        "name": "Mehrfachangriff",
+        "description": "Auf der 11. Stufe erhältst du eines der folgenden Merkmale. Salve: Mit deiner Aktion kannst du einen Fernkampfangriff gegen beliebig viele Kreaturen innerhalb von {{distance:10ft|dat}} um einen Punkt ausführen, den du in der Reichweite deiner Waffe sehen kannst, wobei du für jedes Ziel einen eigenen Angriffswurf ausführst. Wirbelwindangriff: Mit deiner Aktion kannst du einen Nahkampfangriff gegen beliebig viele Kreaturen innerhalb von {{distance:5ft|dat}} um dich ausführen, mit einem eigenen Angriffswurf für jedes Ziel."
+      },
+      "Superior Hunter's Defense": {
+        "name": "Überlegene Verteidigung des Jägers",
+        "description": "Auf der 15. Stufe erhältst du eines der folgenden Merkmale. Entrinnen: Wenn du einen Geschicklichkeitsrettungswurf ablegst, um nur die Hälfte des Schadens zu erleiden, erleidest du stattdessen bei einem Erfolg keinen Schaden und bei einem Misserfolg nur die Hälfte. Gegen die Flut stehen: Wenn dich eine feindliche Kreatur mit einem Nahkampfangriff verfehlt, kannst du mit deiner Reaktion diese Kreatur zwingen, denselben Angriff gegen eine andere Kreatur deiner Wahl zu wiederholen. Unheimliches Ausweichen: Wenn dich ein Angreifer, den du sehen kannst, mit einem Angriff trifft, kannst du mit deiner Reaktion den Schaden des Angriffs gegen dich halbieren."
+      }
+    },
+    "Beast Master": {
+      "Ranger's Companion": {
+        "name": "Begleiter des Waldläufers",
+        "description": "Auf der 3. Stufe erhältst du einen Tiergefährten, der dich auf deinen Abenteuern begleitet und darauf trainiert ist, an deiner Seite zu kämpfen. Wähle ein Tier, das nicht größer als mittelgroß ist und einen Herausforderungsgrad von höchstens 1/4 hat. Addiere deinen Übungsbonus zur RK, zu den Angriffs- und Schadenswürfen des Tiers sowie zu allen Rettungswürfen und Fertigkeiten, in denen es geübt ist. Sein Trefferpunktemaximum entspricht dem Vierfachen deiner Waldläuferstufe."
+      },
+      "Exceptional Training": {
+        "name": "Außergewöhnliche Ausbildung",
+        "description": "Ab der 7. Stufe kannst du in jedem deiner Züge, in dem dein Tiergefährte nicht angreift, mit einer Bonusaktion dem Tier befehlen, in seinem Zug die Aktion Spurten, Rückzug, Ausweichen oder Helfen auszuführen. Die Angriffe des Tiers gelten außerdem als magisch, um Resistenz und Immunität zu überwinden."
+      },
+      "Bestial Fury": {
+        "name": "Bestialische Wut",
+        "description": "Ab der 11. Stufe kann dein Tiergefährte zwei Angriffe ausführen, wenn du ihm die Aktion Angriff befiehlst."
+      },
+      "Share Spells": {
+        "name": "Zauber teilen",
+        "description": "Ab der 15. Stufe kannst du, wenn du einen Zauber gegen dich selbst wirkst, auch deinen Tiergefährten mit dem Zauber beeinflussen, wenn sich das Tier in einem Umkreis von {{distance:30ft|dat}} um dich befindet."
+      }
+    }
+  },
+  "Rogue": {
+    "Thief": {
+      "Fast Hands": {
+        "name": "Schnelle Hände",
+        "description": "Ab der 3. Stufe kannst du die durch deine Gerissene Aktion gewährte Bonusaktion nutzen, um einen Geschicklichkeitswurf (Fingerfertigkeit) abzulegen, dein Diebeswerkzeug zu verwenden, um eine Falle zu entschärfen oder ein Schloss zu öffnen, oder die Aktion Gegenstand benutzen auszuführen."
+      },
+      "Second-Story Work": {
+        "name": "Fassadenkletterer",
+        "description": "Wenn du diesen Archetyp auf der 3. Stufe wählst, kostet dich das Klettern keine zusätzliche Bewegung mehr. Wenn du mit Anlauf springst, erhöht sich außerdem die zurückgelegte Distanz um {{distance:1ft}} × deinen Geschicklichkeitsmodifikator."
+      },
+      "Supreme Sneak": {
+        "name": "Höchste Heimlichkeit",
+        "description": "Ab der 9. Stufe bist du bei einem Geschicklichkeitswurf (Heimlichkeit) im Vorteil, wenn du dich im selben Zug höchstens um die Hälfte deiner Bewegungsrate bewegst."
+      },
+      "Use Magic Device": {
+        "name": "Magische Geräte verwenden",
+        "description": "Mit der 13. Stufe hast du genug über die Funktionsweise der Magie gelernt, um den Gebrauch von Gegenständen zu improvisieren, auch wenn sie nicht für dich bestimmt sind. Du ignorierst alle Klassen-, Volks- und Stufenanforderungen für die Verwendung magischer Gegenstände."
+      },
+      "Thief's Reflexes": {
+        "name": "Diebesreflexe",
+        "description": "Wenn du die 17. Stufe erreichst, kannst du in der ersten Runde jedes Kampfes zwei Züge ausführen. Deinen ersten Zug führst du mit deiner normalen Initiative aus, deinen zweiten mit deiner Initiative minus 10."
+      }
+    },
+    "Assassin": {
+      "Bonus Proficiencies": {
+        "name": "Zusätzliche Übungen",
+        "description": "Wenn du diesen Archetyp auf der 3. Stufe wählst, erhältst du Übung im Umgang mit dem Verkleidungsset und dem Giftmischerset."
+      },
+      "Assassinate": {
+        "name": "Ermorden",
+        "description": "Ab der 3. Stufe bist du am tödlichsten, wenn du deine Feinde überrumpelst. Du bist bei Angriffswürfen gegen jede Kreatur im Vorteil, die im Kampf noch keinen Zug ausgeführt hat. Außerdem ist jeder Treffer gegen eine überraschte Kreatur ein kritischer Treffer."
+      },
+      "Infiltration Expertise": {
+        "name": "Infiltrationsexpertise",
+        "description": "Ab der 9. Stufe kannst du dir zuverlässig falsche Identitäten erschaffen. Du musst sieben Tage und 25 GM aufwenden, um die Vorgeschichte, den Beruf und die Zugehörigkeiten einer Identität festzulegen. Wenn du danach die neue Identität als Tarnung annimmst, glauben andere Kreaturen, dass du diese Person bist, bis ihnen ein offensichtlicher Grund gegeben wird, dies nicht zu tun."
+      },
+      "Impostor": {
+        "name": "Hochstapler",
+        "description": "Auf der 13. Stufe erhältst du die Fähigkeit, die Sprache, die Schrift und das Verhalten einer anderen Person fehlerfrei nachzuahmen. Du musst mindestens drei Stunden damit verbringen, diese drei Bestandteile des Verhaltens der Person zu studieren. Wenn eine misstrauische Kreatur vermutet, dass etwas nicht stimmt, bist du bei jedem Charismawurf (Täuschung) im Vorteil, um einer Entdeckung zu entgehen."
+      },
+      "Death Strike": {
+        "name": "Todesstoß",
+        "description": "Wenn du ab der 17. Stufe eine überraschte Kreatur angreifst und triffst, muss sie einen Konstitutionsrettungswurf ablegen (SG 8 + dein Geschicklichkeitsmodifikator + dein Übungsbonus). Bei einem misslungenen Rettungswurf verdoppelst du den Schaden deines Angriffs gegen die Kreatur."
+      }
+    },
+    "Arcane Trickster": {
+      "Spellcasting": {
+        "name": "Zauberwirken",
+        "description": "Wenn du die 3. Stufe erreichst, ergänzt du deine schurkischen Fähigkeiten um magische. Intelligenz ist dein Zauberattribut für deine Magierzauber. Du kennst drei Magier-Zaubertricks (Magierhand und zwei weitere deiner Wahl) und drei Magierzauber des 1. Grades, von denen mindestens zwei aus den Schulen der Verzauberung und Illusion stammen müssen."
+      },
+      "Mage Hand Legerdemain": {
+        "name": "Geschickte Magierhand",
+        "description": "Ab der 3. Stufe kannst du, wenn du Magierhand wirkst, die geisterhafte Hand unsichtbar machen und zusätzliche Aufgaben mit ihr ausführen: Gegenstände in Behältern verstauen oder aus Behältern holen, die eine andere Kreatur trägt, oder mit Diebeswerkzeug aus der Ferne Schlösser knacken und Fallen entschärfen. Du kannst dies unbemerkt tun, wenn du einen vergleichenden Wurf auf Fingerfertigkeit gegen den Wahrnehmungswurf der Kreatur gewinnst."
+      },
+      "Magical Ambush": {
+        "name": "Magischer Hinterhalt",
+        "description": "Wenn du ab der 9. Stufe vor einer Kreatur verborgen bist, während du einen Zauber auf sie wirkst, hat die Kreatur bei jedem Rettungswurf, den sie in diesem Zug gegen den Zauber durchführt, einen Nachteil."
+      },
+      "Versatile Trickster": {
+        "name": "Vielseitiger Trickster",
+        "description": "Auf der 13. Stufe kannst du als Bonusaktion in deinem Zug eine Kreatur im Umkreis von {{distance:5ft|dat}} um die von der Magierhand geschaffene Spektralhand bestimmen. Dies verschafft dir bis zum Ende des Zuges einen Vorteil bei Angriffswürfen gegen diese Kreatur."
+      },
+      "Spell Thief": {
+        "name": "Zauberdieb",
+        "description": "Auf der 17. Stufe kannst du, unmittelbar nachdem eine Kreatur einen Zauber gewirkt hat, der dich als Ziel hat oder dich in seinen Wirkungsbereich einbezieht, mit deiner Reaktion die Kreatur zwingen, einen Rettungswurf mit ihrem Zauberattribut abzulegen. Der SG entspricht deinem Zauberrettungswurf-SG. Bei einem misslungenen Rettungswurf hebst du die Wirkung des Zaubers gegen dich auf und stiehlst das Wissen über den Zauber, sofern er mindestens vom 1. Grad ist und einen Grad hat, den du wirken kannst. Du kennst den Zauber 8 Stunden lang."
+      }
+    }
+  },
+  "Sorcerer": {
+    "Draconic Bloodline": {
+      "Dragon Ancestor": {
+        "name": "Drachenvorfahre",
+        "description": "Auf der 1. Stufe wählst du eine Drachenart als deinen Vorfahren. Du kannst Drakonisch sprechen, lesen und schreiben. Immer wenn du beim Umgang mit Drachen einen Charismawurf ablegst, wird dein Übungsbonus verdoppelt, sofern er für den Wurf gilt."
+      },
+      "Draconic Resilience": {
+        "name": "Drakonische Widerstandsfähigkeit",
+        "description": "Während Magie durch deinen Körper fließt, treten körperliche Merkmale deiner Drachenvorfahren hervor. Dein Trefferpunktemaximum erhöht sich um 1 und jedes Mal erneut um 1, wenn du in dieser Klasse eine Stufe aufsteigst. Wenn du keine Rüstung trägst, beträgt deine RK außerdem 13 + dein Geschicklichkeitsmodifikator."
+      },
+      "Elemental Affinity": {
+        "name": "Elementare Affinität",
+        "description": "Wenn du ab der 6. Stufe einen Zauber wirkst, der Schaden der Art verursacht, die mit deiner drakonischen Abstammung verbunden ist, addierst du deinen Charismamodifikator zu diesem Schaden. Gleichzeitig kannst du 1 Zaubereipunkt ausgeben, um 1 Stunde lang Resistenz gegen diese Schadensart zu erhalten."
+      },
+      "Dragon Wings": {
+        "name": "Drachenflügel",
+        "description": "Auf der 14. Stufe erhältst du die Fähigkeit, dir ein Paar Drachenflügel aus dem Rücken wachsen zu lassen, wodurch du eine Flugbewegungsrate in Höhe deiner aktuellen Bewegungsrate erhältst. Du kannst diese Flügel als Bonusaktion in deinem Zug erschaffen. Sie bleiben bestehen, bis du sie als Bonusaktion in deinem Zug verschwinden lässt."
+      },
+      "Draconic Presence": {
+        "name": "Drakonische Präsenz",
+        "description": "Ab der 18. Stufe kannst du als Aktion 5 Zaubereipunkte ausgeben, um bis zu einer Entfernung von {{distance:60ft|dat}} eine Aura der Ehrfurcht oder Furcht (nach deiner Wahl) auszustrahlen. 1 Minute lang oder bis du deine Konzentration verlierst, muss jede feindliche Kreatur, die ihren Zug in dieser Aura beginnt, einen Weisheitsrettungswurf bestehen, sonst ist sie bezaubert (wenn du Ehrfurcht gewählt hast) oder verängstigt (wenn du Furcht gewählt hast), bis die Aura endet."
+      }
+    },
+    "Wild Magic": {
+      "Wild Magic Surge": {
+        "name": "Woge der Wilden Magie",
+        "description": "2014: Nach einem Zaubererzauber des 1. Grades oder höher kann der SL einen W20 verlangen, höchstens einmal pro Zug. Eine 1 löst diese Tabelle aus. Durch eine Woge ausgelöste Zauber können keine Metamagie nutzen, benötigen keine Konzentration und wirken für ihre volle Dauer.\n\n01-02: Würfle 1 Minute lang zu Beginn jedes deiner Züge eine weitere Woge aus; ignoriere dabei dieses Ergebnis.\n03-04: Du siehst 1 Minute lang unsichtbare Kreaturen in deiner Sichtlinie.\n05-06: Ein vom SL kontrollierter Modron erscheint innerhalb von {{distance:5ft}} und verschwindet nach 1 Minute.\n07-08: Wirke Feuerball auf dem 3. Grad mit dir als Mittelpunkt.\n09-10: Wirke Magisches Geschoss auf dem 5. Grad.\n11-12: Deine Körpergröße ändert sich um 1d10 Zoll: Bei einer ungeraden Zahl schrumpfst du, bei einer geraden wächst du.\n13-14: Wirke Verwirrung mit dir als Mittelpunkt.\n15-16: Du erhältst 1 Minute lang zu Beginn jedes deiner Züge 5 Trefferpunkte zurück.\n17-18: Dir wächst ein Federbart; beim Niesen explodiert er harmlos.\n19-20: Wirke Schmieren mit dir als Mittelpunkt.\n21-22: Der nächste Zauber innerhalb von 1 Minute, der einen Rettungswurf erfordert, verursacht Nachteil auf diese Rettungswürfe.\n23-24: Deine Haut wird blau, bis Fluch brechen dies beendet.\n25-26: Ein Auge auf deiner Stirn gewährt dir 1 Minute lang Vorteil auf sichtbasierte Wahrnehmungswürfe.\n27-28: Zauber mit einer Aktion als Zauberzeit benötigen 1 Minute lang stattdessen eine Bonusaktion.\n29-30: Teleportiere dich bis zu {{distance:60ft}} weit an einen sichtbaren, unbesetzten Ort.\n31-32: Du besuchst bis zum Ende deines nächsten Zuges die Astralebene und kehrst dann an deinen vorherigen oder den nächsten freien Ort zurück.\n33-34: Maximiere den Schaden deines nächsten schadensverursachenden Zaubers innerhalb von 1 Minute.\n35-36: Dein Alter ändert sich um 1d10 Jahre: Bei einer ungeraden Zahl wirst du jünger, bei einer geraden älter; Mindestalter 1 Jahr.\n37-38: 1d6 vom SL kontrollierte Flumphs erscheinen innerhalb von {{distance:60ft}} und fürchten dich; sie verschwinden nach 1 Minute.\n39-40: Du erhältst 2d10 Trefferpunkte zurück.\n41-42: Du wirst bis zum Beginn deines nächsten Zuges zu einer kampfunfähigen Topfpflanze mit Empfindlichkeit gegen jeden Schaden. Bei 0 Trefferpunkten zerbricht der Topf und du verwandelst dich zurück.\n43-44: Du kannst dich 1 Minute lang in jedem Zug mit einer Bonusaktion bis zu {{distance:20ft}} weit teleportieren.\n45-46: Wirke Schweben auf dich selbst.\n47-48: Ein vom SL kontrolliertes Einhorn erscheint innerhalb von {{distance:5ft}} und verschwindet nach 1 Minute.\n49-50: Deine Sprache erzeugt 1 Minute lang rosa Blasen statt Geräuschen.\n51-52: Du erhältst 1 Minute lang +2 auf die RK und Immunität gegen Magisches Geschoss.\n53-54: Alkohol kann dich 5d6 Tage lang nicht berauschen.\n55-56: Du verlierst dein Haar; es wächst innerhalb von 24 Stunden nach.\n57-58: Für 1 Minute entzünden sich unbeaufsichtigte brennbare Gegenstände, die du berührst.\n59-60: Du erhältst einen verbrauchten Zauberplatz des niedrigsten Grades zurück.\n61-62: Du musst 1 Minute lang beim Sprechen schreien.\n63-64: Wirke Nebelwolke mit dir als Mittelpunkt.\n65-66: Bis zu drei gewählte Kreaturen innerhalb von {{distance:30ft}} erleiden 4d10 Blitzschaden.\n67-68: Du bist bis zum Ende deines nächsten Zuges von der nächsten Kreatur verängstigt.\n69-70: Kreaturen innerhalb von {{distance:30ft}} werden 1 Minute lang unsichtbar; ein Angriff oder Zauber beendet ihre Unsichtbarkeit.\n71-72: Du erhältst 1 Minute lang Resistenz gegen jeden Schaden.\n73-74: Eine zufällige Kreatur innerhalb von {{distance:60ft}} ist 1d4 Stunden lang vergiftet.\n75-76: Du strahlst 1 Minute lang helles Licht in einem Radius von {{distance:30ft|adj}} aus. Kreaturen, die ihren Zug innerhalb von {{distance:5ft}} beenden, sind bis zum Ende ihres nächsten Zuges blind.\n77-78: Wirke Verwandlung auf dich selbst; bei einem misslungenen Rettungswurf wirst du zu einem Schaf.\n79-80: Harmlose, illusorische Blütenblätter und Schmetterlinge flattern 1 Minute lang innerhalb von {{distance:10ft}} um dich.\n81-82: Du führst sofort eine zusätzliche Aktion aus.\n83-84: Kreaturen innerhalb von {{distance:30ft}} erleiden 1d10 nekrotischen Schaden; du erhältst Trefferpunkte in Höhe des insgesamt verursachten Schadens zurück.\n85-86: Wirke Spiegelbilder.\n87-88: Wirke Fliegen auf eine zufällige Kreatur innerhalb von {{distance:60ft}}.\n89-90: Du bist 1 Minute lang für andere unsichtbar und unhörbar; ein Angriff oder Zauber beendet die Unsichtbarkeit.\n91-92: Wenn du innerhalb von 1 Minute stirbst, kehrst du sofort durch Reinkarnation zurück.\n93-94: Du wächst 1 Minute lang um eine Größenkategorie.\n95-96: Du und Kreaturen innerhalb von {{distance:30ft}} werden 1 Minute lang empfindlich gegen Stichschaden.\n97-98: Leise, ätherische Musik umgibt dich 1 Minute lang.\n99-00: Du erhältst alle verbrauchten Zaubereipunkte zurück."
+      },
+      "Tides of Chaos": {
+        "name": "Wogen des Chaos",
+        "description": "Du erhältst Vorteil auf einen Angriffs-, Attributs- oder Rettungswurf. Nach einer langen Rast kannst du dies erneut nutzen. Davor kann der SL nach einem Zaubererzauber des 1. Grades oder höher eine Woge auslösen; nach dieser Woge erhältst du die Nutzung sofort zurück."
+      },
+      "Bend Luck": {
+        "name": "Glück beugen",
+        "description": "Ab der 6. Stufe kannst du, wenn eine andere Kreatur, die du sehen kannst, einen Angriffswurf, Attributswurf oder Rettungswurf ablegt, deine Reaktion nutzen und 2 Zaubereipunkte ausgeben, um 1W4 zu würfeln und die gewürfelte Zahl als Bonus oder Malus (nach deiner Wahl) auf den Wurf der Kreatur anzuwenden. Du kannst dies tun, nachdem die Kreatur gewürfelt hat, aber bevor die Effekte des Wurfs abgehandelt werden."
+      },
+      "Controlled Chaos": {
+        "name": "Kontrolliertes Chaos",
+        "description": "Auf der 14. Stufe kannst du jedes Mal, wenn du auf der Tabelle Welle wilder Magie würfelst, zweimal würfeln und eine der beiden Zahlen verwenden."
+      },
+      "Spell Bombardment": {
+        "name": "Zauberbombardement",
+        "description": "Wenn du ab der 18. Stufe Schaden für einen Zauber würfelst und auf einem der Würfel die höchstmögliche Zahl würfelst, wähle einen dieser Würfel, würfle ihn erneut und addiere das Ergebnis zum Schaden. Du kannst dieses Merkmal nur einmal pro Zug einsetzen."
+      }
+    }
+  },
+  "Warlock": {
+    "The Archfey": {
+      "Fey Presence": {
+        "name": "Feenpräsenz",
+        "description": "Ab der 1. Stufe kannst du als Aktion jede Kreatur in einem von dir ausgehenden {{distance:10ft|adj}}-Würfel zu einem Weisheitsrettungswurf gegen deinen Hexenmeister-Zauberrettungswurf-SG zwingen. Die Kreaturen, denen er misslingt, sind alle bis zum Ende deines nächsten Zugs von dir bezaubert oder verängstigt (nach deiner Wahl). Sobald du dieses Merkmal eingesetzt hast, kannst du es erst wieder einsetzen, wenn du eine kurze oder lange Rast beendet hast."
+      },
+      "Misty Escape": {
+        "name": "Neblige Flucht",
+        "description": "Ab der 6. Stufe kannst du, wenn du Schaden erleidest, mit deiner Reaktion unsichtbar werden und dich bis zu {{distance:60ft}} weit in einen freien Bereich teleportieren, den du sehen kannst. Du bleibst bis zum Beginn deines nächsten Zugs unsichtbar oder bis du angreifst oder einen Zauber wirkst. Sobald du dieses Merkmal eingesetzt hast, kannst du es erst wieder einsetzen, wenn du eine kurze oder lange Rast beendet hast."
+      },
+      "Beguiling Defenses": {
+        "name": "Betörende Abwehr",
+        "description": "Ab der 10. Stufe bist du dagegen immun, bezaubert zu werden. Wenn eine andere Kreatur versucht, dich zu bezaubern, kannst du mit deiner Reaktion versuchen, die Bezauberung auf diese Kreatur zurückzuwerfen. Die Kreatur muss einen Weisheitsrettungswurf gegen deinen Hexenmeister-Zauberrettungswurf-SG bestehen, sonst ist sie 1 Minute lang oder bis sie Schaden erleidet von dir bezaubert."
+      },
+      "Dark Delirium": {
+        "name": "Dunkles Delirium",
+        "description": "Ab der 14. Stufe wählst du als Aktion eine Kreatur innerhalb von {{distance:60ft|dat}}, die du sehen kannst. Sie muss einen Weisheitsrettungswurf ablegen, sonst ist sie 1 Minute lang oder bis deine Konzentration unterbrochen wird von dir bezaubert oder verängstigt (nach deiner Wahl). Dieser Effekt endet vorzeitig, wenn die Kreatur Schaden erleidet. Sobald du dieses Merkmal eingesetzt hast, kannst du es erst wieder einsetzen, wenn du eine kurze oder lange Rast beendet hast."
+      }
+    },
+    "The Fiend": {
+      "Dark One's Blessing": {
+        "name": "Segen des Dunklen",
+        "description": "Wenn du ab der 1. Stufe eine feindliche Kreatur auf 0 Trefferpunkte reduzierst, erhältst du temporäre Trefferpunkte in Höhe deines Charismamodifikators + deiner Hexenmeisterstufe (mindestens 1)."
+      },
+      "Dark One's Own Luck": {
+        "name": "Glück des Dunklen",
+        "description": "Ab der 6. Stufe kannst du bei einem Attributswurf oder Rettungswurf dieses Merkmal nutzen, um einen W10 zu deinem Wurf hinzuzufügen. Du kannst dies tun, nachdem du den ersten Wurf gesehen hast, aber bevor die Effekte des Wurfs eintreten. Sobald du dieses Merkmal eingesetzt hast, kannst du es erst wieder einsetzen, wenn du eine kurze oder lange Rast beendet hast."
+      },
+      "Fiendish Resilience": {
+        "name": "Teuflische Widerstandsfähigkeit",
+        "description": "Ab der 10. Stufe kannst du nach einer kurzen oder langen Rast eine Schadensart auswählen. Du erhältst Resistenz gegen diese Schadensart, bis du mit diesem Merkmal eine andere wählst. Schaden durch magische oder silberne Waffen ignoriert diese Resistenz."
+      },
+      "Hurl Through Hell": {
+        "name": "Durch die Hölle schleudern",
+        "description": "Wenn du ab der 14. Stufe eine Kreatur mit einem Angriff triffst, kannst du dieses Merkmal nutzen, um das Ziel sofort durch die unteren Ebenen zu befördern. Die Kreatur verschwindet und rast durch eine Albtraumlandschaft. Am Ende deines nächsten Zugs kehrt das Ziel in den Bereich zurück, den es zuvor besetzt hat, oder in den nächstgelegenen freien Bereich. Wenn das Ziel kein Unhold ist, erleidet es 10W10 psychischen Schaden, während es unter seiner schrecklichen Erfahrung taumelt. Sobald du dieses Merkmal eingesetzt hast, kannst du es erst wieder einsetzen, wenn du eine lange Rast beendet hast."
+      }
+    },
+    "The Great Old One": {
+      "Awakened Mind": {
+        "name": "Erwachter Geist",
+        "description": "Ab der 1. Stufe verleiht dir dein fremdartiges Wissen die Fähigkeit, den Geist anderer Kreaturen zu berühren. Du kannst telepathisch mit jeder Kreatur kommunizieren, die du innerhalb von {{distance:30ft|dat}} um dich sehen kannst. Du musst mit der Kreatur keine Sprache teilen, damit sie deine telepathischen Äußerungen versteht, aber sie muss mindestens eine Sprache verstehen können."
+      },
+      "Entropic Ward": {
+        "name": "Entropischer Schutz",
+        "description": "Auf der 6. Stufe kannst du, wenn eine Kreatur einen Angriffswurf gegen dich ausführt, mit deiner Reaktion diesem Wurf Nachteil auferlegen. Verfehlt dich der Angriff, ist dein nächster Angriffswurf gegen die Kreatur im Vorteil, wenn du ihn vor dem Ende deines nächsten Zugs ausführst. Sobald du dieses Merkmal eingesetzt hast, kannst du es erst wieder einsetzen, wenn du eine kurze oder lange Rast beendet hast."
+      },
+      "Thought Shield": {
+        "name": "Gedankenschild",
+        "description": "Ab der 10. Stufe können deine Gedanken weder durch Telepathie noch auf andere Weise gelesen werden, es sei denn, du erlaubst es. Wenn dir außerdem eine Kreatur psychischen Schaden zufügt, erleidet diese Kreatur genauso viel Schaden wie du."
+      },
+      "Create Thrall": {
+        "name": "Leibeigenen erschaffen",
+        "description": "Auf der 14. Stufe erhältst du die Fähigkeit, den Geist eines Humanoiden mit der fremdartigen Magie deines Gönners zu infizieren. Mit deiner Aktion kannst du einen handlungsunfähigen Humanoiden berühren. Diese Kreatur ist dann von dir bezaubert, bis der Zauber Fluch brechen auf sie gewirkt wird, der Zustand Bezaubert entfernt wird oder du dieses Merkmal erneut einsetzt. Du kannst telepathisch mit der bezauberten Kreatur kommunizieren, solange ihr euch beide auf derselben Existenzebene befindet."
+      }
+    }
+  },
+  "Wizard": {
+    "School of Abjuration": {
+      "Abjuration Savant": {
+        "name": "Abschwörungsgelehrter",
+        "description": "Sobald du diese Schule auf der 2. Stufe wählst, werden das Gold und die Zeit, die du aufwenden musst, um einen Abschwörungszauber in dein Zauberbuch zu kopieren, halbiert."
+      },
+      "Arcane Ward": {
+        "name": "Arkaner Schutz",
+        "description": "Wenn du ab der 2. Stufe einen Abschwörungszauber des 1. Grades oder höher wirkst, kannst du gleichzeitig einen magischen Schutz auf dir erschaffen, der anhält, bis du eine lange Rast beendet hast. Der Schutz hat Trefferpunkte in Höhe des Doppelten deiner Magierstufe + deines Intelligenzmodifikators. Immer wenn du Schaden erleidest, erleidet stattdessen der Schutz den Schaden. Wenn dieser Schaden den Schutz auf 0 Trefferpunkte reduziert, erleidest du den verbleibenden Schaden."
+      },
+      "Projected Ward": {
+        "name": "Projizierter Schutz",
+        "description": "Ab der 6. Stufe kannst du, wenn eine Kreatur, die du innerhalb von {{distance:30ft|dat}} um dich sehen kannst, Schaden erleidet, mit deiner Reaktion deinen Arkanen Schutz diesen Schaden absorbieren lassen. Wenn dieser Schaden den Schutz auf 0 Trefferpunkte reduziert, erleidet die geschützte Kreatur den verbleibenden Schaden."
+      },
+      "Improved Abjuration": {
+        "name": "Verbesserte Abschwörung",
+        "description": "Wenn du ab der 10. Stufe einen Abschwörungszauber wirkst, der beim Wirken einen Attributswurf erfordert (wie bei Gegenzauber und Magie bannen), addierst du deinen Übungsbonus zu diesem Attributswurf."
+      },
+      "Spell Resistance": {
+        "name": "Zauberresistenz",
+        "description": "Ab der 14. Stufe bist du bei Rettungswürfen gegen Zauber im Vorteil. Außerdem hast du Resistenz gegen den Schaden von Zaubern."
+      }
+    },
+    "School of Conjuration": {
+      "Conjuration Savant": {
+        "name": "Beschwörungsgelehrter",
+        "description": "Sobald du diese Schule auf der 2. Stufe wählst, werden das Gold und die Zeit, die du aufwenden musst, um einen Beschwörungszauber in dein Zauberbuch zu kopieren, halbiert."
+      },
+      "Minor Conjuration": {
+        "name": "Kleinere Beschwörung",
+        "description": "Ab der 2. Stufe kannst du mit deiner Aktion einen unbelebten Gegenstand in deiner Hand oder auf dem Boden in einem freien Bereich innerhalb von {{distance:10ft|dat}} um dich herbeibeschwören. Dieser Gegenstand darf an keiner Seite länger als {{distance:3ft}} sein und nicht mehr als 10 Pfund wiegen, und seine Form muss die eines nichtmagischen Gegenstands sein, den du gesehen hast. Der Gegenstand ist sichtlich magisch. Er verschwindet nach 1 Stunde, wenn du dieses Merkmal erneut einsetzt oder wenn er Schaden erleidet oder verursacht."
+      },
+      "Benign Transposition": {
+        "name": "Gutartige Transposition",
+        "description": "Ab der 6. Stufe kannst du dich mit deiner Aktion bis zu {{distance:30ft}} weit in einen freien Bereich teleportieren, den du sehen kannst, oder in einen Bereich, den du sehen kannst und in dem sich eine kleine oder mittelgroße Kreatur befindet, die bereit ist, teleportiert zu werden. Nachdem du dieses Merkmal eingesetzt hast, kannst du es erst wieder einsetzen, wenn du eine lange Rast beendet oder einen Beschwörungszauber des 1. Grades oder höher gewirkt hast."
+      },
+      "Focused Conjuration": {
+        "name": "Fokussierte Beschwörung",
+        "description": "Ab der 10. Stufe kann deine Konzentration, während du dich auf einen Beschwörungszauber konzentrierst, nicht durch erlittenen Schaden unterbrochen werden."
+      },
+      "Durable Summons": {
+        "name": "Dauerhafte Beschwörung",
+        "description": "Ab der 14. Stufe hat jede Kreatur, die du beschwörst oder mit einem Beschwörungszauber erschaffst, 30 temporäre Trefferpunkte."
+      }
+    },
+    "School of Divination": {
+      "Divination Savant": {
+        "name": "Wahrsagungsgelehrter",
+        "description": "Sobald du diese Schule auf der 2. Stufe wählst, werden das Gold und die Zeit, die du aufwenden musst, um einen Wahrsagungszauber in dein Zauberbuch zu kopieren, halbiert."
+      },
+      "Portent": {
+        "name": "Vorzeichen",
+        "description": "Ab der 2. Stufe würfelst du nach einer langen Rast zwei W20 und notierst die gewürfelten Zahlen. Du kannst jeden Angriffswurf, Rettungswurf oder Attributswurf, den du oder eine Kreatur, die du sehen kannst, ablegt, durch einen dieser Vorhersagewürfe ersetzen. Du musst dich vor dem Wurf dafür entscheiden und kannst einen Wurf auf diese Weise nur einmal pro Zug ersetzen. Jeder Vorhersagewurf kann nur einmal verwendet werden. Wenn du eine lange Rast beendest, verlierst du alle ungenutzten Vorhersagewürfe."
+      },
+      "Expert Divination": {
+        "name": "Erfahrene Wahrsagung",
+        "description": "Wenn du ab der 6. Stufe einen Wahrsagungszauber des 2. Grades oder höher mit einem Zauberplatz wirkst, erhältst du einen verbrauchten Zauberplatz zurück. Der zurückerhaltene Platz muss von einem niedrigeren Grad als der gewirkte Zauber sein und darf höchstens vom 5. Grad sein."
+      },
+      "The Third Eye": {
+        "name": "Das Dritte Auge",
+        "description": "Ab der 10. Stufe kannst du mit deiner Aktion deine Wahrnehmungsfähigkeit steigern. Wenn du dies tust, wähle einen der folgenden Vorzüge, der anhält, bis du handlungsunfähig wirst oder eine kurze oder lange Rast machst: Dunkelsicht ({{distance:60ft}}), Ätherische Sicht (in die Ätherebene sehen), Größeres Verständnis (jede beliebige Sprache lesen) oder Unsichtbares sehen."
+      },
+      "Greater Portent": {
+        "name": "Größeres Vorzeichen",
+        "description": "Ab der 14. Stufe würfelst du für dein Merkmal Vorzeichen drei W20 statt zwei."
+      }
+    },
+    "School of Enchantment": {
+      "Enchantment Savant": {
+        "name": "Verzauberungsgelehrter",
+        "description": "Sobald du diese Schule auf der 2. Stufe wählst, werden das Gold und die Zeit, die du aufwenden musst, um einen Verzauberungszauber in dein Zauberbuch zu kopieren, halbiert."
+      },
+      "Hypnotic Gaze": {
+        "name": "Hypnotischer Blick",
+        "description": "Ab der 2. Stufe wählst du als Aktion eine Kreatur innerhalb von {{distance:5ft|dat}} um dich, die du sehen kannst. Wenn das Ziel dich sehen oder hören kann, muss es einen Weisheitsrettungswurf gegen deinen Magier-Zauberrettungswurf-SG bestehen, sonst ist es bis zum Ende deines nächsten Zugs von dir bezaubert. Die Bewegungsrate der bezauberten Kreatur sinkt auf 0, und sie ist handlungsunfähig und sichtlich benommen. In den folgenden Zügen kannst du mit deiner Aktion diesen Effekt bis zum Ende deines nächsten Zugs aufrechterhalten. Der Effekt endet, wenn du dich mehr als {{distance:5ft}} weit entfernst, wenn die Kreatur dich weder sehen noch hören kann oder wenn die Kreatur Schaden erleidet."
+      },
+      "Instinctive Charm": {
+        "name": "Instinktive Bezauberung",
+        "description": "Ab der 6. Stufe kannst du, wenn eine Kreatur, die du innerhalb von {{distance:30ft|dat}} um dich sehen kannst, einen Angriffswurf gegen dich ausführt, mit deiner Reaktion den Angriff umlenken. Der Angreifer muss einen Weisheitsrettungswurf ablegen. Bei einem misslungenen Rettungswurf muss der Angreifer die ihm am nächsten stehende Kreatur als Ziel wählen, wobei du und er selbst nicht mitzählen. Sobald du dieses Merkmal eingesetzt hast, kannst du es erst wieder einsetzen, wenn du eine lange Rast beendet hast, es sei denn, du verbrauchst einen Zauberplatz beliebigen Grades, um es erneut einzusetzen."
+      },
+      "Split Enchantment": {
+        "name": "Geteilte Verzauberung",
+        "description": "Wenn du ab der 10. Stufe einen Verzauberungszauber des 1. Grades oder höher wirkst, der nur eine Kreatur als Ziel hat, kannst du eine zweite Kreatur zum Ziel machen."
+      },
+      "Alter Memories": {
+        "name": "Erinnerungen verändern",
+        "description": "Wenn du auf der 14. Stufe einen Verzauberungszauber wirkst, um eine oder mehrere Kreaturen zu bezaubern, kannst du die Wahrnehmung einer Kreatur so verändern, dass sie nicht bemerkt, dass sie bezaubert ist. Außerdem kannst du einmal, bevor der Zauber endet, mit deiner Aktion versuchen, die ausgewählte Kreatur einen Teil der Zeit vergessen zu lassen, die sie bezaubert verbracht hat. Die Kreatur muss einen Intelligenzrettungswurf gegen deinen Magier-Zauberrettungswurf-SG bestehen, sonst verliert sie so viele Stunden ihrer Erinnerungen, wie 1 + dein Charismamodifikator (mindestens 1) ergibt."
+      }
+    },
+    "School of Evocation": {
+      "Evocation Savant": {
+        "name": "Evokationsgelehrter",
+        "description": "Sobald du diese Schule auf der 2. Stufe wählst, werden das Gold und die Zeit, die du aufwenden musst, um einen Evokationszauber in dein Zauberbuch zu kopieren, halbiert."
+      },
+      "Sculpt Spells": {
+        "name": "Zauber formen",
+        "description": "Wenn du ab der 2. Stufe einen Evokationszauber wirkst, der andere Kreaturen betrifft, die du sehen kannst, kannst du eine Anzahl von ihnen auswählen, die 1 + dem Grad des Zaubers entspricht. Die ausgewählten Kreaturen bestehen ihre Rettungswürfe gegen den Zauber automatisch und erleiden keinen Schaden, wenn sie bei einem erfolgreichen Rettungswurf normalerweise den halben Schaden erleiden würden."
+      },
+      "Potent Cantrip": {
+        "name": "Starker Zaubertrick",
+        "description": "Wenn einer Kreatur ab der 6. Stufe ein Rettungswurf gegen deinen Zaubertrick gelingt, erleidet die Kreatur die Hälfte des Schadens des Zaubertricks (falls vorhanden), erleidet jedoch keinen zusätzlichen Effekt des Zaubertricks."
+      },
+      "Empowered Evocation": {
+        "name": "Kraftvolle Evokation",
+        "description": "Ab der 10. Stufe kannst du deinen Intelligenzmodifikator zu einem Schadenswurf jedes von dir gewirkten Magier-Evokationszaubers addieren."
+      },
+      "Overchannel": {
+        "name": "Überkanalisieren",
+        "description": "Wenn du ab der 14. Stufe einen Magierzauber des 1. bis 5. Grades wirkst, der Schaden verursacht, kannst du mit diesem Zauber maximalen Schaden verursachen. Beim ersten Mal erleidest du keine nachteilige Wirkung. Wenn du dieses Merkmal erneut einsetzt, bevor du eine lange Rast beendet hast, erleidest du unmittelbar nach dem Wirken 2W12 nekrotischen Schaden für jeden Grad des Zaubers. Dieser Schaden ignoriert Resistenz und Immunität."
+      }
+    },
+    "School of Illusion": {
+      "Illusion Savant": {
+        "name": "Illusionsgelehrter",
+        "description": "Sobald du diese Schule auf der 2. Stufe wählst, werden das Gold und die Zeit, die du aufwenden musst, um einen Illusionszauber in dein Zauberbuch zu kopieren, halbiert."
+      },
+      "Improved Minor Illusion": {
+        "name": "Verbesserte kleine Illusion",
+        "description": "Wenn du diese Schule auf der 2. Stufe wählst, lernst du den Zaubertrick Kleine Illusion. Wenn du diesen Zaubertrick bereits kennst, lernst du einen anderen Magier-Zaubertrick deiner Wahl. Wenn du Kleine Illusion wirkst, kannst du mit einem einzigen Wirken des Zaubers sowohl ein Geräusch als auch ein Bild erzeugen."
+      },
+      "Malleable Illusions": {
+        "name": "Formbare Illusionen",
+        "description": "Wenn du ab der 6. Stufe einen Illusionszauber mit einer Wirkungsdauer von 1 Minute oder länger wirkst, kannst du mit deiner Aktion die Art dieser Illusion ändern (im Rahmen der normalen Parameter des Zaubers für die Illusion), vorausgesetzt, du kannst die Illusion sehen."
+      },
+      "Illusory Self": {
+        "name": "Illusorisches Selbst",
+        "description": "Ab der 10. Stufe kannst du, wenn eine Kreatur einen Angriffswurf gegen dich ausführt, mit deiner Reaktion ein illusorisches Duplikat von dir zwischen den Angreifer und dich stellen. Der Angriff verfehlt dich automatisch, dann löst sich die Illusion auf. Sobald du dieses Merkmal eingesetzt hast, kannst du es erst wieder einsetzen, wenn du eine kurze oder lange Rast beendet hast."
+      },
+      "Illusory Reality": {
+        "name": "Illusorische Realität",
+        "description": "Wenn du ab der 14. Stufe einen Illusionszauber des 1. Grades oder höher wirkst, kannst du einen unbelebten, nichtmagischen Gegenstand auswählen, der Teil der Illusion ist, und ihn real machen. Du kannst dies in deinem Zug als Bonusaktion tun, solange der Zauber andauert. Der Gegenstand bleibt 1 Minute lang real. Er kann keinen Schaden verursachen und auch sonst niemandem direkt schaden."
+      }
+    },
+    "School of Necromancy": {
+      "Necromancy Savant": {
+        "name": "Nekromantiegelehrter",
+        "description": "Sobald du diese Schule auf der 2. Stufe wählst, werden das Gold und die Zeit, die du aufwenden musst, um einen Nekromantiezauber in dein Zauberbuch zu kopieren, halbiert."
+      },
+      "Grim Harvest": {
+        "name": "Grimmige Ernte",
+        "description": "Wenn du auf der 2. Stufe einmal pro Spielzug eine oder mehrere Kreaturen mit einem Zauber der 1. Stufe oder höher tötest, erhältst du Trefferpunkte zurück, die der doppelten Stufe des Zaubers entsprechen, bzw. der dreifachen Stufe, wenn der Zauber zur Schule der Nekromantie gehört. Du erhältst diesen Vorteil nicht für das Töten von Konstrukten oder Untoten."
+      },
+      "Undead Thralls": {
+        "name": "Untote Leibeigene",
+        "description": "Auf der 6. Stufe fügst du den Zauber Tote beleben deinem Zauberbuch hinzu, falls er noch nicht darin steht. Wenn du Tote beleben wirkst, kannst du eine weitere Leiche oder einen weiteren Knochenhaufen als Ziel wählen und so einen weiteren Zombie oder ein weiteres Skelett erschaffen. Immer wenn du mit einem Nekromantiezauber einen Untoten erschaffst, erhält dieser zusätzliche Vorzüge: Sein Trefferpunktemaximum erhöht sich um einen Betrag in Höhe deiner Magierstufe, und er addiert deinen Übungsbonus zu seinen Waffenschadenswürfen."
+      },
+      "Inured to Undeath": {
+        "name": "An den Untod gewöhnt",
+        "description": "Ab der 10. Stufe hast du Resistenz gegen nekrotischen Schaden, und dein Trefferpunktemaximum kann nicht verringert werden. Du hast so viel Zeit mit Untoten und den Kräften, die sie beleben, verbracht, dass du gegen einige ihrer schlimmsten Auswirkungen abgehärtet bist."
+      },
+      "Command Undead": {
+        "name": "Untote befehligen",
+        "description": "Ab der 14. Stufe kannst du als Aktion einen Untoten innerhalb von {{distance:60ft|dat}} um dich auswählen, den du sehen kannst. Diese Kreatur muss einen Charismarettungswurf gegen deinen Magier-Zauberrettungswurf-SG ablegen. Gelingt er ihr, kannst du dieses Merkmal nicht erneut gegen sie einsetzen. Misslingt er ihr, wird sie dir gegenüber freundlich und gehorcht deinen Befehlen, bis du dieses Merkmal erneut einsetzt. Intelligente Untote sind schwerer zu kontrollieren und beim Rettungswurf im Vorteil."
+      }
+    },
+    "School of Transmutation": {
+      "Transmutation Savant": {
+        "name": "Transmutationsgelehrter",
+        "description": "Sobald du diese Schule auf der 2. Stufe wählst, werden das Gold und die Zeit, die du aufwenden musst, um einen Transmutationszauber in dein Zauberbuch zu kopieren, halbiert."
+      },
+      "Minor Alchemy": {
+        "name": "Kleinere Alchemie",
+        "description": "Ab der 2. Stufe kannst du die physikalischen Eigenschaften eines nichtmagischen Gegenstands vorübergehend verändern und ihn von einer Substanz in eine andere umwandeln. Du führst ein besonderes alchemistisches Verfahren an einem Gegenstand durch, der vollständig aus Holz, Stein (aber keinem Edelstein), Eisen, Kupfer oder Silber besteht. Pro 10 Minuten, die du mit dem Verfahren verbringst, kannst du bis zu {{volume:1cuft}} Material umwandeln. Nach 1 Stunde oder wenn du deine Konzentration verlierst, nimmt das Material wieder seine ursprüngliche Substanz an."
+      },
+      "Transmuter's Stone": {
+        "name": "Stein des Transmuters",
+        "description": "Ab der 6. Stufe kannst du 8 Stunden damit verbringen, einen Stein des Transmuters herzustellen, der Transmutationsmagie speichert. Eine Kreatur erhält einen Vorzug deiner Wahl, solange sich der Stein in ihrem Besitz befindet: Dunkelsicht ({{distance:60ft}}), um {{distance:10ft}} erhöhte Bewegungsrate, Übung bei Konstitutionsrettungswürfen oder Resistenz gegen Säure-, Kälte-, Feuer-, Blitz- oder Schallschaden."
+      },
+      "Shapechanger": {
+        "name": "Gestaltwandler",
+        "description": "Auf der 10. Stufe fügst du den Zauber Verwandlung deinem Zauberbuch hinzu. Du kannst Verwandlung wirken, ohne einen Zauberplatz zu verbrauchen, aber du kannst dabei nur dich selbst als Ziel wählen und dich in ein Tier verwandeln, dessen Herausforderungsgrad 1 oder niedriger ist. Sobald du Verwandlung auf diese Weise gewirkt hast, kannst du dies erst wieder tun, wenn du eine kurze oder lange Rast beendet hast."
+      },
+      "Master Transmuter": {
+        "name": "Meistertransmuter",
+        "description": "Ab der 14. Stufe kannst du mit deiner Aktion den Vorrat an Transmutationsmagie in deinem Stein des Transmuters verbrauchen. Wenn du dies tust, wähle einen der folgenden Effekte: Große Verwandlung (Verwandlung ohne Zauberplatz wirken, hält 1 Stunde an), Allheilmittel (alle Flüche, Krankheiten und Gifte entfernen; alle Trefferpunkte wiederherstellen), Leben wiederherstellen (Tote erwecken ohne Zauberplatz wirken) oder Jugend wiederherstellen (eine berührte Kreatur bis zu 3W10 Jahre jünger erscheinen lassen)."
+      }
+    }
+  }
+}

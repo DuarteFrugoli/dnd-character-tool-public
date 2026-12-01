@@ -1,0 +1,53 @@
+{
+  "Common": {
+    "name": "Commun"
+  },
+  "Dwarvish": {
+    "name": "Nain"
+  },
+  "Elvish": {
+    "name": "Elfique"
+  },
+  "Halfling": {
+    "name": "Halfelin"
+  },
+  "Draconic": {
+    "name": "Draconique"
+  },
+  "Gnomish": {
+    "name": "Gnome"
+  },
+  "Orc": {
+    "name": "Orque"
+  },
+  "Infernal": {
+    "name": "Infernal"
+  },
+  "Abyssal": {
+    "name": "Abyssal"
+  },
+  "Celestial": {
+    "name": "Céleste"
+  },
+  "Deep Speech": {
+    "name": "Commun des profondeurs"
+  },
+  "Giant": {
+    "name": "Géant"
+  },
+  "Gnoll": {
+    "name": "Gnoll"
+  },
+  "Goblin": {
+    "name": "Gobelin"
+  },
+  "Primordial": {
+    "name": "Primordial"
+  },
+  "Sylvan": {
+    "name": "Sylvestre"
+  },
+  "Undercommon": {
+    "name": "Sous-commun"
+  }
+}

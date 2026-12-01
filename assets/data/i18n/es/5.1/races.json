@@ -1,0 +1,145 @@
+{
+  "Dwarf": {
+    "name": "Enano",
+    "languages": [
+      "Común",
+      "Enano"
+    ],
+    "subraces": [
+      {
+        "name": "Enano de la colina"
+      },
+      {
+        "name": "Enano de montaña"
+      }
+    ]
+  },
+  "Elf": {
+    "name": "Elfo",
+    "languages": [
+      "Común",
+      "Élfico"
+    ],
+    "subraces": [
+      {
+        "name": "Alto Elfo"
+      },
+      {
+        "name": "Elfo del Bosque"
+      },
+      {
+        "name": "Elfo Oscuro (Drow)"
+      }
+    ]
+  },
+  "Halfling": {
+    "name": "Mediano",
+    "languages": [
+      "Común",
+      "Mediano"
+    ],
+    "subraces": [
+      {
+        "name": "Pie ligero"
+      },
+      {
+        "name": "Fornido"
+      }
+    ]
+  },
+  "Human": {
+    "name": "Humano",
+    "languages": [
+      "Común",
+      "una lengua adicional de tu elección"
+    ],
+    "subraces": []
+  },
+  "Variant Human": {
+    "name": "Humano variante",
+    "languages": [
+      "Común",
+      "una lengua adicional de tu elección"
+    ],
+    "subraces": []
+  },
+  "Dragonborn": {
+    "name": "Dracónido",
+    "languages": [
+      "Común",
+      "Dracónico"
+    ],
+    "subraces": [
+      {
+        "name": "Negro (ácido)"
+      },
+      {
+        "name": "Azul (relámpago)"
+      },
+      {
+        "name": "Latón (Fuego)"
+      },
+      {
+        "name": "Bronce (Rayo)"
+      },
+      {
+        "name": "Cobre (ácido)"
+      },
+      {
+        "name": "Oro (Fuego)"
+      },
+      {
+        "name": "Verde (veneno)"
+      },
+      {
+        "name": "Rojo (fuego)"
+      },
+      {
+        "name": "Plata (frío)"
+      },
+      {
+        "name": "Blanco (frío)"
+      }
+    ]
+  },
+  "Gnome": {
+    "name": "Gnomo",
+    "languages": [
+      "Común",
+      "Gnómico"
+    ],
+    "subraces": [
+      {
+        "name": "Gnomo del bosque"
+      },
+      {
+        "name": "Gnomo de roca"
+      }
+    ]
+  },
+  "Half-Elf": {
+    "name": "Semielfo",
+    "languages": [
+      "Común",
+      "Élfico",
+      "una lengua adicional de tu elección"
+    ],
+    "subraces": []
+  },
+  "Half-Orc": {
+    "name": "Semiorco",
+    "languages": [
+      "Común",
+      "Orco"
+    ],
+    "subraces": []
+  },
+  "Tiefling": {
+    "name": "Tiefling",
+    "languages": [
+      "Común",
+      "Infernal"
+    ],
+    "subraces": []
+  }
+}

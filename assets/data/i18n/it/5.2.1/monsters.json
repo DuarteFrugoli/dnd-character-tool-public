@@ -1,0 +1,987 @@
+{
+  "Ape": {
+    "name": "Scimmia",
+    "actions": {
+      "fist": {
+        "name": "Pugno",
+        "description": "Tiro per colpire in mischia: +5, portata {{distance:5ft}}. Colpito: 5 (1d4 + 3) danni contundenti."
+      },
+      "rock": {
+        "name": "Roccia",
+        "description": "Tiro per colpire a distanza: +5, gittata {{distance:25/50ft}}. Colpito: 10 (2d6 + 3) danni contundenti."
+      },
+      "multiattack": {
+        "name": "Multiattacco",
+        "description": "La scimmia effettua due attacchi con il Pugno."
+      }
+    }
+  },
+  "Baboon": {
+    "name": "Babbuino",
+    "actions": {
+      "bite": {
+        "name": "Morso",
+        "description": "Tiro per colpire in mischia: +1, portata {{distance:5ft}}. Colpito: 1 (1d4 - 1) danno perforante."
+      }
+    },
+    "traits": {
+      "pack_tactics": {
+        "name": "Tattiche del branco",
+        "description": "Il babbuino ha vantaggio a un tiro per colpire contro una creatura se almeno uno dei suoi alleati si trova entro {{distance:5ft}} dalla creatura e l'alleato non ha la condizione Incapacitato."
+      }
+    }
+  },
+  "Badger": {
+    "name": "Tasso",
+    "actions": {
+      "bite": {
+        "name": "Morso",
+        "description": "Tiro per colpire in mischia: +2, portata {{distance:5ft}}. Colpito: 1 danno perforante."
+      }
+    }
+  },
+  "Bat": {
+    "name": "Pipistrello",
+    "actions": {
+      "bite": {
+        "name": "Morso",
+        "description": "Tiro per colpire in mischia: +4, portata {{distance:5ft}}. Colpito: 1 danno perforante."
+      }
+    }
+  },
+  "Black Bear": {
+    "name": "Orso nero",
+    "actions": {
+      "rend": {
+        "name": "Squarciare",
+        "description": "Tiro per colpire in mischia: +4, portata {{distance:5ft}}. Colpito: 5 (1d6 + 2) danni taglienti."
+      },
+      "multiattack": {
+        "name": "Multiattacco",
+        "description": "L'orso effettua due attacchi con Squarciare."
+      }
+    }
+  },
+  "Blood Hawk": {
+    "name": "Falco sanguinario",
+    "actions": {
+      "beak": {
+        "name": "Becco",
+        "description": "Tiro per colpire in mischia: +4, portata {{distance:5ft}}. Colpito: 4 (1d4 + 2) danni perforanti, o 6 (1d8 + 2) danni perforanti se il bersaglio è Sanguinante."
+      }
+    },
+    "traits": {
+      "pack_tactics": {
+        "name": "Tattiche del branco",
+        "description": "Il falco ha vantaggio a un tiro per colpire contro una creatura se almeno uno dei suoi alleati si trova entro {{distance:5ft}} dalla creatura e l'alleato non ha la condizione Incapacitato."
+      }
+    }
+  },
+  "Boar": {
+    "name": "Cinghiale",
+    "actions": {
+      "gore": {
+        "name": "Incornata",
+        "description": "Tiro per colpire in mischia: +3, portata {{distance:5ft}}. Colpito: 4 (1d6 + 1) danni perforanti. Se il bersaglio è una creatura di taglia Media o inferiore e il cinghiale si è mosso di almeno {{distance:20+ft}} in linea retta verso di essa immediatamente prima del colpo, il bersaglio subisce 3 (1d6) danni perforanti extra e ha la condizione Prono."
+      }
+    },
+    "traits": {
+      "bloodied_fury": {
+        "name": "Furia del sangue",
+        "description": "Finché è Sanguinante, il cinghiale ha vantaggio ai tiri per colpire."
+      }
+    }
+  },
+  "Brown Bear": {
+    "name": "Orso bruno",
+    "actions": {
+      "bite": {
+        "name": "Morso",
+        "description": "Tiro per colpire in mischia: +5, portata {{distance:5ft}}. Colpito: 7 (1d8 + 3) danni perforanti."
+      },
+      "claw": {
+        "name": "Artiglio",
+        "description": "Tiro per colpire in mischia: +5, portata {{distance:5ft}}. Colpito: 5 (1d4 + 3) danni taglienti. Se il bersaglio è una creatura di taglia Grande o inferiore, ha la condizione Prono."
+      },
+      "multiattack": {
+        "name": "Multiattacco",
+        "description": "L'orso effettua un attacco con il Morso e uno con l'Artiglio."
+      }
+    }
+  },
+  "Camel": {
+    "name": "Cammello",
+    "actions": {
+      "bite": {
+        "name": "Morso",
+        "description": "Tiro per colpire in mischia: +4, portata {{distance:5ft}}. Colpito: 4 (1d4 + 2) danni contundenti."
+      }
+    }
+  },
+  "Cat": {
+    "name": "Gatto",
+    "actions": {
+      "scratch": {
+        "name": "Graffio",
+        "description": "Tiro per colpire in mischia: +4, portata {{distance:5ft}}. Colpito: 1 danno tagliente."
+      }
+    },
+    "traits": {
+      "jumper": {
+        "name": "Saltatore",
+        "description": "La distanza di salto del gatto è determinata dalla sua Destrezza anziché dalla sua Forza."
+      }
+    }
+  },
+  "Constrictor Snake": {
+    "name": "Serpente costrittore",
+    "actions": {
+      "bite": {
+        "name": "Morso",
+        "description": "Tiro per colpire in mischia: +4, portata {{distance:5ft}}. Colpito: 6 (1d8 + 2) danni perforanti."
+      },
+      "constrict": {
+        "name": "Stritolare",
+        "description": "Tiro salvezza su Forza: CD 12, una creatura di taglia Media o inferiore che il serpente può vedere entro {{distance:5ft}}. Fallimento: 7 (3d4) danni contundenti e il bersaglio ha la condizione Afferrato (CD 12 per sfuggire)."
+      }
+    }
+  },
+  "Crab": {
+    "name": "Granchio",
+    "actions": {
+      "claw": {
+        "name": "Artiglio",
+        "description": "Tiro per colpire in mischia: +2, portata {{distance:5ft}}. Colpito: 1 danno contundente."
+      }
+    },
+    "traits": {
+      "amphibious": {
+        "name": "Anfibio",
+        "description": "Il granchio può respirare sia aria che acqua."
+      }
+    }
+  },
+  "Crocodile": {
+    "name": "Coccodrillo",
+    "actions": {
+      "bite": {
+        "name": "Morso",
+        "description": "Tiro per colpire in mischia: +4, portata {{distance:5ft}}. Colpito: 6 (1d8 + 2) danni perforanti. Se il bersaglio è una creatura di taglia Media o inferiore, ha la condizione Afferrato (CD 12 per sfuggire). Finché è Afferrato, il bersaglio ha la condizione Trattenuto."
+      }
+    },
+    "traits": {
+      "hold_breath": {
+        "name": "Trattenere il respiro",
+        "description": "Il coccodrillo può trattenere il respiro per 1 ora."
+      }
+    }
+  },
+  "Deer": {
+    "name": "Cervo",
+    "actions": {
+      "ram": {
+        "name": "Testata",
+        "description": "Tiro per colpire in mischia: +2, portata {{distance:5ft}}. Colpito: 2 (1d4) danni contundenti."
+      }
+    },
+    "traits": {
+      "agile": {
+        "name": "Agile",
+        "description": "Il cervo non provoca attacchi di opportunità quando esce dalla portata di un nemico."
+      }
+    }
+  },
+  "Dire Wolf": {
+    "name": "Lupo crudele",
+    "actions": {
+      "bite": {
+        "name": "Morso",
+        "description": "Tiro per colpire in mischia: +5, portata {{distance:5ft}}. Colpito: 8 (1d10 + 3) danni perforanti. Se il bersaglio è una creatura di taglia Grande o inferiore, ha la condizione Prono."
+      }
+    },
+    "traits": {
+      "pack_tactics": {
+        "name": "Tattiche del branco",
+        "description": "Il lupo ha vantaggio a un tiro per colpire contro una creatura se almeno uno dei suoi alleati si trova entro {{distance:5ft}} dalla creatura e l'alleato non ha la condizione Incapacitato."
+      }
+    }
+  },
+  "Draft Horse": {
+    "name": "Cavallo da tiro",
+    "actions": {
+      "hooves": {
+        "name": "Zoccoli",
+        "description": "Tiro per colpire in mischia: +6, portata {{distance:5ft}}. Colpito: 6 (1d4 + 4) danni contundenti."
+      }
+    }
+  },
+  "Eagle": {
+    "name": "Aquila",
+    "actions": {
+      "talons": {
+        "name": "Grinfie",
+        "description": "Tiro per colpire in mischia: +4, portata {{distance:5ft}}. Colpito: 4 (1d4 + 2) danni taglienti."
+      }
+    }
+  },
+  "Elk": {
+    "name": "Alce",
+    "actions": {
+      "ram": {
+        "name": "Testata",
+        "description": "Tiro per colpire in mischia: +5, portata {{distance:5ft}}. Colpito: 6 (1d6 + 3) danni contundenti. Se il bersaglio è una creatura di taglia Grande o inferiore e l'alce si è mosso di almeno {{distance:20+ft}} in linea retta verso di essa immediatamente prima del colpo, il bersaglio subisce 3 (1d6) danni contundenti extra e ha la condizione Prono."
+      }
+    }
+  },
+  "Frog": {
+    "name": "Rana",
+    "actions": {
+      "bite": {
+        "name": "Morso",
+        "description": "Tiro per colpire in mischia: +3, portata {{distance:5ft}}. Colpito: 1 danno perforante."
+      }
+    },
+    "traits": {
+      "amphibious": {
+        "name": "Anfibio",
+        "description": "La rana può respirare sia aria che acqua."
+      },
+      "standing_leap": {
+        "name": "Salto da fermo",
+        "description": "Il salto in lungo della rana arriva fino a {{distance:10ft}} e il suo salto in alto fino a {{distance:5ft}}, con o senza rincorsa."
+      }
+    }
+  },
+  "Giant Badger": {
+    "name": "Tasso gigante",
+    "actions": {
+      "bite": {
+        "name": "Morso",
+        "description": "Tiro per colpire in mischia: +3, portata {{distance:5ft}}. Colpito: 6 (2d4 + 1) danni perforanti."
+      }
+    }
+  },
+  "Giant Bat": {
+    "name": "Pipistrello gigante",
+    "actions": {
+      "bite": {
+        "name": "Morso",
+        "description": "Tiro per colpire in mischia: +5, portata {{distance:5ft}}. Colpito: 6 (1d6 + 3) danni perforanti."
+      }
+    }
+  },
+  "Giant Centipede": {
+    "name": "Centopiedi gigante",
+    "actions": {
+      "bite": {
+        "name": "Morso",
+        "description": "Tiro per colpire in mischia: +4, portata {{distance:5ft}}. Colpito: 4 (1d4 + 2) danni perforanti e il bersaglio ha la condizione Avvelenato fino all'inizio del turno successivo del centopiedi."
+      }
+    }
+  },
+  "Giant Crab": {
+    "name": "Granchio gigante",
+    "actions": {
+      "claw": {
+        "name": "Artiglio",
+        "description": "Tiro per colpire in mischia: +3, portata {{distance:5ft}}. Colpito: 4 (1d6 + 1) danni contundenti. Se il bersaglio è una creatura di taglia Media o inferiore, ha la condizione Afferrato (CD 11 per sfuggire) da una delle due chele."
+      }
+    },
+    "traits": {
+      "amphibious": {
+        "name": "Anfibio",
+        "description": "Il granchio può respirare sia aria che acqua."
+      }
+    }
+  },
+  "Giant Fire Beetle": {
+    "name": "Scarabeo di fuoco gigante",
+    "actions": {
+      "bite": {
+        "name": "Morso",
+        "description": "Tiro per colpire in mischia: +1, portata {{distance:5ft}}. Colpito: 1 danno da fuoco."
+      }
+    },
+    "traits": {
+      "illumination": {
+        "name": "Illuminazione",
+        "description": "Lo scarabeo emette luce intensa in un raggio di {{distance:10ft}} e luce fioca per altri {{distance:10ft}}."
+      }
+    }
+  },
+  "Giant Frog": {
+    "name": "Rana gigante",
+    "actions": {
+      "bite": {
+        "name": "Morso",
+        "description": "Tiro per colpire in mischia: +3, portata {{distance:5ft}}. Colpito: 5 (1d6 + 2) danni perforanti. Se il bersaglio è una creatura di taglia Media o inferiore, ha la condizione Afferrato (CD 11 per sfuggire)."
+      },
+      "swallow": {
+        "name": "Inghiottire",
+        "description": "La rana inghiotte un bersaglio di taglia Piccola o inferiore che sta afferrando. Mentre è inghiottito, il bersaglio non è Afferrato ma ha le condizioni Accecato e Trattenuto, e ha copertura totale contro attacchi e altri effetti provenienti dall'esterno della rana. Finché tiene inghiottito il bersaglio, la rana non può usare il Morso e, se la rana muore, il bersaglio inghiottito non è più Trattenuto e può uscire dal cadavere spendendo {{distance:5ft}} di movimento, uscendone con la condizione Prono. Alla fine del turno successivo della rana, il bersaglio inghiottito subisce 5 (2d4) danni da acido. Se quei danni non lo uccidono, la rana lo rigurgita e il bersaglio esce con la condizione Prono."
+      }
+    },
+    "traits": {
+      "amphibious": {
+        "name": "Anfibio",
+        "description": "La rana può respirare sia aria che acqua."
+      },
+      "standing_leap": {
+        "name": "Salto da fermo",
+        "description": "Il salto in lungo della rana arriva fino a {{distance:20ft}} e il suo salto in alto fino a {{distance:10ft}}, con o senza rincorsa."
+      }
+    }
+  },
+  "Giant Goat": {
+    "name": "Capra gigante",
+    "actions": {
+      "ram": {
+        "name": "Testata",
+        "description": "Tiro per colpire in mischia: +5, portata {{distance:5ft}}. Colpito: 6 (1d6 + 3) danni contundenti. Se il bersaglio è una creatura di taglia Grande o inferiore e la capra si è mossa di almeno {{distance:20+ft}} in linea retta verso di essa immediatamente prima del colpo, il bersaglio subisce 5 (2d4) danni contundenti extra e ha la condizione Prono."
+      }
+    }
+  },
+  "Giant Hyena": {
+    "name": "Iena gigante",
+    "actions": {
+      "bite": {
+        "name": "Morso",
+        "description": "Tiro per colpire in mischia: +5, portata {{distance:5ft}}. Colpito: 10 (2d6 + 3) danni perforanti."
+      }
+    },
+    "bonusActions": {
+      "rampage": {
+        "name": "Furia devastante",
+        "description": "Subito dopo aver inflitto danni a una creatura che era già Sanguinante, la iena può muoversi fino a metà della sua velocità ed effettua un attacco con il Morso."
+      }
+    }
+  },
+  "Giant Lizard": {
+    "name": "Lucertola gigante",
+    "actions": {
+      "bite": {
+        "name": "Morso",
+        "description": "Tiro per colpire in mischia: +4, portata {{distance:5ft}}. Colpito: 6 (1d8 + 2) danni perforanti."
+      }
+    },
+    "traits": {
+      "spider_climb": {
+        "name": "Movimenti del ragno",
+        "description": "La lucertola può arrampicarsi su superfici difficili, anche lungo i soffitti, senza dover effettuare una prova di caratteristica."
+      }
+    }
+  },
+  "Giant Octopus": {
+    "name": "Polpo gigante",
+    "actions": {
+      "tentacles": {
+        "name": "Tentacoli",
+        "description": "Tiro per colpire in mischia: +5, portata {{distance:10ft}}. Colpito: 10 (2d6 + 3) danni contundenti. Se il bersaglio è una creatura di taglia Media o inferiore, ha la condizione Afferrato (CD 13 per sfuggire) da tutti e otto i tentacoli. Finché è Afferrato, il bersaglio ha la condizione Trattenuto."
+      }
+    },
+    "traits": {
+      "water_breathing": {
+        "name": "Respirare sott'acqua",
+        "description": "Il polpo può respirare solo sott'acqua. Fuori dall'acqua può trattenere il respiro per 1 ora."
+      }
+    },
+    "reactions": {
+      "ink_cloud": {
+        "name": "Nube d'inchiostro",
+        "description": "Innesco: il polpo subisce danni mentre è sott'acqua. Risposta: il polpo rilascia inchiostro che riempie un cubo di {{distance:10ft}} centrato su di sé e si muove fino alla sua velocità di nuoto. Il cubo è fortemente oscurato per 1 minuto o finché una corrente forte o un effetto simile non disperde l'inchiostro."
+      }
+    }
+  },
+  "Giant Rat": {
+    "name": "Ratto gigante",
+    "actions": {
+      "bite": {
+        "name": "Morso",
+        "description": "Tiro per colpire in mischia: +5, portata {{distance:5ft}}. Colpito: 5 (1d4 + 3) danni perforanti."
+      }
+    },
+    "traits": {
+      "pack_tactics": {
+        "name": "Tattiche del branco",
+        "description": "Il ratto ha vantaggio a un tiro per colpire contro una creatura se almeno uno dei suoi alleati si trova entro {{distance:5ft}} dalla creatura e l'alleato non ha la condizione Incapacitato."
+      }
+    }
+  },
+  "Giant Seahorse": {
+    "name": "Cavalluccio marino gigante",
+    "actions": {
+      "ram": {
+        "name": "Testata",
+        "description": "Tiro per colpire in mischia: +4, portata {{distance:5ft}}. Colpito: 9 (2d6 + 2) danni contundenti, o 11 (2d8 + 2) danni contundenti se il cavalluccio marino si è mosso di almeno {{distance:20+ft}} in linea retta verso il bersaglio immediatamente prima del colpo."
+      }
+    },
+    "traits": {
+      "water_breathing": {
+        "name": "Respirare sott'acqua",
+        "description": "Il cavalluccio marino può respirare solo sott'acqua."
+      }
+    },
+    "bonusActions": {
+      "bubble_dash": {
+        "name": "Scatto tra le bolle",
+        "description": "Mentre è sott'acqua, il cavalluccio marino si muove fino a metà della sua velocità di nuoto senza provocare attacchi di opportunità."
+      }
+    }
+  },
+  "Giant Spider": {
+    "name": "Ragno gigante",
+    "actions": {
+      "bite": {
+        "name": "Morso",
+        "description": "Tiro per colpire in mischia: +5, portata {{distance:5ft}}. Colpito: 7 (1d8 + 3) danni perforanti più 7 (2d6) danni da veleno."
+      },
+      "web": {
+        "name": "Ragnatela",
+        "description": "Tiro salvezza su Destrezza: CD 13, una creatura che il ragno può vedere entro {{distance:60ft}}. Fallimento: il bersaglio ha la condizione Trattenuto finché la ragnatela non viene distrutta (CA 10; PF 5; vulnerabilità ai danni da fuoco; immunità ai danni da veleno e psichici)."
+      }
+    },
+    "traits": {
+      "spider_climb": {
+        "name": "Movimenti del ragno",
+        "description": "Il ragno può arrampicarsi su superfici difficili, anche lungo i soffitti, senza dover effettuare una prova di caratteristica."
+      },
+      "web_walker": {
+        "name": "Camminare sulle ragnatele",
+        "description": "Il ragno ignora le restrizioni al movimento causate dalle ragnatele e conosce la posizione di qualsiasi altra creatura a contatto con la stessa ragnatela."
+      }
+    }
+  },
+  "Giant Toad": {
+    "name": "Rospo gigante",
+    "actions": {
+      "bite": {
+        "name": "Morso",
+        "description": "Tiro per colpire in mischia: +4, portata {{distance:5ft}}. Colpito: 5 (1d6 + 2) danni perforanti più 5 (2d4) danni da veleno. Se il bersaglio è una creatura di taglia Media o inferiore, ha la condizione Afferrato (CD 12 per sfuggire)."
+      },
+      "swallow": {
+        "name": "Inghiottire",
+        "description": "Il rospo inghiotte un bersaglio di taglia Media o inferiore che sta afferrando. Mentre è inghiottito, il bersaglio non è Afferrato ma ha le condizioni Accecato e Trattenuto, e ha copertura totale contro attacchi e altri effetti provenienti dall'esterno del rospo. Inoltre, il bersaglio subisce 10 (3d6) danni da acido alla fine di ogni turno del rospo. Il rospo può avere inghiottito un solo bersaglio alla volta e non può usare il Morso finché ha un bersaglio inghiottito. Se il rospo muore, una creatura inghiottita non è più Trattenuta e può uscire dal cadavere spendendo {{distance:5ft}} di movimento, uscendone con la condizione Prono."
+      }
+    },
+    "traits": {
+      "amphibious": {
+        "name": "Anfibio",
+        "description": "Il rospo può respirare sia aria che acqua."
+      },
+      "standing_leap": {
+        "name": "Salto da fermo",
+        "description": "Il salto in lungo del rospo arriva fino a {{distance:20ft}} e il suo salto in alto fino a {{distance:10ft}}, con o senza rincorsa."
+      }
+    }
+  },
+  "Giant Venomous Snake": {
+    "name": "Serpente velenoso gigante",
+    "actions": {
+      "bite": {
+        "name": "Morso",
+        "description": "Tiro per colpire in mischia: +6, portata {{distance:10ft}}. Colpito: 6 (1d4 + 4) danni perforanti più 4 (1d8) danni da veleno."
+      }
+    }
+  },
+  "Giant Wasp": {
+    "name": "Vespa gigante",
+    "actions": {
+      "sting": {
+        "name": "Pungiglione",
+        "description": "Tiro per colpire in mischia: +4, portata {{distance:5ft}}. Colpito: 5 (1d6 + 2) danni perforanti più 5 (2d4) danni da veleno."
+      }
+    },
+    "traits": {
+      "flyby": {
+        "name": "Volo radente",
+        "description": "La vespa non provoca attacchi di opportunità quando esce volando dalla portata di un nemico."
+      }
+    }
+  },
+  "Giant Weasel": {
+    "name": "Donnola gigante",
+    "actions": {
+      "bite": {
+        "name": "Morso",
+        "description": "Tiro per colpire in mischia: +5, portata {{distance:5ft}}. Colpito: 5 (1d4 + 3) danni perforanti."
+      }
+    }
+  },
+  "Giant Wolf Spider": {
+    "name": "Ragno lupo gigante",
+    "actions": {
+      "bite": {
+        "name": "Morso",
+        "description": "Tiro per colpire in mischia: +5, portata {{distance:5ft}}. Colpito: 5 (1d4 + 3) danni perforanti più 5 (2d4) danni da veleno."
+      }
+    },
+    "traits": {
+      "spider_climb": {
+        "name": "Movimenti del ragno",
+        "description": "Il ragno può arrampicarsi su superfici difficili, anche lungo i soffitti, senza dover effettuare una prova di caratteristica."
+      }
+    }
+  },
+  "Goat": {
+    "name": "Capra",
+    "actions": {
+      "ram": {
+        "name": "Testata",
+        "description": "Tiro per colpire in mischia: +2, portata {{distance:5ft}}. Colpito: 1 danno contundente, o 2 (1d4) danni contundenti se la capra si è mossa di almeno {{distance:20+ft}} in linea retta verso il bersaglio immediatamente prima del colpo."
+      }
+    }
+  },
+  "Hawk": {
+    "name": "Falco",
+    "actions": {
+      "talons": {
+        "name": "Grinfie",
+        "description": "Tiro per colpire in mischia: +5, portata {{distance:5ft}}. Colpito: 1 danno tagliente."
+      }
+    }
+  },
+  "Hyena": {
+    "name": "Iena",
+    "actions": {
+      "bite": {
+        "name": "Morso",
+        "description": "Tiro per colpire in mischia: +2, portata {{distance:5ft}}. Colpito: 3 (1d6) danni perforanti."
+      }
+    },
+    "traits": {
+      "pack_tactics": {
+        "name": "Tattiche del branco",
+        "description": "La iena ha vantaggio a un tiro per colpire contro una creatura se almeno uno dei suoi alleati si trova entro {{distance:5ft}} dalla creatura e l'alleato non ha la condizione Incapacitato."
+      }
+    }
+  },
+  "Jackal": {
+    "name": "Sciacallo",
+    "actions": {
+      "bite": {
+        "name": "Morso",
+        "description": "Tiro per colpire in mischia: +1, portata {{distance:5ft}}. Colpito: 1 (1d4 - 1) danno perforante."
+      }
+    }
+  },
+  "Lion": {
+    "name": "Leone",
+    "actions": {
+      "rend": {
+        "name": "Squarciare",
+        "description": "Tiro per colpire in mischia: +5, portata {{distance:5ft}}. Colpito: 7 (1d8 + 3) danni taglienti."
+      },
+      "multiattack": {
+        "name": "Multiattacco",
+        "description": "Il leone effettua due attacchi con Squarciare. Può sostituire un attacco con un uso di Ruggito."
+      },
+      "roar": {
+        "name": "Ruggito",
+        "description": "Tiro salvezza su Saggezza: CD 11, una creatura entro {{distance:15ft}}. Fallimento: il bersaglio ha la condizione Spaventato fino all'inizio del turno successivo del leone."
+      }
+    },
+    "traits": {
+      "pack_tactics": {
+        "name": "Tattiche del branco",
+        "description": "Il leone ha vantaggio a un tiro per colpire contro una creatura se almeno uno dei suoi alleati si trova entro {{distance:5ft}} dalla creatura e l'alleato non ha la condizione Incapacitato."
+      },
+      "running_leap": {
+        "name": "Salto con rincorsa",
+        "description": "Con una rincorsa di {{distance:10ft}}, il leone può effettuare un salto in lungo fino a {{distance:25ft}}."
+      }
+    }
+  },
+  "Lizard": {
+    "name": "Lucertola",
+    "actions": {
+      "bite": {
+        "name": "Morso",
+        "description": "Tiro per colpire in mischia: +2, portata {{distance:5ft}}. Colpito: 1 danno perforante."
+      }
+    },
+    "traits": {
+      "spider_climb": {
+        "name": "Movimenti del ragno",
+        "description": "La lucertola può arrampicarsi su superfici difficili, anche lungo i soffitti, senza dover effettuare una prova di caratteristica."
+      }
+    }
+  },
+  "Mastiff": {
+    "name": "Mastino",
+    "actions": {
+      "bite": {
+        "name": "Morso",
+        "description": "Tiro per colpire in mischia: +3, portata {{distance:5ft}}. Colpito: 4 (1d6 + 1) danni perforanti. Se il bersaglio è una creatura di taglia Media o inferiore, ha la condizione Prono."
+      }
+    }
+  },
+  "Mule": {
+    "name": "Mulo",
+    "actions": {
+      "hooves": {
+        "name": "Zoccoli",
+        "description": "Tiro per colpire in mischia: +4, portata {{distance:5ft}}. Colpito: 4 (1d4 + 2) danni contundenti."
+      }
+    },
+    "traits": {
+      "beast_of_burden": {
+        "name": "Bestia da soma",
+        "description": "Il mulo conta come se fosse di una taglia più grande ai fini della determinazione della sua capacità di trasporto."
+      }
+    }
+  },
+  "Octopus": {
+    "name": "Polpo",
+    "actions": {
+      "tentacles": {
+        "name": "Tentacoli",
+        "description": "Tiro per colpire in mischia: +4, portata {{distance:5ft}}. Colpito: 1 danno contundente."
+      }
+    },
+    "traits": {
+      "compression": {
+        "name": "Compressione",
+        "description": "Il polpo può muoversi attraverso uno spazio largo appena {{distance:1in}} senza spendere movimento extra per farlo."
+      },
+      "water_breathing": {
+        "name": "Respirare sott'acqua",
+        "description": "Il polpo può respirare solo sott'acqua."
+      }
+    },
+    "reactions": {
+      "ink_cloud": {
+        "name": "Nube d'inchiostro",
+        "description": "Innesco: una creatura termina il suo turno entro {{distance:5ft}} dal polpo mentre questo è sott'acqua. Risposta: il polpo rilascia inchiostro che riempie un cubo di {{distance:5ft}} centrato su di sé e si muove fino alla sua velocità di nuoto. Il cubo è fortemente oscurato per 1 minuto o finché una corrente forte o un effetto simile non disperde l'inchiostro."
+      }
+    }
+  },
+  "Owl": {
+    "name": "Gufo",
+    "actions": {
+      "talons": {
+        "name": "Grinfie",
+        "description": "Tiro per colpire in mischia: +3, portata {{distance:5ft}}. Colpito: 1 danno tagliente."
+      }
+    },
+    "traits": {
+      "flyby": {
+        "name": "Volo radente",
+        "description": "Il gufo non provoca attacchi di opportunità quando esce volando dalla portata di un nemico."
+      }
+    }
+  },
+  "Panther": {
+    "name": "Pantera",
+    "actions": {
+      "rend": {
+        "name": "Squarciare",
+        "description": "Tiro per colpire in mischia: +5, portata {{distance:5ft}}. Colpito: 6 (1d6 + 3) danni taglienti."
+      }
+    },
+    "bonusActions": {
+      "nimble_escape": {
+        "name": "Fuga agile",
+        "description": "La pantera compie l'azione Disimpegno o Nascondersi."
+      }
+    }
+  },
+  "Piranha": {
+    "name": "Piranha",
+    "actions": {
+      "bite": {
+        "name": "Morso",
+        "description": "Tiro per colpire in mischia: +5 (con vantaggio se il bersaglio non ha tutti i suoi punti ferita), portata {{distance:5ft}}. Colpito: 1 danno perforante."
+      }
+    },
+    "traits": {
+      "water_breathing": {
+        "name": "Respirare sott'acqua",
+        "description": "Il piranha può respirare solo sott'acqua."
+      }
+    }
+  },
+  "Pony": {
+    "name": "Pony",
+    "actions": {
+      "hooves": {
+        "name": "Zoccoli",
+        "description": "Tiro per colpire in mischia: +4, portata {{distance:5ft}}. Colpito: 4 (1d4 + 2) danni contundenti."
+      }
+    }
+  },
+  "Pteranodon": {
+    "name": "Pteranodonte",
+    "actions": {
+      "bite": {
+        "name": "Morso",
+        "description": "Tiro per colpire in mischia: +4, portata {{distance:5ft}}. Colpito: 6 (1d8 + 2) danni perforanti."
+      }
+    },
+    "traits": {
+      "flyby": {
+        "name": "Volo radente",
+        "description": "Lo pteranodonte non provoca attacchi di opportunità quando esce volando dalla portata di un nemico."
+      }
+    }
+  },
+  "Rat": {
+    "name": "Ratto",
+    "actions": {
+      "bite": {
+        "name": "Morso",
+        "description": "Tiro per colpire in mischia: +2, portata {{distance:5ft}}. Colpito: 1 danno perforante."
+      }
+    },
+    "traits": {
+      "agile": {
+        "name": "Agile",
+        "description": "Il ratto non provoca attacchi di opportunità quando esce dalla portata di un nemico."
+      }
+    }
+  },
+  "Raven": {
+    "name": "Corvo",
+    "actions": {
+      "beak": {
+        "name": "Becco",
+        "description": "Tiro per colpire in mischia: +4, portata {{distance:5ft}}. Colpito: 1 danno perforante."
+      }
+    },
+    "traits": {
+      "mimicry": {
+        "name": "Imitazione",
+        "description": "Il corvo può imitare semplici suoni che ha udito, come un sussurro o uno squittio. Chi li sente può capire che si tratta di imitazioni superando una prova di Saggezza (Intuizione) con CD 10."
+      }
+    }
+  },
+  "Reef Shark": {
+    "name": "Squalo della barriera",
+    "actions": {
+      "bite": {
+        "name": "Morso",
+        "description": "Tiro per colpire in mischia: +4, portata {{distance:5ft}}. Colpito: 7 (2d4 + 2) danni perforanti."
+      }
+    },
+    "traits": {
+      "pack_tactics": {
+        "name": "Tattiche del branco",
+        "description": "Lo squalo ha vantaggio a un tiro per colpire contro una creatura se almeno uno dei suoi alleati si trova entro {{distance:5ft}} dalla creatura e l'alleato non ha la condizione Incapacitato."
+      },
+      "water_breathing": {
+        "name": "Respirare sott'acqua",
+        "description": "Lo squalo può respirare solo sott'acqua."
+      }
+    }
+  },
+  "Riding Horse": {
+    "name": "Cavallo da sella",
+    "actions": {
+      "hooves": {
+        "name": "Zoccoli",
+        "description": "Tiro per colpire in mischia: +5, portata {{distance:5ft}}. Colpito: 7 (1d8 + 3) danni contundenti."
+      }
+    }
+  },
+  "Scorpion": {
+    "name": "Scorpione",
+    "actions": {
+      "sting": {
+        "name": "Pungiglione",
+        "description": "Tiro per colpire in mischia: +2, portata {{distance:5ft}}. Colpito: 1 danno perforante più 3 (1d6) danni da veleno."
+      }
+    }
+  },
+  "Seahorse": {
+    "name": "Cavalluccio marino",
+    "traits": {
+      "water_breathing": {
+        "name": "Respirare sott'acqua",
+        "description": "Il cavalluccio marino può respirare solo sott'acqua."
+      }
+    },
+    "actions": {
+      "bubble_dash": {
+        "name": "Scatto tra le bolle",
+        "description": "Mentre è sott'acqua, il cavalluccio marino si muove fino alla sua velocità di nuoto senza provocare attacchi di opportunità."
+      }
+    }
+  },
+  "Spider": {
+    "name": "Ragno",
+    "actions": {
+      "bite": {
+        "name": "Morso",
+        "description": "Tiro per colpire in mischia: +4, portata {{distance:5ft}}. Colpito: 1 danno perforante più 2 (1d4) danni da veleno."
+      }
+    },
+    "traits": {
+      "spider_climb": {
+        "name": "Movimenti del ragno",
+        "description": "Il ragno può arrampicarsi su superfici difficili, anche lungo i soffitti, senza dover effettuare una prova di caratteristica."
+      },
+      "web_walker": {
+        "name": "Camminare sulle ragnatele",
+        "description": "Il ragno ignora le restrizioni al movimento causate dalle ragnatele e conosce la posizione di qualsiasi altra creatura a contatto con la stessa ragnatela."
+      }
+    }
+  },
+  "Swarm of Bats": {
+    "name": "Sciame di pipistrelli",
+    "actions": {
+      "bites": {
+        "name": "Morsi",
+        "description": "Tiro per colpire in mischia: +4, portata {{distance:5ft}}. Colpito: 5 (2d4) danni perforanti, o 2 (1d4) danni perforanti se lo sciame è Sanguinante."
+      }
+    },
+    "traits": {
+      "swarm": {
+        "name": "Sciame",
+        "description": "Lo sciame può occupare lo spazio di un'altra creatura e viceversa, e può muoversi attraverso qualsiasi apertura abbastanza grande da far passare un pipistrello Minuscolo. Lo sciame non può recuperare punti ferita né ottenere punti ferita temporanei."
+      }
+    }
+  },
+  "Swarm of Insects": {
+    "name": "Sciame di insetti",
+    "actions": {
+      "bites": {
+        "name": "Morsi",
+        "description": "Tiro per colpire in mischia: +3, portata {{distance:5ft}}. Colpito: 6 (2d4 + 1) danni da veleno, o 3 (1d4 + 1) danni da veleno se lo sciame è Sanguinante."
+      }
+    },
+    "traits": {
+      "spider_climb": {
+        "name": "Movimenti del ragno",
+        "description": "Se lo sciame ha una velocità di scalata, può arrampicarsi su superfici difficili, anche lungo i soffitti, senza dover effettuare una prova di caratteristica."
+      },
+      "swarm": {
+        "name": "Sciame",
+        "description": "Lo sciame può occupare lo spazio di un'altra creatura e viceversa, e può muoversi attraverso qualsiasi apertura abbastanza grande da far passare un insetto Minuscolo. Lo sciame non può recuperare punti ferita né ottenere punti ferita temporanei."
+      }
+    }
+  },
+  "Swarm of Piranhas": {
+    "name": "Sciame di piranha",
+    "actions": {
+      "bites": {
+        "name": "Morsi",
+        "description": "Tiro per colpire in mischia: +5 (con vantaggio se il bersaglio non ha tutti i suoi punti ferita), portata {{distance:5ft}}. Colpito: 8 (2d4 + 3) danni perforanti, o 5 (1d4 + 3) danni perforanti se lo sciame è Sanguinante."
+      }
+    },
+    "traits": {
+      "swarm": {
+        "name": "Sciame",
+        "description": "Lo sciame può occupare lo spazio di un'altra creatura e viceversa, e può muoversi attraverso qualsiasi apertura abbastanza grande da far passare un piranha Minuscolo. Lo sciame non può recuperare punti ferita né ottenere punti ferita temporanei."
+      },
+      "water_breathing": {
+        "name": "Respirare sott'acqua",
+        "description": "Lo sciame può respirare solo sott'acqua."
+      }
+    }
+  },
+  "Swarm of Rats": {
+    "name": "Sciame di ratti",
+    "actions": {
+      "bites": {
+        "name": "Morsi",
+        "description": "Tiro per colpire in mischia: +2, portata {{distance:5ft}}. Colpito: 5 (2d4) danni perforanti, o 2 (1d4) danni perforanti se lo sciame è Sanguinante."
+      }
+    },
+    "traits": {
+      "swarm": {
+        "name": "Sciame",
+        "description": "Lo sciame può occupare lo spazio di un'altra creatura e viceversa, e può muoversi attraverso qualsiasi apertura abbastanza grande da far passare un ratto Minuscolo. Lo sciame non può recuperare punti ferita né ottenere punti ferita temporanei."
+      }
+    }
+  },
+  "Swarm of Ravens": {
+    "name": "Sciame di corvi",
+    "actions": {
+      "beaks": {
+        "name": "Beccate",
+        "description": "Tiro per colpire in mischia: +4, portata {{distance:5ft}}. Colpito: 5 (1d6 + 2) danni perforanti, o 2 (1d4) danni perforanti se lo sciame è Sanguinante."
+      },
+      "cacophony": {
+        "name": "Cacofonia",
+        "description": "Tiro salvezza su Saggezza: CD 10, una creatura nello spazio dello sciame. Fallimento: il bersaglio ha la condizione Assordato fino all'inizio del turno successivo dello sciame. Finché è Assordato, il bersaglio ha anche svantaggio alle prove di caratteristica e ai tiri per colpire."
+      }
+    },
+    "traits": {
+      "swarm": {
+        "name": "Sciame",
+        "description": "Lo sciame può occupare lo spazio di un'altra creatura e viceversa, e può muoversi attraverso qualsiasi apertura abbastanza grande da far passare un corvo Minuscolo. Lo sciame non può recuperare punti ferita né ottenere punti ferita temporanei."
+      }
+    }
+  },
+  "Tiger": {
+    "name": "Tigre",
+    "actions": {
+      "rend": {
+        "name": "Squarciare",
+        "description": "Tiro per colpire in mischia: +5, portata {{distance:5ft}}. Colpito: 10 (2d6 + 3) danni taglienti. Se il bersaglio è una creatura di taglia Grande o inferiore, ha la condizione Prono."
+      }
+    },
+    "bonusActions": {
+      "nimble_escape": {
+        "name": "Fuga agile",
+        "description": "La tigre compie l'azione Disimpegno o Nascondersi."
+      }
+    }
+  },
+  "Venomous Snake": {
+    "name": "Serpente velenoso",
+    "actions": {
+      "bite": {
+        "name": "Morso",
+        "description": "Tiro per colpire in mischia: +4, portata {{distance:5ft}}. Colpito: 4 (1d4 + 2) danni perforanti più 3 (1d6) danni da veleno."
+      }
+    }
+  },
+  "Vulture": {
+    "name": "Avvoltoio",
+    "actions": {
+      "beak": {
+        "name": "Becco",
+        "description": "Tiro per colpire in mischia: +2, portata {{distance:5ft}}. Colpito: 2 (1d4) danni perforanti."
+      }
+    },
+    "traits": {
+      "pack_tactics": {
+        "name": "Tattiche del branco",
+        "description": "L'avvoltoio ha vantaggio a un tiro per colpire contro una creatura se almeno uno dei suoi alleati si trova entro {{distance:5ft}} dalla creatura e l'alleato non ha la condizione Incapacitato."
+      }
+    }
+  },
+  "Warhorse": {
+    "name": "Cavallo da guerra",
+    "actions": {
+      "hooves": {
+        "name": "Zoccoli",
+        "description": "Tiro per colpire in mischia: +6, portata {{distance:5ft}}. Colpito: 9 (2d4 + 4) danni contundenti. Se il bersaglio è una creatura di taglia Grande o inferiore e il cavallo si è mosso di almeno {{distance:20+ft}} in linea retta verso di essa immediatamente prima del colpo, il bersaglio subisce 5 (2d4) danni contundenti extra e ha la condizione Prono."
+      }
+    }
+  },
+  "Weasel": {
+    "name": "Donnola",
+    "actions": {
+      "bite": {
+        "name": "Morso",
+        "description": "Tiro per colpire in mischia: +5, portata {{distance:5ft}}. Colpito: 1 danno perforante."
+      }
+    }
+  },
+  "Wolf": {
+    "name": "Lupo",
+    "actions": {
+      "bite": {
+        "name": "Morso",
+        "description": "Tiro per colpire in mischia: +4, portata {{distance:5ft}}. Colpito: 5 (1d6 + 2) danni perforanti. Se il bersaglio è una creatura di taglia Media o inferiore, ha la condizione Prono."
+      }
+    },
+    "traits": {
+      "pack_tactics": {
+        "name": "Tattiche del branco",
+        "description": "Il lupo ha vantaggio ai tiri per colpire contro una creatura se almeno uno dei suoi alleati si trova entro {{distance:5ft}} dalla creatura e l'alleato non ha la condizione Incapacitato."
+      }
+    }
+  }
+}

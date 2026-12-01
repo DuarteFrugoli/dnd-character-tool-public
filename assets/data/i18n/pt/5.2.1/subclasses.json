@@ -1,0 +1,218 @@
+{
+  "Barbarian": {
+    "Path of the Berserker": {
+      "name": "Caminho do Berserker",
+      "description": "Transforme a Fúria em uma ofensiva implacável. Ataques imprudentes podem acrescentar dano de Frenesi; habilidades posteriores fortalecem sua determinação, permitem contra-atacar e aterrorizam os inimigos."
+    },
+    "Path of the Wild Heart": {
+      "name": "Caminho do Coração Selvagem",
+      "description": "Canalize espíritos animais por meio da Fúria."
+    },
+    "Path of the World Tree": {
+      "name": "Caminho da Árvore do Mundo",
+      "description": "Proteja companheiros e teleporte-se por raízes sobrenaturais."
+    },
+    "Path of the Zealot": {
+      "name": "Caminho do Fanático",
+      "description": "Combine dano divino com resistência sobrenatural."
+    }
+  },
+  "Bard": {
+    "College of Lore": {
+      "name": "Colégio do Conhecimento",
+      "description": "Reúna conhecimento de muitas tradições. Ganhe perícias adicionais, atrapalhe inimigos com Palavras Cortantes e descubra magias além da lista de Bardo."
+    },
+    "College of Dance": {
+      "name": "Colégio da Dança",
+      "description": "Use movimento e combate desarmado para inspirar aliados."
+    },
+    "College of Glamour": {
+      "name": "Colégio do Glamour",
+      "description": "Entrelace encantamentos feéricos em apresentações inspiradoras."
+    },
+    "College of Valor": {
+      "name": "Colégio da Bravura",
+      "description": "Combine armas, armaduras e conjuração."
+    }
+  },
+  "Cleric": {
+    "Life Domain": {
+      "name": "Domínio da Vida",
+      "description": "Canalize o poder divino para proteger e restaurar a vida. Seu domínio concede magias de cura, aprimora a cura e ajuda a preservar aliados em perigo."
+    },
+    "Light Domain": {
+      "name": "Domínio da Luz",
+      "description": "Defenda aliados e queime inimigos com luz divina."
+    },
+    "Trickery Domain": {
+      "name": "Domínio da Trapaça",
+      "description": "Use enganação e uma duplicata divina."
+    },
+    "War Domain": {
+      "name": "Domínio da Guerra",
+      "description": "Transforme poder divino em força marcial."
+    }
+  },
+  "Druid": {
+    "Circle of the Land": {
+      "name": "Círculo da Terra",
+      "description": "Extraia magia de uma paisagem escolhida. Mude sua terra após um Descanso Longo para obter as magias do círculo correspondentes; mais tarde, ganhe proteção e santuário ligados à natureza."
+    },
+    "Circle of the Moon": {
+      "name": "Círculo da Lua",
+      "description": "Especialize-se em transformações poderosas em Feras."
+    },
+    "Circle of the Sea": {
+      "name": "Círculo do Mar",
+      "description": "Domine tempestades e ondas impetuosas."
+    },
+    "Circle of the Stars": {
+      "name": "Círculo das Estrelas",
+      "description": "Interprete constelações e assuma formas celestiais."
+    }
+  },
+  "Fighter": {
+    "Champion": {
+      "name": "Campeão",
+      "description": "Busque a excelência física em combate. Amplie a faixa de acerto crítico e aprimore seu atletismo, suas opções de Estilo de Luta e sua resistência."
+    },
+    "Battle Master": {
+      "name": "Mestre de Batalha",
+      "description": "Controle o combate com manobras táticas."
+    },
+    "Eldritch Knight": {
+      "name": "Cavaleiro Arcano",
+      "description": "Combine ataques de Guerreiro com magia de Mago."
+    },
+    "Psi Warrior": {
+      "name": "Guerreiro Psiônico",
+      "description": "Aprimore seu combate com poder psiônico."
+    }
+  },
+  "Monk": {
+    "Warrior of the Open Hand": {
+      "name": "Guerreiro da Mão Aberta",
+      "description": "Domine o combate desarmado. Sua Rajada de Golpes pode perturbar inimigos, e habilidades posteriores melhoram sua recuperação, mobilidade e golpes precisos."
+    },
+    "Warrior of Mercy": {
+      "name": "Guerreiro da Misericórdia",
+      "description": "Use artes marciais para curar ou infligir sofrimento."
+    },
+    "Warrior of Shadow": {
+      "name": "Guerreiro das Sombras",
+      "description": "Controle a escuridão e teleporte-se entre sombras."
+    },
+    "Warrior of the Elements": {
+      "name": "Guerreiro dos Elementos",
+      "description": "Infunda seu combate desarmado com poder elemental."
+    }
+  },
+  "Paladin": {
+    "Oath of Devotion": {
+      "name": "Juramento da Devoção",
+      "description": "Defenda a justiça e proteja os vulneráveis. Fortaleça uma arma com Canalizar Divindade e receba magias do juramento e uma aura protetora."
+    },
+    "Oath of Glory": {
+      "name": "Juramento da Glória",
+      "description": "Inspire feitos heroicos por meio de proezas atléticas."
+    },
+    "Oath of the Ancients": {
+      "name": "Juramento dos Anciões",
+      "description": "Proteja a vida com magia divina primordial."
+    },
+    "Oath of Vengeance": {
+      "name": "Juramento da Vingança",
+      "description": "Persiga e puna um inimigo escolhido."
+    }
+  },
+  "Ranger": {
+    "Hunter": {
+      "name": "Caçador",
+      "description": "Estude presas marcadas e escolha técnicas de caça. Descubra as defesas de um alvo, adapte seu ataque e sua defesa e aprimore seus ataques contra inimigos marcados."
+    },
+    "Beast Master": {
+      "name": "Mestre das Bestas",
+      "description": "Lute ao lado de uma Fera companheira primordial."
+    },
+    "Fey Wanderer": {
+      "name": "Andarilho Feérico",
+      "description": "Combine encanto feérico com golpes de arma psíquicos."
+    },
+    "Gloom Stalker": {
+      "name": "Vigilante das Sombras",
+      "description": "Embosque inimigos e escape de sua visão."
+    }
+  },
+  "Rogue": {
+    "Thief": {
+      "name": "Ladrão",
+      "description": "Destaque-se em infiltração, exploração e no uso de tesouros. Ganhe interações rápidas com objetos e mobilidade; depois, aprenda a aproveitar melhor itens mágicos."
+    },
+    "Arcane Trickster": {
+      "name": "Trapaceiro Arcano",
+      "description": "Use magia de Mago para aprimorar furtividade e trapaça."
+    },
+    "Assassin": {
+      "name": "Assassino",
+      "description": "Destaque-se em emboscadas, venenos e infiltração."
+    },
+    "Soulknife": {
+      "name": "Lâmina da Alma",
+      "description": "Manifeste lâminas psíquicas e talentos telepáticos."
+    }
+  },
+  "Sorcerer": {
+    "Draconic Sorcery": {
+      "name": "Feitiçaria Dracônica",
+      "description": "Manifeste magia ligada aos dragões. Ganhe resistência dracônica e magias; depois, desenvolva maior poder elemental e habilidades dracônicas."
+    },
+    "Aberrant Sorcery": {
+      "name": "Feitiçaria Aberrante",
+      "description": "Manifeste telepatia e magia psíquica alienígena."
+    },
+    "Clockwork Sorcery": {
+      "name": "Feitiçaria Mecânica",
+      "description": "Restaure a ordem cósmica por meio de magia protetora."
+    },
+    "Wild Magic Sorcery": {
+      "name": "Feitiçaria Selvagem",
+      "description": "Canalize magia imprevisível e influencie o destino."
+    }
+  },
+  "Warlock": {
+    "Fiend Patron": {
+      "name": "Patrono Ínfero",
+      "description": "Obtenha poder de um ínfero poderoso dos Planos Inferiores. Ganhe magias do patrono, vitalidade temporária, proteção e outros dons infernais."
+    },
+    "Archfey Patron": {
+      "name": "Patrono Arquifada",
+      "description": "Teleporte-se pelo campo de batalha com magia feérica."
+    },
+    "Celestial Patron": {
+      "name": "Patrono Celestial",
+      "description": "Use poder radiante para curar e proteger."
+    },
+    "Great Old One Patron": {
+      "name": "Patrono Grande Antigo",
+      "description": "Ataque mentes e comande poder aberrante."
+    }
+  },
+  "Wizard": {
+    "Evoker": {
+      "name": "Evocador",
+      "description": "Especialize-se em magia de evocação. Molde magias destrutivas para poupar aliados e aumente o dano de suas evocações."
+    },
+    "Abjurer": {
+      "name": "Abjurador",
+      "description": "Proteja você e seus aliados com uma proteção arcana."
+    },
+    "Diviner": {
+      "name": "Adivinho",
+      "description": "Preveja resultados e revele verdades ocultas."
+    },
+    "Illusionist": {
+      "name": "Ilusionista",
+      "description": "Crie ilusões convincentes e aliados fantasmagóricos."
+    }
+  }
+}

@@ -1,0 +1,882 @@
+{
+  "Barbarian": {
+    "Path of the Berserker": {
+      "Frenzy": {
+        "name": "Frenesi",
+        "description": "Começando quando você escolhe esse caminho no 3º nível, você pode entrar em frenesi quando estiver furioso. Se você fizer isso, durante sua fúria você poderá realizar um único ataque corpo a corpo com arma como uma ação bônus em cada um de seus turnos após este. Quando sua fúria termina, você sofre um nível de exaustão."
+      },
+      "Mindless Rage": {
+        "name": "Fúria Irracional",
+        "description": "A partir do 6º nível, você não pode ficar enfeitiçado ou amedrontado enquanto estiver em fúria. Se você ficar enfeitiçado ou amedrontado quando entrar em fúria, o efeito será suspenso enquanto durar a fúria."
+      },
+      "Intimidating Presence": {
+        "name": "Presença intimidante",
+        "description": "A partir do 10º nível, você pode usar sua ação para assustar alguém com sua presença ameaçadora. Escolha uma criatura que você possa ver a até {{distance:30ft}} de você. Se a criatura puder ver ou ouvir você, ela deverá ser bem sucedida em um teste de resistência de Sabedoria (CD = 8 + seu bônus de proficiência + seu modificador de Carisma) ou ficará com medo de você até o final do seu próximo turno. Nos turnos subsequentes, você pode usar sua ação para estender a duração até o final do seu próximo turno. O efeito termina se a criatura terminar seu turno fora da linha de visão ou a mais de {{distance:60ft}} de distância de você."
+      },
+      "Retaliation": {
+        "name": "Retaliação",
+        "description": "A partir do 14º nível, quando você sofre dano de uma criatura que está a até {{distance:5ft}} de você, você pode usar sua reação para realizar um ataque corpo-a-corpo com arma contra aquela criatura."
+      }
+    },
+    "Path of the Totem Warrior": {
+      "Spirit Seeker": {
+        "name": "Buscador de Espíritos",
+        "description": "O seu é um caminho que busca a sintonia com o mundo natural. No 3º nível, você ganha a habilidade de lançar magias Sentido de Besta e Falar com Animais, mas apenas como rituais."
+      },
+      "Totem Spirit": {
+        "name": "Espírito Totêmico",
+        "description": "Escolha um animal independentemente neste nível; ele não precisa ser o mesmo das escolhas anteriores.\n\nUrso: Enquanto estiver em fúria, resista a todo dano exceto psíquico.\n\nÁguia: Enquanto estiver em fúria sem armadura pesada, ataques de oportunidade contra você têm desvantagem e você pode Disparar como ação bônus.\n\nLobo: Enquanto estiver em fúria, aliados têm vantagem nos ataques corpo a corpo contra criaturas hostis a até {{distance:5ft}} de você."
+      },
+      "Aspect of the Beast": {
+        "name": "Aspecto da Besta",
+        "description": "Escolha um animal independentemente neste nível; ele não precisa ser o mesmo das escolhas anteriores.\n\nUrso: Dobre sua capacidade de carga; vantagem nos testes de Força para empurrar, puxar, erguer ou quebrar objetos.\n\nÁguia: Enxergue até {{distance:1mi}} sem dificuldade; distinga detalhes como se estivessem a {{distance:100ft}}. A penumbra não prejudica mais seus testes visuais de Percepção.\n\nLobo: Rastreie em ritmo rápido de viagem e mova-se furtivamente em ritmo normal de viagem."
+      },
+      "Spirit Walker": {
+        "name": "Andarilho Espiritual",
+        "description": "Você pode conjurar a magia comunhão com a natureza, mas apenas como um ritual. Ao fazer isso, uma versão espiritual de um de seus animais totêmicos aparece para transmitir a informação que você procura."
+      },
+      "Totemic Attunement": {
+        "name": "Sintonia Totêmica",
+        "description": "Escolha um animal independentemente neste nível; ele não precisa ser o mesmo das escolhas anteriores.\n\nUrso: Enquanto estiver em fúria, criaturas hostis a até {{distance:5ft}} têm desvantagem para atacar outros. Criaturas imunes a medo ou incapazes de ver ou ouvir você não são afetadas.\n\nÁguia: Enquanto estiver em fúria, voe com seu deslocamento de caminhada; você cai se estiver no ar ao fim do turno, a menos que outro efeito o sustente.\n\nLobo: Enquanto estiver em fúria, após acertar uma criatura Grande ou menor com um ataque corpo a corpo com arma, use uma ação bônus para derrubá-la."
+      }
+    }
+  },
+  "Bard": {
+    "College of Lore": {
+      "Bonus Proficiencies": {
+        "name": "Proficiências Bônus",
+        "description": "Ao ingressar no Colégio do Conhecimento no 3º nível, você ganha proficiência em três perícias à sua escolha."
+      },
+      "Cutting Words": {
+        "name": "Palavras Cortantes",
+        "description": "Também no 3º nível, quando uma criatura que você pode ver a até {{distance:60ft}} faz uma jogada de ataque, teste de habilidade ou jogada de dano, você pode usar sua reação para gastar um uso de Inspiração de Bardo, rolando o dado e subtraindo o número da jogada da criatura. A criatura está imune se não puder ouvi-lo ou se estiver imune a ser enfeitiçada."
+      },
+      "Additional Magical Secrets": {
+        "name": "Segredos Mágicos Adicionais",
+        "description": "No 6º nível, você aprende duas magias à sua escolha de qualquer classe. Uma magia que você escolher deve ser de um nível que você possa lançar. As magias escolhidas contam como magias de bardo para você, mas não contam no número de magias de bardo que você conhece."
+      },
+      "Peerless Skill": {
+        "name": "Habilidade incomparável",
+        "description": "A partir do 14º nível, quando você faz um teste de habilidade, você pode gastar um uso de Inspiração de Bardo. Role um dado de Inspiração de Bardo e adicione o número obtido ao seu teste de habilidade. Você pode optar por fazer isso depois de rolar, mas antes que o Mestre diga se você teve sucesso ou falhou."
+      }
+    },
+    "College of Valor": {
+      "Bonus Proficiencies": {
+        "name": "Proficiências Bônus",
+        "description": "Ao ingressar no Colégio da Bravura no 3º nível, você ganha proficiência com armaduras médias, escudos e armas marciais."
+      },
+      "Combat Inspiration": {
+        "name": "Inspiração de Combate",
+        "description": "Também no 3º nível, uma criatura com um dado de Inspiração de Bardo seu pode rolar esse dado e adicionar o número a uma jogada de dano de arma que ela acabou de fazer. Alternativamente, quando uma jogada de ataque é feita contra a criatura, ela pode usar sua reação para lançar o dado e adicionar o número à sua CA contra aquele ataque, depois de ver a jogada, mas antes de saber se acertou."
+      },
+      "Extra Attack": {
+        "name": "Ataque Extra",
+        "description": "A partir do 6º nível, você pode atacar duas vezes, em vez de uma, sempre que realizar a ação de Ataque no seu turno."
+      },
+      "Battle Magic": {
+        "name": "Magia de Batalha",
+        "description": "No 14º nível, quando você usa sua ação para lançar uma magia de bardo, você pode realizar um ataque com arma como uma ação bônus."
+      }
+    }
+  },
+  "Cleric": {
+    "Knowledge Domain": {
+      "Blessings of Knowledge": {
+        "name": "Bênçãos do Conhecimento",
+        "description": "No 1º nível, você aprende dois idiomas de sua escolha. Você também se torna proficiente em duas das seguintes perícias: Arcanos, História, Natureza ou Religião. Seu bônus de proficiência é duplicado para qualquer teste de habilidade que você fizer que utilize qualquer uma dessas perícias."
+      },
+      "Channel Divinity: Knowledge of the Ages": {
+        "name": "Canalizar Divindade: Conhecimento das Eras",
+        "description": "A partir do 2º nível, você pode usar seu Canalizar Divindade para acessar um poço divino de conhecimento. Como ação, você escolhe uma perícia ou ferramenta. Por 10 minutos, você adquire proficiência com a habilidade ou ferramenta escolhida."
+      },
+      "Channel Divinity: Read Thoughts": {
+        "name": "Canalizar Divindade: Ler Pensamentos",
+        "description": "No 6º nível, você pode usar seu Canalizar Divindade para ler os pensamentos de uma criatura. Você conjura detectar pensamentos (CD de resistência igual à CD das suas magias de clérigo) sem gastar espaço de magia e sem componentes. O alvo que falhar no teste ficará enfeitiçado por você por 1 minuto ou até que você cause dano a ele."
+      },
+      "Potent Spellcasting": {
+        "name": "Conjuração Potente",
+        "description": "A partir do 8º nível, você adiciona seu modificador de Sabedoria ao dano que você causa com qualquer truque de clérigo."
+      },
+      "Visions of the Past": {
+        "name": "Visões do Passado",
+        "description": "A partir do 17º nível, você pode evocar visões do passado relacionadas a um objeto que você segura ou ao seu entorno imediato. Você passa pelo menos 1 minuto em meditação e oração e, em seguida, recebe visões nebulosas e oníricas de eventos recentes. Você pode meditar dessa maneira por um número de minutos igual ao seu valor de Sabedoria e deve manter a concentração durante esse tempo."
+      }
+    },
+    "Life Domain": {
+      "Bonus Proficiency": {
+        "name": "Proficiência Bônus",
+        "description": "Ao escolher este domínio no 1º nível, você ganha proficiência com armaduras pesadas."
+      },
+      "Disciple of Life": {
+        "name": "Discípulo da Vida",
+        "description": "Também a partir do 1º nível, suas magias de cura são mais eficazes. Sempre que você usar uma magia de 1º nível ou superior para restaurar pontos de vida de uma criatura, a criatura recupera pontos de vida adicionais iguais a 2 + o nível da magia."
+      },
+      "Channel Divinity: Preserve Life": {
+        "name": "Canalizar Divindade: Preservar a Vida",
+        "description": "Começando no 2º nível, como uma ação, você apresenta seu símbolo sagrado e evoca energia de cura que pode restaurar um número de pontos de vida igual a cinco vezes o seu nível de clérigo. Escolha qualquer criatura a até {{distance:30ft}} de você e divida esses pontos de vida entre elas. Este recurso pode restaurar uma criatura a não mais que metade de seu máximo de pontos de vida."
+      },
+      "Blessed Healer": {
+        "name": "Abençoado Curador",
+        "description": "A partir do 6º nível, as magias de cura que você lança nos outros curam você também. Quando você conjura uma magia de 1º nível ou superior que restaura pontos de vida de uma criatura que não seja você, você recupera pontos de vida iguais a 2 + o nível da magia."
+      },
+      "Divine Strike": {
+        "name": "Golpe Divino",
+        "description": "No 8º nível, uma vez em cada um de seus turnos, quando você acertar uma criatura com um ataque com arma, você pode fazer com que o ataque cause 1d8 de dano radiante extra ao alvo. Quando você atinge o 14º nível, o dano extra aumenta para 2d8."
+      },
+      "Supreme Healing": {
+        "name": "Cura Suprema",
+        "description": "A partir do 17º nível, quando você normalmente jogaria um ou mais dados para restaurar pontos de vida com uma magia, você usa o maior número possível para cada dado. Por exemplo, em vez de restaurar 2d6 pontos de vida, você restaura 12."
+      }
+    },
+    "Light Domain": {
+      "Bonus Cantrip": {
+        "name": "Truque bônus",
+        "description": "Quando você escolhe este domínio no 1º nível, você ganha o truque da luz, caso ainda não o conheça."
+      },
+      "Warding Flare": {
+        "name": "Clarão Protetor",
+        "description": "Também no 1º nível, quando você é atacado por uma criatura que você possa ver a até {{distance:30ft}} de você, você pode usar sua reação para impor desvantagem na jogada de ataque, fazendo com que a luz brilhe na frente do atacante. Você pode usar esse recurso um número de vezes igual ao seu modificador de Sabedoria (no mínimo uma vez) e recuperar todos os usos em um descanso longo."
+      },
+      "Channel Divinity: Radiance of the Dawn": {
+        "name": "Canalizar Divindade: Radiância do Amanhecer",
+        "description": "A partir do 2º nível, como uma ação, você apresenta seu símbolo sagrado e qualquer escuridão mágica a até {{distance:30ft}} de você é dissipada. Além disso, cada criatura hostil a até {{distance:30ft}} deve realizar um teste de resistência de Constituição, sofrendo 2d10 + seu nível de dano radiante de clérigo se falhar na resistência, ou metade desse valor se obtiver sucesso."
+      },
+      "Improved Flare": {
+        "name": "Clarão Aprimorado",
+        "description": "A partir do 6º nível, você também pode usar seu recurso Clarão Protetor quando uma criatura que você pode ver a até {{distance:30ft}} de você ataca uma criatura que não seja você."
+      },
+      "Potent Spellcasting": {
+        "name": "Conjuração Potente",
+        "description": "A partir do 8º nível, você adiciona seu modificador de Sabedoria ao dano que você causa com qualquer truque de clérigo."
+      },
+      "Corona of Light": {
+        "name": "Coroa de Luz",
+        "description": "A partir do 17º nível, você pode usar sua ação para ativar uma aura de luz solar que dura 1 minuto ou até você dispensá-la. Você emite luz brilhante em um raio de {{distance:60ft}} e luz fraca {{distance:30ft}} além disso. Seus inimigos sob a luz brilhante têm desvantagem em testes de resistência contra qualquer magia que cause dano de fogo ou radiante."
+      }
+    },
+    "Nature Domain": {
+      "Acolyte of Nature": {
+        "name": "Acólito da Natureza",
+        "description": "No 1º nível, você aprende um truque de druida à sua escolha. Você também ganha proficiência em uma das seguintes perícias: Manejo de Animais, Natureza ou Sobrevivência."
+      },
+      "Bonus Proficiency": {
+        "name": "Proficiência Bônus",
+        "description": "Também no 1º nível, você ganha proficiência com armaduras pesadas."
+      },
+      "Channel Divinity: Charm Animals and Plants": {
+        "name": "Canalizar Divindade: Enfeitiçar Animais e Plantas",
+        "description": "Começando no 2º nível, como uma ação, você apresenta seu símbolo sagrado e invoca o nome de sua divindade. Cada criatura animal ou planta que puder ver você em um raio de {{distance:30ft}} deve fazer um teste de resistência de Sabedoria. Se falhar, ele ficará enfeitiçado por você por 1 minuto ou até sofrer dano."
+      },
+      "Dampen Elements": {
+        "name": "Umedecer Elementos",
+        "description": "A partir do 6º nível, quando você ou uma criatura a até {{distance:30ft}} de você sofre dano de ácido, frio, fogo, raio ou trovão, você pode usar sua reação para conceder resistência à criatura contra aquela instância do dano."
+      },
+      "Divine Strike": {
+        "name": "Golpe Divino",
+        "description": "No 8º nível, uma vez em cada um de seus turnos, quando você atingir uma criatura com um ataque com arma, você pode fazer com que o ataque cause 1d8 de dano extra de frio, fogo ou raio (à sua escolha) ao alvo. Quando você atinge o 14º nível, o dano extra aumenta para 2d8."
+      },
+      "Master of Nature": {
+        "name": "Mestre da Natureza",
+        "description": "No 17º nível, você ganha a habilidade de comandar animais e criaturas vegetais. Enquanto as criaturas estão enfeitiçadas com seu recurso Enfeitiçar Animais e Plantas, você pode realizar uma ação bônus em seu turno para comandar verbalmente o que cada uma dessas criaturas fará em seu próximo turno."
+      }
+    },
+    "Tempest Domain": {
+      "Bonus Proficiencies": {
+        "name": "Proficiências Bônus",
+        "description": "No 1º nível, você ganha proficiência com armas marciais e armaduras pesadas."
+      },
+      "Wrath of the Storm": {
+        "name": "Ira da Tempestade",
+        "description": "Também no 1º nível, quando uma criatura que você possa ver a até {{distance:5ft}} de você o atinge com um ataque, você pode usar sua reação para fazer com que a criatura faça um teste de resistência de Destreza. Ele sofre 2d8 de dano elétrico ou trovejante (sua escolha) se falhar na resistência, ou metade desse valor se obtiver sucesso. Você pode usar esta característica um número de vezes igual ao seu modificador de Sabedoria (no mínimo uma vez) e recuperar todos os usos em um descanso longo."
+      },
+      "Channel Divinity: Destructive Wrath": {
+        "name": "Canalizar Divindade: Ira Destrutiva",
+        "description": "A partir do 2º nível, quando você rola dano de raio ou trovão, você pode usar seu Canalizar Divindade para causar dano máximo em vez de rolar."
+      },
+      "Thunderbolt Strike": {
+        "name": "Ataque Relâmpago",
+        "description": "No 6º nível, quando você causa dano elétrico a uma criatura Grande ou menor, você também pode empurrá-la até {{distance:10ft}} de distância de você."
+      },
+      "Divine Strike": {
+        "name": "Golpe Divino",
+        "description": "No 8º nível, uma vez em cada um de seus turnos, quando você acertar uma criatura com um ataque com arma, você pode fazer com que o ataque cause 1d8 de dano trovejante extra ao alvo. Quando você atinge o 14º nível, o dano extra aumenta para 2d8."
+      },
+      "Stormborn": {
+        "name": "Nascido da Tempestade",
+        "description": "No 17º nível, você tem um deslocamento de vôo igual ao seu deslocamento atual de caminhada sempre que não estiver no subsolo ou em ambientes fechados."
+      }
+    },
+    "Trickery Domain": {
+      "Blessing of the Trickster": {
+        "name": "Bênção do Trapaceiro",
+        "description": "Começando quando você escolhe este domínio no 1º nível, você pode usar sua ação para tocar uma criatura voluntária que não seja você para dar-lhe vantagem em testes de Destreza (Furtividade). Esta bênção dura 1 hora ou até você usar esse recurso novamente."
+      },
+      "Channel Divinity: Invoke Duplicity": {
+        "name": "Canalizar Divindade: Invocar Duplicidade",
+        "description": "Começando no 2º nível, como uma ação, você cria uma duplicata ilusória perfeita de si mesmo que dura 1 minuto. A ilusão aparece em um espaço desocupado que você pode ver a até {{distance:30ft}} de você. Como uma ação bônus no seu turno, você pode mover a ilusão até {{distance:30ft}}. Você pode conjurar magias como se estivesse no espaço da ilusão, mas deve usar seus próprios sentidos."
+      },
+      "Channel Divinity: Cloak of Shadows": {
+        "name": "Canalizar Divindade: Manto das Sombras",
+        "description": "A partir do 6º nível, como uma ação, você se torna invisível até o final do seu próximo turno. Você se torna visível se atacar ou conjurar uma magia."
+      },
+      "Divine Strike": {
+        "name": "Golpe Divino",
+        "description": "No 8º nível, uma vez em cada um de seus turnos, quando você atingir uma criatura com um ataque com arma, você pode fazer com que o ataque cause 1d8 de dano venenoso extra ao alvo. Quando você atinge o 14º nível, o dano extra aumenta para 2d8."
+      },
+      "Improved Duplicity": {
+        "name": "Duplicidade aprimorada",
+        "description": "No 17º nível, você pode criar até quatro duplicatas de si mesmo, em vez de uma, ao usar Invocar Duplicidade. Como uma ação bônus no seu turno, você pode mover qualquer número deles até {{distance:30ft}}, até um alcance máximo de {{distance:120ft}}."
+      }
+    },
+    "War Domain": {
+      "Bonus Proficiencies": {
+        "name": "Proficiências Bônus",
+        "description": "No 1º nível, você ganha proficiência com armas marciais e armaduras pesadas."
+      },
+      "War Priest": {
+        "name": "Sacerdote de Guerra",
+        "description": "A partir do 1º nível, quando você usa a ação de Ataque, você pode realizar um ataque com arma como ação bônus. Você pode usar esta característica um número de vezes igual ao seu modificador de Sabedoria (no mínimo uma vez) e recuperar todos os usos em um descanso longo."
+      },
+      "Channel Divinity: Guided Strike": {
+        "name": "Canalizar Divindade: Ataque Guiado",
+        "description": "A partir do 2º nível, quando você faz uma jogada de ataque, você pode usar seu Canalizar Divindade para ganhar um bônus de +10 na jogada. Você faz essa escolha antes ou depois de ver a rolagem, mas antes de qualquer efeito ser aplicado."
+      },
+      "Channel Divinity: War God's Blessing": {
+        "name": "Canalizar Divindade: Bênção do Deus da Guerra",
+        "description": "No 6º nível, quando uma criatura a até {{distance:30ft}} de você faz uma jogada de ataque, você pode usar sua reação para conceder àquela criatura um bônus de +10 na jogada usando seu Canalizar Divindade."
+      },
+      "Divine Strike": {
+        "name": "Golpe Divino",
+        "description": "No 8º nível, uma vez em cada um de seus turnos, quando você acertar uma criatura com um ataque com arma, você pode fazer com que o ataque cause 1d8 de dano extra do mesmo tipo causado pela arma. Quando você atinge o 14º nível, o dano extra aumenta para 2d8."
+      },
+      "Avatar of Battle": {
+        "name": "Avatar da Batalha",
+        "description": "No 17º nível, você ganha resistência a danos de concussão, perfurantes e cortantes de armas não-mágicas."
+      }
+    }
+  },
+  "Druid": {
+    "Circle of the Land": {
+      "Bonus Cantrip": {
+        "name": "Truque bônus",
+        "description": "Quando você escolhe este círculo no 2º nível, você aprende um truque de druida adicional à sua escolha."
+      },
+      "Natural Recovery": {
+        "name": "Recuperação Natural",
+        "description": "A partir do 2º nível, durante um breve descanso, você pode escolher espaços de magia gastos para recuperar. Os espaços de magia podem ter um nível combinado igual ou inferior à metade do seu nível de druida (arredondado para cima), e nenhum dos espaços pode ser de 6º nível ou superior. Você não pode usar esse recurso novamente até terminar um descanso longo."
+      },
+      "Land's Stride": {
+        "name": "Passo da Terra",
+        "description": "A partir do 6º nível, mover-se através de terrenos difíceis não-mágicos não custa nenhum movimento extra. Você também pode passar por plantas não-mágicas sem ser retardado por elas e sem sofrer danos se elas tiverem espinhos, espinhos ou perigos semelhantes."
+      },
+      "Nature's Ward": {
+        "name": "Proteção da Natureza",
+        "description": "Quando você atinge o 10º nível, você não pode ser enfeitiçado ou amedrontado por elementais ou fadas e fica imune a venenos e doenças."
+      },
+      "Nature's Sanctuary": {
+        "name": "Santuário da Natureza",
+        "description": "Quando você atinge o 14º nível, quando uma criatura besta ou planta ataca você, aquela criatura deve fazer um teste de resistência de Sabedoria contra a CD de resistência da sua magia de druida. Se falhar na resistência, a criatura deve escolher um alvo diferente, ou o ataque errará automaticamente."
+      },
+      "Circle Spells": {
+        "name": "Magias de Círculo",
+        "description": "Escolha Ártico, Litoral, Deserto, Floresta, Pradaria, Montanha, Pântano ou Subterrâneo. Receba as magias do terreno nos níveis de druida 3, 5, 7 e 9. Elas ficam sempre preparadas e não contam para seu limite de preparação, mesmo que não pertençam à lista de druida."
+      }
+    },
+    "Circle of the Moon": {
+      "Combat Wild Shape": {
+        "name": "Forma Selvagem de Combate",
+        "description": "Quando você escolhe este círculo no 2º nível, você ganha a habilidade de usar Forma Selvagem no seu turno como uma ação bônus e não como uma ação. Além disso, enquanto transformado pela Forma Selvagem, você pode usar uma ação bônus para gastar um espaço de magia para recuperar 1d8 pontos de vida por nível do espaço de magia gasto."
+      },
+      "Circle Forms": {
+        "name": "Formas de Círculo",
+        "description": "Os ritos do seu círculo concedem a você a habilidade de se transformar em formas animais mais perigosas. A partir do 2º nível, você pode usar a Forma Selvagem para se transformar em uma fera com um nível de desafio tão alto quanto 1. A partir do 6º nível, você pode se transformar em uma fera com um nível de desafio tão alto quanto seu nível de druida dividido por 3, arredondado para baixo."
+      },
+      "Primal Strike": {
+        "name": "Ataque Primordial",
+        "description": "A partir do 6º nível, seus ataques em forma de besta contam como mágicos com o propósito de superar resistência e imunidade a ataques e danos não-mágicos."
+      },
+      "Elemental Wild Shape": {
+        "name": "Forma Selvagem Elemental",
+        "description": "No 10º nível, você pode gastar dois usos da Forma Selvagem ao mesmo tempo para se transformar em um elemental do ar, um elemental da terra, um elemental do fogo ou um elemental da água."
+      },
+      "Thousand Forms": {
+        "name": "Mil Formulários",
+        "description": "No 14º nível, você aprendeu a usar magia para alterar sua forma física de maneiras mais sutis. Você pode conjurar a magia alterar-se à vontade."
+      }
+    }
+  },
+  "Fighter": {
+    "Champion": {
+      "Improved Critical": {
+        "name": "Crítico aprimorado",
+        "description": "Começando quando você escolhe este arquétipo no 3º nível, seus ataques com armas obtêm um acerto crítico em uma jogada de 19 ou 20."
+      },
+      "Remarkable Athlete": {
+        "name": "Atleta notável",
+        "description": "A partir do 7º nível, você pode adicionar metade do seu bônus de proficiência (arredondado para cima) a qualquer teste de Força, Destreza ou Constituição que você fizer e que ainda não utilize seu bônus de proficiência. Além disso, quando você dá um salto em distância com corrida, a distância que você pode percorrer aumenta em {{distance:1ft}} × seu modificador de Força."
+      },
+      "Additional Fighting Style": {
+        "name": "Estilo de luta adicional",
+        "description": "No 10º nível, você pode escolher uma segunda opção do recurso de classe Estilo de Luta."
+      },
+      "Superior Critical": {
+        "name": "Crítico Superior",
+        "description": "A partir do 15º nível, seus ataques com armas obtêm um acerto crítico em uma jogada de 18, 19 ou 20."
+      },
+      "Survivor": {
+        "name": "Sobrevivente",
+        "description": "No 18º nível, no início de cada um de seus turnos, você recupera pontos de vida iguais a 5 + seu modificador de Constituição se não tiver mais que metade de seus pontos de vida restantes. Você não ganha esse benefício se tiver 0 pontos de vida."
+      }
+    },
+    "Battle Master": {
+      "Combat Superiority": {
+        "name": "Superioridade em Combate",
+        "description": "Quando você escolhe este arquétipo no 3º nível, você aprende manobras que são alimentadas por dados especiais de superioridade (d8s). Você aprende três manobras à sua escolha e tem quatro dados de superioridade. Você recupera todos os dados de superioridade gastos ao terminar um descanso curto ou longo. CD de resistência = 8 + bônus de proficiência + modificador de Força ou Destreza (sua escolha). Você aprende duas manobras adicionais no 7º, 10º e 15º nível."
+      },
+      "Student of War": {
+        "name": "Estudante de Guerra",
+        "description": "No 3º nível, você ganha proficiência com um tipo de ferramenta de artesão à sua escolha."
+      },
+      "Know Your Enemy": {
+        "name": "Conheça o seu inimigo",
+        "description": "Começando no 7º nível, se você passar pelo menos 1 minuto observando ou interagindo com outra criatura fora do combate, o Mestre lhe dirá se a criatura é igual, superior ou inferior a você em relação a duas das seguintes características de sua escolha: Força, Destreza, Constituição, Classe de Armadura, pontos de vida atuais, níveis totais de classe, níveis de classe Guerreiro."
+      },
+      "Improved Combat Superiority": {
+        "name": "Superioridade de combate aprimorada",
+        "description": "No 10º nível, seus dados de superioridade se transformam em d10s. No 18º nível, eles se transformam em d12s."
+      },
+      "Relentless": {
+        "name": "Implacável",
+        "description": "A partir do 15º nível, quando você rola iniciativa e não tem dados de superioridade restantes, você recupera 1 dado de superioridade."
+      }
+    },
+    "Eldritch Knight": {
+      "Spellcasting": {
+        "name": "Conjuração",
+        "description": "Ao atingir o 3º nível, você aumenta suas proezas marciais com a habilidade de conjurar magias. Inteligência é a sua habilidade de conjuração para suas magias de mago. Você conhece dois truques de mago e três magias de mago de 1º nível, pelo menos duas das quais devem ser das escolas de abjuração ou evocação."
+      },
+      "Weapon Bond": {
+        "name": "Vínculo de Arma",
+        "description": "Também no 3º nível, você aprende um ritual que cria um vínculo mágico entre você e uma arma. Você realiza o ritual durante 1 hora, após a qual você não pode ser desarmado daquela arma, a menos que esteja incapacitado. Se ela estiver no mesmo plano de existência, você pode invocar aquela arma como uma ação bônus no seu turno, fazendo com que ela se teletransporte instantaneamente para sua mão."
+      },
+      "War Magic": {
+        "name": "Magia de Guerra",
+        "description": "A partir do 7º nível, quando você usa sua ação para lançar um truque, você pode realizar um ataque com arma como uma ação bônus."
+      },
+      "Eldritch Strike": {
+        "name": "Ataque Sobrenatural",
+        "description": "No 10º nível, quando você atinge uma criatura com um ataque com arma, aquela criatura tem desvantagem no próximo teste de resistência que fizer contra uma magia que você conjurou antes do final do seu próximo turno."
+      },
+      "Arcane Charge": {
+        "name": "Carga Arcana",
+        "description": "No 15º nível, você ganha a habilidade de se teletransportar até {{distance:30ft}} para um espaço desocupado que você pode ver quando usa seu Surto de Ação. Você pode se teletransportar antes ou depois da ação adicional."
+      },
+      "Improved War Magic": {
+        "name": "Magia de Guerra Melhorada",
+        "description": "A partir do 18º nível, quando você usa sua ação para lançar uma magia, você pode realizar um ataque com arma como uma ação bônus."
+      }
+    }
+  },
+  "Monk": {
+    "Way of the Open Hand": {
+      "Open Hand Technique": {
+        "name": "Técnica de Mão Aberta",
+        "description": "Começando quando você escolhe esta tradição no 3º nível, sempre que você acertar uma criatura com um dos ataques concedidos por sua Rajada de Golpes, você pode impor um dos seguintes efeitos: ela deve ter sucesso em um teste de resistência de Destreza ou será derrubada; ele deve fazer um teste de resistência de Força – se falhar, você pode empurrá-lo até {{distance:15ft}} de distância; ou não pode realizar reações até o final do seu próximo turno."
+      },
+      "Wholeness of Body": {
+        "name": "Integridade Corporal",
+        "description": "No 6º nível, você ganha a habilidade de curar a si mesmo. Com uma ação, você pode recuperar pontos de vida iguais a três vezes o seu nível de monge. Você deve terminar um descanso longo antes de poder usar esse recurso novamente."
+      },
+      "Tranquility": {
+        "name": "Tranqüilidade",
+        "description": "A partir do 11º nível, ao final de um descanso longo, você ganha o efeito de uma magia santuário que dura até o início do seu próximo descanso longo. A CD do teste de resistência é igual a 8 + seu modificador de Sabedoria + seu bônus de proficiência."
+      },
+      "Quivering Palm": {
+        "name": "Palma trêmula",
+        "description": "No 17º nível, quando você atinge uma criatura com um ataque desarmado, você pode gastar 3 pontos de ki para iniciar vibrações imperceptíveis em seu corpo que duram um número de dias igual ao seu nível de monge. Você pode usar sua ação para acabar com eles. A criatura deve fazer um teste de resistência de Constituição — em caso de falha, ela é reduzida a 0 pontos de vida; em caso de sucesso, sofre 10d10 de dano necrótico."
+      }
+    },
+    "Way of Shadow": {
+      "Shadow Arts": {
+        "name": "Artes das Sombras",
+        "description": "Começando quando você escolhe esta tradição no 3º nível, você pode usar seu ki para duplicar os efeitos de certas magias. Como uma ação, você pode gastar 2 pontos de ki para conjurar escuridão, visão no escuro, passar sem deixar rastros ou silêncio, sem fornecer componentes materiais. Além disso, você ganha o truque de ilusão menor, caso ainda não o conheça."
+      },
+      "Shadow Step": {
+        "name": "Passo das Sombras",
+        "description": "No 6º nível, quando você estiver na penumbra ou na escuridão, como uma ação bônus você pode se teletransportar até {{distance:60ft}} para um espaço desocupado que você possa ver que também esteja na penumbra ou na escuridão. Você então terá vantagem no primeiro ataque corpo a corpo que fizer antes do final do turno."
+      },
+      "Cloak of Shadows": {
+        "name": "Manto das Sombras",
+        "description": "No 11º nível, quando você estiver em uma área de penumbra ou escuridão, você pode usar sua ação para se tornar invisível. Você permanece invisível até realizar um ataque, lançar uma magia ou estar em uma área de luz brilhante."
+      },
+      "Opportunist": {
+        "name": "Oportunista",
+        "description": "No 17º nível, sempre que uma criatura a até {{distance:5ft}} de você for atingida por um ataque feito por uma criatura que não seja você, você pode usar sua reação para realizar um ataque corpo a corpo contra aquela criatura."
+      }
+    },
+    "Way of the Four Elements": {
+      "Disciple of the Elements": {
+        "name": "Discípulo dos Elementos",
+        "description": "Sintonia Elemental: conhecida no nível de monge 3 sem gastar uma escolha. Como ação, afete forças elementais a até {{distance:30ft}}: um efeito sensorial inofensivo e momentâneo; acender ou apagar vela, tocha ou pequena fogueira; aquecer ou resfriar até 1 libra de material inanimado por 1 hora; ou moldar terra, fogo, água ou névoa em um cubo de {{distance:1ft|adj}} por 1 minuto. Sem custo de ki.\n\nEscolha outra disciplina no nível 3 e mais uma nos níveis 6, 11 e 17. Ao aprender uma disciplina, você pode substituir uma conhecida. Magias de disciplina dispensam componentes materiais; as demais regras de magia se aplicam. A partir do nível de monge 5, gaste ki adicional para elevar o nível de magias que permitam isso. Limite total de ki por magia: níveis 5-8: 3; 9-12: 4; 13-16: 5; 17-20: 6.\n\nSopro do Inverno: 6 ki: Cone de Frio.\n\nGarra do Vento Norte: 3 ki: Imobilizar Pessoa.\n\nDefesa da Montanha Eterna: 5 ki: Pele de Pedra, apenas em você.\n\nPresas da Serpente de Fogo: Ação de Ataque: 1 ki aumenta em {{distance:10ft}} o alcance dos golpes desarmados neste turno; acertos causam dano de fogo. Cada acerto pode gastar mais 1 ki para causar +1d10 de fogo.\n\nPunho dos Quatro Trovões: 2 ki: Onda Trovejante.\n\nPunho do Ar Inabalável: Ação, 2 ki, alvo a até {{distance:30ft}}: teste de resistência de Força; se falhar, sofre 3d10 de concussão, é empurrado até {{distance:20ft}} e fica caído. Um sucesso reduz o dano à metade e impede o empurrão e a queda. Cada ki adicional acrescenta 1d10.\n\nChamas da Fênix: 4 ki: Bola de Fogo.\n\nGongo do Cume: 3 ki: Despedaçar.\n\nPostura da Névoa: 4 ki: Forma Gasosa, apenas em você.\n\nCavalgar o Vento: 4 ki: Voo, apenas em você.\n\nRio de Chamas Famintas: 5 ki: Muralha de Fogo.\n\nÍmpeto dos Espíritos do Vendaval: 2 ki: Lufada de Vento.\n\nMoldar o Rio Fluente: Ação, 1 ki: molde água ou gelo a até {{distance:120ft}}, em uma área de até {{distance:30ft}} de lado. Congele, derreta ou remodele gelo; mudanças de altura não podem exceder metade do tamanho da área. Não pode prender nem ferir criaturas.\n\nGolpe de Cinzas: 2 ki: Mãos Flamejantes.\n\nChicote de Água: Ação, 2 ki, alvo visível a até {{distance:30ft}}: teste de resistência de Destreza; se falhar, sofre 3d10 de concussão e fica caído ou é puxado até {{distance:25ft}}. Um sucesso reduz o dano à metade e impede o movimento e a queda. Cada ki adicional acrescenta 1d10.\n\nOnda da Terra Ondulante: 6 ki: Muralha de Pedra."
+      },
+      "Additional Elemental Disciplines": {
+        "name": "Disciplinas Elementais Adicionais",
+        "description": "Aprenda uma disciplina elemental adicional cujo requisito de nível de monge você cumpra. Você também pode substituir uma disciplina conhecida. Sintonia Elemental continua conhecida, a menos que seja substituída por esta regra."
+      }
+    }
+  },
+  "Paladin": {
+    "Oath of Devotion": {
+      "Channel Divinity: Sacred Weapon": {
+        "name": "Canalizar Divindade: Arma Sagrada",
+        "description": "Como uma ação, você pode imbuir uma arma que você está segurando com energia positiva, usando seu Canalizar Divindade. Por 1 minuto, você adiciona seu modificador de Carisma às jogadas de ataque feitas com aquela arma (mínimo +1). A arma também emite luz brilhante em um raio de {{distance:20ft}} e luz fraca em {{distance:20ft}} além disso. Se a arma ainda não for mágica, ela se tornará mágica enquanto durar."
+      },
+      "Channel Divinity: Turn the Unholy": {
+        "name": "Canalizar Divindade: Expulsar o Profano",
+        "description": "Como uma ação, você apresenta seu símbolo sagrado e faz uma oração censurando demônios e mortos-vivos, usando seu Canalizar Divindade. Cada demônio ou morto-vivo que puder ver ou ouvir você em um raio de {{distance:30ft}} deve fazer um teste de resistência de Sabedoria. Em caso de falha, a criatura é expulsa por 1 minuto ou até sofrer dano."
+      },
+      "Aura of Devotion": {
+        "name": "Aura de Devoção",
+        "description": "A partir do 7º nível, você e criaturas amigas a até {{distance:10ft}} de você não podem ser enfeitiçados enquanto você estiver consciente. No 18º nível, o alcance desta aura aumenta para {{distance:30ft}}."
+      },
+      "Purity of Spirit": {
+        "name": "Pureza de Espírito",
+        "description": "A partir do 15º nível, você está sempre sob os efeitos de uma magia de proteção contra o mal e o bem."
+      },
+      "Holy Nimbus": {
+        "name": "Nimbo Sagrado",
+        "description": "No 20º nível, como uma ação, você pode emanar uma aura de luz solar. Por 1 minuto, a luz brilhante brilha em você em um raio de {{distance:30ft}}, e a luz fraca brilha {{distance:30ft}} além disso. Sempre que uma criatura inimiga inicia seu turno sob a luz brilhante, a criatura sofre 10 de dano radiante. Além disso, você tem vantagem em testes de resistência contra magias conjuradas por demônios ou mortos-vivos. Depois de usar esse recurso, você não poderá usá-lo novamente até terminar um descanso longo."
+      }
+    },
+    "Oath of the Ancients": {
+      "Channel Divinity: Nature's Wrath": {
+        "name": "Canalizar Divindade: Ira da Natureza",
+        "description": "Com uma ação, você pode fazer com que videiras espectrais brotem e alcancem uma criatura que você possa ver a até {{distance:10ft}} de você. A criatura deve ser bem sucedida em um teste de resistência de Força ou Destreza (à sua escolha) ou será impedida. Enquanto estiver impedida pelas vinhas, a criatura repete o teste de resistência no final de cada um de seus turnos. Se obtiver sucesso, ele se liberta e as vinhas desaparecem."
+      },
+      "Channel Divinity: Turn the Faithless": {
+        "name": "Canalizar Divindade: Expulsar os Infiéis",
+        "description": "Como uma ação, você apresenta seu símbolo sagrado, e cada fada ou demônio a até {{distance:30ft}} de você que possa ouvi-lo deve fazer um teste de resistência de Sabedoria. Se falhar na resistência, a criatura é expulsa por 1 minuto ou até sofrer dano."
+      },
+      "Aura of Warding": {
+        "name": "Aura de Proteção",
+        "description": "A partir do 7º nível, a magia antiga pesa tanto sobre você que forma uma proteção sobrenatural. Você e criaturas aliadas a até {{distance:10ft}} de você têm resistência a dano de magias. No 18º nível, o alcance desta aura aumenta para {{distance:30ft}}."
+      },
+      "Undying Sentinel": {
+        "name": "Sentinela Imortal",
+        "description": "A partir do 15º nível, quando você for reduzido a 0 pontos de vida e não for morto imediatamente, você pode escolher cair para 1 ponto de vida. Depois de usar esta habilidade, você não poderá usá-la novamente até terminar um descanso longo. Além disso, você não sofre nenhuma das desvantagens da velhice e não pode envelhecer magicamente."
+      },
+      "Elder Champion": {
+        "name": "Campeão Ancião",
+        "description": "No 20º nível, como uma ação, você assume a forma de uma antiga força da natureza por 1 minuto. Você ganha os seguintes benefícios: no início de cada um dos seus turnos, você recupera 10 pontos de vida; sempre que você conjurar uma magia de paladino com tempo de conjuração de 1 ação, você poderá lançá-la usando uma ação bônus; criaturas inimigas a até {{distance:10ft}} de você têm desvantagem em testes de resistência contra suas magias de paladino e opções de Canalizar Divindade."
+      }
+    },
+    "Oath of Vengeance": {
+      "Channel Divinity: Abjure Enemy": {
+        "name": "Canalizar Divindade: Abjurar Inimigo",
+        "description": "Como uma ação, você apresenta seu símbolo sagrado e faz uma oração de denúncia, usando seu Canal Divindade. Escolha uma criatura que você possa ver a até {{distance:60ft}} de você. Essa criatura deve fazer um teste de resistência de Sabedoria. Demônios e mortos-vivos têm desvantagem neste teste de resistência. Se falhar na resistência, a criatura fica amedrontada por 1 minuto ou até sofrer qualquer dano. Enquanto estiver amedrontada, o deslocamento da criatura é 0 e ela não pode se beneficiar de nenhum bônus em seu deslocamento."
+      },
+      "Channel Divinity: Vow of Enmity": {
+        "name": "Canalizar Divindade: Voto de Inimizade",
+        "description": "Como uma ação bônus, você pode proferir um voto de inimizade contra uma criatura que você possa ver a até {{distance:10ft}} de você, usando seu Canalizar Divindade. Você ganha vantagem nas jogadas de ataque contra a criatura por 1 minuto ou até que ela caia a 0 pontos de vida ou fique inconsciente."
+      },
+      "Relentless Avenger": {
+        "name": "Vingador Implacável",
+        "description": "No 7º nível, quando você atinge uma criatura com um ataque de oportunidade, você pode se mover até metade do seu deslocamento imediatamente após o ataque e como parte da mesma reação. Este movimento não provoca ataques de oportunidade."
+      },
+      "Soul of Vengeance": {
+        "name": "Alma da Vingança",
+        "description": "A partir do 15º nível, quando uma criatura sob o efeito de seu Voto de Inimizade faz um ataque, você pode usar sua reação para fazer um ataque corpo a corpo com arma contra aquela criatura se ela estiver dentro do alcance."
+      },
+      "Avenging Angel": {
+        "name": "Anjo Vingador",
+        "description": "No 20º nível, como uma ação, você assume a forma de um vingador angelical por 1 minuto. Asas brotam de suas costas e concedem a você um deslocamento de vôo de {{distance:60ft}}. Você emana uma aura de ameaça em um raio de {{distance:30ft}} – a primeira vez que qualquer criatura inimiga entra na aura ou começa seu turno lá, ela deve ser bem sucedida em um teste de resistência de Sabedoria ou ficará com medo de você por 1 minuto ou até sofrer qualquer dano."
+      }
+    }
+  },
+  "Ranger": {
+    "Hunter": {
+      "Hunter's Prey": {
+        "name": "Presa do Caçador",
+        "description": "No 3º nível, você ganha uma das seguintes características à sua escolha. Matador de Colossos: Quando você atinge uma criatura com um ataque com arma, a criatura sofre 1d8 de dano extra se estiver abaixo de seu máximo de pontos de vida. Você pode causar esse dano extra apenas uma vez por turno. Assassino de Gigantes: Quando uma criatura Grande ou maior a até {{distance:5ft}} de você acerta ou erra um ataque, você pode usar sua reação para atacar aquela criatura imediatamente depois. Rompe-Hordas: Uma vez em cada um de seus turnos, ao realizar um ataque com arma, você pode realizar outro ataque com a mesma arma contra uma criatura diferente que esteja a até {{distance:5ft}} do alvo original."
+      },
+      "Defensive Tactics": {
+        "name": "Táticas Defensivas",
+        "description": "No 7º nível, você ganha uma das seguintes características. Escapar da Horda: Ataques de oportunidade contra você são feitos com desvantagem. Defesa de Ataques Múltiplos: Quando uma criatura atinge você com um ataque, você ganha +4 de bônus na CA contra todos os ataques subsequentes feitos por aquela criatura pelo resto do turno. Vontade de Aço: Você tem vantagem em testes de resistência contra ficar amedrontado."
+      },
+      "Multiattack": {
+        "name": "Multiataque",
+        "description": "No 11º nível, você ganha uma das seguintes características. Salva: Você pode usar sua ação para fazer um ataque à distância contra qualquer número de criaturas dentro de um raio de {{distance:10ft}} de um ponto que você possa ver dentro do alcance de sua arma, fazendo uma jogada de ataque separada para cada alvo. Ataque Redemoinho: Você pode usar sua ação para realizar um ataque corpo a corpo contra qualquer número de criaturas a até {{distance:5ft}} de você, com uma jogada de ataque separada para cada alvo."
+      },
+      "Superior Hunter's Defense": {
+        "name": "Defesa Superior do Caçador",
+        "description": "No 15º nível, você ganha uma das seguintes características. Evasão: Quando você faz um teste de resistência de Destreza para sofrer apenas metade do dano, você não sofre nenhum dano se tiver sucesso, e apenas metade do dano se falhar. Enfrentar a Maré: Quando uma criatura hostil erra você em um ataque corpo a corpo, você pode usar sua reação para forçar aquela criatura a repetir o mesmo ataque contra outra criatura de sua escolha. Esquiva Sobrenatural: Quando um atacante que você pode ver acerta você com um ataque, você pode usar sua reação para reduzir pela metade o dano do ataque contra você."
+      }
+    },
+    "Beast Master": {
+      "Ranger's Companion": {
+        "name": "Companheiro do Ranger",
+        "description": "No 3º nível, você ganha uma fera companheira que o acompanha em suas aventuras e é treinada para lutar ao seu lado. Escolha uma fera que não seja maior que Média e que tenha um nível de desafio de 1/4 ou inferior. Adicione seu bônus de proficiência à CA, jogadas de ataque e jogadas de dano da besta, bem como a quaisquer testes de resistência e habilidades nas quais ela seja proficiente. Seu máximo de pontos de vida é igual a quatro vezes o seu nível de ranger."
+      },
+      "Exceptional Training": {
+        "name": "Treinamento Excepcional",
+        "description": "Começando no 7º nível, em qualquer um de seus turnos quando sua companheira fera não atacar, você pode usar uma ação bônus para comandar a fera para executar a ação Correr, Desengajar, Esquivar ou Ajudar em seu turno. Os ataques da fera também contam como mágicos com o propósito de superar resistência e imunidade."
+      },
+      "Bestial Fury": {
+        "name": "Fúria Bestial",
+        "description": "A partir do 11º nível, seu companheiro animal pode realizar dois ataques quando você ordena que ele use a ação Ataque."
+      },
+      "Share Spells": {
+        "name": "Compartilhar Magias",
+        "description": "A partir do 15º nível, quando você conjura uma magia tendo como alvo você mesmo, você também pode afetar sua companheira fera com a magia se a fera estiver a até {{distance:30ft}} de você."
+      }
+    }
+  },
+  "Rogue": {
+    "Thief": {
+      "Fast Hands": {
+        "name": "Mãos rápidas",
+        "description": "A partir do 3º nível, você pode usar a ação bônus concedida por sua Ação Astuta para fazer um teste de Destreza (Prestidigitação), usar as ferramentas de seus ladrões para desarmar uma armadilha ou abrir uma fechadura, ou realizar a ação Usar um Objeto."
+      },
+      "Second-Story Work": {
+        "name": "Trabalho do segundo andar",
+        "description": "Quando você escolhe este arquétipo no 3º nível, escalar não custa mais movimento extra. Além disso, quando você dá um salto com corrida, a distância percorrida aumenta em {{distance:1ft}} × seu modificador de Destreza."
+      },
+      "Supreme Sneak": {
+        "name": "Espreitadela Suprema",
+        "description": "A partir do 9º nível, você tem vantagem em um teste de Destreza (Furtividade) se você não se mover mais do que metade de seu deslocamento no mesmo turno."
+      },
+      "Use Magic Device": {
+        "name": "Use dispositivo mágico",
+        "description": "No 13º nível, você aprendeu o suficiente sobre o funcionamento da magia para poder improvisar o uso de itens mesmo quando eles não são destinados a você. Você ignora todos os requisitos de classe, raça e nível para o uso de itens mágicos."
+      },
+      "Thief's Reflexes": {
+        "name": "Reflexos do Ladrão",
+        "description": "Ao atingir o 17º nível, você pode realizar dois turnos durante a primeira rodada de qualquer combate. Você realiza seu primeiro turno com sua iniciativa normal e seu segundo turno com sua iniciativa menos 10."
+      }
+    },
+    "Assassin": {
+      "Bonus Proficiencies": {
+        "name": "Proficiências Bônus",
+        "description": "Ao escolher este arquétipo no 3º nível, você ganha proficiência com o kit de disfarce e o kit de envenenador."
+      },
+      "Assassinate": {
+        "name": "Assassinar",
+        "description": "A partir do 3º nível, você se torna mais mortal quando derruba seus inimigos. Você tem vantagem nas jogadas de ataque contra qualquer criatura que ainda não tenha participado do combate. Além disso, qualquer acerto obtido contra uma criatura que esteja surpresa é um acerto crítico."
+      },
+      "Infiltration Expertise": {
+        "name": "Experiência em infiltração",
+        "description": "A partir do 9º nível, você pode infalivelmente criar identidades falsas para si mesmo. Você deve gastar sete dias e 25 PO para estabelecer a história, a profissão e as afiliações de uma identidade. Depois disso, se você adotar a nova identidade como disfarce, outras criaturas acreditarão que você é essa pessoa até receberem uma razão óbvia para não fazê-lo."
+      },
+      "Impostor": {
+        "name": "Impostor",
+        "description": "No 13º nível, você ganha a habilidade de imitar infalivelmente a fala, a escrita e o comportamento de outra pessoa. Você deve passar pelo menos três horas estudando esses três componentes do comportamento da pessoa. Se uma criatura cautelosa suspeitar que algo está errado, você tem vantagem em qualquer teste de Carisma (Enganação) para evitar a detecção."
+      },
+      "Death Strike": {
+        "name": "Golpe Mortal",
+        "description": "A partir do 17º nível, quando você ataca e atinge uma criatura que está surpresa, ela deve realizar um teste de resistência de Constituição (CD 8 + seu modificador de Destreza + seu bônus de proficiência). Se falhar na resistência, dobre o dano do seu ataque contra a criatura."
+      }
+    },
+    "Arcane Trickster": {
+      "Spellcasting": {
+        "name": "Conjuração",
+        "description": "Quando você alcança o 3º nível, você aumenta suas habilidades de ladino com habilidades mágicas. Inteligência é a sua habilidade de conjuração para suas magias de mago. Você conhece três truques de mago (mão mágica mais dois outros de sua escolha) e três magias de mago de 1º nível, pelo menos duas das quais devem ser das escolas de encantamento e ilusão."
+      },
+      "Mage Hand Legerdemain": {
+        "name": "Prestidigitação da Mão Mágica",
+        "description": "A partir do 3º nível, ao conjurar mão mágica, você pode tornar a mão espectral invisível e realizar tarefas adicionais com ela: guardar ou recuperar objetos de recipientes usados ​​por outra criatura ou usar ferramentas de ladrão para arrombar fechaduras e desarmar armadilhas à distância. Você pode fazer isso sem ser notado se tiver sucesso em um teste de Prestidigitação contestado pelo teste de Percepção da criatura."
+      },
+      "Magical Ambush": {
+        "name": "Emboscada Mágica",
+        "description": "A partir do 9º nível, se você estiver escondido de uma criatura ao lançar uma magia nela, a criatura terá desvantagem em qualquer teste de resistência que fizer contra a magia neste turno."
+      },
+      "Versatile Trickster": {
+        "name": "Trapaceiro Versátil",
+        "description": "No 13º nível, como uma ação bônus no seu turno, você pode designar uma criatura a até {{distance:5ft}} da mão espectral criada pela mão do mago. Fazer isso lhe dá vantagem nas jogadas de ataque contra aquela criatura até o final do turno."
+      },
+      "Spell Thief": {
+        "name": "Ladrão de Magias",
+        "description": "No 17º nível, imediatamente após uma criatura conjurar uma magia que atinja você ou inclua você em sua área de efeito, você pode usar sua reação para forçar a criatura a fazer um teste de resistência com sua habilidade de conjuração. A CD é igual à sua CD de resistência de magia. Se falhar na resistência, você nega o efeito da magia contra você e rouba o conhecimento da magia se ela for de pelo menos 1º nível e de um nível que você possa conjurar. Você conhece a magia por 8 horas."
+      }
+    }
+  },
+  "Sorcerer": {
+    "Draconic Bloodline": {
+      "Dragon Ancestor": {
+        "name": "Ancestral Dragão",
+        "description": "No 1º nível, você escolhe um tipo de dragão como seu ancestral. Você pode falar, ler e escrever Dracônico. Sempre que você fizer um teste de Carisma ao interagir com dragões, seu bônus de proficiência será dobrado se for aplicado ao teste."
+      },
+      "Draconic Resilience": {
+        "name": "Resiliência Dracônica",
+        "description": "À medida que a magia flui através de seu corpo, ela faz com que surjam características físicas de seus ancestrais dragões. Seu máximo de pontos de vida aumenta em 1 e aumenta em 1 novamente sempre que você ganha um nível nesta classe. Além disso, quando você não está usando armadura, sua CA é igual a 13 + seu modificador de Destreza."
+      },
+      "Elemental Affinity": {
+        "name": "Afinidade Elemental",
+        "description": "A partir do 6º nível, quando você conjurar uma magia que cause dano do tipo associado à sua ancestralidade dracônica, adicione seu modificador de Carisma a esse dano. Ao mesmo tempo, você pode gastar 1 ponto de feitiçaria para ganhar resistência a esse tipo de dano por 1 hora."
+      },
+      "Dragon Wings": {
+        "name": "Asas de Dragão",
+        "description": "No 14º nível, você ganha a habilidade de fazer brotar um par de asas de dragão em suas costas, ganhando um deslocamento de vôo igual ao seu deslocamento atual. Você pode criar essas asas como uma ação bônus no seu turno. Eles duram até você dispensá-los como uma ação bônus no seu turno."
+      },
+      "Draconic Presence": {
+        "name": "Presença Dracônica",
+        "description": "A partir do 18º nível, como uma ação, você pode gastar 5 pontos de feitiçaria para exalar uma aura de admiração ou medo (sua escolha) a uma distância de {{distance:60ft}}. Por 1 minuto ou até você perder sua concentração, cada criatura hostil que iniciar seu turno nesta aura deve ser bem sucedida em um teste de resistência de Sabedoria ou ficará enfeitiçada (se você escolher admiração) ou amedrontada (se você escolher medo) até que a aura termine."
+      }
+    },
+    "Wild Magic": {
+      "Wild Magic Surge": {
+        "name": "Surto de Magia Selvagem",
+        "description": "2014: o Mestre pode pedir um d20 após uma magia de feiticeiro de nível 1 ou superior, no máximo uma vez por turno; um resultado 1 ativa esta tabela. Magias causadas pelo surto não usam Metamagia nem exigem concentração, durando o tempo completo.\n\n01-02: Por 1 minuto, role outro surto no início de cada turno; ignore este resultado nessas rolagens.\n03-04: Enxergue criaturas invisíveis na linha de visão por 1 minuto.\n05-06: Um modron controlado pelo Mestre aparece a até {{distance:5ft}}; desaparece após 1 minuto.\n07-08: Conjure Bola de Fogo no 3º nível, centrada em você.\n09-10: Conjure Mísseis Mágicos no 5º nível.\n11-12: Sua altura muda em 1d10 polegadas: resultado ímpar diminui, par aumenta.\n13-14: Conjure Confusão centrada em você.\n15-16: Recupere 5 pontos de vida no início de cada turno por 1 minuto.\n17-18: Surge uma barba de penas; espirrar faz com que ela exploda sem causar dano.\n19-20: Conjure Área Escorregadia centrada em você.\n21-22: Por 1 minuto, a próxima magia que você conjurar que exija resistência impõe desvantagem nesses testes.\n23-24: Sua pele fica azul até receber Remover Maldição.\n25-26: Por 1 minuto, um olho na testa concede vantagem em Percepção baseada na visão.\n27-28: Por 1 minuto, magias de uma ação passam a exigir uma ação bônus.\n29-30: Teletransportee-se até {{distance:60ft}} para um espaço desocupado visível.\n31-32: Visite o Plano Astral até o fim do seu próximo turno; retorne ao espaço anterior ou ao espaço livre mais próximo.\n33-34: Maximize o dano da sua próxima magia que cause dano dentro de 1 minuto.\n35-36: Sua idade muda em 1d10 anos: ímpar rejuvenesce, par envelhece; idade mínima 1.\n37-38: 1d6 flumphs controlados pelo Mestre aparecem a até {{distance:60ft}}, amedrontados por você; desaparecem após 1 minuto.\n39-40: Recupere 2d10 pontos de vida.\n41-42: Torne-se uma planta em vaso incapacitada até o início do próximo turno, vulnerável a todo dano. Com 0 pontos de vida, o vaso quebra e você volta ao normal.\n43-44: Por 1 minuto, teleporte-se até {{distance:20ft}} como ação bônus em cada turno.\n45-46: Conjure Levitar em si mesmo.\n47-48: Um unicórnio controlado pelo Mestre aparece a até {{distance:5ft}}; desaparece após 1 minuto.\n49-50: Por 1 minuto, sua fala produz bolhas rosas em vez de som.\n51-52: Por 1 minuto, receba +2 na CA e imunidade a Mísseis Mágicos.\n53-54: Álcool não pode embriagar você por 5d6 dias.\n55-56: Você perde o cabelo; ele volta em até 24 horas.\n57-58: Por 1 minuto, objetos inflamáveis não vestidos nem carregados que você tocar pegam fogo.\n59-60: Recupere seu espaço de magia gasto de menor nível.\n61-62: Por 1 minuto, você precisa gritar ao falar.\n63-64: Conjure Névoa Obscurecente centrada em você.\n65-66: Até três criaturas escolhidas a até {{distance:30ft}} sofrem 4d10 de dano elétrico.\n67-68: Fique amedrontado pela criatura mais próxima até o fim do seu próximo turno.\n69-70: Criaturas a até {{distance:30ft}} ficam invisíveis por 1 minuto; atacar ou conjurar encerra a invisibilidade de cada uma.\n71-72: Resista a todo dano por 1 minuto.\n73-74: Uma criatura aleatória a até {{distance:60ft}} fica envenenada por 1d4 horas.\n75-76: Por 1 minuto, emita luz plena em um raio de {{distance:30ft}}; criaturas que terminarem o turno a até {{distance:5ft}} ficam cegas até o fim do próximo turno.\n77-78: Conjure Metamorfose em si mesmo; se falhar na resistência, torne-se uma ovelha.\n79-80: Por 1 minuto, pétalas e borboletas ilusórias inofensivas flutuam a até {{distance:10ft}}.\n81-82: Realize imediatamente uma ação adicional.\n83-84: Criaturas a até {{distance:30ft}} sofrem 1d10 de dano necrótico; recupere pontos de vida iguais ao dano total causado.\n85-86: Conjure Imagem Espelhada.\n87-88: Conjure Voo em uma criatura aleatória a até {{distance:60ft}}.\n89-90: Por 1 minuto, fique invisível e inaudível para outros; atacar ou conjurar encerra a invisibilidade.\n91-92: Se morrer dentro de 1 minuto, retorne imediatamente por Reencarnar.\n93-94: Aumente uma categoria de tamanho por 1 minuto.\n95-96: Você e criaturas a até {{distance:30ft}} ficam vulneráveis a dano perfurante por 1 minuto.\n97-98: Música etérea suave envolve você por 1 minuto.\n99-00: Recupere todos os pontos de feitiçaria gastos."
+      },
+      "Tides of Chaos": {
+        "name": "Marés do Caos",
+        "description": "Ganhe vantagem em uma jogada de ataque, teste de habilidade ou teste de resistência. Recupere o uso após um descanso longo. Antes disso, o Mestre pode ativar um surto após você conjurar uma magia de feiticeiro de nível 1 ou superior; após esse surto, você recupera o uso imediatamente."
+      },
+      "Bend Luck": {
+        "name": "Dobre a sorte",
+        "description": "A partir do 6º nível, quando outra criatura que você possa ver fizer uma jogada de ataque, teste de habilidade ou teste de resistência, você pode usar sua reação e gastar 2 pontos de feitiçaria para rolar 1d4 e aplicar o número rolado como bônus ou penalidade (sua escolha) à jogada da criatura. Você pode fazer isso depois que a criatura rolar, mas antes que qualquer efeito da jogada seja resolvido."
+      },
+      "Controlled Chaos": {
+        "name": "Caos Controlado",
+        "description": "No 14º nível, sempre que você rolar na tabela Surto de Magia Selvagem, você pode rolar duas vezes e usar qualquer um dos números."
+      },
+      "Spell Bombardment": {
+        "name": "Bombardeio de Magia",
+        "description": "A partir do 18º nível, quando você rolar o dano de uma magia e rolar o maior número possível em qualquer um dos dados, escolha um desses dados, jogue-o novamente e adicione esse resultado ao dano. Você pode usar o recurso apenas uma vez por turno."
+      }
+    }
+  },
+  "Warlock": {
+    "The Archfey": {
+      "Fey Presence": {
+        "name": "Presença Feérica",
+        "description": "Começando no 1º nível, como uma ação, você pode fazer com que cada criatura em um cubo de {{distance:10ft}} originário de você faça um teste de resistência de Sabedoria contra a CD de resistência da sua magia de bruxo. As criaturas que falharem ficarão todas enfeitiçadas ou amedrontadas por você (sua escolha) até o final do seu próximo turno. Depois de usar esse recurso, você não poderá usá-lo novamente até terminar um descanso curto ou longo."
+      },
+      "Misty Escape": {
+        "name": "Fuga Enevoada",
+        "description": "A partir do 6º nível, quando você sofre dano, você pode usar sua reação para ficar invisível e se teletransportar até {{distance:60ft}} para um espaço desocupado que você possa ver. Você permanece invisível até o início do seu próximo turno ou até atacar ou conjurar uma magia. Depois de usar esse recurso, você não poderá usá-lo novamente até terminar um descanso curto ou longo."
+      },
+      "Beguiling Defenses": {
+        "name": "Defesas Sedutoras",
+        "description": "A partir do 10º nível, você fica imune a ser enfeitiçado. Quando outra criatura tentar enfeitiçar você, você pode usar sua reação para tentar devolver o encanto àquela criatura. A criatura deve ser bem sucedida em um teste de resistência de Sabedoria contra a CD de resistência das suas magias de bruxo ou ficará enfeitiçada por você por 1 minuto ou até que a criatura sofra algum dano."
+      },
+      "Dark Delirium": {
+        "name": "Delírio Sombrio",
+        "description": "A partir do 14º nível, como ação, escolha uma criatura que você possa ver a até {{distance:60ft}}. Ele deve fazer um teste de resistência de Sabedoria ou ficará enfeitiçado ou amedrontado por você (sua escolha) por 1 minuto ou até que sua concentração seja quebrada. Este efeito termina mais cedo se a criatura sofrer algum dano. Depois de usar esse recurso, você não poderá usá-lo novamente até terminar um descanso curto ou longo."
+      }
+    },
+    "The Fiend": {
+      "Dark One's Blessing": {
+        "name": "Bênção do Senhor Sombrio",
+        "description": "A partir do 1º nível, quando você reduz uma criatura hostil a 0 pontos de vida, você ganha pontos de vida temporários iguais ao seu modificador de Carisma + seu nível de bruxo (mínimo de 1)."
+      },
+      "Dark One's Own Luck": {
+        "name": "Sorte do Senhor Sombrio",
+        "description": "A partir do 6º nível, quando você faz um teste de habilidade ou teste de resistência, você pode usar esse recurso para adicionar um d10 à sua rolagem. Você pode fazer isso depois de ver a jogada inicial, mas antes que qualquer efeito da jogada ocorra. Depois de usar esse recurso, você não poderá usá-lo novamente até terminar um descanso curto ou longo."
+      },
+      "Fiendish Resilience": {
+        "name": "Resiliência Diabólica",
+        "description": "A partir do 10º nível, você pode escolher um tipo de dano ao terminar um descanso curto ou longo. Você ganha resistência a esse tipo de dano até escolher outro diferente com esse recurso. O dano causado por armas mágicas ou armas de prata ignora esta resistência."
+      },
+      "Hurl Through Hell": {
+        "name": "Arremessar pelo Inferno",
+        "description": "A partir do 14º nível, ao atingir uma criatura com um ataque, você pode usar esse recurso para transportar instantaneamente o alvo através dos planos inferiores. A criatura desaparece e atravessa uma paisagem de pesadelo. No final do seu próximo turno, o alvo retorna ao espaço que ocupava anteriormente ou ao espaço desocupado mais próximo. Se o alvo não for um demônio, ele sofre 10d10 de dano psíquico enquanto cambaleia com sua experiência horrível. Depois de usar esse recurso, você não poderá usá-lo novamente até terminar um descanso longo."
+      }
+    },
+    "The Great Old One": {
+      "Awakened Mind": {
+        "name": "Mente Desperta",
+        "description": "A partir do 1º nível, seu conhecimento alienígena lhe dá a habilidade de tocar a mente de outras criaturas. Você pode se comunicar telepaticamente com qualquer criatura que você possa ver a até {{distance:30ft}} de você. Você não precisa compartilhar um idioma com a criatura para que ela entenda suas declarações telepáticas, mas a criatura deve ser capaz de compreender pelo menos um idioma."
+      },
+      "Entropic Ward": {
+        "name": "Proteção Entrópica",
+        "description": "No 6º nível, quando uma criatura faz uma jogada de ataque contra você, você pode usar sua reação para impor desvantagem nessa jogada. Se o ataque errar você, sua próxima jogada de ataque contra a criatura terá vantagem se você acertar antes do final do seu próximo turno. Depois de usar esse recurso, você não poderá usá-lo novamente até terminar um descanso curto ou longo."
+      },
+      "Thought Shield": {
+        "name": "Escudo do Pensamento",
+        "description": "A partir do 10º nível, seus pensamentos não podem ser lidos por telepatia ou outros meios, a menos que você permita. Além disso, sempre que uma criatura causar dano psíquico a você, aquela criatura sofrerá a mesma quantidade de dano que você."
+      },
+      "Create Thrall": {
+        "name": "Criar Servo",
+        "description": "No 14º nível, você ganha a habilidade de infectar a mente de um humanóide com a magia alienígena de seu patrono. Você pode usar sua ação para tocar um humanoide incapacitado. Essa criatura é então enfeitiçada por você até que uma magia remover maldição seja lançada sobre ela, a condição enfeitiçada seja removida ou você use esse recurso novamente. Você pode se comunicar telepaticamente com a criatura enfeitiçada desde que vocês dois estejam no mesmo plano de existência."
+      }
+    }
+  },
+  "Wizard": {
+    "School of Abjuration": {
+      "Abjuration Savant": {
+        "name": "Sábio da Abjuração",
+        "description": "Começando quando você seleciona esta escola no 2º nível, o ouro e o tempo que você deve gastar para copiar uma magia de abjuração em seu grimório são reduzidos pela metade."
+      },
+      "Arcane Ward": {
+        "name": "Proteção Arcana",
+        "description": "A partir do 2º nível, quando você conjurar uma magia de abjuração de 1º nível ou superior, você pode criar simultaneamente uma proteção mágica em si mesmo que dura até você terminar um descanso longo. A sentinela tem pontos de vida iguais ao dobro do seu nível de mago + seu modificador de Inteligência. Sempre que você sofre dano, a proteção sofre o dano. Se esse dano reduzir a proteção a 0 pontos de vida, você sofre qualquer dano restante."
+      },
+      "Projected Ward": {
+        "name": "Proteção Projetada",
+        "description": "A partir do 6º nível, quando uma criatura que você possa ver a até {{distance:30ft}} de você sofre dano, você pode usar sua reação para fazer com que sua Proteção Arcana absorva esse dano. Se este dano reduzir a proteção a 0 pontos de vida, a criatura protegida sofre qualquer dano restante."
+      },
+      "Improved Abjuration": {
+        "name": "Abjuração Melhorada",
+        "description": "A partir do 10º nível, quando você conjura uma magia de abjuração que exige que você faça um teste de habilidade como parte da conjuração daquela magia (como em contramágica e dissipação de magia), você adiciona seu bônus de proficiência a esse teste de habilidade."
+      },
+      "Spell Resistance": {
+        "name": "Resistência Mágica",
+        "description": "A partir do 14º nível, você tem vantagem em testes de resistência contra magias. Além disso, você tem resistência contra dano de magias."
+      }
+    },
+    "School of Conjuration": {
+      "Conjuration Savant": {
+        "name": "Sábio da Conjuração",
+        "description": "Começando quando você seleciona esta escola no 2º nível, o ouro e o tempo que você deve gastar para copiar uma magia de conjuração em seu grimório são reduzidos pela metade."
+      },
+      "Minor Conjuration": {
+        "name": "Conjuração Menor",
+        "description": "A partir do 2º nível, você pode usar sua ação para conjurar um objeto inanimado em sua mão ou no chão em um espaço desocupado a até {{distance:10ft}} de você. Este objeto não pode ter mais que {{distance:3ft}} de lado e pesar não mais que 4,5 quilos, e sua forma deve ser a de um objeto não-mágico que você tenha visto. O objeto é visivelmente mágico. O objeto desaparece após 1 hora, quando você usa esse recurso novamente ou se sofre ou causa algum dano."
+      },
+      "Benign Transposition": {
+        "name": "Transposição Benigna",
+        "description": "A partir do 6º nível, você pode usar sua ação para se teletransportar até {{distance:30ft}} para um espaço desocupado que você possa ver, ou que você possa ver que está ocupado por uma criatura Pequena ou Média disposta a ser teletransportada. Depois de usar esse recurso, você não poderá usá-lo novamente até terminar um descanso longo ou lançar uma magia de conjuração de 1º nível ou superior."
+      },
+      "Focused Conjuration": {
+        "name": "Conjuração Focada",
+        "description": "A partir do 10º nível, enquanto você estiver concentrado em uma magia de conjuração, sua concentração não pode ser interrompida como resultado de receber dano."
+      },
+      "Durable Summons": {
+        "name": "Invocações Duráveis",
+        "description": "A partir do 14º nível, qualquer criatura que você invocar ou criar com uma magia de conjuração terá 30 pontos de vida temporários."
+      }
+    },
+    "School of Divination": {
+      "Divination Savant": {
+        "name": "Sábio em Adivinhação",
+        "description": "Começando quando você seleciona esta escola no 2º nível, o ouro e o tempo que você deve gastar para copiar uma magia de adivinhação em seu grimório é reduzido pela metade."
+      },
+      "Portent": {
+        "name": "Presságio",
+        "description": "Começando no 2º nível, ao terminar um descanso longo, role dois d20s e registre os números obtidos. Você pode substituir qualquer jogada de ataque, teste de resistência ou teste de habilidade feito por você ou por uma criatura que você possa ver por uma dessas jogadas de previsão. Você deve escolher fazer isso antes da jogada e só pode substituir uma jogada dessa forma uma vez por turno. Cada teste de previsão pode ser usado apenas uma vez. Ao terminar um descanso longo, você perde quaisquer testes de previsão não utilizados."
+      },
+      "Expert Divination": {
+        "name": "Adivinhação Especializada",
+        "description": "A partir do 6º nível, quando você conjurar uma magia de adivinhação de 2º nível ou superior usando um espaço de magia, você recupera um espaço de magia gasto. O espaço que você recupera deve ser de um nível inferior ao da magia que você lançou e não pode ser superior ao 5º nível."
+      },
+      "The Third Eye": {
+        "name": "O Terceiro Olho",
+        "description": "A partir do 10º nível, você pode usar sua ação para aumentar seus poderes de percepção. Ao fazer isso, escolha um dos seguintes benefícios, que dura até você ficar incapacitado ou fazer um descanso curto ou longo: Visão no Escuro ({{distance:60ft}}), Visão Etérea (ver dentro do Plano Etéreo), Compreensão Maior (ler qualquer idioma) ou Ver Invisibilidade."
+      },
+      "Greater Portent": {
+        "name": "Maior presságio",
+        "description": "A partir do 14º nível, você rola três d20s para sua característica de Presságio, em vez de dois."
+      }
+    },
+    "School of Enchantment": {
+      "Enchantment Savant": {
+        "name": "Sábio do Encantamento",
+        "description": "Começando quando você seleciona esta escola no 2º nível, o ouro e o tempo que você deve gastar para copiar uma magia de encantamento em seu grimório são reduzidos pela metade."
+      },
+      "Hypnotic Gaze": {
+        "name": "Olhar Hipnótico",
+        "description": "Começando no 2º nível, como uma ação, escolha uma criatura que você possa ver a até {{distance:5ft}} de você. Se o alvo puder ver ou ouvir você, ele deverá ser bem-sucedido em um teste de resistência de Sabedoria contra a CD de resistência das suas magias de mago ou ficará enfeitiçado por você até o final do seu próximo turno. A velocidade da criatura enfeitiçada cai para 0 e ela fica incapacitada e visivelmente atordoada. Nos turnos subsequentes, você pode usar sua ação para manter esse efeito até o final do seu próximo turno. O efeito termina se você se afastar mais de {{distance:5ft}}, se a criatura não puder ver nem ouvir você, ou se a criatura sofrer dano."
+      },
+      "Instinctive Charm": {
+        "name": "Charme Instintivo",
+        "description": "A partir do 6º nível, quando uma criatura que você possa ver a até {{distance:30ft}} de você faz uma jogada de ataque contra você, você pode usar sua reação para desviar o ataque. O atacante deve fazer um teste de resistência de Sabedoria. Se falhar, o atacante deve mirar na criatura mais próxima dele, sem contar você ou ele mesmo. Depois de usar esse recurso, você não poderá usá-lo até terminar um descanso longo, a menos que gaste um espaço de magia de qualquer nível para usá-lo novamente."
+      },
+      "Split Enchantment": {
+        "name": "Encantamento Dividido",
+        "description": "A partir do 10º nível, quando você conjurar uma magia de encantamento de 1º nível ou superior que tenha como alvo apenas uma criatura, você pode fazer com que ela tenha como alvo uma segunda criatura."
+      },
+      "Alter Memories": {
+        "name": "Alterar Memórias",
+        "description": "No 14º nível, quando você conjura uma magia de encantamento para enfeitiçar uma ou mais criaturas, você pode alterar a percepção de uma criatura para que ela permaneça inconsciente de estar enfeitiçada. Além disso, uma vez antes da magia expirar, você pode usar sua ação para tentar fazer a criatura escolhida esquecer parte do tempo que passou enfeitiçada. A criatura deve ser bem-sucedida em um teste de resistência de Inteligência contra a CD de resistência das suas magias de mago ou perderá um número de horas de suas memórias igual a 1 + seu modificador de Carisma (mínimo 1)."
+      }
+    },
+    "School of Evocation": {
+      "Evocation Savant": {
+        "name": "Sábio da Evocação",
+        "description": "Começando quando você seleciona esta escola no 2º nível, o ouro e o tempo que você deve gastar para copiar uma magia de evocação em seu grimório são reduzidos pela metade."
+      },
+      "Sculpt Spells": {
+        "name": "Esculpir Magias",
+        "description": "A partir do 2º nível, quando você conjurar uma magia de evocação que afete outras criaturas que você possa ver, você pode escolher um número delas igual a 1 + o nível da magia. As criaturas escolhidas são automaticamente bem-sucedidas em seus testes de resistência contra a magia e não sofrem nenhum dano se normalmente receberiam metade do dano em um teste de resistência bem-sucedido."
+      },
+      "Potent Cantrip": {
+        "name": "Truque Potente",
+        "description": "A partir do 6º nível, quando uma criatura obtém sucesso em um teste de resistência contra seu truque, a criatura sofre metade do dano do truque (se houver), mas não sofre nenhum efeito adicional do truque."
+      },
+      "Empowered Evocation": {
+        "name": "Evocação Fortalecida",
+        "description": "A partir do 10º nível, você pode adicionar seu modificador de Inteligência a uma jogada de dano de qualquer magia de evocação de mago que você lançar."
+      },
+      "Overchannel": {
+        "name": "Canalização Excessiva",
+        "description": "A partir do 14º nível, quando você conjurar uma magia de mago do 1º ao 5º nível que cause dano, você poderá causar dano máximo com aquela magia. Na primeira vez que você fizer isso, você não sofrerá nenhum efeito adverso. Se você usar esse recurso novamente antes de terminar um descanso longo, você sofrerá 2d12 de dano necrótico para cada nível da magia, imediatamente após lançá-la. Este dano ignora resistência e imunidade."
+      }
+    },
+    "School of Illusion": {
+      "Illusion Savant": {
+        "name": "Sábio da Ilusão",
+        "description": "Começando quando você seleciona esta escola no 2º nível, o ouro e o tempo que você deve gastar para copiar uma magia de ilusão em seu grimório são reduzidos pela metade."
+      },
+      "Improved Minor Illusion": {
+        "name": "Ilusão Menor Melhorada",
+        "description": "Quando você escolhe esta escola no 2º nível, você aprende o truque ilusão menor. Se você já conhece esse truque, você aprende um truque de mago diferente de sua escolha. Ao lançar ilusão menor, você pode criar um som e uma imagem com um único lançamento da magia."
+      },
+      "Malleable Illusions": {
+        "name": "Ilusões maleáveis",
+        "description": "A partir do 6º nível, quando você conjurar uma magia de ilusão que tenha duração de 1 minuto ou mais, você pode usar sua ação para mudar a natureza daquela ilusão (usando os parâmetros normais da magia para a ilusão), desde que você possa ver a ilusão."
+      },
+      "Illusory Self": {
+        "name": "Eu Ilusório",
+        "description": "A partir do 10º nível, quando uma criatura faz uma jogada de ataque contra você, você pode usar sua reação para interpor uma duplicata ilusória sua entre o atacante e você. O ataque automaticamente erra você e então a ilusão se dissipa. Depois de usar esse recurso, você não poderá usá-lo novamente até terminar um descanso curto ou longo."
+      },
+      "Illusory Reality": {
+        "name": "Realidade Ilusória",
+        "description": "No 14º nível, quando você conjurar uma magia de ilusão de 1º nível ou superior, você pode escolher um objeto inanimado e não mágico que faça parte da ilusão e tornar esse objeto real. Você pode fazer isso no seu turno como uma ação bônus enquanto a magia estiver em andamento. O objeto permanece real por 1 minuto. Ele não pode causar dano ou prejudicar diretamente ninguém."
+      }
+    },
+    "School of Necromancy": {
+      "Necromancy Savant": {
+        "name": "Sábio da Necromancia",
+        "description": "Começando quando você seleciona esta escola no 2º nível, o ouro e o tempo que você deve gastar para copiar uma magia de necromancia em seu grimório são reduzidos pela metade."
+      },
+      "Grim Harvest": {
+        "name": "Colheita Sombria",
+        "description": "No 2º nível, uma vez por turno quando você mata uma ou mais criaturas com uma magia de 1º nível ou superior, você recupera pontos de vida iguais a duas vezes o nível da magia, ou três vezes o seu nível se a magia pertencer à Escola de Necromancia. Você não ganha esse benefício por matar construtos ou mortos-vivos."
+      },
+      "Undead Thralls": {
+        "name": "Escravos mortos-vivos",
+        "description": "No 6º nível, você adiciona a magia animar a morte ao seu grimório, se ainda não estiver lá. Ao conjurar animar morto, você pode mirar em um cadáver ou pilha de ossos adicional, criando outro zumbi ou esqueleto, conforme apropriado. Sempre que você cria um morto-vivo usando uma magia de necromancia, ele recebe benefícios adicionais: seu máximo de pontos de vida aumenta em uma quantidade igual ao seu nível de mago e ele adiciona seu bônus de proficiência às jogadas de dano de sua arma."
+      },
+      "Inured to Undeath": {
+        "name": "Habituado à morte",
+        "description": "A partir do 10º nível, você tem resistência a dano necrótico e seu máximo de pontos de vida não pode ser reduzido. Você passou tanto tempo lidando com mortos-vivos e com as forças que os animam que se habituou a alguns de seus piores efeitos."
+      },
+      "Command Undead": {
+        "name": "Comandar Mortos-vivos",
+        "description": "A partir do 14º nível, como uma ação, você pode escolher um morto-vivo que você possa ver a até {{distance:60ft}} de você. Essa criatura deve fazer um teste de resistência de Carisma contra a CD de resistência das suas magias de mago. Se for bem-sucedida, você não poderá usar esse recurso novamente. Se falhar, ela se tornará amigável com você e obedecerá aos seus comandos até que você use esse recurso novamente. Mortos-vivos inteligentes são mais difíceis de controlar e têm vantagem no teste de resistência."
+      }
+    },
+    "School of Transmutation": {
+      "Transmutation Savant": {
+        "name": "Sábio da Transmutação",
+        "description": "Começando quando você seleciona esta escola no 2º nível, o ouro e o tempo que você deve gastar para copiar uma magia de transmutação em seu grimório são reduzidos pela metade."
+      },
+      "Minor Alchemy": {
+        "name": "Alquimia Menor",
+        "description": "A partir do 2º nível, você pode alterar temporariamente as propriedades físicas de um objeto não-mágico, transformando-o de uma substância em outra. Você realiza um procedimento alquímico especial em um objeto composto inteiramente de madeira, pedra (mas não uma pedra preciosa), ferro, cobre ou prata. Para cada 10 minutos gastos realizando o procedimento, você pode transformar até {{volume:1cuft}} de material. Após 1 hora, ou até perder a concentração, o material volta à sua substância original."
+      },
+      "Transmuter's Stone": {
+        "name": "Pedra do Transmutador",
+        "description": "A partir do 6º nível, você pode passar 8 horas criando uma pedra transmutadora que armazena magia de transmutação. Uma criatura ganha um benefício de sua escolha enquanto a pedra estiver em sua posse: Visão no Escuro ({{distance:60ft}}), velocidade aumentada em {{distance:10ft}}, proficiência em testes de resistência de Constituição ou resistência a danos de ácido, frio, fogo, raio ou trovão."
+      },
+      "Shapechanger": {
+        "name": "Metamorfo",
+        "description": "No 10º nível, você adiciona a magia polimorfo ao seu grimório. Você pode conjurar metamorfose sem gastar um espaço de magia, mas só pode mirar em si mesmo e se transformar em uma fera cujo nível de desafio seja 1 ou inferior. Depois de lançar polimorfo desta forma, você não poderá fazê-lo novamente até terminar um descanso curto ou longo."
+      },
+      "Master Transmuter": {
+        "name": "Transmutador Mestre",
+        "description": "A partir do 14º nível, você pode usar sua ação para consumir a reserva de magia de transmutação armazenada em sua pedra transmutadora. Ao fazer isso, escolha um dos seguintes efeitos: Transformação Maior (conjurar polimorfia sem espaço de magia, com duração de 1 hora), Panacéia (remover todas as maldições, doenças e venenos; restaurar todos os pontos de vida), Restaurar Vida (conjurar ressuscitar mortos sem espaço de magia) ou Restaurar Juventude (fazer uma criatura tocada parecer até 3d10 anos mais jovem)."
+      }
+    }
+  }
+}

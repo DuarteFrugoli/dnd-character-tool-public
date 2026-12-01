@@ -1,0 +1,2046 @@
+{
+  "source": "Player's Handbook (2024)",
+  "contentType": "Original English summaries; supplemental feats, not SRD content.",
+  "feats": [
+    {
+      "id": "blind_fighting",
+      "name": "Blind Fighting",
+      "category": "fighting_style",
+      "prerequisite": {
+        "feature": "Fighting Style"
+      },
+      "repeatable": false,
+      "description": "You have Blindsight with a range of {{distance:10ft}}."
+    },
+    {
+      "id": "dueling",
+      "name": "Dueling",
+      "category": "fighting_style",
+      "prerequisite": {
+        "feature": "Fighting Style"
+      },
+      "repeatable": false,
+      "description": "While you hold a Melee weapon in one hand and no other weapon, you gain a +2 bonus to damage rolls with that weapon."
+    },
+    {
+      "id": "interception",
+      "name": "Interception",
+      "category": "fighting_style",
+      "prerequisite": {
+        "feature": "Fighting Style"
+      },
+      "repeatable": false,
+      "description": "When a creature you can see hits another creature within {{distance:5ft}} of you with an attack roll, you can take a Reaction to reduce the damage that target takes by 1d10 + your Proficiency Bonus. You must be holding a Shield or a Simple or Martial weapon."
+    },
+    {
+      "id": "protection",
+      "name": "Protection",
+      "category": "fighting_style",
+      "prerequisite": {
+        "feature": "Fighting Style"
+      },
+      "repeatable": false,
+      "description": "While holding a Shield, when a creature you can see attacks a target other than you within {{distance:5ft}} of you, you can take a Reaction to give Disadvantage to that attack roll and to every other attack roll against the target until the start of your next turn, as long as you stay within {{distance:5ft}} of it."
+    },
+    {
+      "id": "thrown_weapon_fighting",
+      "name": "Thrown Weapon Fighting",
+      "category": "fighting_style",
+      "prerequisite": {
+        "feature": "Fighting Style"
+      },
+      "repeatable": false,
+      "description": "When you hit with a ranged attack roll using a weapon that has the Thrown property, you gain a +2 bonus to the damage roll."
+    },
+    {
+      "id": "unarmed_fighting",
+      "name": "Unarmed Fighting",
+      "category": "fighting_style",
+      "prerequisite": {
+        "feature": "Fighting Style"
+      },
+      "repeatable": false,
+      "description": "When you hit with an Unarmed Strike, you can deal Bludgeoning damage equal to 1d6 + your Strength modifier instead of its normal damage, or 1d8 + your Strength modifier if you hold no weapon or Shield when you attack. At the start of each of your turns, you can deal 1d4 Bludgeoning damage to one creature you have Grappled."
+    },
+    {
+      "id": "actor",
+      "name": "Actor",
+      "category": "general",
+      "prerequisite": {
+        "minLevel": 4,
+        "anyAbilityAtLeast": {
+          "charisma": 13
+        }
+      },
+      "repeatable": false,
+      "description": "Increase Charisma by 1, to a maximum of 20. While disguised as a real or fictional person, you have Advantage on Charisma (Deception or Performance) checks to pass as them. You can mimic the speech or sounds of a creature you have heard for at least 1 minute; a listener can tell it is fake with a Wisdom (Insight) check against DC 8 + your Charisma modifier + your Proficiency Bonus."
+    },
+    {
+      "id": "athlete",
+      "name": "Athlete",
+      "category": "general",
+      "prerequisite": {
+        "minLevel": 4,
+        "anyAbilityAtLeast": {
+          "strength": 13,
+          "dexterity": 13
+        }
+      },
+      "repeatable": false,
+      "description": "Increase Strength or Dexterity by 1, to a maximum of 20. You gain a Climb Speed equal to your Speed. Standing up from Prone costs you only {{distance:5ft}} of movement, and you can make a running Long or High Jump after moving only {{distance:5ft}}."
+    },
+    {
+      "id": "charger",
+      "name": "Charger",
+      "category": "general",
+      "prerequisite": {
+        "minLevel": 4,
+        "anyAbilityAtLeast": {
+          "strength": 13,
+          "dexterity": 13
+        }
+      },
+      "repeatable": false,
+      "description": "Increase Strength or Dexterity by 1, to a maximum of 20. When you take the Dash action, your Speed increases by {{distance:10ft}} for that action. Once per turn, if you move at least {{distance:10ft}} in a straight line toward a target and then hit it with a melee attack as part of the Attack action, either deal an extra 1d8 damage or push it up to {{distance:10ft}} away if it is no more than one size larger than you."
+    },
+    {
+      "id": "chef",
+      "name": "Chef",
+      "category": "general",
+      "prerequisite": {
+        "minLevel": 4
+      },
+      "repeatable": false,
+      "description": "Increase Constitution or Wisdom by 1, to a maximum of 20, and gain proficiency with Cook's Utensils. During a Short Rest you can cook for up to 4 + your Proficiency Bonus creatures; each one that spends Hit Point Dice during that rest regains an extra 1d8 Hit Points. With 1 hour of work or at the end of a Long Rest, you can make treats equal to your Proficiency Bonus, which last 8 hours; a creature can eat one as a Bonus Action to gain Temporary Hit Points equal to your Proficiency Bonus."
+    },
+    {
+      "id": "crossbow_expert",
+      "name": "Crossbow Expert",
+      "category": "general",
+      "prerequisite": {
+        "minLevel": 4,
+        "anyAbilityAtLeast": {
+          "dexterity": 13
+        }
+      },
+      "repeatable": false,
+      "description": "Increase Dexterity by 1, to a maximum of 20. You ignore the Loading property of crossbows and can load one without a free hand. Being within {{distance:5ft}} of an enemy does not give you Disadvantage on crossbow attack rolls. When the extra attack of the Light property is made with a Hand Crossbow, you add your ability modifier to its damage if you don't already."
+    },
+    {
+      "id": "crusher",
+      "name": "Crusher",
+      "category": "general",
+      "prerequisite": {
+        "minLevel": 4
+      },
+      "repeatable": false,
+      "description": "Increase Strength or Constitution by 1, to a maximum of 20. Once per turn, when you hit a creature with Bludgeoning damage, you can move it {{distance:5ft}} to an unoccupied space if it is no more than one size larger than you. When you score a Critical Hit that deals Bludgeoning damage, attack rolls against that creature have Advantage until the start of your next turn."
+    },
+    {
+      "id": "defensive_duelist",
+      "name": "Defensive Duelist",
+      "category": "general",
+      "prerequisite": {
+        "minLevel": 4,
+        "anyAbilityAtLeast": {
+          "dexterity": 13
+        }
+      },
+      "repeatable": false,
+      "description": "Increase Dexterity by 1, to a maximum of 20. While holding a Finesse weapon, when a creature hits you with a melee attack, you can take a Reaction to add your Proficiency Bonus to your Armor Class, possibly causing the attack to miss. The bonus lasts against melee attacks until the start of your next turn."
+    },
+    {
+      "id": "dual_wielder",
+      "name": "Dual Wielder",
+      "category": "general",
+      "prerequisite": {
+        "minLevel": 4,
+        "anyAbilityAtLeast": {
+          "strength": 13,
+          "dexterity": 13
+        }
+      },
+      "repeatable": false,
+      "description": "Increase Strength or Dexterity by 1, to a maximum of 20. When you take the Attack action and attack with a Light weapon, you can make one extra attack as a Bonus Action later in that turn with a different melee weapon that lacks the Two-Handed property; you don't add your ability modifier to its damage unless the modifier is negative. You can draw or stow two such weapons when you could draw or stow one."
+    },
+    {
+      "id": "durable",
+      "name": "Durable",
+      "category": "general",
+      "prerequisite": {
+        "minLevel": 4
+      },
+      "repeatable": false,
+      "description": "Increase Constitution by 1, to a maximum of 20. You have Advantage on Death Saving Throws. As a Bonus Action, you can spend one Hit Point Die, roll it, and regain that many Hit Points."
+    },
+    {
+      "id": "elemental_adept",
+      "name": "Elemental Adept",
+      "category": "general",
+      "prerequisite": {
+        "minLevel": 4,
+        "anyFeature": [
+          "Spellcasting",
+          "Pact Magic"
+        ]
+      },
+      "repeatable": true,
+      "uniqueByChoice": "damage_type",
+      "description": "Increase Intelligence, Wisdom, or Charisma by 1, to a maximum of 20. Choose Acid, Cold, Fire, Lightning, or Thunder. Your spells ignore Resistance to that damage type, and when you roll damage of that type for a spell, you can treat any 1 on a damage die as a 2. You can take this feat more than once, choosing a different damage type each time."
+    },
+    {
+      "id": "fey_touched",
+      "name": "Fey Touched",
+      "category": "general",
+      "prerequisite": {
+        "minLevel": 4
+      },
+      "repeatable": false,
+      "description": "Increase Intelligence, Wisdom, or Charisma by 1, to a maximum of 20. You always have Misty Step and one level 1 Divination or Enchantment spell of your choice prepared. You can cast each of them once without a spell slot, regaining that use when you finish a Long Rest, and you can also cast them with spell slots. The ability increased by this feat is your spellcasting ability for them."
+    },
+    {
+      "id": "great_weapon_master",
+      "name": "Great Weapon Master",
+      "category": "general",
+      "prerequisite": {
+        "minLevel": 4,
+        "anyAbilityAtLeast": {
+          "strength": 13
+        }
+      },
+      "repeatable": false,
+      "description": "Increase Strength by 1, to a maximum of 20. When you hit a creature with a Heavy weapon as part of the Attack action, the attack deals extra damage equal to your Proficiency Bonus. Immediately after you score a Critical Hit with a melee weapon or reduce a creature to 0 Hit Points with one, you can make one attack with the same weapon as a Bonus Action."
+    },
+    {
+      "id": "heavily_armored",
+      "name": "Heavily Armored",
+      "category": "general",
+      "prerequisite": {
+        "minLevel": 4,
+        "armorTraining": "medium"
+      },
+      "repeatable": false,
+      "description": "Increase Constitution or Strength by 1, to a maximum of 20. You gain training with Heavy armor."
+    },
+    {
+      "id": "heavy_armor_master",
+      "name": "Heavy Armor Master",
+      "category": "general",
+      "prerequisite": {
+        "minLevel": 4,
+        "armorTraining": "heavy"
+      },
+      "repeatable": false,
+      "description": "Increase Constitution or Strength by 1, to a maximum of 20. While you wear Heavy armor, Bludgeoning, Piercing, and Slashing damage from an attack that hits you is reduced by your Proficiency Bonus."
+    },
+    {
+      "id": "inspiring_leader",
+      "name": "Inspiring Leader",
+      "category": "general",
+      "prerequisite": {
+        "minLevel": 4,
+        "anyAbilityAtLeast": {
+          "wisdom": 13,
+          "charisma": 13
+        }
+      },
+      "repeatable": false,
+      "description": "Increase Wisdom or Charisma by 1, to a maximum of 20. When you finish a Short or Long Rest, you can give an inspiring performance: up to six allies, which can include you, within {{distance:30ft}} who witness it gain Temporary Hit Points equal to your character level + the modifier of the ability increased by this feat."
+    },
+    {
+      "id": "keen_mind",
+      "name": "Keen Mind",
+      "category": "general",
+      "prerequisite": {
+        "minLevel": 4,
+        "anyAbilityAtLeast": {
+          "intelligence": 13
+        }
+      },
+      "repeatable": false,
+      "description": "Increase Intelligence by 1, to a maximum of 20. Choose Arcana, History, Investigation, Nature, or Religion: you gain proficiency in it, or Expertise if you already have proficiency. You can take the Study action as a Bonus Action."
+    },
+    {
+      "id": "lightly_armored",
+      "name": "Lightly Armored",
+      "category": "general",
+      "prerequisite": {
+        "minLevel": 4
+      },
+      "repeatable": false,
+      "description": "Increase Strength or Dexterity by 1, to a maximum of 20. You gain training with Light armor and Shields."
+    },
+    {
+      "id": "mage_slayer",
+      "name": "Mage Slayer",
+      "category": "general",
+      "prerequisite": {
+        "minLevel": 4
+      },
+      "repeatable": false,
+      "description": "Increase Strength or Dexterity by 1, to a maximum of 20. When you damage a creature that is concentrating, it has Disadvantage on the saving throw to maintain Concentration. When you fail an Intelligence, Wisdom, or Charisma saving throw, you can succeed instead; once you do, you can't again until you finish a Short or Long Rest."
+    },
+    {
+      "id": "martial_weapon_training",
+      "name": "Martial Weapon Training",
+      "category": "general",
+      "prerequisite": {
+        "minLevel": 4
+      },
+      "repeatable": false,
+      "description": "Increase Strength or Dexterity by 1, to a maximum of 20. You gain proficiency with Martial weapons."
+    },
+    {
+      "id": "medium_armor_master",
+      "name": "Medium Armor Master",
+      "category": "general",
+      "prerequisite": {
+        "minLevel": 4,
+        "armorTraining": "medium"
+      },
+      "repeatable": false,
+      "description": "Increase Strength or Dexterity by 1, to a maximum of 20. While you wear Medium armor, you can add up to 3, rather than 2, to your Armor Class from Dexterity if your Dexterity is 16 or higher."
+    },
+    {
+      "id": "moderately_armored",
+      "name": "Moderately Armored",
+      "category": "general",
+      "prerequisite": {
+        "minLevel": 4,
+        "armorTraining": "light"
+      },
+      "repeatable": false,
+      "description": "Increase Strength or Dexterity by 1, to a maximum of 20. You gain training with Medium armor."
+    },
+    {
+      "id": "mounted_combatant",
+      "name": "Mounted Combatant",
+      "category": "general",
+      "prerequisite": {
+        "minLevel": 4
+      },
+      "repeatable": false,
+      "description": "Increase Strength, Dexterity, or Wisdom by 1, to a maximum of 20. While mounted, you have Advantage on attack rolls against an unmounted creature within {{distance:5ft}} of your mount that is at least one size smaller than the mount. If your mount makes a Dexterity saving throw to take only half damage, it takes no damage on a success and half on a failure, while you ride it and neither of you is Incapacitated. While mounted and not Incapacitated, you can make an attack that hits your mount hit you instead."
+    },
+    {
+      "id": "observant",
+      "name": "Observant",
+      "category": "general",
+      "prerequisite": {
+        "minLevel": 4,
+        "anyAbilityAtLeast": {
+          "intelligence": 13,
+          "wisdom": 13
+        }
+      },
+      "repeatable": false,
+      "description": "Increase Intelligence or Wisdom by 1, to a maximum of 20. Choose Insight, Investigation, or Perception: you gain proficiency in it, or Expertise if you already have proficiency. You can take the Search action as a Bonus Action."
+    },
+    {
+      "id": "piercer",
+      "name": "Piercer",
+      "category": "general",
+      "prerequisite": {
+        "minLevel": 4
+      },
+      "repeatable": false,
+      "description": "Increase Strength or Dexterity by 1, to a maximum of 20. Once per turn, when you hit a creature with an attack that deals Piercing damage, you can reroll one of its damage dice and must use the new roll. When you score a Critical Hit that deals Piercing damage, you roll one additional damage die for the extra Piercing damage."
+    },
+    {
+      "id": "poisoner",
+      "name": "Poisoner",
+      "category": "general",
+      "prerequisite": {
+        "minLevel": 4
+      },
+      "repeatable": false,
+      "description": "Increase Dexterity or Intelligence by 1, to a maximum of 20, and gain proficiency with the Poisoner's Kit. Poison damage you deal ignores Resistance to Poison damage. With 1 hour of work and 50 GP of materials, you can make doses of poison equal to your Proficiency Bonus. As a Bonus Action, you can coat a weapon or ammunition with a dose for 1 minute or until it deals damage; a creature it hits makes a Constitution saving throw against DC 8 + the modifier of the ability increased by this feat + your Proficiency Bonus, taking 2d8 Poison damage and having the Poisoned condition until the end of your next turn on a failure."
+    },
+    {
+      "id": "polearm_master",
+      "name": "Polearm Master",
+      "category": "general",
+      "prerequisite": {
+        "minLevel": 4,
+        "anyAbilityAtLeast": {
+          "strength": 13,
+          "dexterity": 13
+        }
+      },
+      "repeatable": false,
+      "description": "Increase Strength or Dexterity by 1, to a maximum of 20. Immediately after you take the Attack action with a Quarterstaff, a Spear, or a weapon with the Heavy and Reach properties, you can make a Bonus Action attack with the weapon's opposite end, which deals Bludgeoning damage with a d4 damage die. While holding such a weapon, you can take a Reaction to make one melee attack against a creature that enters your reach."
+    },
+    {
+      "id": "resilient",
+      "name": "Resilient",
+      "category": "general",
+      "prerequisite": {
+        "minLevel": 4
+      },
+      "repeatable": false,
+      "description": "Increase one ability score in which you lack saving throw proficiency by 1, to a maximum of 20. You gain saving throw proficiency with that ability."
+    },
+    {
+      "id": "ritual_caster",
+      "name": "Ritual Caster",
+      "category": "general",
+      "prerequisite": {
+        "minLevel": 4,
+        "anyAbilityAtLeast": {
+          "intelligence": 13,
+          "wisdom": 13,
+          "charisma": 13
+        }
+      },
+      "repeatable": false,
+      "description": "Increase Intelligence, Wisdom, or Charisma by 1, to a maximum of 20. Choose level 1 spells with the Ritual tag equal to your Proficiency Bonus; you always have them prepared and can cast them with any spell slots you have, using the ability increased by this feat. Whenever your Proficiency Bonus increases, you can add another such spell. Once per Long Rest, you can cast a prepared Ritual spell at its normal casting time without expending a spell slot."
+    },
+    {
+      "id": "sentinel",
+      "name": "Sentinel",
+      "category": "general",
+      "prerequisite": {
+        "minLevel": 4,
+        "anyAbilityAtLeast": {
+          "strength": 13,
+          "dexterity": 13
+        }
+      },
+      "repeatable": false,
+      "description": "Increase Strength or Dexterity by 1, to a maximum of 20. Immediately after a creature within {{distance:5ft}} of you takes the Disengage action or hits a target other than you with an attack, you can make an Opportunity Attack against it. When you hit a creature with an Opportunity Attack, its Speed becomes 0 for the rest of the current turn."
+    },
+    {
+      "id": "shadow_touched",
+      "name": "Shadow Touched",
+      "category": "general",
+      "prerequisite": {
+        "minLevel": 4
+      },
+      "repeatable": false,
+      "description": "Increase Intelligence, Wisdom, or Charisma by 1, to a maximum of 20. You always have Invisibility and one level 1 Illusion or Necromancy spell of your choice prepared. You can cast each of them once without a spell slot, regaining that use when you finish a Long Rest, and you can also cast them with spell slots. The ability increased by this feat is your spellcasting ability for them."
+    },
+    {
+      "id": "sharpshooter",
+      "name": "Sharpshooter",
+      "category": "general",
+      "prerequisite": {
+        "minLevel": 4,
+        "anyAbilityAtLeast": {
+          "dexterity": 13
+        }
+      },
+      "repeatable": false,
+      "description": "Increase Dexterity by 1, to a maximum of 20. Your ranged weapon attacks ignore Half Cover and Three-Quarters Cover. Being within {{distance:5ft}} of an enemy does not give you Disadvantage on ranged weapon attack rolls, and attacking at long range does not impose Disadvantage on them."
+    },
+    {
+      "id": "shield_master",
+      "name": "Shield Master",
+      "category": "general",
+      "prerequisite": {
+        "minLevel": 4,
+        "armorTraining": "shields"
+      },
+      "repeatable": false,
+      "description": "Increase Strength by 1, to a maximum of 20. Once per turn, when you hit a creature within {{distance:5ft}} with a melee attack as part of the Attack action, you can bash it with your Shield: it makes a Strength saving throw against DC 8 + your Strength modifier + your Proficiency Bonus or is pushed {{distance:5ft}} or knocked Prone, your choice. While holding a Shield, if an effect lets you make a Dexterity saving throw for half damage, you can take a Reaction to take no damage on a success."
+    },
+    {
+      "id": "skill_expert",
+      "name": "Skill Expert",
+      "category": "general",
+      "prerequisite": {
+        "minLevel": 4
+      },
+      "repeatable": false,
+      "description": "Increase one ability score of your choice by 1, to a maximum of 20. You gain proficiency in one skill of your choice and Expertise in one skill in which you have proficiency but lack Expertise."
+    },
+    {
+      "id": "skulker",
+      "name": "Skulker",
+      "category": "general",
+      "prerequisite": {
+        "minLevel": 4,
+        "anyAbilityAtLeast": {
+          "dexterity": 13
+        }
+      },
+      "repeatable": false,
+      "description": "Increase Dexterity by 1, to a maximum of 20. You have Blindsight with a range of {{distance:10ft}}. You have Advantage on Dexterity (Stealth) checks made as part of the Hide action during combat. If you make an attack roll while hidden and miss, the attack doesn't reveal your location."
+    },
+    {
+      "id": "slasher",
+      "name": "Slasher",
+      "category": "general",
+      "prerequisite": {
+        "minLevel": 4
+      },
+      "repeatable": false,
+      "description": "Increase Strength or Dexterity by 1, to a maximum of 20. Once per turn, when you hit a creature with an attack that deals Slashing damage, you can reduce its Speed by {{distance:10ft}} until the start of your next turn. When you score a Critical Hit that deals Slashing damage, the target has Disadvantage on attack rolls until the start of your next turn."
+    },
+    {
+      "id": "speedy",
+      "name": "Speedy",
+      "category": "general",
+      "prerequisite": {
+        "minLevel": 4,
+        "anyAbilityAtLeast": {
+          "dexterity": 13,
+          "constitution": 13
+        }
+      },
+      "repeatable": false,
+      "description": "Increase Dexterity or Constitution by 1, to a maximum of 20. Your Speed increases by {{distance:10ft}}. When you take the Dash action on your turn, Difficult Terrain doesn't cost you extra movement for the rest of that turn. Opportunity Attacks against you have Disadvantage."
+    },
+    {
+      "id": "spell_sniper",
+      "name": "Spell Sniper",
+      "category": "general",
+      "prerequisite": {
+        "minLevel": 4,
+        "anyFeature": [
+          "Spellcasting",
+          "Pact Magic"
+        ]
+      },
+      "repeatable": false,
+      "description": "Increase Intelligence, Wisdom, or Charisma by 1, to a maximum of 20. Your spell attacks ignore Half Cover and Three-Quarters Cover, and being within {{distance:5ft}} of an enemy does not give you Disadvantage on spell attack rolls. A spell with a range of at least {{distance:10ft}} that requires an attack roll has its range increased by {{distance:60ft}}."
+    },
+    {
+      "id": "telekinetic",
+      "name": "Telekinetic",
+      "category": "general",
+      "prerequisite": {
+        "minLevel": 4
+      },
+      "repeatable": false,
+      "description": "Increase Intelligence, Wisdom, or Charisma by 1, to a maximum of 20. You learn Mage Hand and can cast it without Verbal or Somatic components; you can make the hand Invisible, and its range and the distance it can be from you each increase by {{distance:30ft}}. As a Bonus Action, you can shove a creature you can see within {{distance:30ft}}: it makes a Strength saving throw against DC 8 + the modifier of the ability increased by this feat + your Proficiency Bonus or is moved {{distance:5ft}} toward or away from you. The increased ability is your spellcasting ability for this feat."
+    },
+    {
+      "id": "telepathic",
+      "name": "Telepathic",
+      "category": "general",
+      "prerequisite": {
+        "minLevel": 4
+      },
+      "repeatable": false,
+      "description": "Increase Intelligence, Wisdom, or Charisma by 1, to a maximum of 20. You can speak telepathically to any creature you can see within {{distance:60ft}}; it understands you only if it knows the language you use and can't reply telepathically. You always have Detect Thoughts prepared and can cast it once without a spell slot or components, regaining that use when you finish a Long Rest; you can also cast it with spell slots. The ability increased by this feat is your spellcasting ability for it."
+    },
+    {
+      "id": "war_caster",
+      "name": "War Caster",
+      "category": "general",
+      "prerequisite": {
+        "minLevel": 4,
+        "anyFeature": [
+          "Spellcasting",
+          "Pact Magic"
+        ]
+      },
+      "repeatable": false,
+      "description": "Increase Intelligence, Wisdom, or Charisma by 1, to a maximum of 20. You have Advantage on Constitution saving throws to maintain Concentration. When a creature provokes an Opportunity Attack from you by leaving your reach, you can take a Reaction to cast a spell at it instead, if the spell has a casting time of one action and targets only that creature. You can perform the Somatic components of spells while holding weapons or a Shield."
+    },
+    {
+      "id": "weapon_master",
+      "name": "Weapon Master",
+      "category": "general",
+      "prerequisite": {
+        "minLevel": 4
+      },
+      "repeatable": false,
+      "description": "Increase Strength or Dexterity by 1, to a maximum of 20. You can use the mastery property of one kind of Simple or Martial weapon of your choice that you are proficient with. Whenever you finish a Long Rest, you can change the kind of weapon."
+    },
+    {
+      "id": "boon_of_energy_resistance",
+      "name": "Boon of Energy Resistance",
+      "category": "epic_boon",
+      "prerequisite": {
+        "minLevel": 19
+      },
+      "repeatable": false,
+      "description": "Increase one ability score by 1, to a maximum of 30. You have Resistance to two damage types of your choice among Acid, Cold, Fire, Lightning, Necrotic, Poison, Psychic, Radiant, and Thunder; you can change them whenever you finish a Long Rest. When you take damage of one of those types, you can take a Reaction to direct damage of the same type at another creature you can see within {{distance:60ft}} that isn't behind Total Cover: it makes a Dexterity saving throw against DC 8 + your Constitution modifier + your Proficiency Bonus, taking 2d12 + your Constitution modifier damage of that type on a failure."
+    },
+    {
+      "id": "boon_of_fortitude",
+      "name": "Boon of Fortitude",
+      "category": "epic_boon",
+      "prerequisite": {
+        "minLevel": 19
+      },
+      "repeatable": false,
+      "description": "Increase one ability score by 1, to a maximum of 30. Your Hit Point maximum increases by 40. Whenever you regain Hit Points, you can regain extra Hit Points equal to your Constitution modifier; once you do, you can't again until the start of your next turn."
+    },
+    {
+      "id": "boon_of_recovery",
+      "name": "Boon of Recovery",
+      "category": "epic_boon",
+      "prerequisite": {
+        "minLevel": 19
+      },
+      "repeatable": false,
+      "description": "Increase one ability score by 1, to a maximum of 30. When you would be reduced to 0 Hit Points, you can drop to 1 Hit Point instead and regain Hit Points equal to half your Hit Point maximum; once you do, you can't again until you finish a Long Rest. You also have a pool of ten d10s: as a Bonus Action, you can expend any number of them, roll them, and regain Hit Points equal to the total. You regain all expended dice when you finish a Long Rest."
+    },
+    {
+      "id": "boon_of_skill",
+      "name": "Boon of Skill",
+      "category": "epic_boon",
+      "prerequisite": {
+        "minLevel": 19
+      },
+      "repeatable": false,
+      "description": "Increase one ability score by 1, to a maximum of 30. You gain proficiency in all skills, and Expertise in one skill of your choice that lacks it."
+    },
+    {
+      "id": "boon_of_speed",
+      "name": "Boon of Speed",
+      "category": "epic_boon",
+      "prerequisite": {
+        "minLevel": 19
+      },
+      "repeatable": false,
+      "description": "Increase one ability score by 1, to a maximum of 30. As a Bonus Action, you can take the Disengage action, which also ends the Grappled condition on you. Your Speed increases by {{distance:30ft}}."
+    }
+  ],
+  "featureChoices": {
+    "optionSources": {
+      "fighting_styles_2024": [
+        {
+          "id": "blind_fighting",
+          "name": "Blind Fighting",
+          "description": "Gain Blindsight out to {{distance:10ft}}."
+        },
+        {
+          "id": "dueling",
+          "name": "Dueling",
+          "description": "Gain +2 damage with a one-handed Melee weapon when you hold no other weapon."
+        },
+        {
+          "id": "interception",
+          "name": "Interception",
+          "description": "Use a Reaction to reduce damage to a nearby ally by 1d10 + Proficiency Bonus."
+        },
+        {
+          "id": "protection",
+          "name": "Protection",
+          "description": "Use a Reaction and your Shield to give Disadvantage to attacks against a nearby ally."
+        },
+        {
+          "id": "thrown_weapon_fighting",
+          "name": "Thrown Weapon Fighting",
+          "description": "Gain +2 damage on ranged attacks with Thrown weapons."
+        },
+        {
+          "id": "unarmed_fighting",
+          "name": "Unarmed Fighting",
+          "description": "Unarmed Strikes deal 1d6 or 1d8 + Strength; damage a creature you have Grappled."
+        }
+      ],
+      "paladin_fighting_styles_2024": [
+        {
+          "id": "blind_fighting",
+          "name": "Blind Fighting",
+          "description": "Gain Blindsight out to {{distance:10ft}}."
+        },
+        {
+          "id": "dueling",
+          "name": "Dueling",
+          "description": "Gain +2 damage with a one-handed Melee weapon when you hold no other weapon."
+        },
+        {
+          "id": "interception",
+          "name": "Interception",
+          "description": "Use a Reaction to reduce damage to a nearby ally by 1d10 + Proficiency Bonus."
+        },
+        {
+          "id": "protection",
+          "name": "Protection",
+          "description": "Use a Reaction and your Shield to give Disadvantage to attacks against a nearby ally."
+        },
+        {
+          "id": "thrown_weapon_fighting",
+          "name": "Thrown Weapon Fighting",
+          "description": "Gain +2 damage on ranged attacks with Thrown weapons."
+        },
+        {
+          "id": "unarmed_fighting",
+          "name": "Unarmed Fighting",
+          "description": "Unarmed Strikes deal 1d6 or 1d8 + Strength; damage a creature you have Grappled."
+        }
+      ],
+      "ranger_fighting_styles_2024": [
+        {
+          "id": "blind_fighting",
+          "name": "Blind Fighting",
+          "description": "Gain Blindsight out to {{distance:10ft}}."
+        },
+        {
+          "id": "dueling",
+          "name": "Dueling",
+          "description": "Gain +2 damage with a one-handed Melee weapon when you hold no other weapon."
+        },
+        {
+          "id": "interception",
+          "name": "Interception",
+          "description": "Use a Reaction to reduce damage to a nearby ally by 1d10 + Proficiency Bonus."
+        },
+        {
+          "id": "protection",
+          "name": "Protection",
+          "description": "Use a Reaction and your Shield to give Disadvantage to attacks against a nearby ally."
+        },
+        {
+          "id": "thrown_weapon_fighting",
+          "name": "Thrown Weapon Fighting",
+          "description": "Gain +2 damage on ranged attacks with Thrown weapons."
+        },
+        {
+          "id": "unarmed_fighting",
+          "name": "Unarmed Fighting",
+          "description": "Unarmed Strikes deal 1d6 or 1d8 + Strength; damage a creature you have Grappled."
+        }
+      ],
+      "elemental_adept_damage_types_2024": [
+        {
+          "id": "acid",
+          "name": "Acid"
+        },
+        {
+          "id": "cold",
+          "name": "Cold"
+        },
+        {
+          "id": "fire",
+          "name": "Fire"
+        },
+        {
+          "id": "lightning",
+          "name": "Lightning"
+        },
+        {
+          "id": "thunder",
+          "name": "Thunder"
+        }
+      ],
+      "energy_resistance_damage_types_2024": [
+        {
+          "id": "acid",
+          "name": "Acid"
+        },
+        {
+          "id": "cold",
+          "name": "Cold"
+        },
+        {
+          "id": "fire",
+          "name": "Fire"
+        },
+        {
+          "id": "lightning",
+          "name": "Lightning"
+        },
+        {
+          "id": "necrotic",
+          "name": "Necrotic"
+        },
+        {
+          "id": "poison",
+          "name": "Poison"
+        },
+        {
+          "id": "psychic",
+          "name": "Psychic"
+        },
+        {
+          "id": "radiant",
+          "name": "Radiant"
+        },
+        {
+          "id": "thunder",
+          "name": "Thunder"
+        }
+      ]
+    },
+    "feats": {
+      "Actor": {
+        "choices": [
+          {
+            "id": "ability_increase",
+            "type": "ability",
+            "count": 1,
+            "options": [
+              {
+                "id": "charisma",
+                "name": "Charisma"
+              }
+            ],
+            "increase": 1,
+            "maximum": 20
+          }
+        ]
+      },
+      "Athlete": {
+        "choices": [
+          {
+            "id": "ability_increase",
+            "type": "ability",
+            "count": 1,
+            "options": [
+              {
+                "id": "strength",
+                "name": "Strength"
+              },
+              {
+                "id": "dexterity",
+                "name": "Dexterity"
+              }
+            ],
+            "increase": 1,
+            "maximum": 20
+          }
+        ]
+      },
+      "Charger": {
+        "choices": [
+          {
+            "id": "ability_increase",
+            "type": "ability",
+            "count": 1,
+            "options": [
+              {
+                "id": "strength",
+                "name": "Strength"
+              },
+              {
+                "id": "dexterity",
+                "name": "Dexterity"
+              }
+            ],
+            "increase": 1,
+            "maximum": 20
+          }
+        ]
+      },
+      "Chef": {
+        "choices": [
+          {
+            "id": "ability_increase",
+            "type": "ability",
+            "count": 1,
+            "options": [
+              {
+                "id": "constitution",
+                "name": "Constitution"
+              },
+              {
+                "id": "wisdom",
+                "name": "Wisdom"
+              }
+            ],
+            "increase": 1,
+            "maximum": 20
+          },
+          {
+            "id": "cooks_utensils",
+            "type": "tool",
+            "count": 1,
+            "options": [
+              {
+                "id": "cook_s_utensils",
+                "name": "Cook's Utensils"
+              }
+            ],
+            "granted": true
+          }
+        ]
+      },
+      "Crossbow Expert": {
+        "choices": [
+          {
+            "id": "ability_increase",
+            "type": "ability",
+            "count": 1,
+            "options": [
+              {
+                "id": "dexterity",
+                "name": "Dexterity"
+              }
+            ],
+            "increase": 1,
+            "maximum": 20
+          }
+        ]
+      },
+      "Crusher": {
+        "choices": [
+          {
+            "id": "ability_increase",
+            "type": "ability",
+            "count": 1,
+            "options": [
+              {
+                "id": "strength",
+                "name": "Strength"
+              },
+              {
+                "id": "constitution",
+                "name": "Constitution"
+              }
+            ],
+            "increase": 1,
+            "maximum": 20
+          }
+        ]
+      },
+      "Defensive Duelist": {
+        "choices": [
+          {
+            "id": "ability_increase",
+            "type": "ability",
+            "count": 1,
+            "options": [
+              {
+                "id": "dexterity",
+                "name": "Dexterity"
+              }
+            ],
+            "increase": 1,
+            "maximum": 20
+          }
+        ]
+      },
+      "Dual Wielder": {
+        "choices": [
+          {
+            "id": "ability_increase",
+            "type": "ability",
+            "count": 1,
+            "options": [
+              {
+                "id": "strength",
+                "name": "Strength"
+              },
+              {
+                "id": "dexterity",
+                "name": "Dexterity"
+              }
+            ],
+            "increase": 1,
+            "maximum": 20
+          }
+        ]
+      },
+      "Durable": {
+        "choices": [
+          {
+            "id": "ability_increase",
+            "type": "ability",
+            "count": 1,
+            "options": [
+              {
+                "id": "constitution",
+                "name": "Constitution"
+              }
+            ],
+            "increase": 1,
+            "maximum": 20
+          }
+        ]
+      },
+      "Elemental Adept": {
+        "choices": [
+          {
+            "id": "ability_increase",
+            "type": "ability",
+            "count": 1,
+            "options": [
+              {
+                "id": "intelligence",
+                "name": "Intelligence"
+              },
+              {
+                "id": "wisdom",
+                "name": "Wisdom"
+              },
+              {
+                "id": "charisma",
+                "name": "Charisma"
+              }
+            ],
+            "increase": 1,
+            "maximum": 20
+          },
+          {
+            "id": "damage_type",
+            "type": "damageType",
+            "count": 1,
+            "optionsSource": "elemental_adept_damage_types_2024"
+          }
+        ]
+      },
+      "Fey Touched": {
+        "choices": [
+          {
+            "id": "ability_increase",
+            "type": "ability",
+            "count": 1,
+            "options": [
+              {
+                "id": "intelligence",
+                "name": "Intelligence"
+              },
+              {
+                "id": "wisdom",
+                "name": "Wisdom"
+              },
+              {
+                "id": "charisma",
+                "name": "Charisma"
+              }
+            ],
+            "increase": 1,
+            "maximum": 20
+          },
+          {
+            "id": "misty_step",
+            "type": "spell",
+            "count": 1,
+            "options": [
+              {
+                "id": "Misty Step",
+                "name": "Misty Step"
+              }
+            ],
+            "granted": true
+          },
+          {
+            "id": "fey_spell",
+            "type": "spell",
+            "count": 1,
+            "spellClass": "any",
+            "spellLevel": 1,
+            "spellSchools": [
+              "divination",
+              "enchantment"
+            ]
+          }
+        ]
+      },
+      "Great Weapon Master": {
+        "choices": [
+          {
+            "id": "ability_increase",
+            "type": "ability",
+            "count": 1,
+            "options": [
+              {
+                "id": "strength",
+                "name": "Strength"
+              }
+            ],
+            "increase": 1,
+            "maximum": 20
+          }
+        ]
+      },
+      "Heavily Armored": {
+        "choices": [
+          {
+            "id": "ability_increase",
+            "type": "ability",
+            "count": 1,
+            "options": [
+              {
+                "id": "constitution",
+                "name": "Constitution"
+              },
+              {
+                "id": "strength",
+                "name": "Strength"
+              }
+            ],
+            "increase": 1,
+            "maximum": 20
+          },
+          {
+            "id": "armor_training",
+            "type": "armor_proficiency",
+            "count": 1,
+            "options": [
+              {
+                "id": "heavy_armor",
+                "name": "Heavy armor"
+              }
+            ],
+            "granted": true
+          }
+        ]
+      },
+      "Heavy Armor Master": {
+        "choices": [
+          {
+            "id": "ability_increase",
+            "type": "ability",
+            "count": 1,
+            "options": [
+              {
+                "id": "constitution",
+                "name": "Constitution"
+              },
+              {
+                "id": "strength",
+                "name": "Strength"
+              }
+            ],
+            "increase": 1,
+            "maximum": 20
+          }
+        ]
+      },
+      "Inspiring Leader": {
+        "choices": [
+          {
+            "id": "ability_increase",
+            "type": "ability",
+            "count": 1,
+            "options": [
+              {
+                "id": "wisdom",
+                "name": "Wisdom"
+              },
+              {
+                "id": "charisma",
+                "name": "Charisma"
+              }
+            ],
+            "increase": 1,
+            "maximum": 20
+          }
+        ]
+      },
+      "Keen Mind": {
+        "choices": [
+          {
+            "id": "ability_increase",
+            "type": "ability",
+            "count": 1,
+            "options": [
+              {
+                "id": "intelligence",
+                "name": "Intelligence"
+              }
+            ],
+            "increase": 1,
+            "maximum": 20
+          },
+          {
+            "id": "lore_knowledge",
+            "type": "skill_or_expertise",
+            "count": 1,
+            "options": [
+              {
+                "id": "arcana",
+                "name": "Arcana"
+              },
+              {
+                "id": "history",
+                "name": "History"
+              },
+              {
+                "id": "investigation",
+                "name": "Investigation"
+              },
+              {
+                "id": "nature",
+                "name": "Nature"
+              },
+              {
+                "id": "religion",
+                "name": "Religion"
+              }
+            ]
+          }
+        ]
+      },
+      "Lightly Armored": {
+        "choices": [
+          {
+            "id": "ability_increase",
+            "type": "ability",
+            "count": 1,
+            "options": [
+              {
+                "id": "strength",
+                "name": "Strength"
+              },
+              {
+                "id": "dexterity",
+                "name": "Dexterity"
+              }
+            ],
+            "increase": 1,
+            "maximum": 20
+          },
+          {
+            "id": "armor_training",
+            "type": "armor_proficiency",
+            "count": 2,
+            "options": [
+              {
+                "id": "light_armor",
+                "name": "Light armor"
+              },
+              {
+                "id": "shields",
+                "name": "Shields"
+              }
+            ],
+            "granted": true
+          }
+        ]
+      },
+      "Mage Slayer": {
+        "choices": [
+          {
+            "id": "ability_increase",
+            "type": "ability",
+            "count": 1,
+            "options": [
+              {
+                "id": "strength",
+                "name": "Strength"
+              },
+              {
+                "id": "dexterity",
+                "name": "Dexterity"
+              }
+            ],
+            "increase": 1,
+            "maximum": 20
+          }
+        ]
+      },
+      "Martial Weapon Training": {
+        "choices": [
+          {
+            "id": "ability_increase",
+            "type": "ability",
+            "count": 1,
+            "options": [
+              {
+                "id": "strength",
+                "name": "Strength"
+              },
+              {
+                "id": "dexterity",
+                "name": "Dexterity"
+              }
+            ],
+            "increase": 1,
+            "maximum": 20
+          },
+          {
+            "id": "weapon_training",
+            "type": "weapon_proficiency",
+            "count": 1,
+            "options": [
+              {
+                "id": "martial_weapons",
+                "name": "Martial weapons"
+              }
+            ],
+            "granted": true
+          }
+        ]
+      },
+      "Medium Armor Master": {
+        "choices": [
+          {
+            "id": "ability_increase",
+            "type": "ability",
+            "count": 1,
+            "options": [
+              {
+                "id": "strength",
+                "name": "Strength"
+              },
+              {
+                "id": "dexterity",
+                "name": "Dexterity"
+              }
+            ],
+            "increase": 1,
+            "maximum": 20
+          }
+        ]
+      },
+      "Moderately Armored": {
+        "choices": [
+          {
+            "id": "ability_increase",
+            "type": "ability",
+            "count": 1,
+            "options": [
+              {
+                "id": "strength",
+                "name": "Strength"
+              },
+              {
+                "id": "dexterity",
+                "name": "Dexterity"
+              }
+            ],
+            "increase": 1,
+            "maximum": 20
+          },
+          {
+            "id": "armor_training",
+            "type": "armor_proficiency",
+            "count": 1,
+            "options": [
+              {
+                "id": "medium_armor",
+                "name": "Medium armor"
+              }
+            ],
+            "granted": true
+          }
+        ]
+      },
+      "Mounted Combatant": {
+        "choices": [
+          {
+            "id": "ability_increase",
+            "type": "ability",
+            "count": 1,
+            "options": [
+              {
+                "id": "strength",
+                "name": "Strength"
+              },
+              {
+                "id": "dexterity",
+                "name": "Dexterity"
+              },
+              {
+                "id": "wisdom",
+                "name": "Wisdom"
+              }
+            ],
+            "increase": 1,
+            "maximum": 20
+          }
+        ]
+      },
+      "Observant": {
+        "choices": [
+          {
+            "id": "ability_increase",
+            "type": "ability",
+            "count": 1,
+            "options": [
+              {
+                "id": "intelligence",
+                "name": "Intelligence"
+              },
+              {
+                "id": "wisdom",
+                "name": "Wisdom"
+              }
+            ],
+            "increase": 1,
+            "maximum": 20
+          },
+          {
+            "id": "keen_observer",
+            "type": "skill_or_expertise",
+            "count": 1,
+            "options": [
+              {
+                "id": "insight",
+                "name": "Insight"
+              },
+              {
+                "id": "investigation",
+                "name": "Investigation"
+              },
+              {
+                "id": "perception",
+                "name": "Perception"
+              }
+            ]
+          }
+        ]
+      },
+      "Piercer": {
+        "choices": [
+          {
+            "id": "ability_increase",
+            "type": "ability",
+            "count": 1,
+            "options": [
+              {
+                "id": "strength",
+                "name": "Strength"
+              },
+              {
+                "id": "dexterity",
+                "name": "Dexterity"
+              }
+            ],
+            "increase": 1,
+            "maximum": 20
+          }
+        ]
+      },
+      "Poisoner": {
+        "choices": [
+          {
+            "id": "ability_increase",
+            "type": "ability",
+            "count": 1,
+            "options": [
+              {
+                "id": "dexterity",
+                "name": "Dexterity"
+              },
+              {
+                "id": "intelligence",
+                "name": "Intelligence"
+              }
+            ],
+            "increase": 1,
+            "maximum": 20
+          },
+          {
+            "id": "poisoners_kit",
+            "type": "tool",
+            "count": 1,
+            "options": [
+              {
+                "id": "poisoner_s_kit",
+                "name": "Poisoner's Kit"
+              }
+            ],
+            "granted": true
+          }
+        ]
+      },
+      "Polearm Master": {
+        "choices": [
+          {
+            "id": "ability_increase",
+            "type": "ability",
+            "count": 1,
+            "options": [
+              {
+                "id": "strength",
+                "name": "Strength"
+              },
+              {
+                "id": "dexterity",
+                "name": "Dexterity"
+              }
+            ],
+            "increase": 1,
+            "maximum": 20
+          }
+        ]
+      },
+      "Resilient": {
+        "choices": [
+          {
+            "id": "ability_increase",
+            "type": "ability",
+            "count": 1,
+            "options": [
+              {
+                "id": "strength",
+                "name": "Strength"
+              },
+              {
+                "id": "dexterity",
+                "name": "Dexterity"
+              },
+              {
+                "id": "constitution",
+                "name": "Constitution"
+              },
+              {
+                "id": "intelligence",
+                "name": "Intelligence"
+              },
+              {
+                "id": "wisdom",
+                "name": "Wisdom"
+              },
+              {
+                "id": "charisma",
+                "name": "Charisma"
+              }
+            ],
+            "increase": 1,
+            "maximum": 20,
+            "grantsSavingThrow": true
+          }
+        ]
+      },
+      "Ritual Caster": {
+        "choices": [
+          {
+            "id": "ability_increase",
+            "type": "ability",
+            "count": 1,
+            "options": [
+              {
+                "id": "intelligence",
+                "name": "Intelligence"
+              },
+              {
+                "id": "wisdom",
+                "name": "Wisdom"
+              },
+              {
+                "id": "charisma",
+                "name": "Charisma"
+              }
+            ],
+            "increase": 1,
+            "maximum": 20
+          },
+          {
+            "id": "ritual_spells",
+            "type": "spell",
+            "spellClass": "any",
+            "spellLevel": 1,
+            "ritualOnly": true,
+            "countByLevel": {
+              "1": 2,
+              "5": 1,
+              "9": 1,
+              "13": 1,
+              "17": 1
+            }
+          }
+        ]
+      },
+      "Sentinel": {
+        "choices": [
+          {
+            "id": "ability_increase",
+            "type": "ability",
+            "count": 1,
+            "options": [
+              {
+                "id": "strength",
+                "name": "Strength"
+              },
+              {
+                "id": "dexterity",
+                "name": "Dexterity"
+              }
+            ],
+            "increase": 1,
+            "maximum": 20
+          }
+        ]
+      },
+      "Shadow Touched": {
+        "choices": [
+          {
+            "id": "ability_increase",
+            "type": "ability",
+            "count": 1,
+            "options": [
+              {
+                "id": "intelligence",
+                "name": "Intelligence"
+              },
+              {
+                "id": "wisdom",
+                "name": "Wisdom"
+              },
+              {
+                "id": "charisma",
+                "name": "Charisma"
+              }
+            ],
+            "increase": 1,
+            "maximum": 20
+          },
+          {
+            "id": "invisibility",
+            "type": "spell",
+            "count": 1,
+            "options": [
+              {
+                "id": "Invisibility",
+                "name": "Invisibility"
+              }
+            ],
+            "granted": true
+          },
+          {
+            "id": "shadow_spell",
+            "type": "spell",
+            "count": 1,
+            "spellClass": "any",
+            "spellLevel": 1,
+            "spellSchools": [
+              "illusion",
+              "necromancy"
+            ]
+          }
+        ]
+      },
+      "Sharpshooter": {
+        "choices": [
+          {
+            "id": "ability_increase",
+            "type": "ability",
+            "count": 1,
+            "options": [
+              {
+                "id": "dexterity",
+                "name": "Dexterity"
+              }
+            ],
+            "increase": 1,
+            "maximum": 20
+          }
+        ]
+      },
+      "Shield Master": {
+        "choices": [
+          {
+            "id": "ability_increase",
+            "type": "ability",
+            "count": 1,
+            "options": [
+              {
+                "id": "strength",
+                "name": "Strength"
+              }
+            ],
+            "increase": 1,
+            "maximum": 20
+          }
+        ]
+      },
+      "Skill Expert": {
+        "choices": [
+          {
+            "id": "ability_increase",
+            "type": "ability",
+            "count": 1,
+            "increase": 1,
+            "maximum": 20
+          },
+          {
+            "id": "skill",
+            "type": "skill",
+            "count": 1
+          },
+          {
+            "id": "expertise",
+            "type": "skill_expertise",
+            "count": 1
+          }
+        ]
+      },
+      "Skulker": {
+        "choices": [
+          {
+            "id": "ability_increase",
+            "type": "ability",
+            "count": 1,
+            "options": [
+              {
+                "id": "dexterity",
+                "name": "Dexterity"
+              }
+            ],
+            "increase": 1,
+            "maximum": 20
+          }
+        ]
+      },
+      "Slasher": {
+        "choices": [
+          {
+            "id": "ability_increase",
+            "type": "ability",
+            "count": 1,
+            "options": [
+              {
+                "id": "strength",
+                "name": "Strength"
+              },
+              {
+                "id": "dexterity",
+                "name": "Dexterity"
+              }
+            ],
+            "increase": 1,
+            "maximum": 20
+          }
+        ]
+      },
+      "Speedy": {
+        "choices": [
+          {
+            "id": "ability_increase",
+            "type": "ability",
+            "count": 1,
+            "options": [
+              {
+                "id": "dexterity",
+                "name": "Dexterity"
+              },
+              {
+                "id": "constitution",
+                "name": "Constitution"
+              }
+            ],
+            "increase": 1,
+            "maximum": 20
+          }
+        ]
+      },
+      "Spell Sniper": {
+        "choices": [
+          {
+            "id": "ability_increase",
+            "type": "ability",
+            "count": 1,
+            "options": [
+              {
+                "id": "intelligence",
+                "name": "Intelligence"
+              },
+              {
+                "id": "wisdom",
+                "name": "Wisdom"
+              },
+              {
+                "id": "charisma",
+                "name": "Charisma"
+              }
+            ],
+            "increase": 1,
+            "maximum": 20
+          }
+        ]
+      },
+      "Telekinetic": {
+        "choices": [
+          {
+            "id": "ability_increase",
+            "type": "ability",
+            "count": 1,
+            "options": [
+              {
+                "id": "intelligence",
+                "name": "Intelligence"
+              },
+              {
+                "id": "wisdom",
+                "name": "Wisdom"
+              },
+              {
+                "id": "charisma",
+                "name": "Charisma"
+              }
+            ],
+            "increase": 1,
+            "maximum": 20
+          },
+          {
+            "id": "mage_hand",
+            "type": "cantrip",
+            "count": 1,
+            "options": [
+              {
+                "id": "Mage Hand",
+                "name": "Mage Hand"
+              }
+            ],
+            "granted": true
+          }
+        ]
+      },
+      "Telepathic": {
+        "choices": [
+          {
+            "id": "ability_increase",
+            "type": "ability",
+            "count": 1,
+            "options": [
+              {
+                "id": "intelligence",
+                "name": "Intelligence"
+              },
+              {
+                "id": "wisdom",
+                "name": "Wisdom"
+              },
+              {
+                "id": "charisma",
+                "name": "Charisma"
+              }
+            ],
+            "increase": 1,
+            "maximum": 20
+          },
+          {
+            "id": "detect_thoughts",
+            "type": "spell",
+            "count": 1,
+            "options": [
+              {
+                "id": "Detect Thoughts",
+                "name": "Detect Thoughts"
+              }
+            ],
+            "granted": true
+          }
+        ]
+      },
+      "War Caster": {
+        "choices": [
+          {
+            "id": "ability_increase",
+            "type": "ability",
+            "count": 1,
+            "options": [
+              {
+                "id": "intelligence",
+                "name": "Intelligence"
+              },
+              {
+                "id": "wisdom",
+                "name": "Wisdom"
+              },
+              {
+                "id": "charisma",
+                "name": "Charisma"
+              }
+            ],
+            "increase": 1,
+            "maximum": 20
+          }
+        ]
+      },
+      "Weapon Master": {
+        "choices": [
+          {
+            "id": "ability_increase",
+            "type": "ability",
+            "count": 1,
+            "options": [
+              {
+                "id": "strength",
+                "name": "Strength"
+              },
+              {
+                "id": "dexterity",
+                "name": "Dexterity"
+              }
+            ],
+            "increase": 1,
+            "maximum": 20
+          },
+          {
+            "id": "weapon_mastery",
+            "type": "weapon",
+            "count": 1,
+            "optionsSource": "weapon_mastery_proficient_2024",
+            "replaceOneOnLongRest": true
+          }
+        ]
+      },
+      "Boon of Energy Resistance": {
+        "choices": [
+          {
+            "id": "ability_increase",
+            "type": "ability",
+            "count": 1,
+            "increase": 1,
+            "maximum": 30
+          },
+          {
+            "id": "damage_types",
+            "type": "damageType",
+            "count": 2,
+            "optionsSource": "energy_resistance_damage_types_2024",
+            "replaceAllOnLongRest": true
+          }
+        ]
+      },
+      "Boon of Fortitude": {
+        "choices": [
+          {
+            "id": "ability_increase",
+            "type": "ability",
+            "count": 1,
+            "increase": 1,
+            "maximum": 30
+          }
+        ]
+      },
+      "Boon of Recovery": {
+        "choices": [
+          {
+            "id": "ability_increase",
+            "type": "ability",
+            "count": 1,
+            "increase": 1,
+            "maximum": 30
+          }
+        ]
+      },
+      "Boon of Skill": {
+        "choices": [
+          {
+            "id": "ability_increase",
+            "type": "ability",
+            "count": 1,
+            "increase": 1,
+            "maximum": 30
+          },
+          {
+            "id": "all_skills",
+            "type": "skill",
+            "count": 18,
+            "options": [
+              {
+                "id": "acrobatics",
+                "name": "Acrobatics"
+              },
+              {
+                "id": "animal_handling",
+                "name": "Animal Handling"
+              },
+              {
+                "id": "arcana",
+                "name": "Arcana"
+              },
+              {
+                "id": "athletics",
+                "name": "Athletics"
+              },
+              {
+                "id": "deception",
+                "name": "Deception"
+              },
+              {
+                "id": "history",
+                "name": "History"
+              },
+              {
+                "id": "insight",
+                "name": "Insight"
+              },
+              {
+                "id": "intimidation",
+                "name": "Intimidation"
+              },
+              {
+                "id": "investigation",
+                "name": "Investigation"
+              },
+              {
+                "id": "medicine",
+                "name": "Medicine"
+              },
+              {
+                "id": "nature",
+                "name": "Nature"
+              },
+              {
+                "id": "perception",
+                "name": "Perception"
+              },
+              {
+                "id": "performance",
+                "name": "Performance"
+              },
+              {
+                "id": "persuasion",
+                "name": "Persuasion"
+              },
+              {
+                "id": "religion",
+                "name": "Religion"
+              },
+              {
+                "id": "sleight_of_hand",
+                "name": "Sleight of Hand"
+              },
+              {
+                "id": "stealth",
+                "name": "Stealth"
+              },
+              {
+                "id": "survival",
+                "name": "Survival"
+              }
+            ],
+            "granted": true
+          },
+          {
+            "id": "expertise",
+            "type": "skill_expertise",
+            "count": 1
+          }
+        ]
+      },
+      "Boon of Speed": {
+        "choices": [
+          {
+            "id": "ability_increase",
+            "type": "ability",
+            "count": 1,
+            "increase": 1,
+            "maximum": 30
+          }
+        ]
+      }
+    }
+  },
+  "featureUsages": {
+    "resources": {
+      "2024_mage_slayer": {
+        "name": "Guarded Mind",
+        "max": "1",
+        "recharge": "short_rest"
+      },
+      "2024_ritual_caster": {
+        "name": "Quick Ritual",
+        "max": "1",
+        "recharge": "long_rest"
+      },
+      "2024_telepathic": {
+        "name": "Detect Thoughts (Telepathic)",
+        "max": "1",
+        "recharge": "long_rest"
+      },
+      "2024_boon_of_recovery": {
+        "name": "Recover Vitality",
+        "max": "10",
+        "recharge": "long_rest"
+      }
+    },
+    "feats": {
+      "Mage Slayer": {
+        "resourceId": "2024_mage_slayer"
+      },
+      "Ritual Caster": {
+        "resourceId": "2024_ritual_caster"
+      },
+      "Telepathic": {
+        "resourceId": "2024_telepathic"
+      },
+      "Boon of Recovery": {
+        "resourceId": "2024_boon_of_recovery"
+      }
+    }
+  }
+}

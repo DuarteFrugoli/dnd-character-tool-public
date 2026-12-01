@@ -1,0 +1,218 @@
+{
+  "Barbarian": {
+    "Path of the Berserker": {
+      "name": "Pfad des Berserkers",
+      "description": "Verwandle deine Wut in einen unaufhaltsamen Angriff. Rücksichtslose Angriffe können zusätzlichen Raserei-Schaden verursachen; spätere Merkmale stärken deine Entschlossenheit, lassen dich zurückschlagen und Feinde in Schrecken versetzen."
+    },
+    "Path of the Wild Heart": {
+      "name": "Pfad des wilden Herzens",
+      "description": "Kanalisiere Tiergeister durch deinen Kampfrausch."
+    },
+    "Path of the World Tree": {
+      "name": "Pfad des Weltenbaums",
+      "description": "Schütze Gefährten und teleportiere dich durch übernatürliche Wurzeln."
+    },
+    "Path of the Zealot": {
+      "name": "Pfad des Zeloten",
+      "description": "Verbinde göttlichen Schaden mit übernatürlicher Ausdauer."
+    }
+  },
+  "Bard": {
+    "College of Lore": {
+      "name": "Kolleg des Wissens",
+      "description": "Sammle Wissen aus vielen Traditionen. Erhalte zusätzliche Fertigkeiten, behindere Gegner mit Schneidenden Worten und entdecke Zauber außerhalb der Bardenliste."
+    },
+    "College of Dance": {
+      "name": "Kolleg des Tanzes",
+      "description": "Inspiriere Verbündete durch Bewegung und waffenlosen Kampf."
+    },
+    "College of Glamour": {
+      "name": "Kolleg des Glamours",
+      "description": "Verwebe Feenverzauberungen mit inspirierenden Darbietungen."
+    },
+    "College of Valor": {
+      "name": "Kolleg der Tapferkeit",
+      "description": "Verbinde Waffen, Rüstung und Zauberwirken."
+    }
+  },
+  "Cleric": {
+    "Life Domain": {
+      "name": "Domäne des Lebens",
+      "description": "Lenke göttliche Macht, um Leben zu schützen und wiederherzustellen. Deine Domäne gewährt Heilzauber, verbessert Heilung und hilft, Verbündete in Gefahr zu bewahren."
+    },
+    "Light Domain": {
+      "name": "Domäne des Lichts",
+      "description": "Verteidige Verbündete und verbrenne Feinde mit göttlichem Licht."
+    },
+    "Trickery Domain": {
+      "name": "Domäne der List",
+      "description": "Nutze Täuschung und ein göttliches Duplikat."
+    },
+    "War Domain": {
+      "name": "Domäne des Krieges",
+      "description": "Verwandle göttliche Macht in kämpferische Stärke."
+    }
+  },
+  "Druid": {
+    "Circle of the Land": {
+      "name": "Zirkel des Landes",
+      "description": "Schöpfe Magie aus einer gewählten Landschaft. Wechsle dein Land nach einer Langen Rast, um dessen Zirkelzauber zu erhalten; später gewinnst du naturgebundenen Schutz und Zuflucht."
+    },
+    "Circle of the Moon": {
+      "name": "Zirkel des Mondes",
+      "description": "Spezialisiere dich auf mächtige Tierverwandlungen."
+    },
+    "Circle of the Sea": {
+      "name": "Zirkel des Meeres",
+      "description": "Beherrsche Stürme und brandende Wellen."
+    },
+    "Circle of the Stars": {
+      "name": "Zirkel der Sterne",
+      "description": "Deute Sternbilder und nimm himmlische Gestalten an."
+    }
+  },
+  "Fighter": {
+    "Champion": {
+      "name": "Champion",
+      "description": "Strebe im Kampf nach körperlicher Vollkommenheit. Erweitere deinen Bereich für kritische Treffer und verbessere deine Athletik, deine Kampfstil-Optionen und deine Widerstandskraft."
+    },
+    "Battle Master": {
+      "name": "Kampfmeister",
+      "description": "Kontrolliere den Kampf mit taktischen Manövern."
+    },
+    "Eldritch Knight": {
+      "name": "Mystischer Ritter",
+      "description": "Verbinde Kämpferangriffe mit Magierzaubern."
+    },
+    "Psi Warrior": {
+      "name": "Psi-Krieger",
+      "description": "Verstärke deine Kampfkraft durch psionische Macht."
+    }
+  },
+  "Monk": {
+    "Warrior of the Open Hand": {
+      "name": "Krieger der Offenen Hand",
+      "description": "Meistere den unbewaffneten Kampf. Dein Schlaghagel kann Gegner aus dem Gleichgewicht bringen; spätere Merkmale verbessern Erholung, Beweglichkeit und gezielte Schläge."
+    },
+    "Warrior of Mercy": {
+      "name": "Krieger der Gnade",
+      "description": "Heile oder verursache Leid durch Kampfkunst."
+    },
+    "Warrior of Shadow": {
+      "name": "Krieger des Schattens",
+      "description": "Kontrolliere Dunkelheit und teleportiere dich zwischen Schatten."
+    },
+    "Warrior of the Elements": {
+      "name": "Krieger der Elemente",
+      "description": "Erfülle deinen waffenlosen Kampf mit Elementarmacht."
+    }
+  },
+  "Paladin": {
+    "Oath of Devotion": {
+      "name": "Schwur der Hingabe",
+      "description": "Stehe für Gerechtigkeit ein und schütze die Schwachen. Stärke eine Waffe mit Göttlicher Macht und erhalte Schwurzauber sowie eine schützende Aura."
+    },
+    "Oath of Glory": {
+      "name": "Eid des Ruhms",
+      "description": "Inspiriere Heldentaten durch athletische Leistungen."
+    },
+    "Oath of the Ancients": {
+      "name": "Eid der Alten",
+      "description": "Schütze das Leben mit urtümlicher göttlicher Magie."
+    },
+    "Oath of Vengeance": {
+      "name": "Eid der Rache",
+      "description": "Verfolge und bestrafe einen auserwählten Feind."
+    }
+  },
+  "Ranger": {
+    "Hunter": {
+      "name": "Jäger",
+      "description": "Studiere markierte Beute und wähle Jagdtechniken. Erfahre mehr über die Verteidigung eines Ziels, passe Angriff und Verteidigung an und verbessere deine Angriffe gegen markierte Feinde."
+    },
+    "Beast Master": {
+      "name": "Bestienmeister",
+      "description": "Kämpfe an der Seite eines urtümlichen Tiergefährten."
+    },
+    "Fey Wanderer": {
+      "name": "Feenwanderer",
+      "description": "Verbinde Feencharme mit psychischen Waffenschlägen."
+    },
+    "Gloom Stalker": {
+      "name": "Düsterpirscher",
+      "description": "Überfalle Gegner und entziehe dich ihren Blicken."
+    }
+  },
+  "Rogue": {
+    "Thief": {
+      "name": "Dieb",
+      "description": "Glänze bei Infiltration, Erkundung und dem Einsatz von Schätzen. Erhalte schnelle Objektinteraktionen und mehr Beweglichkeit; später lernst du, magische Gegenstände besser einzusetzen."
+    },
+    "Arcane Trickster": {
+      "name": "Arkaner Trickster",
+      "description": "Nutze Magierzauber für Heimlichkeit und Täuschung."
+    },
+    "Assassin": {
+      "name": "Attentäter",
+      "description": "Meistere Hinterhalte, Gifte und Infiltration."
+    },
+    "Soulknife": {
+      "name": "Seelenklinge",
+      "description": "Manifestiere psychische Klingen und telepathische Talente."
+    }
+  },
+  "Sorcerer": {
+    "Draconic Sorcery": {
+      "name": "Drachenmagie",
+      "description": "Entfalte Magie, die mit Drachen verbunden ist. Erhalte drachenhafte Widerstandskraft und Zauber; später entwickelst du größere elementare Macht und drachenhafte Fähigkeiten."
+    },
+    "Aberrant Sorcery": {
+      "name": "Aberrante Zauberei",
+      "description": "Manifestiere Telepathie und fremdartige psychische Magie."
+    },
+    "Clockwork Sorcery": {
+      "name": "Uhrwerkzauberei",
+      "description": "Stelle mit schützender Magie die kosmische Ordnung wieder her."
+    },
+    "Wild Magic Sorcery": {
+      "name": "Wilde Zauberei",
+      "description": "Kanalisiere unberechenbare Magie und beeinflusse das Schicksal."
+    }
+  },
+  "Warlock": {
+    "Fiend Patron": {
+      "name": "Unhold-Patron",
+      "description": "Beziehe Macht von einem mächtigen Unhold der Unteren Ebenen. Erhalte Patronzauber, vorübergehende Lebenskraft, Schutz und weitere infernalische Gaben."
+    },
+    "Archfey Patron": {
+      "name": "Erzfeenpatron",
+      "description": "Teleportiere dich mit Feenmagie über das Schlachtfeld."
+    },
+    "Celestial Patron": {
+      "name": "Himmlischer Patron",
+      "description": "Nutze strahlende Macht, um zu heilen und zu schützen."
+    },
+    "Great Old One Patron": {
+      "name": "Großer Alter als Patron",
+      "description": "Greife den Geist an und beherrsche fremdartige Macht."
+    }
+  },
+  "Wizard": {
+    "Evoker": {
+      "name": "Evokator",
+      "description": "Spezialisiere dich auf Evokationsmagie. Lenke zerstörerische Zauber um Verbündete herum und verstärke den Schaden deiner Evokationen."
+    },
+    "Abjurer": {
+      "name": "Bannwirker",
+      "description": "Schütze dich und Verbündete mit einem arkanen Schutzschild."
+    },
+    "Diviner": {
+      "name": "Seher",
+      "description": "Sieh Ergebnisse voraus und enthülle verborgene Wahrheiten."
+    },
+    "Illusionist": {
+      "name": "Illusionist",
+      "description": "Erschaffe überzeugende Illusionen und phantasmale Verbündete."
+    }
+  }
+}

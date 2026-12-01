@@ -1,0 +1,50 @@
+{
+  "Acolyte": {
+    "name": "Acólito"
+  },
+  "Criminal": {
+    "name": "Criminoso"
+  },
+  "Sage": {
+    "name": "Sábio"
+  },
+  "Soldier": {
+    "name": "Soldado"
+  },
+  "Artisan": {
+    "name": "Artesão"
+  },
+  "Charlatan": {
+    "name": "Charlatão"
+  },
+  "Entertainer": {
+    "name": "Artista"
+  },
+  "Farmer": {
+    "name": "Fazendeiro"
+  },
+  "Guard": {
+    "name": "Guarda"
+  },
+  "Guide": {
+    "name": "Guia"
+  },
+  "Hermit": {
+    "name": "Eremita"
+  },
+  "Merchant": {
+    "name": "Mercador"
+  },
+  "Noble": {
+    "name": "Nobre"
+  },
+  "Sailor": {
+    "name": "Marinheiro"
+  },
+  "Scribe": {
+    "name": "Escriba"
+  },
+  "Wayfarer": {
+    "name": "Andarilho"
+  }
+}

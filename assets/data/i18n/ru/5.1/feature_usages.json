@@ -1,0 +1,139 @@
+{
+  "resources": {
+    "rage": {
+      "name": "Ярость"
+    },
+    "bardic_inspiration": {
+      "name": "Вдохновение барда"
+    },
+    "cleric_channel_divinity": {
+      "name": "Божественный канал"
+    },
+    "divine_intervention": {
+      "name": "Божественное вмешательство"
+    },
+    "wild_shape": {
+      "name": "Дикий облик"
+    },
+    "second_wind": {
+      "name": "Второе дыхание"
+    },
+    "action_surge": {
+      "name": "Всплеск действий"
+    },
+    "indomitable": {
+      "name": "Неукротимый"
+    },
+    "ki": {
+      "name": "Ки"
+    },
+    "divine_sense": {
+      "name": "Божественное чутьё"
+    },
+    "lay_on_hands": {
+      "name": "Возложение рук"
+    },
+    "paladin_channel_divinity": {
+      "name": "Божественный канал"
+    },
+    "cleansing_touch": {
+      "name": "Очищающее прикосновение"
+    },
+    "stroke_of_luck": {
+      "name": "Удачный ход"
+    },
+    "sorcery_points": {
+      "name": "Очки чародейства"
+    },
+    "mystic_arcanum": {
+      "name": "Мистический арканум"
+    },
+    "eldritch_master": {
+      "name": "Потусторонний мастер"
+    },
+    "arcane_recovery": {
+      "name": "Магическое восстановление"
+    },
+    "signature_spells": {
+      "name": "Фирменные заклинания"
+    },
+    "warding_flare": {
+      "name": "Защитная вспышка"
+    },
+    "wrath_of_the_storm": {
+      "name": "Гнев бури"
+    },
+    "war_priest": {
+      "name": "Жрец войны"
+    },
+    "natural_recovery": {
+      "name": "Естественное восстановление"
+    },
+    "superiority_dice": {
+      "name": "Кости превосходства"
+    },
+    "wholeness_of_body": {
+      "name": "Целостность тела"
+    },
+    "holy_nimbus": {
+      "name": "Святой нимб"
+    },
+    "undying_sentinel": {
+      "name": "Бессмертный страж"
+    },
+    "elder_champion": {
+      "name": "Древний чемпион"
+    },
+    "tides_of_chaos": {
+      "name": "Волны хаоса"
+    },
+    "fey_presence": {
+      "name": "Присутствие фей"
+    },
+    "misty_escape": {
+      "name": "Туманный побег"
+    },
+    "dark_delirium": {
+      "name": "Тёмный бред"
+    },
+    "dark_ones_own_luck": {
+      "name": "Удача Тёмного"
+    },
+    "hurl_through_hell": {
+      "name": "Бросок через ад"
+    },
+    "entropic_ward": {
+      "name": "Энтропийная защита"
+    },
+    "benign_transposition": {
+      "name": "Благотворная транспозиция"
+    },
+    "portent": {
+      "name": "Предзнаменование"
+    },
+    "instinctive_charm": {
+      "name": "Инстинктивное очарование"
+    },
+    "illusory_self": {
+      "name": "Иллюзорное Я"
+    },
+    "shapechanger": {
+      "name": "Оборотень"
+    },
+    "lucky_points": {
+      "name": "Очки удачи"
+    },
+    "martial_adept_superiority_die": {
+      "name": "Кость превосходства"
+    },
+    "magic_initiate_spell": {
+      "name": "Заклинание Посвящённого в магию"
+    },
+    "breath_weapon": {
+      "name": "Оружие дыхания"
+    },
+    "relentless_endurance": {
+      "name": "Неумолимая стойкость"
+    }
+  }
+}

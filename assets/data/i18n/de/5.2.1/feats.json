@@ -1,0 +1,302 @@
+{
+  "Alert": {
+    "name": "Wachsam",
+    "description": "Addiere deinen Übungsbonus zu Initiativewürfen. Unmittelbar nach dem Initiativewurf kannst du dein Ergebnis mit dem eines bereitwilligen Verbündeten im selben Kampf tauschen, sofern keiner von euch kampfunfähig ist."
+  },
+  "Magic Initiate": {
+    "name": "Magieinitiierter",
+    "description": "Wähle die Zauberliste des Klerikers, Druiden oder Magiers. Lerne zwei Zaubertricks und bereite einen Zauber des 1. Grades aus dieser Liste vor. Wähle Intelligenz, Weisheit oder Charisma für diese Zauber. Du kannst den Zauber des 1. Grades einmal pro Langer Rast ohne Zauberplatz oder mit einem Zauberplatz wirken. Wenn du eine Stufe aufsteigst, kannst du einen gewählten Zauber durch einen anderen desselben Grades aus derselben Liste ersetzen. Jede erneute Wahl dieses Talents muss eine andere Liste nutzen."
+  },
+  "Savage Attacker": {
+    "name": "Wilder Angreifer",
+    "description": "Einmal pro Zug kannst du, wenn du mit einer Waffe triffst, ihre Schadenswürfel zweimal würfeln und eines der Ergebnisse verwenden."
+  },
+  "Skilled": {
+    "name": "Geschickt",
+    "description": "Du erhältst Übung in drei Fertigkeiten, Werkzeugen oder einer Mischung aus beidem. Du kannst dieses Talent mehrfach wählen."
+  },
+  "Ability Score Improvement": {
+    "name": "Attributswertverbesserung",
+    "description": "Erhöhe einen Attributswert um 2 oder zwei Attributswerte um jeweils 1, bis zu einem Maximum von 20. Du kannst dieses Talent mehrfach wählen."
+  },
+  "Grappler": {
+    "name": "Ringer",
+    "description": "Erhöhe Stärke oder Geschicklichkeit um 1, bis zu einem Maximum von 20. Einmal pro Zug kann ein waffenloser Schlag als Teil der Angriffsaktion sowohl Schaden verursachen als auch ein Ziel packen. Du hast Vorteil auf Angriffe gegen Kreaturen, die du gepackt hast, und das Bewegen einer gepackten Kreatur deiner Größe oder kleiner kostet keine zusätzliche Bewegung."
+  },
+  "Archery": {
+    "name": "Bogenschießen",
+    "description": "Du erhältst einen Bonus von +2 auf Angriffswürfe mit Fernkampfwaffen."
+  },
+  "Defense": {
+    "name": "Verteidigung",
+    "description": "Du erhältst +1 auf deine Rüstungsklasse, solange du leichte, mittelschwere oder schwere Rüstung trägst."
+  },
+  "Great Weapon Fighting": {
+    "name": "Kampf mit großen Waffen",
+    "description": "Wenn du den Schaden eines Nahkampfwaffenangriffs würfelst, während du eine zweihändige oder vielseitige Waffe mit beiden Händen hältst, behandelst du jedes Ergebnis von 1 oder 2 auf einem Schadenswürfel als 3."
+  },
+  "Two-Weapon Fighting": {
+    "name": "Kampf mit zwei Waffen",
+    "description": "Wenn dir die Eigenschaft Leicht einen zusätzlichen Angriff gewährt, addierst du deinen Attributsmodifikator zum Schaden dieses Angriffs, falls er nicht bereits enthalten ist."
+  },
+  "Boon of Combat Prowess": {
+    "name": "Segen der Kampfkünste",
+    "description": "Erhöhe einen Attributswert um 1, bis zu einem Maximum von 30. Wenn ein Angriffswurf verfehlt, kannst du ihn stattdessen treffen lassen; du erhältst diesen Vorteil zu Beginn deines nächsten Zuges zurück."
+  },
+  "Boon of Dimensional Travel": {
+    "name": "Segen der Dimensionsreise",
+    "description": "Erhöhe einen Attributswert um 1, bis zu einem Maximum von 30. Unmittelbar nach der Aktion Angreifen oder Magie kannst du dich bis zu {{distance:30ft}} weit an einen freien Ort teleportieren, den du sehen kannst."
+  },
+  "Boon of Fate": {
+    "name": "Segen des Schicksals",
+    "description": "Erhöhe einen Attributswert um 1, bis zu einem Maximum von 30. Wenn du oder eine Kreatur innerhalb von {{distance:60ft|dat}} bei einer W20-Probe Erfolg hat oder scheitert, würfle 2W4 und wende die Summe als Bonus oder Malus auf den Wurf an. Du erhältst die Nutzung zurück, wenn du Initiative würfelst oder eine Kurze oder Lange Rast beendest."
+  },
+  "Boon of Irresistible Offense": {
+    "name": "Segen des unwiderstehlichen Angriffs",
+    "description": "Erhöhe Stärke oder Geschicklichkeit um 1, bis zu einem Maximum von 30. Dein Wucht-, Stich- und Hiebschaden ignoriert Resistenz. Bei einer natürlichen 20 auf einen Angriffswurf verursachst du zusätzlichen Schaden vom Typ des Angriffs in Höhe des Attributswerts, den dieses Talent erhöht hat."
+  },
+  "Boon of Spell Recall": {
+    "name": "Segen der Zauberrückgewinnung",
+    "description": "Erhöhe Intelligenz, Weisheit oder Charisma um 1, bis zu einem Maximum von 30. Immer wenn du einen Zauber mit einem Zauberplatz des 1. bis 4. Grades wirkst, würfle 1W4; entspricht das Ergebnis dem Grad des Platzes, wird er nicht verbraucht."
+  },
+  "Boon of the Night Spirit": {
+    "name": "Segen des Nachtgeists",
+    "description": "Erhöhe einen Attributswert um 1, bis zu einem Maximum von 30. In dämmrigem Licht oder Dunkelheit kannst du als Bonusaktion unsichtbar werden, bis du eine Aktion, Bonusaktion oder Reaktion ausführst. Unter diesen Lichtverhältnissen hast du Resistenz gegen allen Schaden außer psychischen und gleißenden Schaden."
+  },
+  "Boon of Truesight": {
+    "name": "Segen der wahren Sicht",
+    "description": "Erhöhe einen Attributswert um 1, bis zu einem Maximum von 30. Du erhältst Wahre Sicht mit einer Reichweite von {{distance:60ft|dat}}."
+  },
+  "Crafter": {
+    "name": "Handwerker",
+    "description": "Du erhältst Übung mit drei verschiedenen Handwerkszeugen aus der Liste für Schnelles Handwerk. Nichtmagische Gegenstände kosten dich beim Kauf 20% weniger. Nach einer Langen Rast kannst du mit einem dieser Werkzeuge ein dazugehöriges einfaches Ausrüstungsstück herstellen, etwa eine Leiter, Schaufel oder Lampe. Es zerfällt am Ende deiner nächsten Langen Rast."
+  },
+  "Healer": {
+    "name": "Heiler",
+    "description": "Mit einer Heilerausrüstung kannst du die Aktion Benutzen ausführen und eine Anwendung verbrauchen, um eine Kreatur innerhalb von {{distance:5ft}} zu versorgen. Sie kann einen Trefferwürfel ausgeben; du würfelst ihn, und sie erhält Trefferpunkte in Höhe des Ergebnisses plus deinem Übungsbonus zurück. Wenn du mit einem Zauber oder diesem Talent Würfel zum Heilen von Trefferpunkten wirfst, darfst du jede gewürfelte 1 neu würfeln und musst das neue Ergebnis verwenden."
+  },
+  "Lucky": {
+    "name": "Glückspilz",
+    "description": "Du hast Glückspunkte in Höhe deines Übungsbonus und erhältst alle nach einer Langen Rast zurück. Gib einen aus, um Vorteil auf einen D20-Test zu erhalten oder einem Angriffswurf gegen dich Nachteil zu geben."
+  },
+  "Musician": {
+    "name": "Musiker",
+    "description": "Du erhältst Übung mit drei Musikinstrumenten deiner Wahl. Am Ende einer Kurzen oder Langen Rast kannst du eines davon spielen und Verbündeten, die das Lied hören, Heldenhafte Inspiration geben. Die Höchstzahl dieser Verbündeten entspricht deinem Übungsbonus."
+  },
+  "Tavern Brawler": {
+    "name": "Tavernenschläger",
+    "description": "Dein Waffenloser Schlag kann Wuchtschaden in Höhe von 1d4 + deinem Stärkemodifikator verursachen. Eine gewürfelte 1 auf diesem Würfel darfst du neu würfeln und musst das neue Ergebnis verwenden. Du bist mit improvisierten Waffen geübt. Einmal pro Zug kannst du eine Kreatur, die du im Rahmen der Angriffsaktion mit einem Waffenlosen Schlag triffst, zusätzlich {{distance:5ft}} geradlinig von dir wegstoßen."
+  },
+  "Tough": {
+    "name": "Zäh",
+    "description": "Dein Trefferpunktemaximum steigt beim Erhalt dieses Talents um das Doppelte deiner Charakterstufe und danach bei jeder weiteren Charakterstufe um 2."
+  },
+  "Blind Fighting": {
+    "name": "Blinder Kampf",
+    "description": "Deine Blindsicht reicht {{distance:10ft}} weit."
+  },
+  "Dueling": {
+    "name": "Duell",
+    "description": "Wenn du eine Nahkampfwaffe in einer Hand und keine andere Waffe hältst, erhältst du +2 auf die Schadenswürfe mit dieser Waffe."
+  },
+  "Interception": {
+    "name": "Abfangen",
+    "description": "Trifft eine Kreatur, die du siehst, mit einem Angriffswurf eine andere Kreatur, die höchstens {{distance:5ft}} von dir entfernt ist, kannst du mit einer Reaktion den Schaden des Ziels um 1d10 + deinen Übungsbonus verringern. Du musst einen Schild, eine einfache Waffe oder eine Kriegswaffe halten."
+  },
+  "Protection": {
+    "name": "Schutz",
+    "description": "Wenn du einen Schild hältst und eine Kreatur, die du siehst, ein anderes Ziel als dich angreift, das höchstens {{distance:5ft}} von dir entfernt ist, kannst du mit einer Reaktion diesem Angriffswurf und allen weiteren Angriffswürfen gegen das Ziel bis zum Beginn deines nächsten Zuges Nachteil geben. Dies gilt nur, solange du höchstens {{distance:5ft}} vom Ziel entfernt bleibst."
+  },
+  "Thrown Weapon Fighting": {
+    "name": "Kampf mit Wurfwaffen",
+    "description": "Triffst du mit einem Fernkampfangriffswurf mit einer Waffe mit der Eigenschaft Wurfwaffe, erhältst du +2 auf den Schadenswurf."
+  },
+  "Unarmed Fighting": {
+    "name": "Waffenloser Kampf",
+    "description": "Triffst du mit einem Waffenlosen Schlag, kannst du statt des normalen Schadens Wuchtschaden in Höhe von 1d6 + deinem Stärkemodifikator verursachen, oder 1d8 + deinem Stärkemodifikator, wenn du beim Angriff weder Waffe noch Schild hältst. Zu Beginn jedes deiner Züge kannst du einer Kreatur, die du gepackt hältst, 1d4 Wuchtschaden zufügen."
+  },
+  "Actor": {
+    "name": "Schauspieler",
+    "description": "Erhöhe Charisma um 1, bis zu einem Maximum von 20. Solange du als eine echte oder erfundene Person verkleidet bist, hast du Vorteil auf Charismawürfe (Täuschung oder Auftreten), um dich als diese Person auszugeben. Du kannst die Sprache oder Laute einer Kreatur nachahmen, der du mindestens 1 Minute lang zugehört hast. Ein Zuhörer erkennt die Nachahmung mit einem Weisheitswurf (Motiv erkennen) gegen SG 8 + deinen Charismamodifikator + deinen Übungsbonus."
+  },
+  "Athlete": {
+    "name": "Athlet",
+    "description": "Erhöhe Stärke oder Geschicklichkeit um 1, bis zu einem Maximum von 20. Du erhältst eine Kletterbewegungsrate in Höhe deiner Bewegungsrate. Aus dem Zustand Liegend aufzustehen kostet dich nur {{distance:5ft}} Bewegung, und du kannst einen Weit- oder Hochsprung mit Anlauf ausführen, nachdem du dich nur {{distance:5ft}} bewegt hast."
+  },
+  "Charger": {
+    "name": "Sturmangreifer",
+    "description": "Erhöhe Stärke oder Geschicklichkeit um 1, bis zu einem Maximum von 20. Wenn du die Aktion Spurt ausführst, erhöht sich deine Bewegungsrate für diese Aktion um {{distance:10ft}}. Einmal pro Zug kannst du, wenn du dich mindestens {{distance:10ft}} in gerader Linie auf ein Ziel zubewegst und es dann mit einem Nahkampfangriff als Teil der Angriffsaktion triffst, entweder 1d8 zusätzlichen Schaden verursachen oder, sofern es höchstens eine Größenkategorie größer ist als du, es bis zu {{distance:10ft}} von dir wegstoßen."
+  },
+  "Chef": {
+    "name": "Koch",
+    "description": "Erhöhe Konstitution oder Weisheit um 1, bis zu einem Maximum von 20. Du erhältst Übung mit Kochutensilien. Während einer Kurzen Rast kannst du für bis zu 4 + deinen Übungsbonus Kreaturen kochen. Jede davon, die während dieser Rast Trefferwürfel ausgibt, erhält zusätzlich 1d8 Trefferpunkte zurück. Mit 1 Stunde Arbeit oder am Ende einer Langen Rast kannst du eine Anzahl von Leckerbissen in Höhe deines Übungsbonus zubereiten, die 8 Stunden haltbar sind. Eine Kreatur kann als Bonusaktion einen davon essen und erhält temporäre Trefferpunkte in Höhe deines Übungsbonus."
+  },
+  "Crossbow Expert": {
+    "name": "Armbrustexperte",
+    "description": "Erhöhe Geschicklichkeit um 1, bis zu einem Maximum von 20. Du ignorierst die Eigenschaft Laden von Armbrüsten und kannst eine Armbrust ohne freie Hand laden. Ein Feind innerhalb von {{distance:5ft}} verursacht keinen Nachteil bei deinen Angriffswürfen mit Armbrüsten. Wenn du den zusätzlichen Angriff der Eigenschaft Leicht mit einer Handarmbrust ausführst, addierst du deinen Attributsmodifikator zum Schaden, sofern du ihn nicht bereits addierst."
+  },
+  "Crusher": {
+    "name": "Zermalmer",
+    "description": "Erhöhe Stärke oder Konstitution um 1, bis zu einem Maximum von 20. Einmal pro Zug kannst du, wenn du eine Kreatur triffst und ihr Wuchtschaden zufügst, sie {{distance:5ft}} auf einen unbesetzten Platz bewegen, sofern sie höchstens eine Größenkategorie größer ist als du. Erzielst du einen Kritischen Treffer, der Wuchtschaden verursacht, haben Angriffswürfe gegen diese Kreatur bis zum Beginn deines nächsten Zuges Vorteil."
+  },
+  "Defensive Duelist": {
+    "name": "Defensiver Duellant",
+    "description": "Erhöhe Geschicklichkeit um 1, bis zu einem Maximum von 20. Solange du eine Waffe mit der Eigenschaft Finesse hältst und eine Kreatur dich mit einem Nahkampfangriff trifft, kannst du als Reaktion deinen Übungsbonus zu deiner Rüstungsklasse addieren und den Angriff dadurch möglicherweise verfehlen lassen. Der Bonus gilt gegen Nahkampfangriffe bis zum Beginn deines nächsten Zuges."
+  },
+  "Dual Wielder": {
+    "name": "Beidhändiger Kämpfer",
+    "description": "Erhöhe Stärke oder Geschicklichkeit um 1, bis zu einem Maximum von 20. Wenn du die Angriffsaktion ausführst und mit einer Leichten Waffe angreifst, kannst du später im selben Zug als Bonusaktion einen zusätzlichen Angriff mit einer anderen Nahkampfwaffe ohne die Eigenschaft Zweihändig ausführen. Du addierst deinen Attributsmodifikator nicht zum Schaden dieses Angriffs, es sei denn, er ist negativ. Du kannst zwei solcher Waffen ziehen oder wegstecken, wenn du normalerweise eine ziehen oder wegstecken könntest."
+  },
+  "Durable": {
+    "name": "Widerstandsfähig",
+    "description": "Erhöhe Konstitution um 1, bis zu einem Maximum von 20. Du hast Vorteil auf Todesrettungswürfe. Als Bonusaktion kannst du einen Trefferwürfel ausgeben, ihn würfeln und Trefferpunkte in Höhe des Ergebnisses zurückerhalten."
+  },
+  "Elemental Adept": {
+    "name": "Elementar-Adept",
+    "description": "Erhöhe Intelligenz, Weisheit oder Charisma um 1, bis zu einem Maximum von 20. Wähle Säure, Kälte, Feuer, Blitz oder Schall. Deine Zauber ignorieren Resistenz gegen diese Schadensart. Wenn du Schaden dieser Art für einen Zauber würfelst, kannst du jede gewürfelte 1 auf einem Schadenswürfel als 2 behandeln. Du kannst dieses Talent mehrfach wählen und musst dabei jedes Mal eine andere Schadensart wählen."
+  },
+  "Fey Touched": {
+    "name": "Von Feen berührt",
+    "description": "Erhöhe Intelligenz, Weisheit oder Charisma um 1, bis zu einem Maximum von 20. Du hast Nebelschritt und einen Zauber der Stufe 1 der Schule Erkenntnismagie oder Verzauberung deiner Wahl immer vorbereitet. Du kannst jeden davon einmal ohne Zauberplatz wirken und erhältst diese Anwendung nach einer Langen Rast zurück. Du kannst sie auch mit Zauberplätzen wirken. Das durch dieses Talent erhöhte Attribut ist dein Zauberattribut für diese Zauber."
+  },
+  "Great Weapon Master": {
+    "name": "Großwaffenmeister",
+    "description": "Erhöhe Stärke um 1, bis zu einem Maximum von 20. Wenn du eine Kreatur mit einer Schweren Waffe als Teil der Angriffsaktion triffst, verursacht der Angriff zusätzlichen Schaden in Höhe deines Übungsbonus. Unmittelbar nachdem du mit einer Nahkampfwaffe einen Kritischen Treffer erzielst oder eine Kreatur mit einer solchen Waffe auf 0 Trefferpunkte reduzierst, kannst du als Bonusaktion einen Angriff mit derselben Waffe ausführen."
+  },
+  "Heavily Armored": {
+    "name": "Schwer gerüstet",
+    "description": "Erhöhe Konstitution oder Stärke um 1, bis zu einem Maximum von 20. Du erhältst Ausbildung im Umgang mit Schweren Rüstungen."
+  },
+  "Heavy Armor Master": {
+    "name": "Meister der schweren Rüstung",
+    "description": "Erhöhe Konstitution oder Stärke um 1, bis zu einem Maximum von 20. Solange du Schwere Rüstung trägst, wird Hieb-, Stich- und Wuchtschaden eines Angriffs, der dich trifft, um deinen Übungsbonus reduziert."
+  },
+  "Inspiring Leader": {
+    "name": "Inspirierender Anführer",
+    "description": "Erhöhe Weisheit oder Charisma um 1, bis zu einem Maximum von 20. Am Ende einer Kurzen oder Langen Rast kannst du einen inspirierenden Auftritt darbieten. Bis zu sechs Verbündete innerhalb von {{distance:30ft}}, einschließlich dir selbst, die ihn miterleben, erhalten temporäre Trefferpunkte in Höhe deiner Charakterstufe + dem Modifikator des durch dieses Talent erhöhten Attributs."
+  },
+  "Keen Mind": {
+    "name": "Scharfer Verstand",
+    "description": "Erhöhe Intelligenz um 1, bis zu einem Maximum von 20. Wähle Arkane Kunde, Geschichte, Nachforschungen, Natur oder Religion. Du erhältst Übung in dieser Fertigkeit oder Expertise, wenn du bereits darin geübt bist. Du kannst die Aktion Studieren als Bonusaktion ausführen."
+  },
+  "Lightly Armored": {
+    "name": "Leicht gerüstet",
+    "description": "Erhöhe Stärke oder Geschicklichkeit um 1, bis zu einem Maximum von 20. Du erhältst Ausbildung im Umgang mit Leichten Rüstungen und Schilden."
+  },
+  "Mage Slayer": {
+    "name": "Magiertöter",
+    "description": "Erhöhe Stärke oder Geschicklichkeit um 1, bis zu einem Maximum von 20. Wenn du einer Kreatur, die sich konzentriert, Schaden zufügst, hat sie Nachteil auf den Rettungswurf zum Aufrechterhalten der Konzentration. Wenn dir ein Intelligenz-, Weisheits- oder Charismarettungswurf misslingt, kannst du stattdessen erfolgreich sein. Danach kannst du diesen Vorteil erst nach einer Kurzen oder Langen Rast erneut nutzen."
+  },
+  "Martial Weapon Training": {
+    "name": "Kriegswaffenausbildung",
+    "description": "Erhöhe Stärke oder Geschicklichkeit um 1, bis zu einem Maximum von 20. Du erhältst Übung mit Kriegswaffen."
+  },
+  "Medium Armor Master": {
+    "name": "Meister der mittleren Rüstung",
+    "description": "Erhöhe Stärke oder Geschicklichkeit um 1, bis zu einem Maximum von 20. Solange du Mittelschwere Rüstung trägst, kannst du durch Geschicklichkeit bis zu 3 statt 2 zu deiner Rüstungsklasse addieren, sofern deine Geschicklichkeit mindestens 16 beträgt."
+  },
+  "Moderately Armored": {
+    "name": "Mäßig gerüstet",
+    "description": "Erhöhe Stärke oder Geschicklichkeit um 1, bis zu einem Maximum von 20. Du erhältst Ausbildung im Umgang mit Mittelschweren Rüstungen."
+  },
+  "Mounted Combatant": {
+    "name": "Berittener Kämpfer",
+    "description": "Erhöhe Stärke, Geschicklichkeit oder Weisheit um 1, bis zu einem Maximum von 20. Solange du reitest, hast du Vorteil auf Angriffswürfe gegen eine nicht berittene Kreatur innerhalb von {{distance:5ft}} deines Reittiers, die mindestens eine Größenkategorie kleiner ist als dein Reittier. Wenn dein Reittier einen Geschicklichkeitsrettungswurf ablegt, um nur halben Schaden zu erleiden, erleidet es bei Erfolg keinen und bei Misserfolg halben Schaden, solange du auf ihm reitest und keiner von euch beiden Handlungsunfähig ist. Solange du reitest und nicht Handlungsunfähig bist, kannst du einen Angriff, der dein Reittier trifft, stattdessen dich treffen lassen."
+  },
+  "Observant": {
+    "name": "Aufmerksam",
+    "description": "Erhöhe Intelligenz oder Weisheit um 1, bis zu einem Maximum von 20. Wähle Motiv erkennen, Nachforschungen oder Wahrnehmung. Du erhältst Übung in dieser Fertigkeit oder Expertise, wenn du bereits darin geübt bist. Du kannst die Aktion Suchen als Bonusaktion ausführen."
+  },
+  "Piercer": {
+    "name": "Durchbohrer",
+    "description": "Erhöhe Stärke oder Geschicklichkeit um 1, bis zu einem Maximum von 20. Einmal pro Zug kannst du, wenn du eine Kreatur mit einem Angriff triffst, der Stichschaden verursacht, einen seiner Schadenswürfel neu würfeln und musst das neue Ergebnis verwenden. Bei einem Kritischen Treffer, der Stichschaden verursacht, würfelst du einen weiteren Schadenswürfel für den zusätzlichen Stichschaden."
+  },
+  "Poisoner": {
+    "name": "Giftmischer",
+    "description": "Erhöhe Geschicklichkeit oder Intelligenz um 1, bis zu einem Maximum von 20. Du erhältst Übung mit Vergiftungsausrüstung. Giftschaden, den du verursachst, ignoriert Resistenz gegen Giftschaden. Mit 1 Stunde Arbeit und Materialien im Wert von 50 GM kannst du Giftdosen in Höhe deines Übungsbonus herstellen. Als Bonusaktion kannst du eine Waffe oder Munition für 1 Minute oder bis sie Schaden verursacht mit einer Dosis bestreichen. Eine damit getroffene Kreatur legt einen Konstitutionsrettungswurf gegen SG 8 + den Modifikator des durch dieses Talent erhöhten Attributs + deinen Übungsbonus ab. Bei Misserfolg erleidet sie 2d8 Giftschaden und ist bis zum Ende deines nächsten Zuges Vergiftet."
+  },
+  "Polearm Master": {
+    "name": "Stangenwaffenmeister",
+    "description": "Erhöhe Stärke oder Geschicklichkeit um 1, bis zu einem Maximum von 20. Unmittelbar nachdem du die Angriffsaktion mit einem Kampfstab, einem Speer oder einer Waffe mit den Eigenschaften Schwer und Weitreichend ausgeführt hast, kannst du als Bonusaktion mit dem anderen Ende der Waffe angreifen. Dieser Angriff verursacht Wuchtschaden mit einem d4 als Schadenswürfel. Solange du eine solche Waffe hältst, kannst du als Reaktion einen Nahkampfangriff gegen eine Kreatur ausführen, die deine Reichweite betritt."
+  },
+  "Resilient": {
+    "name": "Robust",
+    "description": "Erhöhe einen Attributswert, in dessen Rettungswürfen du nicht geübt bist, um 1, bis zu einem Maximum von 20. Du erhältst Übung in Rettungswürfen für dieses Attribut."
+  },
+  "Ritual Caster": {
+    "name": "Ritualwirker",
+    "description": "Erhöhe Intelligenz, Weisheit oder Charisma um 1, bis zu einem Maximum von 20. Wähle eine Anzahl von Zaubern der Stufe 1 mit dem Ritualmerkmal in Höhe deines Übungsbonus. Du hast sie immer vorbereitet und kannst sie mit beliebigen verfügbaren Zauberplätzen wirken. Dabei verwendest du das durch dieses Talent erhöhte Attribut. Wenn dein Übungsbonus steigt, kannst du einen weiteren solchen Zauber hinzufügen. Einmal pro Langer Rast kannst du einen vorbereiteten Ritualzauber mit seinem normalen Zeitaufwand wirken, ohne einen Zauberplatz zu verbrauchen."
+  },
+  "Sentinel": {
+    "name": "Wächter",
+    "description": "Erhöhe Stärke oder Geschicklichkeit um 1, bis zu einem Maximum von 20. Unmittelbar nachdem eine Kreatur innerhalb von {{distance:5ft}} von dir die Aktion Rückzug ausführt oder mit einem Angriff ein anderes Ziel als dich trifft, kannst du einen Gelegenheitsangriff gegen sie ausführen. Triffst du eine Kreatur mit einem Gelegenheitsangriff, wird ihre Bewegungsrate für den Rest des aktuellen Zuges zu 0."
+  },
+  "Shadow Touched": {
+    "name": "Von Schatten berührt",
+    "description": "Erhöhe Intelligenz, Weisheit oder Charisma um 1, bis zu einem Maximum von 20. Du hast Unsichtbarkeit und einen Zauber der Stufe 1 der Schule Illusion oder Nekromantie deiner Wahl immer vorbereitet. Du kannst jeden davon einmal ohne Zauberplatz wirken und erhältst diese Anwendung nach einer Langen Rast zurück. Du kannst sie auch mit Zauberplätzen wirken. Das durch dieses Talent erhöhte Attribut ist dein Zauberattribut für diese Zauber."
+  },
+  "Sharpshooter": {
+    "name": "Scharfschütze",
+    "description": "Erhöhe Geschicklichkeit um 1, bis zu einem Maximum von 20. Deine Fernkampfangriffe mit Waffen ignorieren halbe Deckung und Dreivierteldeckung. Ein Feind innerhalb von {{distance:5ft}} verursacht keinen Nachteil bei deinen Fernkampf-Angriffswürfen mit Waffen. Auch Angriffe auf große Reichweite verursachen dabei keinen Nachteil."
+  },
+  "Shield Master": {
+    "name": "Schildmeister",
+    "description": "Erhöhe Stärke um 1, bis zu einem Maximum von 20. Einmal pro Zug kannst du eine Kreatur innerhalb von {{distance:5ft}}, die du mit einem Nahkampfangriff als Teil der Angriffsaktion triffst, mit deinem Schild stoßen. Sie muss einen Stärkerettungswurf gegen SG 8 + deinen Stärkemodifikator + deinen Übungsbonus bestehen oder wird nach deiner Wahl {{distance:5ft}} weggestoßen oder erhält den Zustand Liegend. Solange du einen Schild hältst und ein Effekt dir einen Geschicklichkeitsrettungswurf für halben Schaden erlaubt, kannst du als Reaktion bei Erfolg keinen Schaden erleiden."
+  },
+  "Skill Expert": {
+    "name": "Fertigkeitsexperte",
+    "description": "Erhöhe einen Attributswert deiner Wahl um 1, bis zu einem Maximum von 20. Du erhältst Übung in einer Fertigkeit deiner Wahl und Expertise in einer Fertigkeit, in der du geübt bist, aber noch keine Expertise hast."
+  },
+  "Skulker": {
+    "name": "Schleicher",
+    "description": "Erhöhe Geschicklichkeit um 1, bis zu einem Maximum von 20. Deine Blindsicht reicht {{distance:10ft}} weit. Du hast Vorteil auf Geschicklichkeitswürfe (Heimlichkeit), die du im Kampf als Teil der Aktion Verstecken ablegst. Wenn du im Versteck einen Angriffswurf ausführst und verfehlst, verrät der Angriff deine Position nicht."
+  },
+  "Slasher": {
+    "name": "Schlitzer",
+    "description": "Erhöhe Stärke oder Geschicklichkeit um 1, bis zu einem Maximum von 20. Einmal pro Zug kannst du, wenn du eine Kreatur mit einem Angriff triffst, der Hiebschaden verursacht, ihre Bewegungsrate bis zum Beginn deines nächsten Zuges um {{distance:10ft}} verringern. Bei einem Kritischen Treffer, der Hiebschaden verursacht, hat das Ziel bis zum Beginn deines nächsten Zuges Nachteil auf Angriffswürfe."
+  },
+  "Speedy": {
+    "name": "Flink",
+    "description": "Erhöhe Geschicklichkeit oder Konstitution um 1, bis zu einem Maximum von 20. Deine Bewegungsrate erhöht sich um {{distance:10ft}}. Wenn du in deinem Zug die Aktion Spurt ausführst, kostet dich Schwieriges Gelände für den Rest dieses Zuges keine zusätzliche Bewegung. Gelegenheitsangriffe gegen dich haben Nachteil."
+  },
+  "Spell Sniper": {
+    "name": "Zauberscharfschütze",
+    "description": "Erhöhe Intelligenz, Weisheit oder Charisma um 1, bis zu einem Maximum von 20. Deine Zauberangriffe ignorieren halbe Deckung und Dreivierteldeckung. Ein Feind innerhalb von {{distance:5ft}} verursacht keinen Nachteil bei deinen Zauberangriffswürfen. Die Reichweite eines Zaubers, der einen Angriffswurf erfordert und mindestens {{distance:10ft}} Reichweite hat, erhöht sich um {{distance:60ft}}."
+  },
+  "Telekinetic": {
+    "name": "Telekinetisch",
+    "description": "Erhöhe Intelligenz, Weisheit oder Charisma um 1, bis zu einem Maximum von 20. Du lernst Magierhand und kannst den Zauber ohne verbale oder somatische Komponenten wirken. Du kannst die Hand Unsichtbar machen; sowohl die Reichweite des Zaubers als auch die maximale Entfernung der Hand zu dir erhöhen sich jeweils um {{distance:30ft}}. Als Bonusaktion kannst du eine Kreatur, die du innerhalb von {{distance:30ft}} sehen kannst, schubsen. Sie muss einen Stärkerettungswurf gegen SG 8 + den Modifikator des durch dieses Talent erhöhten Attributs + deinen Übungsbonus bestehen oder wird {{distance:5ft}} auf dich zu oder von dir weg bewegt. Das erhöhte Attribut ist dein Zauberattribut für dieses Talent."
+  },
+  "Telepathic": {
+    "name": "Telepathisch",
+    "description": "Erhöhe Intelligenz, Weisheit oder Charisma um 1, bis zu einem Maximum von 20. Du kannst telepathisch zu jeder Kreatur sprechen, die du innerhalb von {{distance:60ft}} sehen kannst. Sie versteht dich nur, wenn sie die von dir verwendete Sprache kennt, und kann nicht telepathisch antworten. Du hast Gedanken wahrnehmen immer vorbereitet und kannst den Zauber einmal ohne Zauberplatz oder Komponenten wirken. Diese Anwendung erhältst du nach einer Langen Rast zurück. Du kannst ihn auch mit Zauberplätzen wirken. Das durch dieses Talent erhöhte Attribut ist dein Zauberattribut dafür."
+  },
+  "War Caster": {
+    "name": "Kriegszauberer",
+    "description": "Erhöhe Intelligenz, Weisheit oder Charisma um 1, bis zu einem Maximum von 20. Du hast Vorteil auf Konstitutionsrettungswürfe zum Aufrechterhalten der Konzentration. Wenn eine Kreatur einen Gelegenheitsangriff von dir provoziert, indem sie deine Reichweite verlässt, kannst du als Reaktion stattdessen einen Zauber auf sie wirken, sofern sein Zeitaufwand eine Aktion beträgt und er nur diese Kreatur als Ziel hat. Du kannst somatische Zauberkomponenten ausführen, während du Waffen oder einen Schild hältst."
+  },
+  "Weapon Master": {
+    "name": "Waffenmeister",
+    "description": "Erhöhe Stärke oder Geschicklichkeit um 1, bis zu einem Maximum von 20. Du kannst die Meisterschaftseigenschaft einer Art einfacher Waffen oder Kriegswaffen deiner Wahl nutzen, mit der du geübt bist. Nach jeder Langen Rast kannst du die Waffenart ändern."
+  },
+  "Boon of Energy Resistance": {
+    "name": "Segen der Energieresistenz",
+    "description": "Erhöhe einen Attributswert um 1, bis zu einem Maximum von 30. Du hast Resistenz gegen zwei Schadensarten deiner Wahl aus Säure, Kälte, Feuer, Blitz, Nekrotisch, Gift, Psychisch, Gleißend und Schall. Du kannst die Wahl nach jeder Langen Rast ändern. Wenn du Schaden einer dieser Arten erleidest, kannst du als Reaktion Schaden derselben Art auf eine andere Kreatur lenken, die du innerhalb von {{distance:60ft}} sehen kannst und die nicht hinter vollständiger Deckung ist. Sie legt einen Geschicklichkeitsrettungswurf gegen SG 8 + deinen Konstitutionsmodifikator + deinen Übungsbonus ab und erleidet bei Misserfolg Schaden dieser Art in Höhe von 2d12 + deinem Konstitutionsmodifikator."
+  },
+  "Boon of Fortitude": {
+    "name": "Segen der Lebenskraft",
+    "description": "Erhöhe einen Attributswert um 1, bis zu einem Maximum von 30. Dein Trefferpunktemaximum erhöht sich um 40. Immer wenn du Trefferpunkte zurückerhältst, kannst du zusätzliche Trefferpunkte in Höhe deines Konstitutionsmodifikators zurückerhalten. Danach kannst du diesen Vorteil erst zu Beginn deines nächsten Zuges erneut nutzen."
+  },
+  "Boon of Recovery": {
+    "name": "Segen der Erholung",
+    "description": "Erhöhe einen Attributswert um 1, bis zu einem Maximum von 30. Wenn du auf 0 Trefferpunkte reduziert würdest, kannst du stattdessen bei 1 Trefferpunkt bleiben und Trefferpunkte in Höhe der Hälfte deines Trefferpunktemaximums zurückerhalten. Danach kannst du diesen Vorteil erst nach einer Langen Rast erneut nutzen. Außerdem hast du einen Vorrat von zehn d10. Als Bonusaktion kannst du beliebig viele davon ausgeben, sie würfeln und Trefferpunkte in Höhe der Summe zurückerhalten. Nach einer Langen Rast erhältst du alle ausgegebenen Würfel zurück."
+  },
+  "Boon of Skill": {
+    "name": "Segen der Fertigkeiten",
+    "description": "Erhöhe einen Attributswert um 1, bis zu einem Maximum von 30. Du erhältst Übung in allen Fertigkeiten und Expertise in einer Fertigkeit deiner Wahl, in der du noch keine Expertise hast."
+  },
+  "Boon of Speed": {
+    "name": "Segen der Schnelligkeit",
+    "description": "Erhöhe einen Attributswert um 1, bis zu einem Maximum von 30. Als Bonusaktion kannst du die Aktion Rückzug ausführen und dabei auch den Zustand Gepackt auf dir beenden. Deine Bewegungsrate erhöht sich um {{distance:30ft}}."
+  }
+}

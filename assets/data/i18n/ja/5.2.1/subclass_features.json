@@ -1,0 +1,1086 @@
+{
+  "Barbarian": {
+    "Path of the Berserker": {
+      "Frenzy": {
+        "name": "狂乱",
+        "description": "激怒中に捨て身の攻撃を使うと、自分のターンに【筋力】を用いる攻撃で最初に命中した目標は、激怒ダメージ・ボーナスに等しい個数のd6を追加ダメージとして受ける。種別はその攻撃と同じ。"
+      },
+      "Mindless Rage": {
+        "name": "無心の激怒",
+        "description": "激怒中は魅了状態と恐怖状態に完全耐性を得る。激怒に入ると自分にかかっているこれらの状態も終了する。"
+      },
+      "Retaliation": {
+        "name": "報復",
+        "description": "{{distance:5ft}}以内のクリーチャーからダメージを受けたとき、リアクションで武器または素手打撃による近接攻撃を1回行える。"
+      },
+      "Intimidating Presence": {
+        "name": "威圧の存在感",
+        "description": "ボーナス・アクションで、自分が選んだ{{distance:30ft}}の放射範囲内のクリーチャーは【判断力】セーヴ（難易度8＋【筋力】修正値＋習熟ボーナス）を行い、失敗すると1分間恐怖状態となる。各ターンの終わりに再試行する。大休憩ごとに1回、または激怒の使用回数1回を消費して回復。"
+      }
+    },
+    "Path of the Wild Heart": {
+      "Animal Speaker": {
+        "name": "動物との対話",
+        "description": "【判断力】を用いてビースト・センスとスピーク・ウィズ・アニマルズを儀式として発動できる。"
+      },
+      "Rage of the Wilds": {
+        "name": "野生の怒り",
+        "description": "激怒するたびに熊、鷲、狼から選び、抵抗、機動力、または味方の攻撃への恩恵を得る。"
+      },
+      "Aspect of the Wilds": {
+        "name": "野生の相",
+        "description": "大休憩後に梟、豹、鮭から選び、知覚、登攀、または水泳を強化する。"
+      },
+      "Nature Speaker": {
+        "name": "自然との対話",
+        "description": "【判断力】を用いてコミューン・ウィズ・ネイチャーを儀式として発動できる。"
+      },
+      "Power of the Wilds": {
+        "name": "野生の力",
+        "description": "激怒するときに隼、獅子、牡羊から選び、飛行、守護、または敵を伏せ状態にする力を得る。"
+      }
+    },
+    "Path of the World Tree": {
+      "Vitality of the Tree": {
+        "name": "世界樹の活力",
+        "description": "激怒すると一時的ヒット・ポイントを得る。激怒中は近くの味方にも一時的な活力を分け与える。"
+      },
+      "Branches of the Tree": {
+        "name": "世界樹の枝",
+        "description": "激怒中、リアクションで近くのクリーチャーを自分の隣に瞬間移動させ、場合によってはその移動を止める。"
+      },
+      "Battering Roots": {
+        "name": "打ちつける根",
+        "description": "重武器または両用の特性を持つ近接武器の間合いが伸び、武器マスタリーの押し出しまたは転倒を追加できる。"
+      },
+      "Travel Along the Tree": {
+        "name": "世界樹を渡る旅",
+        "description": "激怒中に瞬間移動できる。より長距離の移動では、近くの同意する仲間を連れていける。"
+      }
+    },
+    "Path of the Zealot": {
+      "Divine Fury": {
+        "name": "神聖なる怒り",
+        "description": "激怒中、各ターン最初にヒットした武器攻撃または素手打撃に［光輝］または［死霊］の追加ダメージを与える。"
+      },
+      "Warrior of the Gods": {
+        "name": "神々の戦士",
+        "description": "ボーナス・アクションで回復用のダイスを消費してヒット・ポイントを回復する。ダイスの蓄えは大休憩後に戻る。"
+      },
+      "Fanatical Focus": {
+        "name": "狂信の集中",
+        "description": "激怒ごとに一回、失敗したセーヴィング・スローを振り直し、激怒ダメージのボーナスを加える。"
+      },
+      "Zealous Presence": {
+        "name": "熱狂の存在感",
+        "description": "ボーナス・アクションで、近くの味方の攻撃とセーヴィング・スローに自分の次のターンまで有利を与える。"
+      },
+      "Rage of the Gods": {
+        "name": "神々の激怒",
+        "description": "激怒を強化して飛行と抵抗を得る。激怒を消費して倒れそうな味方を救える。"
+      }
+    }
+  },
+  "Bard": {
+    "College of Lore": {
+      "Bonus Proficiencies": {
+        "name": "追加の習熟",
+        "description": "選んだ技能3つに習熟する。"
+      },
+      "Cutting Words": {
+        "name": "言葉の刃",
+        "description": "{{distance:60ft}}以内の見えるクリーチャーがダメージを振るか、能力値判定・攻撃ロールに成功したとき、リアクションとバードの声援1回を使う。声援ダイスを振って結果から引き、成功を失敗に変えられる。"
+      },
+      "Magical Discoveries": {
+        "name": "魔法の発見",
+        "description": "クレリック、ドルイド、ウィザードの呪文リストから、自分が発動できるレベルの初級呪文または呪文を2つ選ぶ。常に準備済み。バードのレベルを得るたびに1つを別の適格な呪文に変更できる。"
+      },
+      "Peerless Skill": {
+        "name": "比類なき技量",
+        "description": "能力値判定か攻撃ロールに失敗したとき、バードの声援を消費し、そのダイスをd20に加えて成功に変えられる。なお失敗した場合、声援の使用回数は消費されない。"
+      }
+    },
+    "College of Dance": {
+      "Dazzling Footwork": {
+        "name": "目もくらむ足さばき",
+        "description": "鎧を着ない防御、舞踏に関する習熟の恩恵、バードの鼓舞で強化する素手打撃を得る。"
+      },
+      "Inspiring Movement": {
+        "name": "鼓舞する動き",
+        "description": "リアクションでバードの鼓舞を消費し、自分と味方を機会攻撃を誘発せずに移動させる。"
+      },
+      "Tandem Footwork": {
+        "name": "息の合った足さばき",
+        "description": "イニシアチブをロールするときにバードの鼓舞を消費し、近くの味方のイニシアチブを高める。"
+      },
+      "Leading Evasion": {
+        "name": "仲間を導く身かわし",
+        "description": "【敏捷力】セーヴに成功するとダメージを避ける。近くの仲間もこの守りを共有できる。"
+      }
+    },
+    "College of Glamour": {
+      "Beguiling Magic": {
+        "name": "魅了する魔法",
+        "description": "心術や幻術によって目撃者を魅了または恐怖状態にできる。チャーム・パーソンとミラー・イメージを得る。"
+      },
+      "Mantle of Inspiration": {
+        "name": "鼓舞の外套",
+        "description": "バードの鼓舞を消費して一時的ヒット・ポイントを与え、味方の位置取りを変えさせる。"
+      },
+      "Mantle of Majesty": {
+        "name": "威厳の外套",
+        "description": "魔法の外套を通じてコマンドを発動する。3レベル以上の呪文スロットで使用回数を回復できる。"
+      },
+      "Unbreakable Majesty": {
+        "name": "揺るぎない威厳",
+        "description": "妖精の威厳を示し、自分に向けられた攻撃を外れさせることができる。"
+      }
+    },
+    "College of Valor": {
+      "Combat Inspiration": {
+        "name": "戦の鼓舞",
+        "description": "バードの鼓舞で武器ダメージまたはアーマー・クラスを高められる。"
+      },
+      "Martial Training": {
+        "name": "武芸の訓練",
+        "description": "軍用武器の習熟と中装鎧および盾の訓練を得る。武器を呪文発動の焦点具にできる。"
+      },
+      "Extra Attack": {
+        "name": "追加攻撃",
+        "description": "二回攻撃できる。攻撃の一回を、発動時間が一アクションの初級呪文に置き換えられる。"
+      },
+      "Battle Magic": {
+        "name": "戦闘魔法",
+        "description": "発動時間が一アクションの呪文を発動した後、ボーナス・アクションで武器攻撃を一回行う。"
+      }
+    }
+  },
+  "Cleric": {
+    "Life Domain": {
+      "Disciple of Life": {
+        "name": "生命の弟子",
+        "description": "スロットを使った自分の呪文がHPを回復させるとき、発動したターンに目標は追加で2＋スロット・レベルのHPを回復する。"
+      },
+      "Life Domain Spells": {
+        "name": "生命の領域の呪文",
+        "description": "常に準備済み：レベル3 エイド、ブレス、キュア・ウーンズ、レッサー・レストレーション；5 マス・ヒーリング・ワード、リヴィヴィファイ；7 オーラ・オヴ・ライフ、デス・ウォード；9 グレーター・レストレーション、マス・キュア・ウーンズ。"
+      },
+      "Preserve Life": {
+        "name": "生命保護",
+        "description": "魔法アクションで神聖伝導を消費し、クレリック・レベルの5倍の合計HPを{{distance:30ft}}以内の重傷のクリーチャー（自分も含む）に分配する。この方法で最大HPの半分を超えて回復させることはできない。"
+      },
+      "Blessed Healer": {
+        "name": "祝福の治療者",
+        "description": "スロットを使い、自分以外の者のHPを回復させる呪文を発動した後、2＋スロット・レベルのHPを回復する。"
+      },
+      "Supreme Healing": {
+        "name": "至高の治癒",
+        "description": "呪文または神聖伝導がHP回復のためにダイスを振るなら、各回復ダイスを最大値として扱う。"
+      }
+    },
+    "Light Domain": {
+      "Light Domain Spells": {
+        "name": "光の領域の呪文",
+        "description": "領域呪文は常に準備済みとなる。"
+      },
+      "Warding Flare": {
+        "name": "守りの閃光",
+        "description": "リアクションで、近くのクリーチャーに対する攻撃に不利を与える。"
+      },
+      "Radiance of the Dawn": {
+        "name": "暁の輝き",
+        "description": "神性伝導を消費し、魔法の暗闇を消し去り、近くの敵に［光輝］ダメージを与える。"
+      },
+      "Improved Warding Flare": {
+        "name": "守りの閃光強化",
+        "description": "守りの閃光は一時的ヒット・ポイントも与えるようになり、小休憩で使用回数が回復する。"
+      },
+      "Corona of Light": {
+        "name": "光の冠",
+        "description": "輝くオーラを作り、自分の［火］や［光輝］の効果および暁の輝きに対するセーヴを弱める。"
+      }
+    },
+    "Trickery Domain": {
+      "Trickery Domain Spells": {
+        "name": "欺きの領域の呪文",
+        "description": "領域呪文は常に準備済みとなる。"
+      },
+      "Blessing of the Trickster": {
+        "name": "欺き手の祝福",
+        "description": "自分の次の大休憩まで、自分または他のクリーチャーの〈隠密〉判定に有利を与える。"
+      },
+      "Invoke Duplicity": {
+        "name": "分身招来",
+        "description": "ボーナス・アクションで神性伝導を消費し、精神集中を必要としない分身を作る。"
+      },
+      "Trickster's Transposition": {
+        "name": "欺き手の転移",
+        "description": "分身を作成または移動するときに、その分身と位置を入れ替える。"
+      },
+      "Improved Duplicity": {
+        "name": "分身強化",
+        "description": "分身が味方による近くの敵への攻撃を助け、消えるときにヒット・ポイントを回復できる。"
+      }
+    },
+    "War Domain": {
+      "War Domain Spells": {
+        "name": "戦の領域の呪文",
+        "description": "領域呪文は常に準備済みとなる。"
+      },
+      "War Priest": {
+        "name": "戦う司祭",
+        "description": "ボーナス・アクションで武器攻撃または素手打撃を行う。小休憩または大休憩で使用回数が回復する。"
+      },
+      "Guided Strike": {
+        "name": "導かれた打撃",
+        "description": "神性伝導を消費し、失敗した攻撃ロールに+10を加える。"
+      },
+      "War God's Blessing": {
+        "name": "戦神の祝福",
+        "description": "神性伝導を消費し、呪文スロットも精神集中も必要とせずにシールド・オヴ・フェイスまたはスピリチュアル・ウェポンを発動する。"
+      },
+      "Avatar of Battle": {
+        "name": "戦の化身",
+        "description": "［殴打］、［刺突］、［斬撃］ダメージへの抵抗を得る。"
+      }
+    }
+  },
+  "Druid": {
+    "Circle of the Land": {
+      "Circle of the Land Spells": {
+        "name": "土地の円環の呪文",
+        "description": "大休憩ごとに乾燥地、極地、温帯、熱帯を選ぶ。その土地の自分のレベル以下の呪文は常に準備済み。乾燥地：レベル3 ブラー、バーニング・ハンズ、ファイアー・ボルト；5 ファイアーボール；7 ブライト；9 ウォール・オヴ・ストーン。極地：3 フォッグ・クラウド、ホールド・パースン、レイ・オヴ・フロスト；5 スリート・ストーム；7 アイス・ストーム；9 コーン・オヴ・コールド。温帯：3 ミスティ・ステップ、ショッキング・グラスプ、スリープ；5 ライトニング・ボルト；7 フリーダム・オヴ・ムーヴメント；9 ツリー・ストライド。熱帯：3 アシッド・スプラッシュ、レイ・オヴ・シックネス、ウェブ；5 スティンキング・クラウド；7 ポリモーフ；9 インセクト・プレイグ。"
+      },
+      "Land's Aid": {
+        "name": "土地の助け",
+        "description": "魔法アクションで自然の化身を消費し、{{distance:60ft}}以内に半径{{distance:10ft}}の球形を作る。選んだ範囲内の者は【耐久力】セーヴを行い、失敗で2d6の死霊ダメージ、成功で半分。範囲内の1体はさらに2d6のHPを回復する。両方ともドルイド・レベル10で3d6、14で4d6になる。"
+      },
+      "Natural Recovery": {
+        "name": "自然回復",
+        "description": "大休憩ごとに1回、準備済みのレベル1以上の円環呪文をスロットなしで発動できる。また大休憩ごとに1回、小休憩終了時に、合計レベルがドルイド・レベルの半分（切り上げ）以下の消費済みスロットを回復する。レベル6以上は回復できない。"
+      },
+      "Nature's Ward": {
+        "name": "自然の防護",
+        "description": "毒状態に完全耐性を得て、現在の土地に応じたダメージへの抵抗を得る：乾燥地は火、極地は冷気、温帯は電撃、熱帯は毒。"
+      },
+      "Nature's Sanctuary": {
+        "name": "自然の聖域",
+        "description": "魔法アクションで自然の化身を消費し、{{distance:120ft}}以内の地面に一辺{{distance:15ft}}の立方体を1分間作る。自分が無力状態になるか死亡すると終了。自分と中の味方は半遮蔽を得て、味方は自然の防護の抵抗も得る。ボーナス・アクションで{{distance:120ft}}以内の地面へ立方体を最大{{distance:60ft}}移動できる。"
+      }
+    },
+    "Circle of the Moon": {
+      "Circle Forms": {
+        "name": "円環の形態",
+        "description": "野生の形態で変身できる脅威度がドルイド・レベルを三で割った値になり、アーマー・クラスが向上し、そのレベルの三倍の一時的ヒット・ポイントを得る。"
+      },
+      "Circle of the Moon Spells": {
+        "name": "月の円環の呪文",
+        "description": "円環呪文は常に準備済みとなり、野生の形態中も発動できる。"
+      },
+      "Improved Circle Forms": {
+        "name": "円環の形態強化",
+        "description": "野獣の攻撃で［光輝］ダメージを与えられる。変身中の【耐久力】セーヴに自分の【判断力】修正値を加えられる。"
+      },
+      "Moonlight Step": {
+        "name": "月光の歩み",
+        "description": "ボーナス・アクションで瞬間移動し、このターン中の次の攻撃に有利を得る。"
+      },
+      "Lunar Form": {
+        "name": "月の形態",
+        "description": "野獣の攻撃でターンごとに一回［光輝］の追加ダメージを与える。月光の歩みで同意する仲間を連れていける。"
+      }
+    },
+    "Circle of the Sea": {
+      "Circle of the Sea Spells": {
+        "name": "海の円環の呪文",
+        "description": "円環呪文は常に準備済みとなる。"
+      },
+      "Wrath of the Sea": {
+        "name": "海の怒り",
+        "description": "野生の形態を消費して海のオーラを作る。ボーナス・アクションで近くのクリーチャーにダメージを与えて押しやれる。"
+      },
+      "Aquatic Affinity": {
+        "name": "水への親和性",
+        "description": "水泳移動速度を得て、海の怒りの範囲を広げる。"
+      },
+      "Stormborn": {
+        "name": "嵐の申し子",
+        "description": "海の怒りが飛行と［冷気］、［電撃］、［雷鳴］への抵抗を与える。"
+      },
+      "Oceanic Gift": {
+        "name": "大洋の贈り物",
+        "description": "海の怒りを同意するクリーチャーに分け与える。野生の形態を追加で消費すれば、自分と相手の両方を守れる。"
+      }
+    },
+    "Circle of the Stars": {
+      "Star Map": {
+        "name": "星図",
+        "description": "星図の焦点具、ガイダンス、および回数限定で無料発動できるガイディング・ボルトを得る。"
+      },
+      "Starry Form": {
+        "name": "星の形態",
+        "description": "野生の形態を消費して射手、聖杯、竜の星座をまとい、攻撃、回復、または精神集中を強化する。"
+      },
+      "Cosmic Omen": {
+        "name": "宇宙の兆し",
+        "description": "大休憩後の兆しにより、リアクションで味方のロールを助けるか敵のロールを妨げる。"
+      },
+      "Twinkling Constellations": {
+        "name": "きらめく星座",
+        "description": "星座の恩恵が向上し、各ターン開始時に星座を変更できる。"
+      },
+      "Full of Stars": {
+        "name": "星に満ちた体",
+        "description": "星の形態が［殴打］、［刺突］、［斬撃］ダメージへの抵抗を与える。"
+      }
+    }
+  },
+  "Fighter": {
+    "Champion": {
+      "Improved Critical": {
+        "name": "クリティカル強化",
+        "description": "武器攻撃と素手打撃はd20で19または20が出るとクリティカル・ヒットとなる。"
+      },
+      "Remarkable Athlete": {
+        "name": "卓越した運動能力",
+        "description": "イニシアチブと【筋力】〈運動〉判定に有利を得る。クリティカル・ヒットの後、機会攻撃を誘発せずに移動速度の半分まで移動できる。"
+      },
+      "Additional Fighting Style": {
+        "name": "追加の戦闘スタイル",
+        "description": "選んだ戦闘スタイル特技をもう1つ得る。"
+      },
+      "Heroic Warrior": {
+        "name": "英雄的戦士",
+        "description": "戦闘中、自分のターン開始時に英雄的インスピレーションがなければ、自分に与えられる。"
+      },
+      "Superior Critical": {
+        "name": "上級クリティカル",
+        "description": "武器攻撃と素手打撃は今やd20の18～20でクリティカル・ヒットとなる。"
+      },
+      "Survivor": {
+        "name": "生存者",
+        "description": "死亡セーヴに有利を得て、18～20は20として扱う。ターン開始時に重傷かつHPが1以上なら、5＋【耐久力】修正値のHPを回復する。"
+      }
+    },
+    "Battle Master": {
+      "Combat Superiority": {
+        "name": "卓越の戦技",
+        "description": "戦技ダイスを用いる戦技を習得する。ダイスは小休憩または大休憩後に回復する。"
+      },
+      "Student of War": {
+        "name": "戦の学徒",
+        "description": "技能と職人道具の習熟をそれぞれ一つ得る。"
+      },
+      "Know Your Enemy": {
+        "name": "敵を知る",
+        "description": "ボーナス・アクションで、クリーチャーのダメージに対する完全耐性、抵抗、脆弱性を知る。"
+      },
+      "Improved Combat Superiority": {
+        "name": "卓越の戦技強化",
+        "description": "戦技ダイスがd10になる。"
+      },
+      "Relentless": {
+        "name": "尽きぬ戦技",
+        "description": "ターンごとに一回、戦技ダイスを消費する代わりにd8で戦技を使える。"
+      },
+      "Ultimate Combat Superiority": {
+        "name": "卓越の戦技完成",
+        "description": "戦技ダイスがd12になる。"
+      }
+    },
+    "Eldritch Knight": {
+      "Spellcasting": {
+        "name": "呪文発動",
+        "description": "【知力】とサブクラスの呪文発動表を用いてウィザード呪文を準備する。系統の制限はない。"
+      },
+      "War Bond": {
+        "name": "戦の絆",
+        "description": "武器と絆を結び、武器を落とされることに抵抗し、絆を結んだ武器を呼び寄せる。"
+      },
+      "War Magic": {
+        "name": "戦の魔法",
+        "description": "攻撃アクションの攻撃一回を、発動時間が一アクションのウィザードの初級呪文に置き換える。"
+      },
+      "Eldritch Strike": {
+        "name": "魔力の一撃",
+        "description": "武器攻撃のヒットにより、自分の魔法に対する対象の次のセーヴを妨げる。"
+      },
+      "Arcane Charge": {
+        "name": "秘術の突撃",
+        "description": "怒涛のアクションを使うときに瞬間移動する。"
+      },
+      "Improved War Magic": {
+        "name": "戦の魔法強化",
+        "description": "攻撃二回を、発動時間が一アクションの1または2レベルのウィザード呪文に置き換える。"
+      }
+    },
+    "Psi Warrior": {
+      "Psionic Power": {
+        "name": "超能力",
+        "description": "超能力ダイスを消費して、防護フィールド、超能力の一撃、念動移動を使う。"
+      },
+      "Telekinetic Adept": {
+        "name": "念動の熟達者",
+        "description": "超能力跳躍を得て、超能力の一撃で対象を移動または転倒させられるようになる。"
+      },
+      "Guarded Mind": {
+        "name": "守られた精神",
+        "description": "［精神］ダメージへの抵抗を得る。超能力のエネルギーを消費して魅了または恐怖状態を終わらせる。"
+      },
+      "Bulwark of Force": {
+        "name": "力場の防壁",
+        "description": "近くのクリーチャーを半遮蔽で守る。"
+      },
+      "Telekinetic Master": {
+        "name": "念動の達人",
+        "description": "【知力】を用いてテレキネシスを発動し、その制御と武器攻撃を組み合わせる。"
+      }
+    }
+  },
+  "Monk": {
+    "Warrior of the Open Hand": {
+      "Open Hand Technique": {
+        "name": "開手の技",
+        "description": "連打の攻撃が命中したとき選ぶ：目標は次のターンまで機会攻撃できない；【筋力】セーヴ失敗で最大{{distance:15ft}}押す；または【敏捷力】セーヴ失敗で伏せ状態にする。"
+      },
+      "Wholeness of Body": {
+        "name": "肉体の完成",
+        "description": "ボーナス・アクションで武術ダイス1個＋【判断力】修正値（最低1）のHPを回復する。大休憩ごとの使用回数は【判断力】修正値（最低1回）に等しい。"
+      },
+      "Fleet Step": {
+        "name": "素早い足取り",
+        "description": "風の歩み以外のボーナス・アクションを行ったら、直後に風の歩みも使える。"
+      },
+      "Quivering Palm": {
+        "name": "震動掌",
+        "description": "素手打撃の命中時に集中点4を使い、モンク・レベルと同じ日数続く振動を仕込む。同じ次元界でアクションを使うか攻撃アクションの攻撃1回を放棄して終了させると、目標は【耐久力】セーヴを行い、失敗で10d12の力場ダメージ、成功で半分を受ける。同時に影響を受けるのは1体のみ。"
+      }
+    },
+    "Warrior of Mercy": {
+      "Hand of Harm": {
+        "name": "害の手",
+        "description": "ターンごとに一回、集中点を消費して素手打撃に［死霊］ダメージを追加する。"
+      },
+      "Hand of Healing": {
+        "name": "癒しの手",
+        "description": "集中点を消費して接触したクリーチャーを回復するか、連打の一撃を回復に置き換える。"
+      },
+      "Implements of Mercy": {
+        "name": "慈悲の道具",
+        "description": "〈看破〉、〈医術〉、薬草学キットの習熟を得る。"
+      },
+      "Physician's Touch": {
+        "name": "医師の手",
+        "description": "癒しの手で有害な状態を取り除く。害の手で毒状態を与えられる。"
+      },
+      "Flurry of Healing and Harm": {
+        "name": "癒しと害の連打",
+        "description": "連打によって、これらの能力の通常の集中点コストを支払わずに追加の回復とダメージを与えられる。"
+      },
+      "Hand of Ultimate Mercy": {
+        "name": "究極の慈悲の手",
+        "description": "集中点を5消費して、死後24時間未満のクリーチャーを蘇生する。大休憩ごとに一回。"
+      }
+    },
+    "Warrior of Shadow": {
+      "Shadow Arts": {
+        "name": "影の術",
+        "description": "マイナー・イリュージョンと暗視を得る。集中点でダークネスを発動して位置を変え、その暗闇を見通せる。"
+      },
+      "Shadow Step": {
+        "name": "影渡り",
+        "description": "薄暗い光または暗闇の範囲の間を瞬間移動し、次の近接攻撃に有利を得る。"
+      },
+      "Improved Shadow Step": {
+        "name": "影渡り強化",
+        "description": "集中点を消費して影渡りの明るさの制限を無視し、瞬間移動後に素手打撃を行う。"
+      },
+      "Cloak of Shadows": {
+        "name": "影の外套",
+        "description": "集中点を消費し、影が続く間は不可視、クリーチャーを通り抜ける移動、集中点を使わない連打を得る。"
+      }
+    },
+    "Warrior of the Elements": {
+      "Elemental Attunement": {
+        "name": "元素の同調",
+        "description": "集中点を消費して素手打撃の間合いを伸ばし、元素ダメージを変え、対象を押しやるか引き寄せる。"
+      },
+      "Manipulate Elements": {
+        "name": "元素操作",
+        "description": "【判断力】を用いてエレメンタリズムを習得する。"
+      },
+      "Elemental Burst": {
+        "name": "元素の爆発",
+        "description": "集中点を消費し、元素の球体内のクリーチャーにダメージを与える。"
+      },
+      "Stride of the Elements": {
+        "name": "元素の歩み",
+        "description": "元素の同調が飛行移動速度と水泳移動速度を与える。"
+      },
+      "Elemental Epitome": {
+        "name": "元素の極致",
+        "description": "同調によって元素への抵抗、ダメージ増加、移動に伴うダメージを得る。"
+      }
+    }
+  },
+  "Paladin": {
+    "Oath of Devotion": {
+      "Oath of Devotion Spells": {
+        "name": "献身の誓いの呪文",
+        "description": "常に準備済み：レベル3 プロテクション・フロム・イーヴル・アンド・グッド、シールド・オヴ・フェイス；5 エイド、ゾーン・オヴ・トゥルース；9 ビーコン・オヴ・ホープ、ディスペル・マジック；13 フリーダム・オヴ・ムーヴメント、ガーディアン・オヴ・フェイス；17 コミューン、フレイム・ストライク。"
+      },
+      "Sacred Weapon": {
+        "name": "聖なる武器",
+        "description": "攻撃アクションの際に神聖伝導を消費し、持っている近接武器1つを10分間強化する。攻撃ロールに【魅力】修正値（最低＋1）を加え、命中時は通常の種別か光輝ダメージを選べる。{{distance:20ft}}を明るく、さらに{{distance:20ft}}を薄暗く照らす。持ち歩かなくなると終了。"
+      },
+      "Aura of Devotion": {
+        "name": "献身のオーラ",
+        "description": "自分と防護のオーラ内の味方は魅了状態に完全耐性を得る。すでに魅了状態の味方もオーラ内ではその効果を受けない。"
+      },
+      "Smite of Protection": {
+        "name": "守護の一撃",
+        "description": "ディヴァイン・スマイトを発動するたび、自分と防護のオーラ内の味方は次の自分のターン開始まで半遮蔽を得る。"
+      },
+      "Holy Nimbus": {
+        "name": "聖なる光輪",
+        "description": "ボーナス・アクションで防護のオーラを10分間強化する。フィーンドやアンデッドによるセーヴに有利を得る。オーラ内でターンを始める敵は【魅力】修正値＋習熟ボーナスの光輝ダメージを受け、明るい光は日光とみなす。大休憩ごとに1回、またはレベル5のスロットを消費して再使用する。"
+      }
+    },
+    "Oath of Glory": {
+      "Oath of Glory Spells": {
+        "name": "栄光の誓いの呪文",
+        "description": "誓いの呪文は常に準備済みとなる。"
+      },
+      "Inspiring Smite": {
+        "name": "鼓舞する一撃",
+        "description": "ディヴァイン・スマイトの後に神性伝導を消費し、一時的ヒット・ポイントを分配する。"
+      },
+      "Peerless Athlete": {
+        "name": "比類なき運動能力",
+        "description": "神性伝導を消費し、身体運動の判定、運搬能力、跳躍を一時間強化する。"
+      },
+      "Aura of Alacrity": {
+        "name": "俊敏のオーラ",
+        "description": "自分および防護のオーラ内の味方の移動速度を高める。"
+      },
+      "Glorious Defense": {
+        "name": "栄光ある防御",
+        "description": "リアクションで近くの味方を守り、場合によっては反撃する。"
+      },
+      "Living Legend": {
+        "name": "生ける伝説",
+        "description": "【魅力】判定、攻撃、セーヴィング・スローを強化する伝説の姿になる。"
+      }
+    },
+    "Oath of the Ancients": {
+      "Oath of the Ancients Spells": {
+        "name": "古の誓いの呪文",
+        "description": "誓いの呪文は常に準備済みとなる。"
+      },
+      "Nature's Wrath": {
+        "name": "自然の怒り",
+        "description": "神性伝導を消費し、霊的なつるで近くの敵を拘束状態にする。"
+      },
+      "Aura of Warding": {
+        "name": "守護のオーラ",
+        "description": "防護のオーラが［死霊］、［精神］、［光輝］ダメージへの抵抗を与える。"
+      },
+      "Undying Sentinel": {
+        "name": "不滅の守護者",
+        "description": "ヒット・ポイントが零になるときに大きく回復して生き延び、老化にも抵抗する。"
+      },
+      "Elder Champion": {
+        "name": "古の勇者",
+        "description": "再生、より速い呪文発動、強化された魔法を持つ原初の姿になる。"
+      }
+    },
+    "Oath of Vengeance": {
+      "Oath of Vengeance Spells": {
+        "name": "復讐の誓いの呪文",
+        "description": "誓いの呪文は常に準備済みとなる。"
+      },
+      "Vow of Enmity": {
+        "name": "敵意の誓約",
+        "description": "攻撃中に神性伝導を消費して敵に対する有利を得る。その敵を倒した後は誓約を別の敵へ移せる。"
+      },
+      "Relentless Avenger": {
+        "name": "執拗なる復讐者",
+        "description": "機会攻撃がヒットすると対象を止め、自分は機会攻撃を誘発せずに移動できる。"
+      },
+      "Soul of Vengeance": {
+        "name": "復讐の魂",
+        "description": "誓約した敵の攻撃に、リアクションによる近接攻撃で応じる。"
+      },
+      "Avenging Angel": {
+        "name": "復讐の天使",
+        "description": "飛行と恐ろしいオーラを得る。5レベルの呪文スロットでこの変身を回復できる。"
+      }
+    }
+  },
+  "Ranger": {
+    "Hunter": {
+      "Hunter's Lore": {
+        "name": "狩人の知識",
+        "description": "クリーチャーが自分のハンターズ・マークで印をつけられている間、そのダメージ完全耐性、抵抗、脆弱性の有無と種別がわかる。"
+      },
+      "Hunter's Prey": {
+        "name": "狩人の獲物",
+        "description": "小休憩か大休憩後に変更できる選択肢を選ぶ。巨人殺し：各ターンに1回、HPを失っている者への武器命中は＋1d8ダメージ。群れ崩し：自分のターンに1回、武器で攻撃したとき元の目標から{{distance:5ft}}以内かつ射程内の、まだこのターン攻撃していない別の者を攻撃する。"
+      },
+      "Defensive Tactics": {
+        "name": "防御戦術",
+        "description": "小休憩か大休憩後に変更できる選択肢を選ぶ。群れからの脱出：自分への機会攻撃は不利。連続攻撃への防御：ある者の攻撃が命中した後、その者がこのターン自分へ行う残りの攻撃は不利。"
+      },
+      "Superior Hunter's Prey": {
+        "name": "上級の狩人の獲物",
+        "description": "各ターンに1回、ハンターズ・マークの対象にダメージを与えたとき、印の対象から{{distance:30ft}}以内で見える別の者にも呪文の追加ダメージを与える。"
+      },
+      "Superior Hunter's Defense": {
+        "name": "上級の狩人の防御",
+        "description": "ダメージを受けたとき、リアクションでそのダメージおよび同種別のダメージへの抵抗を現在のターン終了まで得る。"
+      }
+    },
+    "Beast Master": {
+      "Primal Companion": {
+        "name": "原初の相棒",
+        "description": "陸、海、空の野獣を召喚する。ボーナス・アクションまたは攻撃を使って命令する。"
+      },
+      "Exceptional Training": {
+        "name": "並外れた訓練",
+        "description": "相棒が追加の機動行動を行い、［力場］ダメージを与えられるようになる。"
+      },
+      "Bestial Fury": {
+        "name": "野獣の怒り",
+        "description": "相棒は二回攻撃し、自分のハンターズ・マークのダメージの恩恵を受ける。"
+      },
+      "Share Spells": {
+        "name": "呪文共有",
+        "description": "自分で発動して自分を対象にする呪文は、近くの相棒にも効果を及ぼせる。"
+      }
+    },
+    "Fey Wanderer": {
+      "Dreadful Strikes": {
+        "name": "恐るべき打撃",
+        "description": "武器攻撃のヒットに［精神］ダメージを追加する。各ターン、対象ごとに一回まで。"
+      },
+      "Fey Wanderer Spells": {
+        "name": "フェイ・ワンダラーの呪文",
+        "description": "妖精の呪文は常に準備済みとなる。"
+      },
+      "Otherworldly Glamour": {
+        "name": "異界の魅力",
+        "description": "【魅力】判定に自分の【判断力】修正値（最低+1）を加え、社交に関する技能の習熟を一つ得る。"
+      },
+      "Beguiling Twist": {
+        "name": "魅惑の逆転",
+        "description": "魅了と恐怖に抵抗する。近くのクリーチャーがこれらに抵抗したとき、その効果を別の対象へ向ける。"
+      },
+      "Fey Reinforcements": {
+        "name": "妖精の援軍",
+        "description": "サモン・フェイ、無料発動、および精神集中を不要にする選択肢を得る。"
+      },
+      "Misty Wanderer": {
+        "name": "霧の放浪者",
+        "description": "回数限定でミスティ・ステップを無料発動し、近くの仲間を連れていける。"
+      }
+    },
+    "Gloom Stalker": {
+      "Dread Ambusher": {
+        "name": "恐るべき待ち伏せ",
+        "description": "イニシアチブと戦闘開始時の移動が向上する。恐るべき一撃で回数限定の［精神］ダメージを追加する。"
+      },
+      "Gloom Stalker Spells": {
+        "name": "グルーム・ストーカーの呪文",
+        "description": "闇の呪文は常に準備済みとなる。"
+      },
+      "Umbral Sight": {
+        "name": "闇の視覚",
+        "description": "暗視を得る。暗闇の中で自分を見るために暗視を頼るクリーチャーの視線を逃れる。"
+      },
+      "Iron Mind": {
+        "name": "鋼の精神",
+        "description": "【判断力】セーヴの習熟を得る。すでに習熟している場合は、選択可能な別のセーヴの習熟を得る。"
+      },
+      "Stalker's Flurry": {
+        "name": "追跡者の連撃",
+        "description": "恐るべき一撃によって追加攻撃を行うか、近くの敵を恐怖状態にできる。"
+      },
+      "Shadowy Dodge": {
+        "name": "影の回避",
+        "description": "リアクションで自分への攻撃を妨げ、瞬間移動する。"
+      }
+    }
+  },
+  "Rogue": {
+    "Thief": {
+      "Fast Hands": {
+        "name": "早業",
+        "description": "ボーナス・アクションで【敏捷力】〈手先の早業〉判定を行い、盗賊道具で開錠・罠解除するかスリを行う；使用アクションを行う；または魔法アクションを要する魔法のアイテムを使う。"
+      },
+      "Second-Story Work": {
+        "name": "高所仕事",
+        "description": "登攀速度は自分の移動速度と等しく、跳躍距離を決める際に【筋力】ではなく【敏捷力】を使える。"
+      },
+      "Supreme Sneak": {
+        "name": "至高の隠密",
+        "description": "隙を突く一撃の選択肢として隠密攻撃を得る（コスト1d6）。隠れることで不可視状態のまま攻撃しても、ターンを4分の3遮蔽か完全遮蔽の背後で終えれば不可視状態を維持する。"
+      },
+      "Use Magic Device": {
+        "name": "魔法装置使用",
+        "description": "魔法のアイテム4つと同調できる。チャージ消費時に1d6を振り、6なら消費しない。【知力】を呪文発動能力値としてあらゆる呪文巻物を使える。レベル1より高い呪文は、まず【知力】〈魔法学〉判定（難易度10＋呪文レベル）に成功しないと巻物が崩れる。"
+      },
+      "Thief's Reflexes": {
+        "name": "盗賊の反射神経",
+        "description": "戦闘の第1ラウンドに、自分の通常のイニシアチブとそこから10を引いたイニシアチブで2ターン行動する。"
+      }
+    },
+    "Arcane Trickster": {
+      "Spellcasting": {
+        "name": "呪文発動",
+        "description": "【知力】を用いてウィザード呪文を準備し、メイジ・ハンドと他の初級呪文を習得する。"
+      },
+      "Mage Hand Legerdemain": {
+        "name": "巧みな魔道士の手",
+        "description": "不可視のメイジ・ハンドで繊細な作業を行い、巧妙なアクションで操作できる。"
+      },
+      "Magical Ambush": {
+        "name": "魔法の待ち伏せ",
+        "description": "隠れて呪文を発動すると、その呪文に対する敵のセーヴに不利を与えられる。"
+      },
+      "Versatile Trickster": {
+        "name": "多才なる欺き手",
+        "description": "狡猾な一撃の足払いで、メイジ・ハンドの近くにいる別のクリーチャーも対象にできる。"
+      },
+      "Spell Thief": {
+        "name": "呪文泥棒",
+        "description": "敵の呪文に抵抗した後、リアクションで条件を満たすその呪文を盗む。"
+      }
+    },
+    "Assassin": {
+      "Assassinate": {
+        "name": "暗殺",
+        "description": "イニシアチブに有利、最初のラウンドの攻撃に恩恵、急所攻撃にローグ・レベルに等しい追加ダメージを得る。"
+      },
+      "Assassin's Tools": {
+        "name": "暗殺者の道具",
+        "description": "変装キットと毒殺者のキットの習熟を得る。"
+      },
+      "Infiltration Expertise": {
+        "name": "潜入の専門家",
+        "description": "他人へのなりすましを強化し、不動の狙いを使った後も移動できる。"
+      },
+      "Envenom Weapons": {
+        "name": "武器への毒",
+        "description": "狡猾な一撃の毒が追加の［毒］ダメージを与え、［毒］への抵抗を無視する。"
+      },
+      "Death Strike": {
+        "name": "死の一撃",
+        "description": "最初のラウンドの急所攻撃で、対象が【耐久力】セーヴに失敗するとダメージを倍にできる。"
+      }
+    },
+    "Soulknife": {
+      "Psionic Power": {
+        "name": "超能力",
+        "description": "超能力ダイスを使い、習熟している判定の失敗を補い、テレパシーによる通信を確立する。"
+      },
+      "Psychic Blades": {
+        "name": "精神の刃",
+        "description": "武器マスタリーの翻弄を持つ精神の刃を作り、機会攻撃を含む攻撃に使う。"
+      },
+      "Soul Blades": {
+        "name": "魂の刃",
+        "description": "超能力のエネルギーで外れた刃の攻撃を導くか、瞬間移動する。"
+      },
+      "Psychic Veil": {
+        "name": "精神のヴェール",
+        "description": "不可視状態になる。クリーチャーにダメージを与えるかセーヴを強いると終了する。"
+      },
+      "Rend Mind": {
+        "name": "精神引き裂き",
+        "description": "精神の刃による急所攻撃で対象を朦朧状態にできる。"
+      }
+    }
+  },
+  "Sorcerer": {
+    "Draconic Sorcery": {
+      "Draconic Resilience": {
+        "name": "竜の強靭さ",
+        "description": "ソーサラー・レベル3で最大HPが3増え、それ以降ソーサラー・レベルが上がるたびに1増える。鎧なしの基本ACは10＋【敏捷力】修正値＋【魅力】修正値。"
+      },
+      "Draconic Spells": {
+        "name": "竜の呪文",
+        "description": "常に準備済み：レベル3 オルター・セルフ、クロマティック・オーブ、コマンド、ドラゴンズ・ブレス；5 フィアー、フライ；7 アーケイン・アイ、チャーム・モンスター；9 レジェンド・ローア、サモン・ドラゴン。"
+      },
+      "Elemental Affinity": {
+        "name": "元素の親和性",
+        "description": "酸、冷気、火、電撃、毒から選ぶ。そのダメージへの抵抗を得て、同種別の呪文のダメージ・ロール1回に【魅力】修正値を加えられる。"
+      },
+      "Dragon Wings": {
+        "name": "竜の翼",
+        "description": "ボーナス・アクションで翼と飛行速度{{distance:60ft}}を1時間または解除まで得る。大休憩ごとに1回、または魔力点3を使って再使用。"
+      },
+      "Dragon Companion": {
+        "name": "竜の相棒",
+        "description": "サモン・ドラゴンを物質構成要素なしで発動でき、大休憩ごとに1回はスロットも不要。発動時に精神集中の必要をなくせる。その場合は1分間持続する。"
+      }
+    },
+    "Aberrant Sorcery": {
+      "Psionic Spells": {
+        "name": "超能力の呪文",
+        "description": "超能力の呪文は常に準備済みとなる。"
+      },
+      "Telepathic Speech": {
+        "name": "テレパシーの言葉",
+        "description": "他のクリーチャーと一時的な双方向のテレパシー接続を作る。"
+      },
+      "Psionic Sorcery": {
+        "name": "超能力の魔力",
+        "description": "呪文スロットの代わりに魔力点で超能力の呪文を発動し、ほとんどの構成要素を省略する。"
+      },
+      "Psychic Defenses": {
+        "name": "精神の防壁",
+        "description": "［精神］ダメージへの抵抗、および魅了と恐怖状態に対する有利を得る。"
+      },
+      "Revelation in Flesh": {
+        "name": "肉体の啓示",
+        "description": "魔力点を消費し、超自然的な感覚、飛行、水泳、または不定形の体を得る。"
+      },
+      "Warping Implosion": {
+        "name": "歪曲する崩壊",
+        "description": "瞬間移動し、近くのクリーチャーを元の位置に引き寄せて［力場］ダメージを与える。"
+      }
+    },
+    "Clockwork Sorcery": {
+      "Clockwork Spells": {
+        "name": "機構の呪文",
+        "description": "機構の呪文は常に準備済みとなる。"
+      },
+      "Restore Balance": {
+        "name": "均衡の回復",
+        "description": "リアクションで、近くのクリーチャーのd20ロールに対する有利または不利を打ち消す。"
+      },
+      "Bastion of Law": {
+        "name": "秩序の砦",
+        "description": "魔力点を消費し、ダメージを減らす防護ダイスを与える。"
+      },
+      "Trance of Order": {
+        "name": "秩序の恍惚",
+        "description": "敵の有利を無効にし、自分の低いd20の出目を10として扱う状態になる。"
+      },
+      "Clockwork Cavalcade": {
+        "name": "機構の行進",
+        "description": "回復、物体の修復、条件を満たす呪文の終了を行う精霊を召喚する。"
+      }
+    },
+    "Wild Magic Sorcery": {
+      "Wild Magic Surge": {
+        "name": "荒ぶる魔法の奔流",
+        "description": "自分の呪文によって荒ぶる魔法の奔流表をロールすることがある。"
+      },
+      "Tides of Chaos": {
+        "name": "混沌の潮流",
+        "description": "d20テストに有利を得る。その後の呪文が奔流を引き起こし、この恩恵を回復する。"
+      },
+      "Bend Luck": {
+        "name": "運を曲げる",
+        "description": "リアクションで魔力点を1消費し、他のクリーチャーのd20ロールに1d4を加えるか差し引く。"
+      },
+      "Controlled Chaos": {
+        "name": "制御された混沌",
+        "description": "荒ぶる魔法の奔流を二回ロールし、結果を選ぶ。"
+      },
+      "Tamed Surge": {
+        "name": "飼い慣らした奔流",
+        "description": "大休憩ごとに一回、荒ぶる魔法の奔流をロールする代わりに、選択可能な結果を選ぶ。"
+      }
+    }
+  },
+  "Warlock": {
+    "Fiend Patron": {
+      "Dark One's Blessing": {
+        "name": "闇の者の祝福",
+        "description": "敵のHPを0にすると、【魅力】修正値＋ウォーロック・レベル（最低1）の一時的HPを得る。他人が自分から{{distance:10ft}}以内の敵をHP0にしても得られる。"
+      },
+      "Fiend Spells": {
+        "name": "フィーンドの呪文",
+        "description": "常に準備済み：レベル3 バーニング・ハンズ、コマンド、スコーチング・レイ、サジェスチョン；5 ファイアーボール、スティンキング・クラウド；7 ファイアー・シールド、ウォール・オヴ・ファイアー；9 ギアス、インセクト・プレイグ。"
+      },
+      "Dark One's Own Luck": {
+        "name": "闇の者の幸運",
+        "description": "能力値判定かセーヴの結果を見て、効果発生前に1d10を加える。大休憩ごとに【魅力】修正値回（最低1回）、各ロールにつき1回まで。"
+      },
+      "Fiendish Resilience": {
+        "name": "フィーンドの強靭さ",
+        "description": "小休憩か大休憩後、力場以外のダメージ種別を選ぶ。この特徴で別の種別を選ぶまでその種別への抵抗を得る。"
+      },
+      "Hurl Through Hell": {
+        "name": "地獄への追放",
+        "description": "各ターンに1回、攻撃ロールで命中した後、目標は自分の呪文セーヴ難易度に対して【魅力】セーヴを行う。失敗すると消え、次の自分のターン終了まで無力状態になり、元の場所か最寄りの空所へ戻る。フィーンド以外なら8d10の精神ダメージ。大休憩ごとに1回、または契約魔法のスロットを使って再使用。"
+      }
+    },
+    "Archfey Patron": {
+      "Archfey Spells": {
+        "name": "アーチフェイの呪文",
+        "description": "契約相手の呪文は常に準備済みとなる。"
+      },
+      "Steps of the Fey": {
+        "name": "妖精の歩み",
+        "description": "ミスティ・ステップの無料発動と、瞬間移動時の追加効果を得る。"
+      },
+      "Misty Escape": {
+        "name": "霧の逃走",
+        "description": "ダメージを受けたときにリアクションでミスティ・ステップを発動し、瞬間移動の追加効果を得る。"
+      },
+      "Beguiling Defenses": {
+        "name": "魅惑の守り",
+        "description": "魅了状態への完全耐性を得る。受けるダメージを減らし、場合によっては別の相手に向ける。"
+      },
+      "Bewitching Magic": {
+        "name": "魅惑する魔法",
+        "description": "発動時間が一アクションの心術または幻術呪文の発動に、無料のミスティ・ステップを組み込める。"
+      }
+    },
+    "Celestial Patron": {
+      "Celestial Spells": {
+        "name": "天上の呪文",
+        "description": "契約相手の呪文と追加の初級呪文は常に準備済みとなる。"
+      },
+      "Healing Light": {
+        "name": "癒しの光",
+        "description": "ボーナス・アクションで蓄えたd6を消費し、近くのクリーチャーを回復する。"
+      },
+      "Radiant Soul": {
+        "name": "光輝の魂",
+        "description": "［光輝］ダメージへの抵抗を得る。自分の呪文が［火］または［光輝］ダメージを与えるとき、ターンごとに一回、対象一体へのダメージに自分の【魅力】修正値を加えられる。"
+      },
+      "Celestial Resilience": {
+        "name": "天上の強靭さ",
+        "description": "魔法の機転と休憩によって、自分と仲間が一時的ヒット・ポイントを得る。"
+      },
+      "Searing Vengeance": {
+        "name": "焼きつく復讐",
+        "description": "自分または味方が死のセーヴを行う直前に、回復と光輝の爆発でそのクリーチャーを救う。"
+      }
+    },
+    "Great Old One Patron": {
+      "Great Old One Spells": {
+        "name": "グレート・オールド・ワンの呪文",
+        "description": "契約相手の呪文は常に準備済みとなる。"
+      },
+      "Awakened Mind": {
+        "name": "目覚めた精神",
+        "description": "双方向のテレパシー接続を作る。"
+      },
+      "Psychic Spells": {
+        "name": "精神の呪文",
+        "description": "呪文のダメージを［精神］に変え、ウォーロックの心術または幻術呪文を音声や動作の構成要素なしで発動する。"
+      },
+      "Clairvoyant Combatant": {
+        "name": "予見する戦士",
+        "description": "目覚めた精神を使ってクリーチャーの攻撃を予測し、その相手への自分の攻撃を強化する。"
+      },
+      "Eldritch Hex": {
+        "name": "妖異の呪い",
+        "description": "ヘックスが選んだ能力値のセーヴも妨げる。"
+      },
+      "Thought Shield": {
+        "name": "思考の盾",
+        "description": "［精神］ダメージへの抵抗を得て思考を守り、［精神］ダメージを反射する。"
+      },
+      "Create Thrall": {
+        "name": "隷属者作成",
+        "description": "サモン・アベレーションを強化し、精神集中の必要性を減らし、一時的な活力とヘックスとの相乗効果を与える。"
+      }
+    }
+  },
+  "Wizard": {
+    "Evoker": {
+      "Evocation Savant": {
+        "name": "力術の達人",
+        "description": "レベル1または2のウィザード力術呪文を2つ無料で呪文書に加える。このクラスで新しいスロット・レベルを得るたびに、自分が発動できるレベルのウィザード力術呪文1つを無料で加える。"
+      },
+      "Potent Cantrip": {
+        "name": "強力な初級呪文",
+        "description": "ダメージを与える初級呪文の攻撃が外れたり、目標がセーヴに成功したりしても、目標は初級呪文の半分のダメージを受ける。他の効果は受けない。"
+      },
+      "Sculpt Spells": {
+        "name": "呪文造形",
+        "description": "見えるクリーチャーに影響する力術呪文を発動するとき、呪文レベル＋1体まで選ぶ。彼らはセーヴに自動成功し、通常成功で半分のダメージを受ける場合もダメージを受けない。"
+      },
+      "Empowered Evocation": {
+        "name": "力術強化",
+        "description": "自分が発動したウィザード力術呪文のダメージ・ロール1回に【知力】修正値を加える。"
+      },
+      "Overchannel": {
+        "name": "限界突破",
+        "description": "レベル1～5のスロットを使ってダメージ呪文を発動するとき、発動ターンのダメージを最大値にする。大休憩後最初の使用は安全。以後はスロット・レベルごとに2d12の死霊ダメージを自分が受け、次の大休憩前の追加使用ごとにレベルあたり1d12ずつ増える。このダメージは抵抗と完全耐性を無視する。"
+      }
+    },
+    "Abjurer": {
+      "Abjuration Savant": {
+        "name": "防御術の学識",
+        "description": "この特徴を得たときと新しい呪文レベルを使えるようになったとき、防御術呪文を無料で呪文書に追加する。"
+      },
+      "Arcane Ward": {
+        "name": "秘術の防護",
+        "description": "防御術呪文で防護を作る。呪文スロットで直接その防護を回復できる。"
+      },
+      "Projected Ward": {
+        "name": "防護の投射",
+        "description": "リアクションで、近くのクリーチャーが受けるダメージを自分の防護に吸収させる。"
+      },
+      "Spell Breaker": {
+        "name": "呪文破り",
+        "description": "カウンタースペルとディスペル・マジックは常に準備済みとなる。失敗時は呪文スロットを保持し、ディスペル・マジックをボーナス・アクションで発動できる。"
+      },
+      "Spell Resistance": {
+        "name": "呪文抵抗",
+        "description": "呪文に対するセーヴに有利を得て、呪文によるダメージへの抵抗を得る。"
+      }
+    },
+    "Diviner": {
+      "Divination Savant": {
+        "name": "占術の学識",
+        "description": "この特徴を得たときと新しい呪文レベルを使えるようになったとき、占術呪文を無料で呪文書に追加する。"
+      },
+      "Portent": {
+        "name": "予兆",
+        "description": "大休憩後にd20を二回ロールして記録し、条件を満たすd20テストをその結果に置き換える。"
+      },
+      "Expert Divination": {
+        "name": "占術の達人",
+        "description": "呪文スロットで占術呪文を発動すると、より低いレベルの呪文スロットを回復する。"
+      },
+      "The Third Eye": {
+        "name": "第三の目",
+        "description": "ボーナス・アクションで超自然的な視覚を選んで得る。強化された暗視やシー・インヴィジビリティを選べる。"
+      },
+      "Greater Portent": {
+        "name": "大いなる予兆",
+        "description": "予兆のロールを二回ではなく三回記録する。"
+      }
+    },
+    "Illusionist": {
+      "Illusion Savant": {
+        "name": "幻術の学識",
+        "description": "この特徴を得たときと新しい呪文レベルを使えるようになったとき、幻術呪文を無料で呪文書に追加する。"
+      },
+      "Improved Illusions": {
+        "name": "幻術強化",
+        "description": "マイナー・イリュージョンを強化し、幻術の音声構成要素を省略し、条件を満たす呪文の射程を伸ばす。"
+      },
+      "Phantasmal Creatures": {
+        "name": "幻のクリーチャー",
+        "description": "サモン・ビーストとサモン・フェイを得る。変化したクリーチャーを用いる、幻術による無料発動も得る。"
+      },
+      "Illusory Self": {
+        "name": "幻の分身",
+        "description": "リアクションで、きっかけとなったヒットを外れにする。2レベル以上の呪文スロットでこの特徴を回復できる。"
+      },
+      "Illusory Reality": {
+        "name": "幻の現実",
+        "description": "幻影内の非魔法の物体一つを一時的に実体化する。直接ダメージを与えることはできない。"
+      }
+    }
+  }
+}

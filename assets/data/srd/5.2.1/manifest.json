@@ -1,0 +1,31 @@
+{
+  "id": "srd_5_2_1",
+  "title": "System Reference Document 5.2.1",
+  "rulesetId": "dnd_2024",
+  "version": "5.2.1",
+  "status": "complete",
+  "source": "https://media.dndbeyond.com/compendium-images/srd/5.2/SRD_CC_v5.2.1.pdf",
+  "sourcePages": {
+    "skills": 9,
+    "languages": 20,
+    "backgrounds": 83,
+    "races": [84, 86],
+    "feats": [87, 88],
+    "weaponsAndArmor": [89, 92],
+    "tools": [93, 94],
+    "adventuringGear": [94, 100],
+    "conditions": [177, 190],
+    "classesAndSubclasses": [28, 82],
+    "spells": [107, 175],
+    "magicItems": [209, 254],
+    "animals": [343, 364]
+  },
+  "completeCatalogs": ["backgrounds", "class_features", "classes", "conditions", "equipment", "feats", "feature_choices", "feature_usages", "languages", "magic_items", "monsters", "race_traits", "races", "skills", "spells", "subclass_features", "subclasses", "tools"],
+  "pendingCatalogs": [],
+  "catalogScope": {
+    "monsters": "Beasts up to CR 6, including Circle of the Moon Wild Shape forms. Other creatures will be imported for the tabletop."
+  },
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/legalcode",
+  "attribution": "This work includes material from the System Reference Document 5.2.1 (\"SRD 5.2.1\") by Wizards of the Coast LLC, available at https://www.dndbeyond.com/srd. The SRD 5.2.1 is licensed under the Creative Commons Attribution 4.0 International License, available at https://creativecommons.org/licenses/by/4.0/legalcode."
+}

@@ -1,0 +1,830 @@
+{
+  "optionSources": {
+    "battle_master_maneuvers": {
+      "commanders_strike": {
+        "name": "Colpo del comandante",
+        "description": "Quando esegui l'azione Attacco, rinuncia a un attacco e usa un'azione bonus per consentire a un alleato che può vederti o sentirti di usare la sua reazione per effettuare un attacco con l'arma. Se colpisce, aggiungi il tuo dado superiorità al danno dell'attacco."
+      },
+      "disarming_attack": {
+        "name": "Attacco disarmante",
+        "description": "Quando colpisci con un attacco con arma, spendi un dado superiorità e aggiungilo al danno. Il bersaglio deve effettuare un tiro salvezza sulla Forza o lasciare cadere un oggetto a tua scelta che tiene in mano."
+      },
+      "distracting_strike": {
+        "name": "Colpo distraente",
+        "description": "Quando colpisci con un attacco con arma, spendi un dado superiorità e aggiungilo al danno. Il successivo tiro per colpire contro il bersaglio da parte di una creatura diversa da te ha vantaggio se effettuato prima dell'inizio del tuo turno successivo."
+      },
+      "evasive_footwork": {
+        "name": "Gioco di gambe evasivo",
+        "description": "Quando ti muovi, puoi spendere un dado superiorità e aggiungere il risultato alla tua AC finché non smetti di muoverti."
+      },
+      "feinting_attack": {
+        "name": "Attacco con finta",
+        "description": "Spendi un'azione bonus e un dado superiorità per fintare contro una creatura entro {{distance:5ft}}. Hai vantaggio al tuo prossimo attacco contro di esso in questo turno e, se quell'attacco va a segno, aggiungi il dado superiorità al danno."
+      },
+      "goading_attack": {
+        "name": "Attacco pungente",
+        "description": "Quando colpisci con un attacco con arma, spendi un dado superiorità e aggiungilo al danno. Il bersaglio deve effettuare un tiro salvezza su Saggezza o avere svantaggio sugli attacchi contro creature diverse da te fino alla fine del tuo turno successivo."
+      },
+      "lunging_attack": {
+        "name": "Attacco in affondo",
+        "description": "Quando effettui un attacco con un'arma da mischia, spendi un dado superiorità per aumentare la tua portata di {{distance:5ft}} per quell'attacco. Se l'attacco va a segno, sommare il dado superiorità al danno."
+      },
+      "maneuvering_attack": {
+        "name": "Attacco di manovra",
+        "description": "Quando colpisci con un attacco con arma, spendi un dado superiorità e aggiungilo al danno. Scegli un alleato che possa vederti o sentirti; quell'alleato può usare la sua reazione per muoversi fino alla metà della sua velocità senza provocare attacchi di opportunità da parte del bersaglio."
+      },
+      "menacing_attack": {
+        "name": "Attacco minaccioso",
+        "description": "Quando colpisci con un attacco con arma, spendi un dado superiorità e aggiungilo al danno. Il bersaglio deve effettuare un tiro salvezza su Saggezza o avrà paura di te fino alla fine del tuo turno successivo."
+      },
+      "parry": {
+        "name": "Parare",
+        "description": "Quando un'altra creatura ti danneggia con un attacco in mischia, usa la tua reazione e spendi un dado superiorità per ridurre il danno in base al tiro di dado + il tuo modificatore di Destrezza."
+      },
+      "precision_attack": {
+        "name": "Attacco di precisione",
+        "description": "Quando effettui un tiro per colpire con un'arma, puoi spendere un dado superiorità e aggiungerlo al tiro."
+      },
+      "pushing_attack": {
+        "name": "Attacco spingente",
+        "description": "Quando colpisci con un attacco con arma, spendi un dado superiorità e aggiungilo al danno. Se il bersaglio è Grande o più piccolo, deve effettuare un tiro salvezza sulla Forza o essere spinto fino a {{distance:15ft}} lontano da te."
+      },
+      "rally": {
+        "name": "Rincuorare",
+        "description": "Durante il tuo turno, spendi un'azione bonus e un dado superiorità per dare a un alleato che può vederti o sentirti punti ferita temporanei pari al tiro di dado + il tuo modificatore di Carisma."
+      },
+      "riposte": {
+        "name": "Risposta",
+        "description": "Quando una creatura ti manca con un attacco in mischia, usa la tua reazione e spendi un dado superiorità per effettuare un attacco con arma da mischia contro di essa. Se colpisci, aggiungi il dado superiorità al danno."
+      },
+      "sweeping_attack": {
+        "name": "Attacco devastante",
+        "description": "Quando colpisci con un attacco con arma da mischia, spendi un dado superiorità per danneggiare un'altra creatura entro {{distance:5ft}} dal bersaglio originale e alla tua portata. Se il tiro per colpire originale dovesse colpire la seconda creatura, questa subirà danni pari al dado superiorità."
+      },
+      "trip_attack": {
+        "name": "Attacco in viaggio",
+        "description": "Quando colpisci con un attacco con arma, spendi un dado superiorità e aggiungilo al danno. Se il bersaglio è Grande o più piccolo, deve effettuare un tiro salvezza sulla Forza o cadere prono."
+      }
+    },
+    "fighting_styles_fighter": {
+      "archery": {
+        "name": "Tiro con l'arco",
+        "description": "Ottieni bonus +2 ai tiri per colpire effettuati con armi a distanza."
+      },
+      "defense": {
+        "name": "Difesa",
+        "description": "Mentre indossi un'armatura, ottieni bonus +1 alla CA."
+      },
+      "dueling": {
+        "name": "Duello",
+        "description": "Quando impugni un'arma da mischia in una mano e nessun'altra arma, ottieni bonus +2 ai tiri per i danni con quell'arma."
+      },
+      "great_weapon_fighting": {
+        "name": "Grande combattimento con armi",
+        "description": "Quando ottieni 1 o 2 su un dado di danno per un'arma da mischia tenuta con due mani, lancia nuovamente il dado e usa il nuovo tiro. L'arma deve avere la proprietà a due mani o versatile."
+      },
+      "protection": {
+        "name": "Protezione",
+        "description": "Quando una creatura attacca un bersaglio diverso da te entro {{distance:5ft}}, puoi usare la tua reazione per imporre svantaggio al tiro per colpire. Devi impugnare uno scudo."
+      },
+      "two_weapon_fighting": {
+        "name": "Combattimento con due armi",
+        "description": "Aggiungi il tuo modificatore di abilità al danno del tuo attacco con la seconda arma quando combatti con due armi."
+      }
+    },
+    "fighting_styles_paladin": {
+      "defense": {
+        "name": "Difesa",
+        "description": "Mentre indossi un'armatura, ottieni bonus +1 alla CA."
+      },
+      "dueling": {
+        "name": "Duello",
+        "description": "Quando impugni un'arma da mischia in una mano e nessun'altra arma, ottieni bonus +2 ai tiri per i danni con quell'arma."
+      },
+      "great_weapon_fighting": {
+        "name": "Grande combattimento con armi",
+        "description": "Quando ottieni 1 o 2 su un dado di danno per un'arma da mischia tenuta con due mani, lancia nuovamente il dado e usa il nuovo tiro. L'arma deve avere la proprietà a due mani o versatile."
+      },
+      "protection": {
+        "name": "Protezione",
+        "description": "Quando una creatura attacca un bersaglio diverso da te entro {{distance:5ft}}, puoi usare la tua reazione per imporre svantaggio al tiro per colpire. Devi impugnare uno scudo."
+      }
+    },
+    "fighting_styles_ranger": {
+      "archery": {
+        "name": "Tiro con l'arco",
+        "description": "Ottieni bonus +2 ai tiri per colpire effettuati con armi a distanza."
+      },
+      "defense": {
+        "name": "Difesa",
+        "description": "Mentre indossi un'armatura, ottieni bonus +1 alla CA."
+      },
+      "dueling": {
+        "name": "Duello",
+        "description": "Quando impugni un'arma da mischia in una mano e nessun'altra arma, ottieni bonus +2 ai tiri per i danni con quell'arma."
+      },
+      "two_weapon_fighting": {
+        "name": "Combattimento con due armi",
+        "description": "Aggiungi il tuo modificatore di abilità al danno del tuo attacco con la seconda arma quando combatti con due armi."
+      }
+    },
+    "metamagic_options": {
+      "careful_spell": {
+        "name": "Incantesimo attento",
+        "description": "Spendi 1 punto stregoneria e scegli creature fino al tuo modificatore di Carisma (minimo 1). Le creature prescelte superano automaticamente il tiro salvezza dell'incantesimo."
+      },
+      "distant_spell": {
+        "name": "Incantesimo lontano",
+        "description": "Spendi 1 punto stregoneria per raddoppiare la portata di un incantesimo se ha una portata di {{distance:5ft}} o superiore. Se l'incantesimo ha una portata di contatto, la sua portata diventa {{distance:30ft}}."
+      },
+      "empowered_spell": {
+        "name": "Incantesimo Potenziato",
+        "description": "Spendi 1 punto stregoneria per ripetere il tiro di un numero di dadi di danno di un incantesimo fino al tuo modificatore di Carisma (minimo 1). È necessario utilizzare i nuovi rotoli."
+      },
+      "extended_spell": {
+        "name": "Incantesimo esteso",
+        "description": "Spendi 1 punto stregoneria per raddoppiare la durata di un incantesimo se dura 1 minuto o più, fino a una durata massima di 24 ore."
+      },
+      "heightened_spell": {
+        "name": "Incantesimo intensificato",
+        "description": "Spendi 3 punti stregoneria per dare uno svantaggio a un bersaglio al suo primo tiro salvezza contro l'incantesimo."
+      },
+      "quickened_spell": {
+        "name": "Incantesimo Rapido",
+        "description": "Spendi invece 2 punti stregoneria per lanciare un incantesimo con un tempo di lancio di 1 azione come azione bonus."
+      },
+      "subtle_spell": {
+        "name": "Incantesimo sottile",
+        "description": "Spendi 1 punto stregoneria per lanciare un incantesimo senza componenti somatiche o verbali."
+      },
+      "twinned_spell": {
+        "name": "Incantesimo gemellato",
+        "description": "Spendere punti stregoneria pari al livello dell'incantesimo, o 1 punto per un trucchetto, per prendere di mira una seconda creatura con un incantesimo che normalmente prende di mira solo una creatura e non ha raggio d'azione di sé."
+      }
+    },
+    "favored_enemies": {
+      "aberrations": {
+        "name": "Aberrazioni",
+        "description": "Scegli aberrazioni come uno dei tuoi tipi di nemico prescelto."
+      },
+      "beasts": {
+        "name": "Bestie",
+        "description": "Scegli bestie come uno dei tuoi tipi di nemico prescelto."
+      },
+      "celestials": {
+        "name": "Celestiali",
+        "description": "Scegli celestiali come uno dei tuoi tipi di nemico prescelto."
+      },
+      "constructs": {
+        "name": "Costrutti",
+        "description": "Scegli costrutti come uno dei tuoi tipi di nemico prescelto."
+      },
+      "dragons": {
+        "name": "Draghi",
+        "description": "Scegli draghi come uno dei tuoi tipi di nemico prescelto."
+      },
+      "elementals": {
+        "name": "Elementali",
+        "description": "Scegli elementali come uno dei tuoi tipi di nemico prescelto."
+      },
+      "fey": {
+        "name": "Fatati",
+        "description": "Scegli fatati come uno dei tuoi tipi di nemico prescelto."
+      },
+      "fiends": {
+        "name": "Immondi",
+        "description": "Scegli immondi come uno dei tuoi tipi di nemico prescelto."
+      },
+      "giants": {
+        "name": "Giganti",
+        "description": "Scegli giganti come uno dei tuoi tipi di nemico prescelto."
+      },
+      "monstrosities": {
+        "name": "Mostruosità",
+        "description": "Scegli mostruosità come uno dei tuoi tipi di nemico prescelto."
+      },
+      "oozes": {
+        "name": "Melme",
+        "description": "Scegli melme come uno dei tuoi tipi di nemico prescelto."
+      },
+      "plants": {
+        "name": "Piante",
+        "description": "Scegli piante come uno dei tuoi tipi di nemico prescelto."
+      },
+      "undead": {
+        "name": "Non morti",
+        "description": "Scegli non morti come uno dei tuoi tipi di nemico prescelto."
+      }
+    },
+    "favored_terrain": {
+      "arctic": {
+        "name": "artico",
+        "description": "Scegli il terreno artico come uno dei tuoi terreni preferiti."
+      },
+      "coast": {
+        "name": "Costa",
+        "description": "Scegli il terreno costiero come uno dei tuoi terreni preferiti."
+      },
+      "desert": {
+        "name": "Deserto",
+        "description": "Scegli il terreno desertico come uno dei tuoi terreni preferiti."
+      },
+      "forest": {
+        "name": "Foresta",
+        "description": "Scegli il terreno forestale come uno dei tuoi terreni preferiti."
+      },
+      "grassland": {
+        "name": "Prateria",
+        "description": "Scegli il terreno prateria come uno dei tuoi terreni preferiti."
+      },
+      "mountain": {
+        "name": "Montagna",
+        "description": "Scegli il terreno montano come uno dei tuoi terreni preferiti."
+      },
+      "swamp": {
+        "name": "Pantano",
+        "description": "Scegli il terreno paludoso come uno dei tuoi terreni preferiti."
+      },
+      "underdark": {
+        "name": "Sottosuolo",
+        "description": "Scegli il Sottosuolo come uno dei tuoi terreni preferiti."
+      }
+    },
+    "damage_types_elemental": {
+      "acid": {
+        "name": "Acido",
+        "description": "Scegli l'acido come tipo di danno influenzato da questa funzione."
+      },
+      "cold": {
+        "name": "Freddo",
+        "description": "Scegli freddo come tipo di danno influenzato da questa funzionalità."
+      },
+      "fire": {
+        "name": "Fuoco",
+        "description": "Scegli il fuoco come tipo di danno influenzato da questa funzione."
+      },
+      "lightning": {
+        "name": "Fulmine",
+        "description": "Scegli il fulmine come tipo di danno influenzato da questa funzione."
+      },
+      "thunder": {
+        "name": "Tuono",
+        "description": "Scegli il tuono come tipo di danno influenzato da questa funzione."
+      }
+    },
+    "ability_scores": {
+      "strength": {
+        "name": "Forza",
+        "description": "Scegli Forza per l'aumento di caratteristica, la competenza o la CD del tiro salvezza di questo privilegio."
+      },
+      "dexterity": {
+        "name": "Destrezza",
+        "description": "Scegli Destrezza per l'aumento di caratteristica, la competenza o la CD del tiro salvezza di questo privilegio."
+      },
+      "constitution": {
+        "name": "Costituzione",
+        "description": "Scegli Costituzione per l'aumento di caratteristica, la competenza o la CD del tiro salvezza di questo privilegio."
+      },
+      "intelligence": {
+        "name": "Intelligenza",
+        "description": "Scegli Intelligenza per l'aumento di caratteristica, la competenza o la CD del tiro salvezza di questo privilegio."
+      },
+      "wisdom": {
+        "name": "Saggezza",
+        "description": "Scegli Saggezza per l'aumento di caratteristica, la competenza o la CD del tiro salvezza di questo privilegio."
+      },
+      "charisma": {
+        "name": "Carisma",
+        "description": "Scegli Carisma per l'aumento di caratteristica, la competenza o la CD del tiro salvezza di questo privilegio."
+      }
+    },
+    "draconic_ancestry": {
+      "black": {
+        "name": "Nero",
+        "description": "Scegli l'ascendenza del drago nero, associato al danno da acido."
+      },
+      "blue": {
+        "name": "Blu",
+        "description": "Scegli la stirpe del drago blu, associata al danno da fulmine."
+      },
+      "brass": {
+        "name": "Ottone",
+        "description": "Scegli l'ascendenza del drago d'ottone, associato al danno da fuoco."
+      },
+      "bronze": {
+        "name": "Bronzo",
+        "description": "Scegli l'ascendenza del drago di bronzo, associato al danno da fulmine."
+      },
+      "copper": {
+        "name": "Rame",
+        "description": "Scegli l'ascendenza del drago di rame, associato al danno da acido."
+      },
+      "gold": {
+        "name": "Oro",
+        "description": "Scegli l'ascendenza del drago d'oro, associato al danno da fuoco."
+      },
+      "green": {
+        "name": "Verde",
+        "description": "Scegli l'ascendenza del drago verde, associata al danno da veleno."
+      },
+      "red": {
+        "name": "Rosso",
+        "description": "Scegli l'ascendenza del drago rosso, associata al danno da fuoco."
+      },
+      "silver": {
+        "name": "Argento",
+        "description": "Scegli la stirpe del drago d'argento, associata al danno da freddo."
+      },
+      "white": {
+        "name": "Bianco",
+        "description": "Scegli la discendenza del drago bianco, associata al danno da freddo."
+      }
+    },
+    "eldritch_invocations_2014": {
+      "agonizing_blast": {
+        "name": "Deflagrazione Agonizzante",
+        "description": "Aggiungi il tuo modificatore di Carisma ai danni di ogni colpo di Deflagrazione occulta."
+      },
+      "armor_of_shadows": {
+        "name": "Armatura delle Ombre",
+        "description": "Lancia Armatura magica su te stesso a volontà, senza slot né componenti materiali."
+      },
+      "ascendant_step": {
+        "name": "Passo Ascendente",
+        "description": "Lancia Levitazione su te stesso a volontà, senza slot né componenti materiali."
+      },
+      "beast_speech": {
+        "name": "Linguaggio Bestiale",
+        "description": "Lancia Parlare con gli animali a volontà, senza slot."
+      },
+      "beguiling_influence": {
+        "name": "Influenza Ammaliatrice",
+        "description": "Ottieni competenza in Inganno e Persuasione."
+      },
+      "bewitching_whispers": {
+        "name": "Sussurri Stregati",
+        "description": "Lancia Compulsione usando uno slot da warlock, una volta per riposo lungo."
+      },
+      "book_of_ancient_secrets": {
+        "name": "Libro degli Antichi Segreti",
+        "description": "Richiede il Patto del Tomo. Aggiungi al libro due rituali di 1° livello da qualsiasi lista; puoi lanciarli solo come rituali, a meno che non li apprenda in altro modo. Puoi anche lanciare come rituali gli incantesimi da warlock conosciuti che possiedono tale descrittore. Puoi copiare i rituali trovati di livello non superiore alla metà del tuo livello da warlock, arrotondata per eccesso: 2 ore e 50 mo per livello dell'incantesimo."
+      },
+      "chains_of_carceri": {
+        "name": "Catene di Carceri",
+        "description": "Richiede il Patto della Catena. Lancia Blocca mostri a volontà, senza slot né componenti materiali, solo contro celestiali, immondi o elementali. È necessario un riposo lungo prima di bersagliare di nuovo la stessa creatura."
+      },
+      "devil_s_sight": {
+        "name": "Vista del Diavolo",
+        "description": "Vedi normalmente attraverso oscurità magica e non magica entro {{distance:120ft}}."
+      },
+      "dreadful_word": {
+        "name": "Parola Terrificante",
+        "description": "Lancia Confusione usando uno slot da warlock, una volta per riposo lungo."
+      },
+      "eldritch_sight": {
+        "name": "Vista Occulta",
+        "description": "Lancia Individuazione del magico a volontà, senza slot né componenti materiali."
+      },
+      "eldritch_spear": {
+        "name": "Lancia Occulta",
+        "description": "La gittata di Deflagrazione occulta diventa {{distance:300ft}}."
+      },
+      "eyes_of_the_rune_keeper": {
+        "name": "Occhi del Custode delle Rune",
+        "description": "Puoi leggere qualsiasi scrittura."
+      },
+      "fiendish_vigor": {
+        "name": "Vigore Immondo",
+        "description": "Lancia Vita falsata su te stesso a volontà come incantesimo di 1° livello, senza slot né componenti materiali."
+      },
+      "gaze_of_two_minds": {
+        "name": "Sguardo delle Due Menti",
+        "description": "Usa un'azione per toccare un umanoide consenziente e percepire attraverso i suoi sensi fino alla fine del tuo turno successivo. Nei turni seguenti puoi usare un'azione per prolungare il collegamento. Ottieni i suoi sensi speciali, ma sei accecato e assordato rispetto a ciò che ti circonda durante il collegamento."
+      },
+      "lifedrinker": {
+        "name": "Succhiavita",
+        "description": "Richiede il Patto della Lama. I colpi della tua arma del patto infliggono danni necrotici extra pari al tuo modificatore di Carisma, minimo 1."
+      },
+      "mask_of_many_faces": {
+        "name": "Maschera dei Molti Volti",
+        "description": "Lancia Camuffare se stesso a volontà, senza slot."
+      },
+      "master_of_myriad_forms": {
+        "name": "Maestro delle Mille Forme",
+        "description": "Lancia Alterare se stesso a volontà, senza slot."
+      },
+      "minions_of_chaos": {
+        "name": "Servitori del Caos",
+        "description": "Lancia Evoca elementale usando uno slot da warlock, una volta per riposo lungo."
+      },
+      "mire_the_mind": {
+        "name": "Mente Impantanata",
+        "description": "Lancia Lentezza usando uno slot da warlock, una volta per riposo lungo."
+      },
+      "misty_visions": {
+        "name": "Visioni Velate",
+        "description": "Lancia Immagine silenziosa a volontà, senza slot né componenti materiali."
+      },
+      "one_with_shadows": {
+        "name": "Tutt’Uno con le Ombre",
+        "description": "In luce fioca o nell'oscurità, usa un'azione per diventare invisibile finché non ti muovi o usi un'azione o una reazione."
+      },
+      "otherworldly_leap": {
+        "name": "Salto Ultraterreno",
+        "description": "Lancia Saltare su te stesso a volontà, senza slot né componenti materiali."
+      },
+      "repelling_blast": {
+        "name": "Deflagrazione Respingente",
+        "description": "Ogni volta che colpisci con Deflagrazione occulta, puoi spingere la creatura fino a {{distance:10ft}} in linea retta lontano da te."
+      },
+      "sculptor_of_flesh": {
+        "name": "Scultore della Carne",
+        "description": "Lancia Metamorfosi usando uno slot da warlock, una volta per riposo lungo."
+      },
+      "sign_of_ill_omen": {
+        "name": "Segno di Cattivo Presagio",
+        "description": "Lancia Scagliare maledizione usando uno slot da warlock, una volta per riposo lungo."
+      },
+      "thief_of_five_fates": {
+        "name": "Ladro dei Cinque Fati",
+        "description": "Lancia Anatema usando uno slot da warlock, una volta per riposo lungo."
+      },
+      "thirsting_blade": {
+        "name": "Lama Assetata",
+        "description": "Richiede il Patto della Lama. Quando effettui l'azione Attacco, attacchi due volte con la tua arma del patto anziché una."
+      },
+      "visions_of_distant_realms": {
+        "name": "Visioni dei Reami Lontani",
+        "description": "Lancia Occhio arcano a volontà, senza slot."
+      },
+      "voice_of_the_chain_master": {
+        "name": "Voce del Signore delle Catene",
+        "description": "Richiede il Patto della Catena. Comunichi telepaticamente con il tuo famiglio e percepisci attraverso i suoi sensi finché siete sullo stesso piano. Mentre percepisci attraverso di esso, puoi parlare attraverso di lui con la tua voce."
+      },
+      "whispers_of_the_grave": {
+        "name": "Sussurri della Tomba",
+        "description": "Lancia Parlare con i morti a volontà, senza slot."
+      },
+      "witch_sight": {
+        "name": "Vista Stregata",
+        "description": "Entro {{distance:30ft}} e nella tua linea di vista, vedi la vera forma dei mutaforma e delle creature nascoste da illusioni o trasmutazioni."
+      }
+    },
+    "elemental_disciplines_2014": {
+      "breath_of_winter": {
+        "name": "Soffio dell'Inverno",
+        "description": "6 punti ki: lancia Cono di freddo."
+      },
+      "clench_of_the_north_wind": {
+        "name": "Morsa del Vento del Nord",
+        "description": "3 punti ki: lancia Blocca persone."
+      },
+      "eternal_mountain_defense": {
+        "name": "Difesa della Montagna Eterna",
+        "description": "5 punti ki: lancia Pelle di pietra solo su te stesso."
+      },
+      "fangs_of_the_fire_snake": {
+        "name": "Zanne del Serpente di Fuoco",
+        "description": "Azione Attacco: spendi 1 punto ki per aumentare di {{distance:10ft}} la portata dei tuoi colpi senz'armi in questo turno; i colpi infliggono danni da fuoco. Per ogni colpo a segno puoi spendere 1 ulteriore punto ki per infliggere +1d10 danni da fuoco."
+      },
+      "fist_of_four_thunders": {
+        "name": "Pugno dei Quattro Tuoni",
+        "description": "2 punti ki: lancia Onda tonante."
+      },
+      "fist_of_unbroken_air": {
+        "name": "Pugno dell'Aria Ininterrotta",
+        "description": "Azione, 2 punti ki, bersaglio entro {{distance:30ft}}: tiro salvezza su Forza. Se fallisce, subisce 3d10 danni contundenti, viene spinto fino a {{distance:20ft}} e cade prono. Un successo dimezza i danni e impedisce lo spostamento e la caduta. Ogni punto ki aggiuntivo infligge 1d10 danni extra."
+      },
+      "flames_of_the_phoenix": {
+        "name": "Fiamme della Fenice",
+        "description": "4 punti ki: lancia Palla di fuoco."
+      },
+      "gong_of_the_summit": {
+        "name": "Gong della Vetta",
+        "description": "3 punti ki: lancia Frantumare."
+      },
+      "mist_stance": {
+        "name": "Posizione della Nebbia",
+        "description": "4 punti ki: lancia Forma gassosa solo su te stesso."
+      },
+      "ride_the_wind": {
+        "name": "Cavalcare il Vento",
+        "description": "4 punti ki: lancia Volare solo su te stesso."
+      },
+      "river_of_hungry_flame": {
+        "name": "Fiume della Fiamma Affamata",
+        "description": "5 punti ki: lancia Muro di fuoco."
+      },
+      "rush_of_the_gale_spirits": {
+        "name": "Impeto degli Spiriti della Burrasca",
+        "description": "2 punti ki: lancia Folata di vento."
+      },
+      "shape_the_flowing_river": {
+        "name": "Plasmare il Fiume Fluente",
+        "description": "Azione, 1 punto ki: modella acqua o ghiaccio entro {{distance:120ft}}, in un'area fino a {{distance:30ft}} di lato. Congela, sciogli o rimodella il ghiaccio; le variazioni di altezza non possono superare la metà delle dimensioni dell'area. Non puoi intrappolare né ferire creature."
+      },
+      "sweeping_cinder_strike": {
+        "name": "Colpo della Cenere",
+        "description": "2 punti ki: lancia Mani brucianti."
+      },
+      "water_whip": {
+        "name": "Frusta d'Acqua",
+        "description": "Azione, 2 punti ki, bersaglio visibile entro {{distance:30ft}}: tiro salvezza su Destrezza. Se fallisce, subisce 3d10 danni contundenti e, a tua scelta, cade prono o viene trascinato fino a {{distance:25ft}}. Un successo dimezza i danni e impedisce lo spostamento e la caduta. Ogni punto ki aggiuntivo infligge 1d10 danni extra."
+      },
+      "wave_of_rolling_earth": {
+        "name": "Onda della Terra Ondeggiante",
+        "description": "6 punti ki: lancia Muro di pietra."
+      }
+    },
+    "circle_lands_2014": {
+      "arctic": {
+        "name": "Artico",
+        "description": "Incantesimi del circolo sempre preparati ai livelli da druido 3, 5, 7 e 9; non contano ai fini del limite di incantesimi preparati."
+      },
+      "coast": {
+        "name": "Costa",
+        "description": "Incantesimi del circolo sempre preparati ai livelli da druido 3, 5, 7 e 9; non contano ai fini del limite di incantesimi preparati."
+      },
+      "desert": {
+        "name": "Deserto",
+        "description": "Incantesimi del circolo sempre preparati ai livelli da druido 3, 5, 7 e 9; non contano ai fini del limite di incantesimi preparati."
+      },
+      "forest": {
+        "name": "Foresta",
+        "description": "Incantesimi del circolo sempre preparati ai livelli da druido 3, 5, 7 e 9; non contano ai fini del limite di incantesimi preparati."
+      },
+      "grassland": {
+        "name": "Prateria",
+        "description": "Incantesimi del circolo sempre preparati ai livelli da druido 3, 5, 7 e 9; non contano ai fini del limite di incantesimi preparati."
+      },
+      "mountain": {
+        "name": "Montagna",
+        "description": "Incantesimi del circolo sempre preparati ai livelli da druido 3, 5, 7 e 9; non contano ai fini del limite di incantesimi preparati."
+      },
+      "swamp": {
+        "name": "Palude",
+        "description": "Incantesimi del circolo sempre preparati ai livelli da druido 3, 5, 7 e 9; non contano ai fini del limite di incantesimi preparati."
+      },
+      "underdark": {
+        "name": "Sottosuolo",
+        "description": "Incantesimi del circolo sempre preparati ai livelli da druido 3, 5, 7 e 9; non contano ai fini del limite di incantesimi preparati."
+      }
+    },
+    "totem_spirits_2014": {
+      "bear": {
+        "name": "Orso",
+        "description": "Mentre sei in ira, hai resistenza a tutti i danni tranne quelli psichici."
+      },
+      "eagle": {
+        "name": "Aquila",
+        "description": "Mentre sei in ira e non indossi armature pesanti, gli attacchi di opportunità contro di te subiscono svantaggio e puoi usare Scatto come azione bonus."
+      },
+      "wolf": {
+        "name": "Lupo",
+        "description": "Mentre sei in ira, gli alleati hanno vantaggio agli attacchi in mischia contro le creature ostili entro {{distance:5ft}} da te."
+      }
+    },
+    "totem_aspects_2014": {
+      "bear": {
+        "name": "Orso",
+        "description": "La capacità di carico raddoppia; hai vantaggio alle prove di Forza per spingere, trascinare, sollevare o spezzare oggetti."
+      },
+      "eagle": {
+        "name": "Aquila",
+        "description": "Vedi fino a {{distance:1mi}} senza difficoltà e distingui i dettagli come se fossi entro {{distance:100ft}}. La luce fioca non ostacola più le prove di Percezione basate sulla vista."
+      },
+      "wolf": {
+        "name": "Lupo",
+        "description": "Puoi seguire tracce viaggiando a passo veloce e muoverti furtivamente a passo normale."
+      }
+    },
+    "totem_attunements_2014": {
+      "bear": {
+        "name": "Orso",
+        "description": "Mentre sei in ira, le creature ostili entro {{distance:5ft}} subiscono svantaggio quando attaccano altri. Le creature immuni alla paura o incapaci di vederti o sentirti non sono influenzate."
+      },
+      "eagle": {
+        "name": "Aquila",
+        "description": "Mentre sei in ira, voli alla tua velocità base sul terreno; cadi se sei in aria alla fine del tuo turno, a meno che un altro effetto non ti sostenga."
+      },
+      "wolf": {
+        "name": "Lupo",
+        "description": "Mentre sei in ira, dopo aver colpito una creatura di taglia Grande o inferiore con un attacco in mischia con un'arma, usa un'azione bonus per buttarla a terra prona."
+      }
+    }
+  },
+  "classFeatures": {
+    "Warlock": {
+      "Pact Boon": {
+        "choices": {
+          "pact_boon": {
+            "options": {
+              "pact_of_the_chain": {
+                "name": "Patto di Catena",
+                "description": "Impari a trovare familiarità come un rituale. Quando lo lanci, puoi scegliere un normale famiglio o una di queste forme speciali: diavoletto, pseudodrago, quasit o folletto."
+              },
+              "pact_of_the_blade": {
+                "name": "Patto della Lama",
+                "description": "Crea un'arma del patto nella tua mano vuota o vincola un'arma magica come arma del patto."
+              },
+              "pact_of_the_tome": {
+                "name": "Patto del Tomo",
+                "description": "Ottieni un Libro delle Ombre con tre trucchetti dalla lista degli incantesimi di qualsiasi classe."
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "subclassFeatures": {
+    "Fighter": {
+      "Battle Master": {
+        "Combat Superiority": {
+          "choices": {
+            "maneuver_dc_ability": {
+              "options": {
+                "strength": {
+                  "name": "Forza",
+                  "description": "Usa la Forza per calcolare la CD del tiro salvezza per le tue manovre."
+                },
+                "dexterity": {
+                  "name": "Destrezza",
+                  "description": "Usa la Destrezza per calcolare la CD del tiro salvezza per le tue manovre."
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "Ranger": {
+      "Hunter": {
+        "Hunter's Prey": {
+          "choices": {
+            "hunters_prey": {
+              "options": {
+                "colossus_slayer": {
+                  "name": "Uccisore di colossi",
+                  "description": "Una volta per ciascuno dei tuoi turni, quando colpisci una creatura al di sotto dei suoi punti ferita massimi con un attacco con un'arma, l'attacco infligge 1d8 danni aggiuntivi."
+                },
+                "giant_killer": {
+                  "name": "Assassino di giganti",
+                  "description": "Quando una creatura Grande o più grande vicino a te ti attacca, usa la tua reazione per attaccarla dopo il suo attacco."
+                },
+                "horde_breaker": {
+                  "name": "Spezzaorda",
+                  "description": "Una volta per ciascuno dei tuoi turni, effettua un attacco con arma extra contro una creatura diversa vicino al tuo bersaglio originale."
+                }
+              }
+            }
+          }
+        },
+        "Defensive Tactics": {
+          "choices": {
+            "defensive_tactics": {
+              "options": {
+                "escape_the_horde": {
+                  "name": "Fuggi dall'Orda",
+                  "description": "Gli attacchi di opportunità contro di te vengono effettuati con svantaggio."
+                },
+                "multiattack_defense": {
+                  "name": "Difesa multiattacco",
+                  "description": "Quando una creatura ti colpisce con un attacco, ottieni un bonus di +4 alla CA contro tutti gli attacchi successivi di quella creatura per il resto del turno."
+                },
+                "steel_will": {
+                  "name": "Volontà d'acciaio",
+                  "description": "Ottieni vantaggio ai tiri salvezza contro la paura."
+                }
+              }
+            }
+          }
+        },
+        "Multiattack": {
+          "choices": {
+            "multiattack": {
+              "options": {
+                "volley": {
+                  "name": "Raffica",
+                  "description": "Usa la tua azione per effettuare un attacco a distanza contro un qualsiasi numero di creature all'interno di una piccola area nel raggio d'azione."
+                },
+                "whirlwind_attack": {
+                  "name": "Attacco vorticoso",
+                  "description": "Usa la tua azione per effettuare attacchi in mischia contro un qualsiasi numero di creature entro {{distance:5ft}} da te."
+                }
+              }
+            }
+          }
+        },
+        "Superior Hunter's Defense": {
+          "choices": {
+            "superior_hunters_defense": {
+              "options": {
+                "evasion": {
+                  "name": "Evasione",
+                  "description": "Non subisci danni se viene effettuato con successo un tiro salvezza su Destrezza che normalmente infliggerebbe la metà dei danni."
+                },
+                "stand_against_the_tide": {
+                  "name": "Stare contro la marea",
+                  "description": "Quando una creatura ostile ti manca con un attacco in mischia, reindirizza l'attacco contro un'altra creatura."
+                },
+                "uncanny_dodge": {
+                  "name": "Schivata inquietante",
+                  "description": "Quando un attaccante che puoi vedere ti colpisce, usa la tua reazione per dimezzare il danno dell'attacco."
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "raceTraits": {
+    "Tool Proficiency": {
+      "choices": {
+        "artisan_tool": {
+          "options": {
+            "smiths_tools": {
+              "name": "Strumenti da fabbro",
+              "description": "Acquisisci competenza con gli strumenti del fabbro."
+            },
+            "brewers_supplies": {
+              "name": "Forniture del birraio",
+              "description": "Acquisisci competenza con le forniture del birrificio."
+            },
+            "masons_tools": {
+              "name": "Strumenti da muratore",
+              "description": "Acquisisci competenza con gli strumenti da muratore."
+            }
+          }
+        }
+      }
+    }
+  },
+  "feats": {
+    "Magic Initiate": {
+      "choices": {
+        "spell_class": {
+          "options": {
+            "bard": {
+              "name": "Bardo",
+              "description": "Scegli Bardo come classe sorgente per i trucchetti e gli incantesimi di questo talento."
+            },
+            "cleric": {
+              "name": "Chierico",
+              "description": "Scegli Chierico come classe sorgente per i trucchetti e gli incantesimi di questo talento."
+            },
+            "druid": {
+              "name": "Druido",
+              "description": "Scegli Druido come classe sorgente per i trucchetti e gli incantesimi di questo talento."
+            },
+            "sorcerer": {
+              "name": "Stregone",
+              "description": "Scegli lo Stregone come classe sorgente per i trucchetti e gli incantesimi di questo talento."
+            },
+            "warlock": {
+              "name": "Warlock",
+              "description": "Scegli Warlock come classe sorgente per i trucchetti e gli incantesimi di questo talento."
+            },
+            "wizard": {
+              "name": "Mago",
+              "description": "Scegli il Mago come classe di origine per i trucchetti e gli incantesimi di questo talento."
+            }
+          }
+        }
+      }
+    },
+    "Martial Adept": {
+      "choices": {
+        "maneuver_dc_ability": {
+          "options": {
+            "strength": {
+              "name": "Forza",
+              "description": "Usa la Forza per calcolare la CD del tiro salvezza per le tue manovre."
+            },
+            "dexterity": {
+              "name": "Destrezza",
+              "description": "Usa la Destrezza per calcolare la CD del tiro salvezza per le tue manovre."
+            }
+          }
+        }
+      }
+    },
+    "Weapon Master": {
+      "choices": {
+        "ability": {
+          "options": {
+            "strength": {
+              "name": "Forza",
+              "description": "Aumenta il tuo punteggio di Forza per questa impresa."
+            },
+            "dexterity": {
+              "name": "Destrezza",
+              "description": "Aumenta il tuo punteggio di Destrezza per questa impresa."
+            }
+          }
+        }
+      }
+    }
+  }
+}

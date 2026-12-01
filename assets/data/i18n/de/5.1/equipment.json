@@ -1,0 +1,684 @@
+{
+  "Club": {
+    "name": "Knüppel"
+  },
+  "Dagger": {
+    "name": "Dolch"
+  },
+  "Greatclub": {
+    "name": "Großer Knüppel"
+  },
+  "Handaxe": {
+    "name": "Handaxt"
+  },
+  "Javelin": {
+    "name": "Wurfspeer"
+  },
+  "Light Hammer": {
+    "name": "Leichter Hammer"
+  },
+  "Mace": {
+    "name": "Streitkolben"
+  },
+  "Quarterstaff": {
+    "name": "Kampfstab"
+  },
+  "Sickle": {
+    "name": "Sichel"
+  },
+  "Spear": {
+    "name": "Speer"
+  },
+  "Crossbow, Light": {
+    "name": "Leichte Armbrust"
+  },
+  "Dart": {
+    "name": "Wurfpfeil"
+  },
+  "Shortbow": {
+    "name": "Kurzbogen"
+  },
+  "Sling": {
+    "name": "Schleuder"
+  },
+  "Battleaxe": {
+    "name": "Streitaxt"
+  },
+  "Flail": {
+    "name": "Dreschflegel"
+  },
+  "Glaive": {
+    "name": "Glaive"
+  },
+  "Greataxe": {
+    "name": "Großaxt"
+  },
+  "Greatsword": {
+    "name": "Großschwert"
+  },
+  "Halberd": {
+    "name": "Hellebarde"
+  },
+  "Lance": {
+    "name": "Lanze"
+  },
+  "Longsword": {
+    "name": "Langschwert"
+  },
+  "Maul": {
+    "name": "Zweihandhammer"
+  },
+  "Morningstar": {
+    "name": "Morgenstern"
+  },
+  "Pike": {
+    "name": "Pike"
+  },
+  "Rapier": {
+    "name": "Rapier"
+  },
+  "Scimitar": {
+    "name": "Krummsäbel"
+  },
+  "Shortsword": {
+    "name": "Kurzschwert"
+  },
+  "Trident": {
+    "name": "Dreizack"
+  },
+  "War Pick": {
+    "name": "Kriegspickel"
+  },
+  "Warhammer": {
+    "name": "Kriegshammer"
+  },
+  "Whip": {
+    "name": "Peitsche"
+  },
+  "Blowgun": {
+    "name": "Blasrohr"
+  },
+  "Crossbow, Hand": {
+    "name": "Handarmbrust"
+  },
+  "Crossbow, Heavy": {
+    "name": "Schwere Armbrust"
+  },
+  "Longbow": {
+    "name": "Langbogen"
+  },
+  "Net": {
+    "name": "Netz"
+  },
+  "Padded": {
+    "name": "Wattierte Rüstung"
+  },
+  "Leather": {
+    "name": "Lederrüstung"
+  },
+  "Studded Leather": {
+    "name": "Beschlagene Lederrüstung"
+  },
+  "Hide": {
+    "name": "Fellrüstung"
+  },
+  "Chain Shirt": {
+    "name": "Kettenhemd"
+  },
+  "Scale Mail": {
+    "name": "Schuppenpanzer"
+  },
+  "Breastplate": {
+    "name": "Brustplatte"
+  },
+  "Half Plate": {
+    "name": "Halbplatte"
+  },
+  "Ring Mail": {
+    "name": "Ringpanzer"
+  },
+  "Chain Mail": {
+    "name": "Kettenhemd"
+  },
+  "Splint": {
+    "name": "Schienenpanzer"
+  },
+  "Plate": {
+    "name": "Plattenrüstung"
+  },
+  "Shield": {
+    "name": "Schild"
+  },
+  "Abacus": {
+    "name": "Abakus",
+    "description": "Ein Zählwerkzeug für Berechnungen."
+  },
+  "Acid (vial)": {
+    "name": "Säure (Fläschchen)",
+    "description": "Als Aktion kannst du den Inhalt dieser Phiole auf eine Kreatur im Umkreis von {{distance:5ft|short}} spritzen oder die Phiole bis zu {{distance:20ft|short}} weit werfen, sodass sie beim Aufprall zerbricht. Bei einem Treffer erleidet eine Kreatur 2W6 Säureschaden."
+  },
+  "Alchemist's Fire": {
+    "name": "Feuer des Alchemisten",
+    "description": "Diese klebrige, klebende Flüssigkeit entzündet sich, wenn sie Luft ausgesetzt wird. Eine Kreatur erleidet beim Brennen zu Beginn jedes ihrer Züge 1W4 Feuerschaden. Eine Aktion und ein Geschicklichkeitswurf gegen SG 10 bringen es zum Erliegen."
+  },
+  "Arrows (20)": {
+    "name": "Pfeile (20)",
+    "description": "Munition für Kurzbögen und Langbögen."
+  },
+  "Blowgun Needles (50)": {
+    "name": "Blasrohrnadeln (50)",
+    "description": "Munition für Blasrohre."
+  },
+  "Crossbow Bolts (20)": {
+    "name": "Armbrustbolzen (20)",
+    "description": "Munition für Armbrüste."
+  },
+  "Sling Bullets (20)": {
+    "name": "Schleudergeschosse (20)",
+    "description": "Munition für Schleudern."
+  },
+  "Antitoxin (vial)": {
+    "name": "Antitoxin (Fläschchen)",
+    "description": "Eine Kreatur, die dieses Fläschchen mit Flüssigkeit trinkt, erhält 1 Stunde lang einen Vorteil bei Rettungswürfen gegen Gift."
+  },
+  "Backpack": {
+    "name": "Rucksack",
+    "description": "Hält 30 Pfund / {{volume:1cuft}}."
+  },
+  "Burglar's Pack": {
+    "name": "Einbrecherpaket",
+    "description": "Ein Rucksack mit Kugellagern, Schnur, Glocke, Kerzen, Brecheisen, Hammer, Haken, Kapuzenlaterne, Öl, Rationen, Zunderbüchse, Wasserschlauch und Hanfseil."
+  },
+  "Diplomat's Pack": {
+    "name": "Diplomatenpaket",
+    "description": "Eine Truhe mit Karten- oder Schriftrollenetuis, feiner Kleidung, Tinte, Tintenstift, Lampe, Öl, Papier, Parfüm, Siegellack und Seife."
+  },
+  "Dungeoneer's Pack": {
+    "name": "Paket des Kerkermeisters",
+    "description": "Ein Rucksack mit Brecheisen, Hammer, Haken, Fackeln, Zunderbüchse, Verpflegung, Wasserschlauch und Hanfseil."
+  },
+  "Entertainer's Pack": {
+    "name": "Entertainer-Paket",
+    "description": "Ein Rucksack mit Bettzeug, Kostümen, Kerzen, Verpflegung, Wasserschlauch und Verkleidungsset."
+  },
+  "Explorer's Pack": {
+    "name": "Entdeckerpaket",
+    "description": "Ein Rucksack mit Schlafsack, Essgeschirr, Zunderbüchse, Fackeln, Proviant, Wasserschlauch und Hanfseil."
+  },
+  "Priest's Pack": {
+    "name": "Priesterpaket",
+    "description": "Ein Rucksack mit Decke, Kerzen, Zunderbüchse, Almosenbüchse, Weihrauch, Räuchergefäß, Gewändern, Verpflegung und Wasserschlauch."
+  },
+  "Scholar's Pack": {
+    "name": "Gelehrtenpaket",
+    "description": "Ein Rucksack mit Buch, Tinte, Tintenstift, Pergament, Sand und einem kleinen Messer."
+  },
+  "Ball Bearings (bag of 1000)": {
+    "name": "Kugeln (Beutel mit 1000 Stück)",
+    "description": "Verstreue als Aktion diese kleinen Metallkugeln. Kreaturen muss ein Geschicklichkeitsrettungswurf mit SG 10 gelingen, sonst fallen sie liegend zu Boden."
+  },
+  "Barrel": {
+    "name": "Fass",
+    "description": "Fasst {{volume:40gal}} Flüssigkeit oder {{volume:4cuft}} Feststoff."
+  },
+  "Basket": {
+    "name": "Korb",
+    "description": "Fasst {{volume:2cuft}} / 40 Pfund."
+  },
+  "Bedroll": {
+    "name": "Bettzeug",
+    "description": "Eine gepolsterte Schlafmatte."
+  },
+  "Bell": {
+    "name": "Glocke",
+    "description": "Eine kleine Glocke."
+  },
+  "Blanket": {
+    "name": "Decke",
+    "description": "Eine warme Decke."
+  },
+  "Block and Tackle": {
+    "name": "Block und Tackle",
+    "description": "Ein Satz Rollen mit Kabel, der den Kraftaufwand beim Heben schwerer Lasten verringert."
+  },
+  "Book": {
+    "name": "Buch",
+    "description": "Ein Wissensbuch, das Informationen zu einem vom GM gewählten Thema enthält."
+  },
+  "Bottle, glass": {
+    "name": "Flasche, Glas",
+    "description": "Fasst {{volume:1.5pint}} Flüssigkeit."
+  },
+  "Bucket": {
+    "name": "Eimer",
+    "description": "Fasst {{volume:3gal}}."
+  },
+  "Caltrops (bag of 20)": {
+    "name": "Krähenfüße (Beutel mit 20 Stück)",
+    "description": "Über eine Fläche von {{distance:5ft|short}} verteilen. Kreaturen, die sich hindurchbewegen, müssen einen Geschicklichkeitswurf gegen SG 15 schaffen oder anhalten und 1 Stichschaden erleiden (die Geschwindigkeit wird bis zur Heilung um {{distance:10ft}} verringert)."
+  },
+  "Candle": {
+    "name": "Kerze",
+    "description": "Beleuchtet 1 Stunde lang einen Radius von {{distance:5ft|short}} mit hellem Licht und {{distance:5ft|short}} mit schwachem Licht."
+  },
+  "Case, crossbow bolt": {
+    "name": "Koffer, Armbrustbolzen",
+    "description": "Hält 20 Armbrustbolzen."
+  },
+  "Case, map or scroll": {
+    "name": "Fall, Karte oder Schriftrolle",
+    "description": "Ein zylindrischer Koffer für Karten und Schriftrollen."
+  },
+  "Censer": {
+    "name": "Räuchergefäß",
+    "description": "Ein Gefäß, das zum Verbrennen von Weihrauch verwendet wurde."
+  },
+  "Chain (10 feet)": {
+    "name": "Kette (3 Meter)",
+    "description": "Hat 10 Trefferpunkte. Kann mit einem Stärkewurf von DC 20 gesprengt werden."
+  },
+  "Chalk (1 piece)": {
+    "name": "Kreide (1 Stück)",
+    "description": "Schreibkreide."
+  },
+  "Chest": {
+    "name": "Brust",
+    "description": "Fasst {{volume:12cuft}} / 300 Pfund."
+  },
+  "Climber's Kit": {
+    "name": "Kletterausrüstung",
+    "description": "Beinhaltet spezielle Haken, Stiefelspitzen, Handschuhe und einen Gurt. Gewährt einen Vorteil bei Schecks zum Klettern."
+  },
+  "Clothes, common": {
+    "name": "Kleidung, üblich",
+    "description": "Einfache Alltagskleidung."
+  },
+  "Clothes, costume": {
+    "name": "Kleidung, Kostüm",
+    "description": "Ein Theater- oder Verkleidungskostüm."
+  },
+  "Clothes, fine": {
+    "name": "Kleidung, gut",
+    "description": "Elegante Kleidung, geeignet für Adlige."
+  },
+  "Clothes, traveler's": {
+    "name": "Kleidung, Reisekleidung",
+    "description": "Robuste Kleidung für unterwegs."
+  },
+  "Component Pouch": {
+    "name": "Komponententasche",
+    "description": "Ein kleiner, wasserdichter Beutel mit Fächern zur Aufnahme aller Materialkomponenten für deine Zauber, mit Ausnahme von Komponenten, die bestimmte Kosten haben."
+  },
+  "Crowbar": {
+    "name": "Brecheisen",
+    "description": "Gewährt einen Vorteil bei Stärkewürfen, bei denen Hebel eingesetzt werden können."
+  },
+  "Druidic Focus": {
+    "name": "Druidischer Fokus",
+    "description": "Ein Mistelzweig, ein Totem, ein Holzstab oder ein Eibenstab – dient Druiden als Zauberfokus."
+  },
+  "Flask or tankard": {
+    "name": "Flasche oder Humpen",
+    "description": "Hält {{volume:1pint}} Flüssigkeit."
+  },
+  "Grappling Hook": {
+    "name": "Enterhaken",
+    "description": "Kann geworfen werden, um ein Seil an einer Oberfläche zu verankern."
+  },
+  "Hammer": {
+    "name": "Hammer",
+    "description": "Ein Zimmermannshammer."
+  },
+  "Hammer, sledge": {
+    "name": "Hammer, Vorschlag",
+    "description": "Ein schwerer Vorschlaghammer."
+  },
+  "Healer's Kit": {
+    "name": "Heiler-Kit",
+    "description": "10 Anwendungen. Stabilisiere als Aktion eine Kreatur mit 0 HP ohne einen Medizincheck."
+  },
+  "Holy Symbol": {
+    "name": "Heiliges Symbol",
+    "description": "Ein Amulett, Emblem oder Reliquiar. Dient als Zauberfokus für Kleriker und Paladine."
+  },
+  "Holy Water (flask)": {
+    "name": "Weihwasser (Flasche)",
+    "description": "Bespritze als Aktion eine Kreatur im Umkreis von {{distance:5ft|short}} oder schleudere sie bis zu {{distance:20ft|short}} weit. Bei einem Treffer erleidet ein Unhold oder Untoter 2W6 gleißenden Schaden."
+  },
+  "Hourglass": {
+    "name": "Sanduhr",
+    "description": "Misst eine Stunde."
+  },
+  "Hunting Trap": {
+    "name": "Jagdfalle",
+    "description": "Wenn diese Option aktiviert ist, muss eine große oder kleinere Kreatur, die auf die Falle tritt, einen Geschicklichkeitswurf gegen SG 13 bestehen oder 1W4 Stichschaden erleiden und aufhören, sich zu bewegen."
+  },
+  "Alms Box": {
+    "name": "Almosenbox",
+    "description": "Eine kleine Kiste zum Almosensammeln."
+  },
+  "Incense (block)": {
+    "name": "Weihrauch (Block)",
+    "description": "Ein Block duftenden Weihrauchs."
+  },
+  "Ink (1 ounce bottle)": {
+    "name": "Tinte (1-Unzen-Flasche)",
+    "description": "Schreibtinte."
+  },
+  "Ink Pen": {
+    "name": "Tintenstift",
+    "description": "Eine Feder oder ein Rohrfederhalter zum Schreiben."
+  },
+  "Jug or Pitcher": {
+    "name": "Krug oder Krug",
+    "description": "Hält {{volume:1gal}} Flüssigkeit."
+  },
+  "Ladder (10-foot)": {
+    "name": "Leiter (3 Meter)",
+    "description": "Eine {{distance:10ft}} lange Holzleiter."
+  },
+  "Lamp": {
+    "name": "Lampe",
+    "description": "Verbrennt Öl ({{volume:1pint}} = 6 Stunden). Spendet helles Licht in einem Radius von {{distance:15ft|dat}} und gedämpftes Licht für weitere {{distance:30ft}}."
+  },
+  "Lantern, bullseye": {
+    "name": "Laterne, Volltreffer",
+    "description": "Verbrennt Öl ({{volume:1pint}} = 6 Stunden). {{distance:60ft|adj}}-Kegel aus hellem Licht, zusätzlich {{distance:60ft}} gedämpftes Licht."
+  },
+  "Lantern, hooded": {
+    "name": "Laterne, mit Kapuze",
+    "description": "Verbrennt Öl ({{volume:1pint}} = 6 Stunden). Helles Licht mit einem Radius von {{distance:30ft|dat}}, zusätzlich {{distance:30ft}} schwaches Licht. Kann mit einer Haube abgedeckt werden, um das Licht auf schwaches Licht im Umkreis von {{distance:5ft|dat}} zu reduzieren."
+  },
+  "Lock": {
+    "name": "Sperren",
+    "description": "Ein kleines Vorhängeschloss mit Schlüssel. DC 15 Geschicklichkeitsprüfung mit Diebeswerkzeug zum Öffnen ohne Schlüssel."
+  },
+  "Magnifying Glass": {
+    "name": "Lupe",
+    "description": "Kann verwendet werden, um bei Sonnenlicht ein Feuer zu entfachen. Gewährt einen Vorteil bei Wahrnehmungswürfen, um feine Details zu untersuchen."
+  },
+  "Manacles": {
+    "name": "Handschellen",
+    "description": "Kann eine kleine oder mittlere Kreatur binden. Für die Flucht ist eine Geschicklichkeitsprüfung von DC 20 erforderlich. Für das Brechen ist eine Stärke von DC 20 erforderlich. Zu jedem Set gehört ein Schlüssel."
+  },
+  "Mess Kit": {
+    "name": "Essgeschirr",
+    "description": "Eine Blechdose mit einer Tasse und einfachen Utensilien."
+  },
+  "Mirror, steel": {
+    "name": "Spiegel, Stahl",
+    "description": "Ein kleiner Handspiegel."
+  },
+  "Oil (flask)": {
+    "name": "Öl (Flasche)",
+    "description": "Brennstoff für Lampen (6 Stunden pro Flasche). Kann auch angezündet und bespritzt werden – das Ziel erleidet beim nächsten Treffer 5 Feuerschaden oder 2W6, wenn es angezündet wird."
+  },
+  "Paper (one sheet)": {
+    "name": "Papier (ein Blatt)",
+    "description": "Schreibpapier."
+  },
+  "Parchment (one sheet)": {
+    "name": "Pergament (ein Blatt)",
+    "description": "Schreibfläche aus Tierhaut."
+  },
+  "Perfume (vial)": {
+    "name": "Parfüm (Fläschchen)",
+    "description": "Ein kleines Fläschchen Parfüm."
+  },
+  "Pick, miner's": {
+    "name": "Pick, Bergmann",
+    "description": "Eine schwere Wahl für den Bergbau."
+  },
+  "Piton": {
+    "name": "Felshaken",
+    "description": "Ein Eisenspieß zum Klettern und Ankern."
+  },
+  "Poison, basic (vial)": {
+    "name": "Gift, basisch (Fläschchen)",
+    "description": "Auf eine Hieb- oder Stichwaffe auftragen. Einer getroffenen Kreatur muss ein Konstitutionswurf gegen SG 10 gelingen, sonst erleidet sie 1W4 Giftschaden. Nach 1 Minute verliert das Gift seine Wirksamkeit."
+  },
+  "Pole (10-foot)": {
+    "name": "Stange (3 Meter)",
+    "description": "Eine {{distance:10ft}} lange Holzstange."
+  },
+  "Pot, iron": {
+    "name": "Topf, Eisen",
+    "description": "Ein großer Kochtopf aus Eisen."
+  },
+  "Pouch": {
+    "name": "Beutel",
+    "description": "Hält bis zu 20 Schleudergeschosse oder 50 Blaspistolennadeln oder 6 Pfund / {{volume:0.2cuft}} Ausrüstung."
+  },
+  "Quiver": {
+    "name": "Köcher",
+    "description": "Hält bis zu 20 Pfeile."
+  },
+  "Ram, portable": {
+    "name": "Ram, tragbar",
+    "description": "Gewährt einen Bonus von +4 auf Stärkewürfe zum Aufbrechen von Türen. Zwei Personen können es nutzen – einer verschafft einen Vorteil."
+  },
+  "Rations (1 day)": {
+    "name": "Rationen (1 Tag)",
+    "description": "Trockene Lebensmittel, die für längere Reisen geeignet sind, einschließlich Trockenfrüchte, Trockenfrüchte, Trockenfrüchte und Nüsse."
+  },
+  "Rope, hempen (50 feet)": {
+    "name": "Seil, Hanf (15 Meter)",
+    "description": "Hat 2 Trefferpunkte und kann mit einem Stärkewurf von DC 17 gesprengt werden."
+  },
+  "Rope, silk (50 feet)": {
+    "name": "Seil, Seide (15 Meter)",
+    "description": "Hat 2 Trefferpunkte und kann mit einem Stärkewurf von DC 17 gesprengt werden."
+  },
+  "Sack": {
+    "name": "Sack",
+    "description": "Fasst {{volume:1cuft}} / 30 Pfund."
+  },
+  "Sand (small bag)": {
+    "name": "Sand (kleiner Beutel)",
+    "description": "Ein kleiner Beutel Sand, nützlich zum Trocknen der Tinte."
+  },
+  "Scale, merchant's": {
+    "name": "Waage, Händler",
+    "description": "Eine kleine Waage mit Waagschalen zum Wiegen von Münzen und Edelsteinen."
+  },
+  "Sealing Wax": {
+    "name": "Siegellack",
+    "description": "Wachs zum Versiegeln von Briefen und Dokumenten."
+  },
+  "Shovel": {
+    "name": "Schaufel",
+    "description": "Eine Grabschaufel."
+  },
+  "Signal Whistle": {
+    "name": "Signalpfeife",
+    "description": "Eine kleine Metallpfeife, die bis zu {{distance:600ft}} entfernt hörbar ist."
+  },
+  "Signet Ring": {
+    "name": "Siegelring",
+    "description": "Ein persönlicher Siegelring zur Authentifizierung von Dokumenten."
+  },
+  "Soap": {
+    "name": "Seife",
+    "description": "Ein Stück Seife."
+  },
+  "Spellbook": {
+    "name": "Zauberbuch",
+    "description": "Unverzichtbar für Magier. Enthält 100 Seiten zum Aufzeichnen von Zaubersprüchen – beim Kauf leer."
+  },
+  "Spikes, iron (10)": {
+    "name": "Eisenstifte (10)",
+    "description": "Zehn Eisenspitzen mit einem Hammer."
+  },
+  "Spyglass": {
+    "name": "Fernglas",
+    "description": "Durch das Fernglas betrachtete Objekte werden auf das Doppelte ihrer Größe vergrößert."
+  },
+  "String (10 feet)": {
+    "name": "Schnur (3 Meter)",
+    "description": "Eine {{distance:10ft}} lange Schnur."
+  },
+  "Tent, two-person": {
+    "name": "Zelt, zwei Personen",
+    "description": "Ein einfacher und tragbarer Zeltunterstand."
+  },
+  "Tinderbox": {
+    "name": "Zunderbüchse",
+    "description": "Enthält Feuerstein, Feuerstahl und Zunder. Das Anzünden einer Fackel oder eines Feuers erfordert 1 Aktion (oder 1 Minute, wenn der Zunder feucht ist)."
+  },
+  "Torch": {
+    "name": "Fackel",
+    "description": "Brennt 1 Stunde. Helles Licht in einem Radius von {{distance:20ft|dat}}, gedämpftes Licht in weiteren {{distance:20ft}}. Kann als improvisierte Waffe verwendet werden (1W4 Feuerschaden)."
+  },
+  "Vial": {
+    "name": "Phiole",
+    "description": "Hält 4 Unzen Flüssigkeit."
+  },
+  "Vestments": {
+    "name": "Gewänder",
+    "description": "Zeremonielle religiöse Kleidung."
+  },
+  "Waterskin": {
+    "name": "Wasserschlauch",
+    "description": "Fasst {{volume:4pint}} Flüssigkeit. Wiegt im vollen Zustand 5 Pfund."
+  },
+  "Whetstone": {
+    "name": "Wetzstein",
+    "description": "Wird zum Schärfen von Klingen verwendet."
+  },
+  "Crystal": {
+    "name": "Kristall",
+    "description": "Arkaner Fokus für Zauberer-, Hexenmeister- oder Magierzauber. Ersetzt gewöhnliche Materialkomponenten, aber keine Komponenten mit angegebenem Preis oder solche, die ein Zauber verbraucht."
+  },
+  "Orb": {
+    "name": "Kugel",
+    "description": "Arkaner Fokus für Zauberer-, Hexenmeister- oder Magierzauber. Ersetzt gewöhnliche Materialkomponenten, aber keine Komponenten mit angegebenem Preis oder solche, die ein Zauber verbraucht."
+  },
+  "Rod": {
+    "name": "Rute",
+    "description": "Arkaner Fokus für Zauberer-, Hexenmeister- oder Magierzauber. Ersetzt gewöhnliche Materialkomponenten, aber keine Komponenten mit angegebenem Preis oder solche, die ein Zauber verbraucht."
+  },
+  "Staff": {
+    "name": "Stab",
+    "description": "Arkaner Fokus für Zauberer-, Hexenmeister- oder Magierzauber. Ersetzt gewöhnliche Materialkomponenten, aber keine Komponenten mit angegebenem Preis oder solche, die ein Zauber verbraucht."
+  },
+  "Wand": {
+    "name": "Zauberstab",
+    "description": "Arkaner Fokus für Zauberer-, Hexenmeister- oder Magierzauber. Ersetzt gewöhnliche Materialkomponenten, aber keine Komponenten mit angegebenem Preis oder solche, die ein Zauber verbraucht."
+  },
+  "Camel": {
+    "name": "Kamel",
+    "description": "Reittier mit einer Bewegungsrate von {{distance:50ft}} und einer Traglast von 480 Pfund. Sein eigenes Körpergewicht zählt nicht zum getragenen Inventargewicht. Ein Gespann kann das Fünffache seiner gemeinsamen normalen Traglast ziehen, einschließlich des Fahrzeuggewichts."
+  },
+  "Donkey": {
+    "name": "Esel",
+    "description": "Reittier mit einer Bewegungsrate von {{distance:40ft}} und einer Traglast von 420 Pfund. Sein eigenes Körpergewicht zählt nicht zum getragenen Inventargewicht. Ein Gespann kann das Fünffache seiner gemeinsamen normalen Traglast ziehen, einschließlich des Fahrzeuggewichts."
+  },
+  "Mule": {
+    "name": "Maultier",
+    "description": "Reittier mit einer Bewegungsrate von {{distance:40ft}} und einer Traglast von 420 Pfund. Sein eigenes Körpergewicht zählt nicht zum getragenen Inventargewicht. Ein Gespann kann das Fünffache seiner gemeinsamen normalen Traglast ziehen, einschließlich des Fahrzeuggewichts."
+  },
+  "Elephant": {
+    "name": "Elefant",
+    "description": "Reittier mit einer Bewegungsrate von {{distance:40ft}} und einer Traglast von 1320 Pfund. Sein eigenes Körpergewicht zählt nicht zum getragenen Inventargewicht. Ein Gespann kann das Fünffache seiner gemeinsamen normalen Traglast ziehen, einschließlich des Fahrzeuggewichts."
+  },
+  "Draft Horse": {
+    "name": "Zugpferd",
+    "description": "Reittier mit einer Bewegungsrate von {{distance:40ft}} und einer Traglast von 540 Pfund. Sein eigenes Körpergewicht zählt nicht zum getragenen Inventargewicht. Ein Gespann kann das Fünffache seiner gemeinsamen normalen Traglast ziehen, einschließlich des Fahrzeuggewichts."
+  },
+  "Riding Horse": {
+    "name": "Reitpferd",
+    "description": "Reittier mit einer Bewegungsrate von {{distance:60ft}} und einer Traglast von 480 Pfund. Sein eigenes Körpergewicht zählt nicht zum getragenen Inventargewicht. Ein Gespann kann das Fünffache seiner gemeinsamen normalen Traglast ziehen, einschließlich des Fahrzeuggewichts."
+  },
+  "Mastiff": {
+    "name": "Dogge",
+    "description": "Reittier mit einer Bewegungsrate von {{distance:40ft}} und einer Traglast von 195 Pfund. Sein eigenes Körpergewicht zählt nicht zum getragenen Inventargewicht. Ein Gespann kann das Fünffache seiner gemeinsamen normalen Traglast ziehen, einschließlich des Fahrzeuggewichts."
+  },
+  "Pony": {
+    "name": "Pony",
+    "description": "Reittier mit einer Bewegungsrate von {{distance:40ft}} und einer Traglast von 225 Pfund. Sein eigenes Körpergewicht zählt nicht zum getragenen Inventargewicht. Ein Gespann kann das Fünffache seiner gemeinsamen normalen Traglast ziehen, einschließlich des Fahrzeuggewichts."
+  },
+  "Warhorse": {
+    "name": "Schlachtross",
+    "description": "Reittier mit einer Bewegungsrate von {{distance:60ft}} und einer Traglast von 540 Pfund. Sein eigenes Körpergewicht zählt nicht zum getragenen Inventargewicht. Ein Gespann kann das Fünffache seiner gemeinsamen normalen Traglast ziehen, einschließlich des Fahrzeuggewichts."
+  },
+  "Bit and Bridle": {
+    "name": "Zaumzeug",
+    "description": "Zaumzeug, Vorräte oder Transportmittel für Reisen mit Reittieren."
+  },
+  "Carriage": {
+    "name": "Kutsche",
+    "description": "Zaumzeug, Vorräte oder Transportmittel für Reisen mit Reittieren."
+  },
+  "Cart": {
+    "name": "Karren",
+    "description": "Zaumzeug, Vorräte oder Transportmittel für Reisen mit Reittieren."
+  },
+  "Chariot": {
+    "name": "Streitwagen",
+    "description": "Zaumzeug, Vorräte oder Transportmittel für Reisen mit Reittieren."
+  },
+  "Feed (per day)": {
+    "name": "Futter (pro Tag)",
+    "description": "Zaumzeug, Vorräte oder Transportmittel für Reisen mit Reittieren."
+  },
+  "Saddlebags": {
+    "name": "Satteltaschen",
+    "description": "Behälter, die ein Reittier trägt."
+  },
+  "Sled": {
+    "name": "Schlitten",
+    "description": "Zaumzeug, Vorräte oder Transportmittel für Reisen mit Reittieren."
+  },
+  "Stabling (per day)": {
+    "name": "Stallplatz (pro Tag)",
+    "description": "Zaumzeug, Vorräte oder Transportmittel für Reisen mit Reittieren."
+  },
+  "Wagon": {
+    "name": "Wagen",
+    "description": "Zaumzeug, Vorräte oder Transportmittel für Reisen mit Reittieren."
+  },
+  "Exotic Saddle": {
+    "name": "Exotischer Sattel",
+    "description": "Erforderlich, um ein fliegendes oder aquatisches Reittier zu reiten."
+  },
+  "Military Saddle": {
+    "name": "Militärsattel",
+    "description": "Gewährt Vorteil auf Würfe, um auf einem im Kampf aktiven Reittier sitzen zu bleiben."
+  },
+  "Pack Saddle": {
+    "name": "Packsattel",
+    "description": "Zaumzeug, Vorräte oder Transportmittel für Reisen mit Reittieren."
+  },
+  "Riding Saddle": {
+    "name": "Reitsattel",
+    "description": "Zaumzeug, Vorräte oder Transportmittel für Reisen mit Reittieren."
+  },
+  "Galley": {
+    "name": "Galeere",
+    "description": "Wasserfahrzeug; normale Geschwindigkeit {{distance:4mi}} pro Stunde. Ruder- und Kielboote können flussabwärts die Strömung hinzuaddieren, aber nicht gegen eine starke Strömung rudern. Das Schiffsgewicht ist nicht angegeben, außer beim 100 Pfund schweren Ruderboot."
+  },
+  "Keelboat": {
+    "name": "Kielboot",
+    "description": "Wasserfahrzeug; normale Geschwindigkeit {{distance:1mi}} pro Stunde. Ruder- und Kielboote können flussabwärts die Strömung hinzuaddieren, aber nicht gegen eine starke Strömung rudern. Das Schiffsgewicht ist nicht angegeben, außer beim 100 Pfund schweren Ruderboot."
+  },
+  "Longship": {
+    "name": "Langschiff",
+    "description": "Wasserfahrzeug; normale Geschwindigkeit {{distance:3mi}} pro Stunde. Ruder- und Kielboote können flussabwärts die Strömung hinzuaddieren, aber nicht gegen eine starke Strömung rudern. Das Schiffsgewicht ist nicht angegeben, außer beim 100 Pfund schweren Ruderboot."
+  },
+  "Rowboat": {
+    "name": "Ruderboot",
+    "description": "Wasserfahrzeug; normale Geschwindigkeit {{distance:1.5mi}} pro Stunde. Ruder- und Kielboote können flussabwärts die Strömung hinzuaddieren, aber nicht gegen eine starke Strömung rudern. Das Schiffsgewicht ist nicht angegeben, außer beim 100 Pfund schweren Ruderboot."
+  },
+  "Sailing Ship": {
+    "name": "Segelschiff",
+    "description": "Wasserfahrzeug; normale Geschwindigkeit {{distance:2mi}} pro Stunde. Ruder- und Kielboote können flussabwärts die Strömung hinzuaddieren, aber nicht gegen eine starke Strömung rudern. Das Schiffsgewicht ist nicht angegeben, außer beim 100 Pfund schweren Ruderboot."
+  },
+  "Warship": {
+    "name": "Kriegsschiff",
+    "description": "Wasserfahrzeug; normale Geschwindigkeit {{distance:2.5mi}} pro Stunde. Ruder- und Kielboote können flussabwärts die Strömung hinzuaddieren, aber nicht gegen eine starke Strömung rudern. Das Schiffsgewicht ist nicht angegeben, außer beim 100 Pfund schweren Ruderboot."
+  },
+  "Barding": {
+    "name": "Harnisch",
+    "description": "Rüstung für ein Tier: vierfacher Preis und doppeltes Gewicht der entsprechenden humanoiden Rüstung. Das angegebene Gewicht von null ist ein Platzhalter; bestimme das tatsächliche Gewicht anhand der gewählten Rüstung."
+  }
+}

@@ -1,0 +1,63 @@
+
+{
+  "Blinded": {
+    "name": "Accecato",
+    "description": "Una creatura accecata non può vedere e fallisce automaticamente qualsiasi prova di caratteristica che richieda l'uso della vista. I tiri per colpire contro la creatura hanno vantaggio, mentre i tiri per colpire della creatura hanno svantaggio."
+  },
+  "Charmed": {
+    "name": "Affascinato",
+    "description": "Una creatura affascinata non può attaccare chi l'ha affascinata né prenderlo di mira con capacità o effetti magici dannosi. Chi ha affascinato la creatura dispone di vantaggio alle prove di caratteristica effettuate per interagire socialmente con essa."
+  },
+  "Deafened": {
+    "name": "Assordato",
+    "description": "Una creatura assordata non può sentire e fallisce automaticamente qualsiasi prova di caratteristica che richieda l'uso dell'udito."
+  },
+  "Exhaustion": {
+    "name": "Esaurimento",
+    "description": "L'indebolimento è suddiviso in sei livelli, i cui effetti sono cumulativi. Livello 1: svantaggio alle prove di caratteristica. Livello 2: velocità dimezzata. Livello 3: svantaggio ai tiri per colpire e ai tiri salvezza. Livello 4: punti ferita massimi dimezzati. Livello 5: velocità ridotta a 0. Livello 6: morte. Completare un riposo lungo riduce il livello di indebolimento di 1, purché la creatura abbia anche mangiato e bevuto."
+  },
+  "Frightened": {
+    "name": "Spaventato",
+    "description": "Una creatura spaventata ha svantaggio alle prove di caratteristica e ai tiri per colpire finché la fonte della sua paura è nel suo campo visivo. La creatura non può avvicinarsi volontariamente alla fonte della sua paura."
+  },
+  "Grappled": {
+    "name": "Afferrato",
+    "description": "La velocità di una creatura afferrata diventa 0 e non può beneficiare di alcun bonus alla velocità. La condizione termina se chi ha afferrato la creatura diventa incapacitato. Termina anche se un effetto allontana la creatura dalla portata di chi l'ha afferrata o dell'effetto afferrante."
+  },
+  "Incapacitated": {
+    "name": "Incapacitato",
+    "description": "Una creatura incapacitata non può effettuare azioni o reazioni."
+  },
+  "Invisible": {
+    "name": "Invisibile",
+    "description": "Una creatura invisibile è impossibile da vedere senza l'aiuto della magia o di sensi speciali. Ai fini del nascondersi, è considerata pesantemente oscurata. La sua posizione può essere individuata dai rumori che emette o dalle tracce che lascia. I tiri per colpire contro la creatura hanno svantaggio, mentre i tiri per colpire della creatura hanno vantaggio."
+  },
+  "Paralyzed": {
+    "name": "Paralizzato",
+    "description": "Una creatura paralizzata è incapacitata e non può muoversi né parlare. Fallisce automaticamente i tiri salvezza su Forza e Destrezza. I tiri per colpire contro la creatura hanno vantaggio. Qualsiasi attacco che colpisca la creatura è un colpo critico se l'attaccante si trova entro {{distance:5ft}} da essa."
+  },
+  "Petrified": {
+    "name": "Pietrificato",
+    "description": "Una creatura pietrificata viene trasformata, insieme a qualsiasi oggetto non magico che indossa o trasporta, in una sostanza solida e inanimata (solitamente pietra). Il suo peso aumenta di dieci volte e smette di invecchiare. La creatura è incapacitata, non può muoversi né parlare e non è consapevole di ciò che la circonda. I tiri per colpire contro la creatura hanno vantaggio. La creatura fallisce automaticamente i tiri salvezza su Forza e Destrezza. La creatura ha resistenza a tutti i danni. È immune ai veleni e alle malattie, sebbene eventuali veleni o malattie già presenti nel suo organismo vengano sospesi, ma non neutralizzati."
+  },
+  "Poisoned": {
+    "name": "Avvelenato",
+    "description": "Una creatura avvelenata ha svantaggio ai tiri per colpire e alle prove di caratteristica."
+  },
+  "Prone": {
+    "name": "Prono",
+    "description": "Una creatura prona può muoversi soltanto strisciando, a meno che non si rialzi ponendo fine alla condizione. La creatura ha svantaggio ai tiri per colpire. I tiri per colpire contro di essa hanno vantaggio se l'attaccante si trova entro {{distance:5ft}} dalla creatura; altrimenti hanno svantaggio."
+  },
+  "Restrained": {
+    "name": "Trattenuto",
+    "description": "La velocità di una creatura trattenuta diventa 0 e non può beneficiare di alcun bonus alla velocità. I tiri per colpire contro la creatura hanno vantaggio, mentre i suoi tiri per colpire hanno svantaggio. La creatura ha inoltre svantaggio ai tiri salvezza su Destrezza."
+  },
+  "Stunned": {
+    "name": "Stordito",
+    "description": "Una creatura stordita è incapacitata, non può muoversi e può parlare soltanto a fatica. Fallisce automaticamente i tiri salvezza su Forza e Destrezza. I tiri per colpire contro la creatura hanno vantaggio."
+  },
+  "Unconscious": {
+    "name": "Privo di sensi",
+    "description": "Una creatura priva di sensi è incapacitata, non può muoversi né parlare e non è consapevole di ciò che la circonda. Lascia cadere qualsiasi oggetto che sta impugnando e cade a terra prona. Fallisce automaticamente i tiri salvezza su Forza e Destrezza. I tiri per colpire contro la creatura hanno vantaggio. Qualsiasi attacco che colpisca la creatura è un colpo critico se l'attaccante si trova entro {{distance:5ft}} da essa."
+  }
+}

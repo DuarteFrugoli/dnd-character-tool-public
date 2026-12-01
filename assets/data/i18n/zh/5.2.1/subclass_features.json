@@ -1,0 +1,1086 @@
+{
+  "Barbarian": {
+    "Path of the Berserker": {
+      "Frenzy": {
+        "name": "狂乱",
+        "description": "狂怒期间，若你使用鲁莽攻击，本回合你用基于力量的攻击命中的首个目标受到额外伤害，d6个数等于你的狂怒伤害加值。伤害类型与攻击相同。"
+      },
+      "Mindless Rage": {
+        "name": "无心狂怒",
+        "description": "狂怒期间，你免疫魅惑和恐慌状态。进入狂怒时，身上的这两种状态也会结束。"
+      },
+      "Retaliation": {
+        "name": "反击",
+        "description": "{{distance:5ft|short}}内的生物对你造成伤害时，你可以用反应以武器或徒手打击对其进行一次近战攻击。"
+      },
+      "Intimidating Presence": {
+        "name": "威吓气势",
+        "description": "以附赠动作，使你选择的{{distance:30ft|short}}散发范围内生物进行感知豁免（DC 8＋力量调整值＋熟练加值）；失败则恐慌1分钟，每回合结束重试。每次长休可用一次，也可消耗一次狂怒使用次数恢复此特性。"
+      }
+    },
+    "Path of the Wild Heart": {
+      "Animal Speaker": {
+        "name": "兽语者",
+        "description": "使用感知，以仪式施展野兽知觉和动物交谈。"
+      },
+      "Rage of the Wilds": {
+        "name": "荒野怒意",
+        "description": "每次进入狂暴时选择熊、鹰或狼，获得抗性、机动能力或帮助盟友攻击的增益。"
+      },
+      "Aspect of the Wilds": {
+        "name": "荒野之相",
+        "description": "长休后选择猫头鹰、豹或鲑鱼，增强感知、攀爬或游泳能力。"
+      },
+      "Nature Speaker": {
+        "name": "自然之语",
+        "description": "使用感知，以仪式施展问道自然。"
+      },
+      "Power of the Wilds": {
+        "name": "荒野之力",
+        "description": "进入狂暴时选择隼、狮或公羊，获得飞行、保护或使敌人倒地的能力。"
+      }
+    },
+    "Path of the World Tree": {
+      "Vitality of the Tree": {
+        "name": "神树活力",
+        "description": "进入狂暴时获得临时生命值；狂暴期间可与附近盟友分享临时活力。"
+      },
+      "Branches of the Tree": {
+        "name": "神树枝桠",
+        "description": "狂暴期间，以反应将附近一个生物传送到身旁，并可能阻止其移动。"
+      },
+      "Battering Roots": {
+        "name": "撞击树根",
+        "description": "重型或两用近战武器的触及范围增加，并可额外使用推击或绊倒精通。"
+      },
+      "Travel Along the Tree": {
+        "name": "沿树而行",
+        "description": "狂暴期间进行传送；较远的一次旅程还可带上附近自愿的同伴。"
+      }
+    },
+    "Path of the Zealot": {
+      "Divine Fury": {
+        "name": "神圣怒火",
+        "description": "狂暴期间，每回合首次以武器或徒手打击命中时，造成额外光耀或暗蚀伤害。"
+      },
+      "Warrior of the Gods": {
+        "name": "诸神战士",
+        "description": "以附赠动作消耗治疗骰恢复生命值；长休后恢复骰池。"
+      },
+      "Fanatical Focus": {
+        "name": "狂热专注",
+        "description": "每次狂暴中可将一次失败的豁免重掷，并加上狂暴伤害加值。"
+      },
+      "Zealous Presence": {
+        "name": "狂热气势",
+        "description": "以附赠动作使附近盟友的攻击与豁免获得优势，持续至你的下个回合。"
+      },
+      "Rage of the Gods": {
+        "name": "诸神狂暴",
+        "description": "强化一次狂暴，获得飞行和抗性；消耗狂暴可救助即将倒下的盟友。"
+      }
+    }
+  },
+  "Bard": {
+    "College of Lore": {
+      "Bonus Proficiencies": {
+        "name": "额外熟练",
+        "description": "获得你选择的三项技能熟练。"
+      },
+      "Cutting Words": {
+        "name": "尖刻话语",
+        "description": "{{distance:60ft|short}}内你能看见的生物掷伤害，或成功通过属性检定或攻击检定时，用反应消耗一次吟游激励。掷吟游激励骰并从结果中减去，可能使成功变为失败。"
+      },
+      "Magical Discoveries": {
+        "name": "魔法发现",
+        "description": "从牧师、德鲁伊或法师法术列表选择两个你能施放环阶的戏法或法术。它们始终准备。每获得一级吟游诗人等级，可替换其中一个为其他符合条件的法术。"
+      },
+      "Peerless Skill": {
+        "name": "无双技艺",
+        "description": "属性检定或攻击检定失败时，消耗吟游激励并把其骰值加到d20，可能改为成功。若仍失败，则不消耗该次吟游激励。"
+      }
+    },
+    "College of Dance": {
+      "Dazzling Footwork": {
+        "name": "炫目舞步",
+        "description": "获得无甲防御、与舞蹈相关的熟练增益，以及由吟游激励强化的徒手打击。"
+      },
+      "Inspiring Movement": {
+        "name": "激励舞动",
+        "description": "以反应消耗吟游激励，使自己和一名盟友移动，且不引发借机攻击。"
+      },
+      "Tandem Footwork": {
+        "name": "协同舞步",
+        "description": "掷先攻时消耗吟游激励，提高附近盟友的先攻。"
+      },
+      "Leading Evasion": {
+        "name": "领舞闪避",
+        "description": "成功的敏捷豁免可避免伤害，附近同伴也能分享这份保护。"
+      }
+    },
+    "College of Glamour": {
+      "Beguiling Magic": {
+        "name": "蛊惑魔法",
+        "description": "惑控与幻术可使目击者陷入魅惑或恐慌；获得魅惑人类和镜影术。"
+      },
+      "Mantle of Inspiration": {
+        "name": "激励披风",
+        "description": "消耗吟游激励，给予临时生命值并让盟友调整位置。"
+      },
+      "Mantle of Majesty": {
+        "name": "威严披风",
+        "description": "借魔法披风施展命令术；消耗3环或更高环阶的法术位可恢复其使用次数。"
+      },
+      "Unbreakable Majesty": {
+        "name": "不屈威严",
+        "description": "展现妖精威仪，可能使针对你的攻击落空。"
+      }
+    },
+    "College of Valor": {
+      "Combat Inspiration": {
+        "name": "战斗激励",
+        "description": "你的吟游激励可提高武器伤害或护甲等级。"
+      },
+      "Martial Training": {
+        "name": "武艺训练",
+        "description": "获得军用武器熟练，以及中甲和盾牌训练；武器可用作施法法器。"
+      },
+      "Extra Attack": {
+        "name": "额外攻击",
+        "description": "攻击两次；其中一次可替换为施法时间为一个动作的戏法。"
+      },
+      "Battle Magic": {
+        "name": "战斗魔法",
+        "description": "施展施法时间为一个动作的法术后，以附赠动作进行一次武器攻击。"
+      }
+    }
+  },
+  "Cleric": {
+    "Life Domain": {
+      "Disciple of Life": {
+        "name": "生命门徒",
+        "description": "你使用法术位施放的法术恢复生命值时，目标在施法回合额外恢复2＋法术位环阶点生命值。"
+      },
+      "Life Domain Spells": {
+        "name": "生命领域法术",
+        "description": "始终准备：等级3援助术、祝福术、疗伤术、次级复原术；等级5群体治疗真言、死者复活术；等级7生命灵光、死亡防护；等级9高等复原术、群体疗伤术。"
+      },
+      "Preserve Life": {
+        "name": "维系生命",
+        "description": "以魔法动作消耗引导神力，在{{distance:30ft|short}}内包括你自己的重伤生物间分配总计等于牧师等级5倍的生命值。不能以此使生物恢复超过其生命值上限的一半。"
+      },
+      "Blessed Healer": {
+        "name": "受祝福的治疗者",
+        "description": "以法术位施放法术为自己以外的人恢复生命值后，你恢复2＋法术位环阶点生命值。"
+      },
+      "Supreme Healing": {
+        "name": "至高治疗",
+        "description": "法术或引导神力需要掷骰恢复生命值时，每颗治疗骰都取最大值。"
+      }
+    },
+    "Light Domain": {
+      "Light Domain Spells": {
+        "name": "光明领域法术",
+        "description": "你的领域法术始终准备。"
+      },
+      "Warding Flare": {
+        "name": "守护闪光",
+        "description": "以反应使针对附近一个生物的攻击具有劣势。"
+      },
+      "Radiance of the Dawn": {
+        "name": "黎明曙光",
+        "description": "消耗引导神力，驱散魔法黑暗并对附近敌人造成光耀伤害。"
+      },
+      "Improved Warding Flare": {
+        "name": "强化守护闪光",
+        "description": "守护闪光还会给予临时生命值，且其使用次数在短休后恢复。"
+      },
+      "Corona of Light": {
+        "name": "光耀冠冕",
+        "description": "产生光耀灵光，削弱对抗你的火焰、光耀和黎明曙光效果的豁免。"
+      }
+    },
+    "Trickery Domain": {
+      "Trickery Domain Spells": {
+        "name": "诡计领域法术",
+        "description": "你的领域法术始终准备。"
+      },
+      "Blessing of the Trickster": {
+        "name": "诡计祝福",
+        "description": "使自己或另一个生物的隐匿检定具有优势，持续至你的下次长休。"
+      },
+      "Invoke Duplicity": {
+        "name": "召现分身",
+        "description": "以附赠动作消耗引导神力，创造无需专注的分身。"
+      },
+      "Trickster's Transposition": {
+        "name": "诡计换位",
+        "description": "创造或移动分身时，可与它交换位置。"
+      },
+      "Improved Duplicity": {
+        "name": "强化分身",
+        "description": "分身协助盟友攻击附近敌人，并可在消失时恢复生命值。"
+      }
+    },
+    "War Domain": {
+      "War Domain Spells": {
+        "name": "战争领域法术",
+        "description": "你的领域法术始终准备。"
+      },
+      "War Priest": {
+        "name": "战争祭司",
+        "description": "以附赠动作进行武器攻击或徒手打击；使用次数在短休或长休后恢复。"
+      },
+      "Guided Strike": {
+        "name": "导引打击",
+        "description": "消耗引导神力，使一次未命中的攻击检定获得+10。"
+      },
+      "War God's Blessing": {
+        "name": "战神祝福",
+        "description": "消耗引导神力，无需法术位和专注即可施展虔诚护盾或灵体武器。"
+      },
+      "Avatar of Battle": {
+        "name": "战争化身",
+        "description": "获得钝击、穿刺和挥砍伤害抗性。"
+      }
+    }
+  },
+  "Druid": {
+    "Circle of the Land": {
+      "Circle of the Land Spells": {
+        "name": "大地结社法术",
+        "description": "每次长休后选择干旱、极地、温带或热带；该土地你当前等级及以下的法术始终准备。干旱：等级3朦胧术、燃烧之手、火焰箭；5火球术；7枯萎术；9石墙术。极地：3云雾术、定身人类、冷冻射线；5冰雹风暴；7冰风暴；9寒冰锥。温带：3迷踪步、电爪、睡眠术；5闪电束；7行动自如；9穿林术。热带：3酸液飞溅、疫病射线、蛛网术；5臭云术；7变形术；9虫群瘟疫。"
+      },
+      "Land's Aid": {
+        "name": "大地之助",
+        "description": "以魔法动作消耗野性形态，在{{distance:60ft|short}}内创造半径{{distance:10ft|short}}的球形。范围内所选生物进行体质豁免，失败受到2d6黯蚀伤害，成功一半；范围内一名生物还恢复2d6生命值。两者在德鲁伊等级10升至3d6，等级14升至4d6。"
+      },
+      "Natural Recovery": {
+        "name": "自然恢复",
+        "description": "每次长休一次，可不消耗法术位施放已准备的1环或更高结社法术。另每次长休一次，完成短休时可恢复已消耗的法术位，环阶总和不超过德鲁伊等级的一半（向上取整），且均不能达到6环或更高。"
+      },
+      "Nature's Ward": {
+        "name": "自然守护",
+        "description": "你免疫中毒状态，并依当前土地获得伤害抗性：干旱为火焰，极地为冷冻，温带为闪电，热带为毒素。"
+      },
+      "Nature's Sanctuary": {
+        "name": "自然庇护所",
+        "description": "以魔法动作消耗野性形态，在{{distance:120ft|short}}内地面创造边长{{distance:15ft|short}}的立方体，持续1分钟；你失能或死亡则结束。你和其中盟友获得半掩护；盟友还获得你的自然守护抗性。以附赠动作可将立方体在{{distance:120ft|short}}内的地面移动最多{{distance:60ft|short}}。"
+      }
+    },
+    "Circle of the Moon": {
+      "Circle Forms": {
+        "name": "结社形态",
+        "description": "荒野形态允许的挑战等级等于德鲁伊等级除以三，并提高护甲等级、给予等于该等级三倍的临时生命值。"
+      },
+      "Circle of the Moon Spells": {
+        "name": "月亮结社法术",
+        "description": "你的结社法术始终准备，且可在荒野形态中施展。"
+      },
+      "Improved Circle Forms": {
+        "name": "强化结社形态",
+        "description": "野兽攻击可造成光耀伤害；变身期间，可将你的感知调整值加到体质豁免上。"
+      },
+      "Moonlight Step": {
+        "name": "月光步",
+        "description": "以附赠动作传送，并使本回合的下一次攻击具有优势。"
+      },
+      "Lunar Form": {
+        "name": "月之形态",
+        "description": "野兽攻击每回合可额外造成一次光耀伤害；月光步可带上一名自愿的同伴。"
+      }
+    },
+    "Circle of the Sea": {
+      "Circle of the Sea Spells": {
+        "name": "海洋结社法术",
+        "description": "你的结社法术始终准备。"
+      },
+      "Wrath of the Sea": {
+        "name": "海洋之怒",
+        "description": "消耗荒野形态产生海洋灵光；以附赠动作可伤害并推离附近一个生物。"
+      },
+      "Aquatic Affinity": {
+        "name": "水域亲和",
+        "description": "获得游泳速度，并扩大海洋之怒的范围。"
+      },
+      "Stormborn": {
+        "name": "风暴之子",
+        "description": "海洋之怒给予飞行，以及冷冻、闪电和雷鸣伤害抗性。"
+      },
+      "Oceanic Gift": {
+        "name": "汪洋赠礼",
+        "description": "与一个自愿的生物分享海洋之怒；额外消耗荒野形态可同时保护双方。"
+      }
+    },
+    "Circle of the Stars": {
+      "Star Map": {
+        "name": "星图",
+        "description": "获得星图法器、神导术以及次数有限的免费光导箭施法。"
+      },
+      "Starry Form": {
+        "name": "星耀形态",
+        "description": "消耗荒野形态，化为射手、圣杯或巨龙星座，增强攻击、治疗或专注。"
+      },
+      "Cosmic Omen": {
+        "name": "宇宙征兆",
+        "description": "长休后获得征兆，可用反应帮助盟友的掷骰或干扰敌人的掷骰。"
+      },
+      "Twinkling Constellations": {
+        "name": "闪烁星座",
+        "description": "增强星座的恩益，并可在每回合开始时更换星座。"
+      },
+      "Full of Stars": {
+        "name": "群星之躯",
+        "description": "星耀形态给予钝击、穿刺和挥砍伤害抗性。"
+      }
+    }
+  },
+  "Fighter": {
+    "Champion": {
+      "Improved Critical": {
+        "name": "精通重击",
+        "description": "你的武器攻击与徒手打击在d20掷出19或20时造成重击。"
+      },
+      "Remarkable Athlete": {
+        "name": "卓越运动员",
+        "description": "先攻检定与力量（运动）检定具有优势。造成重击后，可以移动不超过速度一半且不引发借机攻击。"
+      },
+      "Additional Fighting Style": {
+        "name": "额外战斗风格",
+        "description": "获得你选择的另一项战斗风格专长。"
+      },
+      "Heroic Warrior": {
+        "name": "英雄战士",
+        "description": "战斗期间，若回合开始时没有英雄激励，你可以为自己获得英雄激励。"
+      },
+      "Superior Critical": {
+        "name": "卓越重击",
+        "description": "武器攻击和徒手打击现在在d20掷出18至20时造成重击。"
+      },
+      "Survivor": {
+        "name": "幸存者",
+        "description": "死亡豁免具有优势；掷出18至20视为掷出20。回合开始时，若你重伤且至少有1点生命值，则恢复5＋体质调整值点生命值。"
+      }
+    },
+    "Battle Master": {
+      "Combat Superiority": {
+        "name": "卓越战技",
+        "description": "学会消耗卓越骰的战技，卓越骰在短休或长休后恢复。"
+      },
+      "Student of War": {
+        "name": "战争学徒",
+        "description": "获得一项技能和一种工匠工具的熟练。"
+      },
+      "Know Your Enemy": {
+        "name": "知己知彼",
+        "description": "以附赠动作得知一个生物的伤害免疫、抗性和易伤。"
+      },
+      "Improved Combat Superiority": {
+        "name": "强化卓越战技",
+        "description": "你的卓越骰变为d10。"
+      },
+      "Relentless": {
+        "name": "不懈战技",
+        "description": "每回合一次，可使用d8施展战技，而不消耗卓越骰。"
+      },
+      "Ultimate Combat Superiority": {
+        "name": "至臻卓越战技",
+        "description": "你的卓越骰变为d12。"
+      }
+    },
+    "Eldritch Knight": {
+      "Spellcasting": {
+        "name": "施法",
+        "description": "使用智力及子职业施法表准备法师法术，不受学派限制。"
+      },
+      "War Bond": {
+        "name": "战争连结",
+        "description": "与武器连结，以抵御缴械并召来连结武器。"
+      },
+      "War Magic": {
+        "name": "战争魔法",
+        "description": "将攻击动作中的一次攻击替换为施法时间为一个动作的法师戏法。"
+      },
+      "Eldritch Strike": {
+        "name": "奥法打击",
+        "description": "武器命中后，削弱目标下一次对抗你魔法的豁免。"
+      },
+      "Arcane Charge": {
+        "name": "奥术冲锋",
+        "description": "使用动作如潮时传送。"
+      },
+      "Improved War Magic": {
+        "name": "强化战争魔法",
+        "description": "将两次攻击替换为施法时间为一个动作的1环或2环法师法术。"
+      }
+    },
+    "Psi Warrior": {
+      "Psionic Power": {
+        "name": "灵能力量",
+        "description": "消耗灵能骰以使用防护力场、灵能打击和念力移动。"
+      },
+      "Telekinetic Adept": {
+        "name": "念力行家",
+        "description": "获得灵能跃迁，并能以灵能打击移动目标或使其倒地。"
+      },
+      "Guarded Mind": {
+        "name": "心灵守御",
+        "description": "获得心灵伤害抗性，并可消耗灵能终止魅惑或恐慌状态。"
+      },
+      "Bulwark of Force": {
+        "name": "力场壁垒",
+        "description": "以半身掩护保护附近生物。"
+      },
+      "Telekinetic Master": {
+        "name": "念力大师",
+        "description": "使用智力施展心灵遥控，并结合其控制效果与武器攻击。"
+      }
+    }
+  },
+  "Monk": {
+    "Warrior of the Open Hand": {
+      "Open Hand Technique": {
+        "name": "散打技巧",
+        "description": "连击命中时选择：目标直到其下回合不能借机攻击；力量豁免失败则被推最多{{distance:15ft|short}}；或敏捷豁免失败则倒地。"
+      },
+      "Wholeness of Body": {
+        "name": "身心完满",
+        "description": "以附赠动作恢复等于一次武艺骰结果＋感知调整值的生命值（至少1）。每次长休可用次数等于感知调整值（至少一次）。"
+      },
+      "Fleet Step": {
+        "name": "迅捷步伐",
+        "description": "使用并非御风步的附赠动作后，可以立即额外使用御风步。"
+      },
+      "Quivering Palm": {
+        "name": "震慑掌",
+        "description": "徒手打击命中时消耗4专注点植入振动，持续天数等于武僧等级。以一个动作，或放弃攻击动作中的一次攻击，在同一位面结束振动；目标进行体质豁免，失败受到10d12力场伤害，成功一半。一次只能影响一个目标。"
+      }
+    },
+    "Warrior of Mercy": {
+      "Hand of Harm": {
+        "name": "伤害之手",
+        "description": "每回合一次，消耗专注点为徒手打击附加暗蚀伤害。"
+      },
+      "Hand of Healing": {
+        "name": "治疗之手",
+        "description": "消耗专注点治疗接触的生物，或将连击的一次打击替换为治疗。"
+      },
+      "Implements of Mercy": {
+        "name": "慈悲技艺",
+        "description": "获得洞悉、医药和草药学套件熟练。"
+      },
+      "Physician's Touch": {
+        "name": "医师之触",
+        "description": "治疗之手移除有害状态；伤害之手可施加中毒状态。"
+      },
+      "Flurry of Healing and Harm": {
+        "name": "治疗与伤害连击",
+        "description": "连击可提供额外治疗与伤害，无需支付这些能力通常所需的专注点。"
+      },
+      "Hand of Ultimate Mercy": {
+        "name": "至高慈悲之手",
+        "description": "消耗5点专注点，复活死亡未满24小时的生物；每次长休一次。"
+      }
+    },
+    "Warrior of Shadow": {
+      "Shadow Arts": {
+        "name": "暗影技艺",
+        "description": "学会次级幻象，获得黑暗视觉；消耗专注点可施展并移动黑暗术，且能看穿其黑暗。"
+      },
+      "Shadow Step": {
+        "name": "暗影步",
+        "description": "在微光或黑暗区域间传送，并使下一次近战攻击具有优势。"
+      },
+      "Improved Shadow Step": {
+        "name": "强化暗影步",
+        "description": "消耗专注点，无视暗影步的光照限制，并在传送后进行徒手打击。"
+      },
+      "Cloak of Shadows": {
+        "name": "暗影斗篷",
+        "description": "消耗专注点，在阴影持续期间获得隐形、穿越生物的移动以及免费的连击。"
+      }
+    },
+    "Warrior of the Elements": {
+      "Elemental Attunement": {
+        "name": "元素同调",
+        "description": "消耗专注点，延长徒手打击触及范围、改变元素伤害，并推开或拉近目标。"
+      },
+      "Manipulate Elements": {
+        "name": "操纵元素",
+        "description": "学会元素戏法，使用感知施法。"
+      },
+      "Elemental Burst": {
+        "name": "元素爆发",
+        "description": "消耗专注点，伤害元素球状区域内的生物。"
+      },
+      "Stride of the Elements": {
+        "name": "元素步伐",
+        "description": "元素同调给予飞行和游泳速度。"
+      },
+      "Elemental Epitome": {
+        "name": "元素化身",
+        "description": "同调给予元素抗性、增强伤害，以及造成伤害的移动。"
+      }
+    }
+  },
+  "Paladin": {
+    "Oath of Devotion": {
+      "Oath of Devotion Spells": {
+        "name": "奉献誓言法术",
+        "description": "始终准备：等级3防护善恶、虔诚护盾；等级5援助术、诚实之域；等级9希望信标、解除魔法；等级13行动自如、信仰守卫；等级17通神术、焰击术。"
+      },
+      "Sacred Weapon": {
+        "name": "神圣武器",
+        "description": "采取攻击动作时消耗引导神力，使持握的近战武器强化10分钟。攻击检定加入魅力调整值（至少+1）；每次命中可造成原伤害类型或光耀伤害。发出{{distance:20ft|short}}明亮光照及额外{{distance:20ft|short}}微光；停止携带时结束。"
+      },
+      "Aura of Devotion": {
+        "name": "奉献灵光",
+        "description": "你和防护灵光内的盟友免疫魅惑；已经被魅惑的盟友在灵光内不受该状态影响。"
+      },
+      "Smite of Protection": {
+        "name": "守护斩",
+        "description": "每次施放至圣斩时，你及防护灵光内的盟友获得半掩护，直至你下回合开始。"
+      },
+      "Holy Nimbus": {
+        "name": "神圣光轮",
+        "description": "以附赠动作强化防护灵光10分钟。对邪魔或亡灵施加的豁免具有优势；在灵光内开始回合的敌人受到等于魅力调整值＋熟练加值的光耀伤害；其明亮光照视为阳光。每次长休一次，或消耗一个5环法术位恢复使用。"
+      }
+    },
+    "Oath of Glory": {
+      "Oath of Glory Spells": {
+        "name": "荣耀誓言法术",
+        "description": "你的誓言法术始终准备。"
+      },
+      "Inspiring Smite": {
+        "name": "激励斩",
+        "description": "至圣斩之后，消耗引导神力分配临时生命值。"
+      },
+      "Peerless Athlete": {
+        "name": "无双健将",
+        "description": "消耗引导神力，强化体能相关检定、负重和跳跃，持续一小时。"
+      },
+      "Aura of Alacrity": {
+        "name": "敏捷灵光",
+        "description": "提高你和守护灵光内盟友的速度。"
+      },
+      "Glorious Defense": {
+        "name": "荣耀防御",
+        "description": "以反应保护附近一名盟友，并可能反击。"
+      },
+      "Living Legend": {
+        "name": "活传奇",
+        "description": "化为传奇形态，增强魅力检定、攻击和豁免。"
+      }
+    },
+    "Oath of the Ancients": {
+      "Oath of the Ancients Spells": {
+        "name": "古贤誓言法术",
+        "description": "你的誓言法术始终准备。"
+      },
+      "Nature's Wrath": {
+        "name": "自然之怒",
+        "description": "消耗引导神力，以幽灵藤蔓束缚附近敌人。"
+      },
+      "Aura of Warding": {
+        "name": "庇护灵光",
+        "description": "你的守护灵光给予暗蚀、心灵和光耀伤害抗性。"
+      },
+      "Undying Sentinel": {
+        "name": "不灭哨卫",
+        "description": "生命值降至零时获得大量治疗以存活，并抵御衰老。"
+      },
+      "Elder Champion": {
+        "name": "远古勇士",
+        "description": "化为原初形态，获得再生、更快施法和更强魔法。"
+      }
+    },
+    "Oath of Vengeance": {
+      "Oath of Vengeance Spells": {
+        "name": "复仇誓言法术",
+        "description": "你的誓言法术始终准备。"
+      },
+      "Vow of Enmity": {
+        "name": "仇敌誓约",
+        "description": "攻击时消耗引导神力，获得对一个敌人的优势；击败它后可转移誓约。"
+      },
+      "Relentless Avenger": {
+        "name": "无情复仇者",
+        "description": "借机攻击命中时阻止目标移动，并允许你移动而不引发借机攻击。"
+      },
+      "Soul of Vengeance": {
+        "name": "复仇之魂",
+        "description": "以反应进行近战攻击，回应誓约敌人的攻击。"
+      },
+      "Avenging Angel": {
+        "name": "复仇天使",
+        "description": "获得飞行和恐怖灵光；消耗5环法术位可恢复此变身。"
+      }
+    }
+  },
+  "Ranger": {
+    "Hunter": {
+      "Hunter's Lore": {
+        "name": "猎人知识",
+        "description": "生物受到你的猎人印记标记时，你知道它是否具有伤害免疫、抗性或易伤，以及具体类型。"
+      },
+      "Hunter's Prey": {
+        "name": "猎人猎物",
+        "description": "选择一项，短休或长休后可更换。巨像杀手：每回合一次，武器命中已失去生命值的生物时额外造成1d8伤害。破群者：每回合一次使用武器攻击时，可攻击距原目标{{distance:5ft|short}}内、在射程内且本回合尚未攻击过的另一生物。"
+      },
+      "Defensive Tactics": {
+        "name": "防御战术",
+        "description": "选择一项，短休或长休后可更换。逃离群敌：对你的借机攻击具有劣势。多重攻击防御：生物命中你后，该回合对你的其余攻击检定具有劣势。"
+      },
+      "Superior Hunter's Prey": {
+        "name": "卓越猎物",
+        "description": "每回合一次，对被猎人印记标记的生物造成伤害时，可使标记目标{{distance:30ft|short}}内你能看见的另一生物也受到该法术的额外伤害。"
+      },
+      "Superior Hunter's Defense": {
+        "name": "卓越猎人防御",
+        "description": "受到伤害时用反应获得对此次及同类型其他伤害的抗性，持续至当前回合结束。"
+      }
+    },
+    "Beast Master": {
+      "Primal Companion": {
+        "name": "原初伙伴",
+        "description": "召来陆地、海洋或天空野兽；以附赠动作或替代一次攻击来指挥它。"
+      },
+      "Exceptional Training": {
+        "name": "卓越训练",
+        "description": "伙伴可执行额外机动动作，并造成力场伤害。"
+      },
+      "Bestial Fury": {
+        "name": "野兽怒意",
+        "description": "伙伴攻击两次，并受益于你的猎人印记伤害。"
+      },
+      "Share Spells": {
+        "name": "共享法术",
+        "description": "由你施展、以你自身为目标的法术，也可影响附近伙伴。"
+      }
+    },
+    "Fey Wanderer": {
+      "Dreadful Strikes": {
+        "name": "恐怖打击",
+        "description": "武器命中造成额外心灵伤害，每回合对每个目标一次。"
+      },
+      "Fey Wanderer Spells": {
+        "name": "妖精漫游者法术",
+        "description": "你的妖精法术始终准备。"
+      },
+      "Otherworldly Glamour": {
+        "name": "异界魅力",
+        "description": "魅力检定加上你的感知调整值（至少+1），并获得一项社交技能熟练。"
+      },
+      "Beguiling Twist": {
+        "name": "蛊惑逆转",
+        "description": "抵抗魅惑和恐惧；附近生物抵抗这些效果时，可将其转向其他目标。"
+      },
+      "Fey Reinforcements": {
+        "name": "妖精援军",
+        "description": "获得召唤妖精精魂、一次免费施法，以及移除其专注要求的选项。"
+      },
+      "Misty Wanderer": {
+        "name": "迷踪漫游",
+        "description": "次数有限地免费施展迷踪步，并带上附近一名同伴。"
+      }
+    },
+    "Gloom Stalker": {
+      "Dread Ambusher": {
+        "name": "恐怖伏击者",
+        "description": "提高先攻和开战时的移动；恐怖一击可在有限次数内造成额外心灵伤害。"
+      },
+      "Gloom Stalker Spells": {
+        "name": "幽暗追猎者法术",
+        "description": "你的幽暗法术始终准备。"
+      },
+      "Umbral Sight": {
+        "name": "幽影视界",
+        "description": "获得黑暗视觉，并避开在黑暗中依靠黑暗视觉观察你的生物。"
+      },
+      "Iron Mind": {
+        "name": "钢铁意志",
+        "description": "获得感知豁免熟练；若已熟练，则获得其他符合条件的豁免熟练。"
+      },
+      "Stalker's Flurry": {
+        "name": "追猎连袭",
+        "description": "恐怖一击可触发额外攻击，或使附近敌人恐慌。"
+      },
+      "Shadowy Dodge": {
+        "name": "暗影闪避",
+        "description": "以反应干扰针对你的攻击并传送。"
+      }
+    }
+  },
+  "Rogue": {
+    "Thief": {
+      "Fast Hands": {
+        "name": "快手",
+        "description": "以附赠动作进行敏捷（巧手）检定，配合盗贼工具开锁或解除陷阱，或扒窃；或采取使用动作；或采取魔法动作使用需要该动作的魔法物品。"
+      },
+      "Second-Story Work": {
+        "name": "飞檐走壁",
+        "description": "攀爬速度等于你的速度，跳跃距离可用敏捷代替力量决定。"
+      },
+      "Supreme Sneak": {
+        "name": "至高隐匿",
+        "description": "获得偷袭作为狡诈打击选项（代价1d6）。因躲藏而隐形时发动攻击，若回合结束时处于四分之三掩护或全掩护后，仍保持隐形。"
+      },
+      "Use Magic Device": {
+        "name": "使用魔法装置",
+        "description": "你可同时同调四件魔法物品。消耗物品充能时掷1d6，结果为6则不消耗。你可以用智力作为施法属性使用任意法术卷轴；若法术高于1环，先通过智力（奥秘）检定（DC 10＋法术环阶），否则卷轴崩解。"
+      },
+      "Thief's Reflexes": {
+        "name": "盗贼反射",
+        "description": "战斗第一轮行动两次，分别在正常先攻值及先攻值减10时行动。"
+      }
+    },
+    "Arcane Trickster": {
+      "Spellcasting": {
+        "name": "施法",
+        "description": "使用智力准备法师法术；学会法师之手和其他戏法。"
+      },
+      "Mage Hand Legerdemain": {
+        "name": "巧手法师之手",
+        "description": "你的隐形法师之手可执行精细操作，并能以灵巧动作控制。"
+      },
+      "Magical Ambush": {
+        "name": "魔法伏击",
+        "description": "隐藏时施法，可使敌人对抗该法术的豁免具有劣势。"
+      },
+      "Versatile Trickster": {
+        "name": "多才诡术",
+        "description": "狡诈打击的绊摔可另选法师之手附近的一个生物为目标。"
+      },
+      "Spell Thief": {
+        "name": "法术窃贼",
+        "description": "抵抗敌方法术后，可以反应窃取符合条件的该法术。"
+      }
+    },
+    "Assassin": {
+      "Assassinate": {
+        "name": "暗杀",
+        "description": "获得先攻优势、首轮攻击增益，以及等于游荡者等级的额外偷袭伤害。"
+      },
+      "Assassin's Tools": {
+        "name": "刺客工具",
+        "description": "获得伪装套件和制毒工具包熟练。"
+      },
+      "Infiltration Expertise": {
+        "name": "潜入专长",
+        "description": "增强冒充他人的能力，并在稳固瞄准后保留移动能力。"
+      },
+      "Envenom Weapons": {
+        "name": "武器淬毒",
+        "description": "狡诈打击的毒药造成额外毒素伤害，并无视毒素抗性。"
+      },
+      "Death Strike": {
+        "name": "致命打击",
+        "description": "若目标体质豁免失败，首轮偷袭可造成双倍伤害。"
+      }
+    },
+    "Soulknife": {
+      "Psionic Power": {
+        "name": "灵能力量",
+        "description": "使用灵能骰补救你已熟练但失败的检定，并建立心灵感应通信。"
+      },
+      "Psychic Blades": {
+        "name": "心灵利刃",
+        "description": "创造具有扰乱精通的心灵利刃，可用于包括借机攻击在内的攻击。"
+      },
+      "Soul Blades": {
+        "name": "灵魂之刃",
+        "description": "以灵能引导未命中的利刃攻击，或进行传送。"
+      },
+      "Psychic Veil": {
+        "name": "心灵帷幕",
+        "description": "变为隐形；对生物造成伤害或迫使其进行豁免时结束。"
+      },
+      "Rend Mind": {
+        "name": "撕裂心灵",
+        "description": "以心灵利刃偷袭时可使目标震慑。"
+      }
+    }
+  },
+  "Sorcerer": {
+    "Draconic Sorcery": {
+      "Draconic Resilience": {
+        "name": "龙族韧性",
+        "description": "术士等级3时生命值上限提高3，此后每个术士等级再提高1。不穿护甲时，基础护甲等级为10＋敏捷调整值＋魅力调整值。"
+      },
+      "Draconic Spells": {
+        "name": "龙族法术",
+        "description": "始终准备：等级3变身术、虹彩法球、命令术、龙息术；等级5恐惧术、飞行术；等级7秘法眼、魅惑怪物；等级9通晓传奇、召唤巨龙。"
+      },
+      "Elemental Affinity": {
+        "name": "元素亲和",
+        "description": "选择强酸、冷冻、火焰、闪电或毒素。你获得对该类型的抗性，并可在造成该类型伤害的法术的一次伤害掷骰中加入魅力调整值。"
+      },
+      "Dragon Wings": {
+        "name": "龙翼",
+        "description": "以附赠动作获得翅膀及{{distance:60ft|short}}飞行速度，持续1小时或直到解除。每次长休一次，或消耗3术法点恢复使用。"
+      },
+      "Dragon Companion": {
+        "name": "巨龙伙伴",
+        "description": "施放召唤巨龙时无需材料成分，且每次长休可不消耗法术位施放一次。施放时可取消专注要求；该次施法持续1分钟。"
+      }
+    },
+    "Aberrant Sorcery": {
+      "Psionic Spells": {
+        "name": "灵能法术",
+        "description": "你的灵能法术始终准备。"
+      },
+      "Telepathic Speech": {
+        "name": "心灵感应言语",
+        "description": "与另一个生物建立临时双向心灵感应连接。"
+      },
+      "Psionic Sorcery": {
+        "name": "灵能魔法",
+        "description": "使用术法点代替法术位施展灵能法术，并省去大多数成分。"
+      },
+      "Psychic Defenses": {
+        "name": "心灵防御",
+        "description": "获得心灵伤害抗性，以及对抗魅惑和恐慌的优势。"
+      },
+      "Revelation in Flesh": {
+        "name": "血肉启示",
+        "description": "消耗术法点，获得超自然感官、飞行、游泳或无定形躯体。"
+      },
+      "Warping Implosion": {
+        "name": "扭曲内爆",
+        "description": "传送，并将附近生物拉向你的原位置，造成力场伤害。"
+      }
+    },
+    "Clockwork Sorcery": {
+      "Clockwork Spells": {
+        "name": "机关法术",
+        "description": "你的机关法术始终准备。"
+      },
+      "Restore Balance": {
+        "name": "恢复平衡",
+        "description": "以反应取消附近一个生物的d20掷骰所具有的优势或劣势。"
+      },
+      "Bastion of Law": {
+        "name": "秩序壁垒",
+        "description": "消耗术法点，给予可减免伤害的防护骰。"
+      },
+      "Trance of Order": {
+        "name": "秩序冥神",
+        "description": "进入一种状态，无效化敌人的优势，并将你的低d20结果视为10。"
+      },
+      "Clockwork Cavalcade": {
+        "name": "机关巡游",
+        "description": "召来精魂以治疗、修复物体并终止符合条件的法术。"
+      }
+    },
+    "Wild Magic Sorcery": {
+      "Wild Magic Surge": {
+        "name": "狂野魔法浪涌",
+        "description": "你的法术可能触发狂野魔法浪涌表掷骰。"
+      },
+      "Tides of Chaos": {
+        "name": "混沌潮汐",
+        "description": "一次d20测试获得优势；之后的法术触发浪涌并恢复此恩益。"
+      },
+      "Bend Luck": {
+        "name": "扭转幸运",
+        "description": "以反应消耗1点术法点，对另一个生物的d20掷骰加上或减去1d4。"
+      },
+      "Controlled Chaos": {
+        "name": "受控混沌",
+        "description": "狂野魔法浪涌掷骰两次，并选择结果。"
+      },
+      "Tamed Surge": {
+        "name": "驯服浪涌",
+        "description": "每次长休一次，可选择符合条件的狂野魔法浪涌结果，而不进行掷骰。"
+      }
+    }
+  },
+  "Warlock": {
+    "Fiend Patron": {
+      "Dark One's Blessing": {
+        "name": "黑暗赐福",
+        "description": "你使敌人生命值降为0时，获得等于魅力调整值＋邪术师等级的临时生命值（至少1）。他人使你{{distance:10ft|short}}内的敌人生命值降为0时，也会获得。"
+      },
+      "Fiend Spells": {
+        "name": "邪魔法术",
+        "description": "始终准备：等级3燃烧之手、命令术、灼热射线、暗示术；等级5火球术、臭云术；等级7火焰护盾、火墙术；等级9指使术、虫群瘟疫。"
+      },
+      "Dark One's Own Luck": {
+        "name": "黑暗之运",
+        "description": "见到属性检定或豁免结果后、效果发生前，可将1d10加到该掷骰。每次长休可用次数等于魅力调整值（至少一次），每次掷骰最多使用一次。"
+      },
+      "Fiendish Resilience": {
+        "name": "邪魔韧性",
+        "description": "短休或长休后，选择除力场外任一伤害类型。你对此具有抗性，直至通过此特性选择另一类型。"
+      },
+      "Hurl Through Hell": {
+        "name": "掷入地狱",
+        "description": "每回合一次，攻击检定命中生物后，使其进行魅力豁免，对抗你的法术豁免DC。失败则消失并失能直至你下回合结束，之后返回原位置或最近空位；若非邪魔，受到8d10心灵伤害。每次长休一次，或消耗一个契约魔法法术位恢复使用。"
+      }
+    },
+    "Archfey Patron": {
+      "Archfey Spells": {
+        "name": "至高妖精法术",
+        "description": "你的宗主法术始终准备。"
+      },
+      "Steps of the Fey": {
+        "name": "妖精步伐",
+        "description": "获得免费迷踪步施法，以及传送时的额外效果。"
+      },
+      "Misty Escape": {
+        "name": "迷踪逃脱",
+        "description": "受到伤害时，可以反应施展迷踪步并获得额外传送效果。"
+      },
+      "Beguiling Defenses": {
+        "name": "蛊惑防御",
+        "description": "免疫魅惑；减免所受伤害，并可能将其转移。"
+      },
+      "Bewitching Magic": {
+        "name": "惑心魔法",
+        "description": "施展施法时间为一个动作的惑控或幻术法术时，可附带免费迷踪步。"
+      }
+    },
+    "Celestial Patron": {
+      "Celestial Spells": {
+        "name": "天界法术",
+        "description": "你的宗主法术及额外戏法始终准备。"
+      },
+      "Healing Light": {
+        "name": "治愈之光",
+        "description": "以附赠动作消耗d6骰池中的骰，治疗附近一个生物。"
+      },
+      "Radiant Soul": {
+        "name": "光耀之魂",
+        "description": "获得光耀伤害抗性。你的法术造成火焰或光耀伤害时，每回合一次，可为其中一个目标所受的伤害加上你的魅力调整值。"
+      },
+      "Celestial Resilience": {
+        "name": "天界韧性",
+        "description": "魔法巧思和休息给予你及同伴临时生命值。"
+      },
+      "Searing Vengeance": {
+        "name": "炽烈复仇",
+        "description": "你或盟友即将进行死亡豁免时，以治疗与光耀爆发拯救该生物。"
+      }
+    },
+    "Great Old One Patron": {
+      "Great Old One Spells": {
+        "name": "旧日支配者法术",
+        "description": "你的宗主法术始终准备。"
+      },
+      "Awakened Mind": {
+        "name": "觉醒心灵",
+        "description": "建立双向心灵感应连接。"
+      },
+      "Psychic Spells": {
+        "name": "心灵法术",
+        "description": "将法术伤害改为心灵，并可无需言语或姿势成分施展邪术师的惑控或幻术法术。"
+      },
+      "Clairvoyant Combatant": {
+        "name": "先知战斗者",
+        "description": "运用觉醒心灵预测一个生物的攻击，并增强你对它的攻击。"
+      },
+      "Eldritch Hex": {
+        "name": "邪术诅咒",
+        "description": "脆弱诅咒还会削弱所选属性的豁免。"
+      },
+      "Thought Shield": {
+        "name": "思维之盾",
+        "description": "获得心灵伤害抗性，保护思想并反射心灵伤害。"
+      },
+      "Create Thrall": {
+        "name": "创造仆从",
+        "description": "强化召唤异怪精魂，减轻专注要求、给予临时活力，并与脆弱诅咒产生协同。"
+      }
+    }
+  },
+  "Wizard": {
+    "Evoker": {
+      "Evocation Savant": {
+        "name": "塑能学者",
+        "description": "免费在法术书加入两个1或2环的法师塑能法术。每当此职业解锁新的法术位环阶时，再免费加入一个你能施放的法师塑能法术。"
+      },
+      "Potent Cantrip": {
+        "name": "强效戏法",
+        "description": "你的伤害戏法攻击未命中，或目标通过豁免时，目标仍受到戏法一半伤害，但不受其他效果影响。"
+      },
+      "Sculpt Spells": {
+        "name": "法术塑形",
+        "description": "施放影响你能看见的生物的塑能法术时，选择至多1＋法术环阶个目标。他们自动通过豁免；若成功通常只能将伤害减半，则改为不受伤害。"
+      },
+      "Empowered Evocation": {
+        "name": "强效塑能",
+        "description": "在你施放的法师塑能法术的一次伤害掷骰中加入智力调整值。"
+      },
+      "Overchannel": {
+        "name": "超限施法",
+        "description": "使用1至5环法术位施放造成伤害的法师法术时，使施法回合的伤害最大化。长休后的第一次使用安全；之后每次使用你每环阶受到2d12黯蚀伤害，并在下次长休前每多用一次，每环阶再增加1d12。此伤害无视抗性和免疫。"
+      }
+    },
+    "Abjurer": {
+      "Abjuration Savant": {
+        "name": "防护学者",
+        "description": "现在以及解锁新的法术环阶时，免费将防护法术加入法术书。"
+      },
+      "Arcane Ward": {
+        "name": "奥术护盾",
+        "description": "防护法术产生护盾；法术位可直接补充其力量。"
+      },
+      "Projected Ward": {
+        "name": "护盾投射",
+        "description": "以反应让你的护盾吸收附近一个生物受到的伤害。"
+      },
+      "Spell Breaker": {
+        "name": "破法者",
+        "description": "法术反制和解除魔法始终准备；施法失败会保留法术位，且解除魔法可以附赠动作施展。"
+      },
+      "Spell Resistance": {
+        "name": "法术抗性",
+        "description": "对抗法术的豁免具有优势，并获得法术伤害抗性。"
+      }
+    },
+    "Diviner": {
+      "Divination Savant": {
+        "name": "预言学者",
+        "description": "现在以及解锁新的法术环阶时，免费将预言法术加入法术书。"
+      },
+      "Portent": {
+        "name": "预兆",
+        "description": "长休后记录两次d20掷骰，并以这些结果替换符合条件的d20测试。"
+      },
+      "Expert Divination": {
+        "name": "预言专家",
+        "description": "以法术位施展预言法术后，恢复一个较低环阶的法术位。"
+      },
+      "The Third Eye": {
+        "name": "第三只眼",
+        "description": "以附赠动作获得一种超自然视觉选项，包括强化黑暗视觉或识破隐形。"
+      },
+      "Greater Portent": {
+        "name": "高等预兆",
+        "description": "记录三次预兆掷骰，而非两次。"
+      }
+    },
+    "Illusionist": {
+      "Illusion Savant": {
+        "name": "幻术学者",
+        "description": "现在以及解锁新的法术环阶时，免费将幻术法术加入法术书。"
+      },
+      "Improved Illusions": {
+        "name": "强化幻术",
+        "description": "增强次级幻象，省去幻术的言语成分，并扩大符合条件的法术射程。"
+      },
+      "Phantasmal Creatures": {
+        "name": "幻象生物",
+        "description": "获得召唤野兽精魂和召唤妖精精魂，包括可免费施展的幻术版本，其生物数据有所修改。"
+      },
+      "Illusory Self": {
+        "name": "幻影分身",
+        "description": "以反应使触发该能力的命中落空；2环或更高环阶的法术位可恢复此特性。"
+      },
+      "Illusory Reality": {
+        "name": "幻影现实",
+        "description": "暂时将幻术中的一个非魔法物体变为真实，但不能直接造成伤害。"
+      }
+    }
+  }
+}

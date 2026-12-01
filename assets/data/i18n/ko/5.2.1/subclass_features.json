@@ -1,0 +1,1086 @@
+{
+  "Barbarian": {
+    "Path of the Berserker": {
+      "Frenzy": {
+        "name": "광란",
+        "description": "격노 중 무모한 공격을 사용하면, 자신의 턴에 근력 기반 공격으로 처음 명중시킨 대상이 격노 피해 보너스와 같은 수의 d6만큼 추가 피해를 받습니다. 피해 유형은 공격과 같습니다."
+      },
+      "Mindless Rage": {
+        "name": "무분별한 격노",
+        "description": "격노 중에는 매혹과 공포 상태에 면역입니다. 격노에 들어가면 자신에게 걸린 두 상태가 끝납니다."
+      },
+      "Retaliation": {
+        "name": "보복",
+        "description": "{{distance:5ft}} 이내의 크리처가 자신에게 피해를 주면 반응행동으로 그 대상에게 무기 또는 비무장 공격을 이용한 근접 공격 1회를 할 수 있습니다."
+      },
+      "Intimidating Presence": {
+        "name": "위협적인 존재감",
+        "description": "추가 행동으로 자신으로부터 {{distance:30ft}} 방출 범위에 있는 선택한 크리처들은 지혜 내성 굴림(DC 8 + 근력 수정치 + 숙련 보너스)에 실패하면 1분 동안 공포 상태가 됩니다. 각자의 턴이 끝날 때 내성을 반복합니다. 긴 휴식당 1회 사용하거나 격노 사용 횟수 1회를 소비해 이 능력을 회복할 수 있습니다."
+      }
+    },
+    "Path of the Wild Heart": {
+      "Animal Speaker": {
+        "name": "동물의 대변자",
+        "description": "지혜를 사용하여 야수의 감각 및 동물과 대화 주문을 의식으로 시전합니다."
+      },
+      "Rage of the Wilds": {
+        "name": "야생의 격노",
+        "description": "격노에 들어갈 때마다 곰, 독수리, 늑대 중 하나를 골라 저항, 기동성 또는 아군의 공격에 도움이 되는 효과를 얻습니다."
+      },
+      "Aspect of the Wilds": {
+        "name": "야생의 양상",
+        "description": "긴 휴식 후 올빼미, 표범, 연어 중 하나를 골라 지각, 등반 또는 수영을 강화합니다."
+      },
+      "Nature Speaker": {
+        "name": "자연의 대변자",
+        "description": "지혜를 사용하여 자연과 교감 주문을 의식으로 시전합니다."
+      },
+      "Power of the Wilds": {
+        "name": "야생의 힘",
+        "description": "격노에 들어갈 때 매, 사자, 숫양 중 하나를 골라 비행, 보호 또는 적을 넘어뜨리는 힘을 얻습니다."
+      }
+    },
+    "Path of the World Tree": {
+      "Vitality of the Tree": {
+        "name": "세계수의 활력",
+        "description": "격노에 들어가면 임시 히트 포인트를 얻으며, 격노 중에는 가까운 아군에게 일시적인 활력을 나누어 줍니다."
+      },
+      "Branches of the Tree": {
+        "name": "세계수의 가지",
+        "description": "격노 중 반응행동으로 가까운 크리처를 자신의 곁으로 순간이동시키고, 경우에 따라 그 이동을 멈춥니다."
+      },
+      "Battering Roots": {
+        "name": "강타하는 뿌리",
+        "description": "중량형 또는 다용도 근접 무기의 공격 범위가 늘어나며 밀치기 또는 넘어뜨리기 무기 마스터리 효과를 추가할 수 있습니다."
+      },
+      "Travel Along the Tree": {
+        "name": "세계수를 따라 걷기",
+        "description": "격노 중 순간이동합니다. 더 먼 거리를 이동할 때는 가까이 있는 자발적인 동료를 데려갈 수 있습니다."
+      }
+    },
+    "Path of the Zealot": {
+      "Divine Fury": {
+        "name": "신성한 분노",
+        "description": "격노 중 매 턴 처음 명중한 무기 공격 또는 비무장 타격이 광휘 또는 사령 추가 피해를 줍니다."
+      },
+      "Warrior of the Gods": {
+        "name": "신들의 전사",
+        "description": "추가행동으로 치유 주사위를 소모하여 히트 포인트를 회복합니다. 긴 휴식 후 주사위 자원을 회복합니다."
+      },
+      "Fanatical Focus": {
+        "name": "광신적 집중",
+        "description": "격노마다 한 번, 실패한 내성 굴림을 다시 굴리고 격노 피해 보너스를 더합니다."
+      },
+      "Zealous Presence": {
+        "name": "열광적 존재감",
+        "description": "추가행동으로 가까운 아군에게 자신의 다음 턴까지 공격과 내성 굴림의 이점을 줍니다."
+      },
+      "Rage of the Gods": {
+        "name": "신들의 격노",
+        "description": "격노를 강화하여 비행과 저항을 얻습니다. 격노를 소모하여 쓰러지려는 아군을 구할 수 있습니다."
+      }
+    }
+  },
+  "Bard": {
+    "College of Lore": {
+      "Bonus Proficiencies": {
+        "name": "추가 숙련",
+        "description": "원하는 기술 세 가지에 숙련을 얻습니다."
+      },
+      "Cutting Words": {
+        "name": "날카로운 말",
+        "description": "{{distance:60ft}} 이내에서 볼 수 있는 크리처가 피해를 굴리거나 능력 판정 또는 공격 굴림에 성공하면, 반응행동과 음유시인의 영감 1회를 사용합니다. 영감 주사위를 굴려 결과에서 빼며, 성공을 실패로 바꿀 수도 있습니다."
+      },
+      "Magical Discoveries": {
+        "name": "마법적 발견",
+        "description": "클레릭, 드루이드 또는 위저드 주문 목록에서 자신이 시전할 수 있는 레벨의 소마법이나 주문 두 개를 고릅니다. 항상 준비된 것으로 간주됩니다. 음유시인 레벨을 얻을 때마다 하나를 다른 적격 주문으로 교체할 수 있습니다."
+      },
+      "Peerless Skill": {
+        "name": "비길 데 없는 기술",
+        "description": "능력 판정이나 공격 굴림에 실패했을 때 음유시인의 영감을 소비하고 그 주사위를 d20 결과에 더해 성공으로 바꿀 수 있습니다. 그래도 실패하면 영감 사용 횟수가 소비되지 않습니다."
+      }
+    },
+    "College of Dance": {
+      "Dazzling Footwork": {
+        "name": "눈부신 발놀림",
+        "description": "갑옷 없는 방어, 춤과 관련된 숙련 혜택, 바드의 고양감으로 강화하는 비무장 타격을 얻습니다."
+      },
+      "Inspiring Movement": {
+        "name": "고무하는 움직임",
+        "description": "반응행동으로 바드의 고양감을 소모하여 자신과 아군 하나를 기회공격을 유발하지 않고 이동시킵니다."
+      },
+      "Tandem Footwork": {
+        "name": "호흡을 맞춘 발놀림",
+        "description": "우선권을 굴릴 때 바드의 고양감을 소모하여 가까운 아군의 우선권을 높입니다."
+      },
+      "Leading Evasion": {
+        "name": "동료를 이끄는 회피",
+        "description": "민첩 내성 굴림에 성공하면 피해를 피합니다. 가까운 동료도 이 보호를 공유할 수 있습니다."
+      }
+    },
+    "College of Glamour": {
+      "Beguiling Magic": {
+        "name": "매혹하는 마법",
+        "description": "환혹 및 환영 주문으로 목격자를 매혹하거나 공포에 빠뜨릴 수 있습니다. 인간형 매혹 및 거울 분신 주문을 얻습니다."
+      },
+      "Mantle of Inspiration": {
+        "name": "고양감의 망토",
+        "description": "바드의 고양감을 소모하여 임시 히트 포인트를 부여하고 아군이 위치를 바꿀 수 있게 합니다."
+      },
+      "Mantle of Majesty": {
+        "name": "위엄의 망토",
+        "description": "마법의 망토를 통해 명령 주문을 시전합니다. 3레벨 이상 주문 슬롯으로 사용 횟수를 회복할 수 있습니다."
+      },
+      "Unbreakable Majesty": {
+        "name": "흔들리지 않는 위엄",
+        "description": "자신을 향한 공격을 빗나가게 할 수 있는 페이의 위엄을 드러냅니다."
+      }
+    },
+    "College of Valor": {
+      "Combat Inspiration": {
+        "name": "전투의 고양감",
+        "description": "바드의 고양감으로 무기 피해 또는 방어도를 높일 수 있습니다."
+      },
+      "Martial Training": {
+        "name": "무예 훈련",
+        "description": "군용 무기 숙련과 중간 갑옷 및 방패 훈련을 얻습니다. 무기를 주문시전 매개체로 사용할 수 있습니다."
+      },
+      "Extra Attack": {
+        "name": "추가 공격",
+        "description": "두 번 공격합니다. 공격 하나를 시전 시간이 행동인 소마법으로 대체할 수 있습니다."
+      },
+      "Battle Magic": {
+        "name": "전투 마법",
+        "description": "시전 시간이 행동인 주문을 시전한 후 추가행동으로 무기 공격 하나를 합니다."
+      }
+    }
+  },
+  "Cleric": {
+    "Life Domain": {
+      "Disciple of Life": {
+        "name": "생명의 제자",
+        "description": "주문 슬롯을 사용해 시전한 주문이 생명력을 회복시키면, 시전한 턴에 대상은 슬롯 레벨 + 2만큼 생명력을 추가로 회복합니다."
+      },
+      "Life Domain Spells": {
+        "name": "생명 권역 주문",
+        "description": "항상 준비: 레벨 3 원조, 축복, 상처 치료, 하급 회복; 레벨 5 다중 치유의 언령, 소생; 레벨 7 생명의 오라, 죽음 방호; 레벨 9 상급 회복, 다중 상처 치료."
+      },
+      "Preserve Life": {
+        "name": "생명 보존",
+        "description": "마법 행동으로 신성 권능을 소비해 클레릭 레벨의 5배에 해당하는 생명력을 {{distance:30ft}} 이내의 생명력이 절반 이하인 크리처들(자신 포함)에게 나누어 회복시킵니다. 이 방법으로 어느 크리처도 최대 생명력의 절반을 넘게 회복할 수 없습니다."
+      },
+      "Blessed Healer": {
+        "name": "축복받은 치유자",
+        "description": "주문 슬롯을 사용해 자신이 아닌 다른 이의 생명력을 회복시키는 주문을 시전한 뒤, 자신은 슬롯 레벨 + 2만큼 생명력을 회복합니다."
+      },
+      "Supreme Healing": {
+        "name": "최상의 치유",
+        "description": "주문 또는 신성 권능이 생명력 회복을 위해 주사위를 굴리게 할 때, 모든 치유 주사위에 최대 결과를 적용합니다."
+      }
+    },
+    "Light Domain": {
+      "Light Domain Spells": {
+        "name": "빛 도메인의 주문",
+        "description": "도메인 주문이 항상 준비되어 있습니다."
+      },
+      "Warding Flare": {
+        "name": "수호의 섬광",
+        "description": "반응행동으로 가까운 크리처를 향한 공격에 불리점을 줍니다."
+      },
+      "Radiance of the Dawn": {
+        "name": "새벽의 광휘",
+        "description": "신성 변환을 소모하여 마법적인 어둠을 걷어 내고 가까운 적에게 광휘 피해를 줍니다."
+      },
+      "Improved Warding Flare": {
+        "name": "향상된 수호의 섬광",
+        "description": "수호의 섬광이 임시 히트 포인트도 부여하며 짧은 휴식에 사용 횟수가 회복됩니다."
+      },
+      "Corona of Light": {
+        "name": "빛의 관",
+        "description": "자신의 화염, 광휘 및 새벽의 광휘 효과에 대한 내성 굴림을 약화하는 빛나는 오라를 만듭니다."
+      }
+    },
+    "Trickery Domain": {
+      "Trickery Domain Spells": {
+        "name": "속임수 도메인의 주문",
+        "description": "도메인 주문이 항상 준비되어 있습니다."
+      },
+      "Blessing of the Trickster": {
+        "name": "기만자의 축복",
+        "description": "자신의 다음 긴 휴식까지 자신 또는 다른 크리처에게 은신 판정의 이점을 줍니다."
+      },
+      "Invoke Duplicity": {
+        "name": "분신 소환",
+        "description": "추가행동으로 신성 변환을 소모하여 집중이 필요 없는 분신을 만듭니다."
+      },
+      "Trickster's Transposition": {
+        "name": "기만자의 전이",
+        "description": "분신을 만들거나 이동시킬 때 자신과 분신의 위치를 바꿉니다."
+      },
+      "Improved Duplicity": {
+        "name": "향상된 분신",
+        "description": "분신이 가까운 적에 대한 아군의 공격을 돕고, 사라질 때 히트 포인트를 회복할 수 있습니다."
+      }
+    },
+    "War Domain": {
+      "War Domain Spells": {
+        "name": "전쟁 도메인의 주문",
+        "description": "도메인 주문이 항상 준비되어 있습니다."
+      },
+      "War Priest": {
+        "name": "전쟁 사제",
+        "description": "추가행동으로 무기 공격 또는 비무장 타격을 합니다. 짧은 휴식 또는 긴 휴식에 사용 횟수가 회복됩니다."
+      },
+      "Guided Strike": {
+        "name": "인도된 일격",
+        "description": "신성 변환을 소모하여 실패한 공격 굴림에 +10을 더합니다."
+      },
+      "War God's Blessing": {
+        "name": "전쟁 신의 축복",
+        "description": "신성 변환을 소모하여 주문 슬롯이나 집중 없이 신앙의 방패 또는 영적 무기 주문을 시전합니다."
+      },
+      "Avatar of Battle": {
+        "name": "전투의 화신",
+        "description": "타격, 관통, 참격 피해에 저항을 얻습니다."
+      }
+    }
+  },
+  "Druid": {
+    "Circle of the Land": {
+      "Circle of the Land Spells": {
+        "name": "대지의 서클 주문",
+        "description": "긴 휴식을 마칠 때마다 건조, 극지, 온대, 열대 중 하나를 선택합니다. 선택한 지역의 현재 레벨 이하 주문은 항상 준비됩니다. 건조: 레벨 3 흐릿해지기, 불타는 손, 화염 화살; 5 화염구; 7 역병; 9 돌벽. 극지: 3 안개 구름, 인간형 포박, 서리 광선; 5 진눈깨비 폭풍; 7 얼음 폭풍; 9 냉기의 원뿔. 온대: 3 안개 걸음, 전격의 손아귀, 수면; 5 번개 화살; 7 이동의 자유; 9 나무를 통한 이동. 열대: 3 산성 물보라, 질병 광선, 거미줄; 5 악취 구름; 7 변신; 9 곤충 역병."
+      },
+      "Land's Aid": {
+        "name": "대지의 도움",
+        "description": "마법 행동으로 야생 변신 사용 횟수 1회를 소비하여 {{distance:60ft}} 이내에 반경 {{distance:10ft}} 구체를 만듭니다. 그곳의 선택한 크리처들은 건강 내성 굴림에 실패하면 2d6 사령 피해를, 성공하면 절반의 피해를 받습니다. 그곳의 크리처 한 명은 2d6 생명력을 회복합니다. 두 주사위 모두 드루이드 레벨 10에서 3d6, 레벨 14에서 4d6이 됩니다."
+      },
+      "Natural Recovery": {
+        "name": "자연 회복",
+        "description": "긴 휴식당 1회, 준비된 레벨 1 이상의 대지 서클 주문을 슬롯 없이 시전할 수 있습니다. 또한 긴 휴식당 1회, 짧은 휴식을 마칠 때 소비한 주문 슬롯을 합계 레벨이 드루이드 레벨 절반(올림) 이하가 되도록 회복합니다. 레벨 6 이상의 슬롯은 회복할 수 없습니다."
+      },
+      "Nature's Ward": {
+        "name": "자연의 수호",
+        "description": "중독 상태에 면역이고 현재 선택한 지역에 따라 피해 유형 하나에 저항을 얻습니다. 건조는 화염, 극지는 냉기, 온대는 번개, 열대는 독입니다."
+      },
+      "Nature's Sanctuary": {
+        "name": "자연의 성역",
+        "description": "마법 행동으로 야생 변신 사용 횟수 1회를 소비하여 {{distance:120ft}} 이내 지면에 한 변이 {{distance:15ft}}인 정육면체를 1분 동안 만듭니다. 자신이 행동불능 상태가 되거나 죽으면 끝납니다. 그 안에 있는 자신과 아군은 절반 엄폐를 얻고, 아군은 자연의 수호가 부여하는 저항도 얻습니다. 추가 행동으로 정육면체를 최대 {{distance:60ft}} 이동시켜 {{distance:120ft}} 이내 지면에 놓을 수 있습니다."
+      }
+    },
+    "Circle of the Moon": {
+      "Circle Forms": {
+        "name": "원의 형태",
+        "description": "야생 변신의 도전 지수 한도가 드루이드 레벨을 셋으로 나눈 값이 됩니다. 방어도가 향상되고 그 레벨의 세 배만큼 임시 히트 포인트를 얻습니다."
+      },
+      "Circle of the Moon Spells": {
+        "name": "달의 원 주문",
+        "description": "원의 주문이 항상 준비되어 있으며 야생 변신 중에도 시전할 수 있습니다."
+      },
+      "Improved Circle Forms": {
+        "name": "향상된 원의 형태",
+        "description": "야수의 공격으로 광휘 피해를 줄 수 있습니다. 변신 중 건강 내성 굴림에 자신의 지혜 수정치를 더할 수 있습니다."
+      },
+      "Moonlight Step": {
+        "name": "달빛 걸음",
+        "description": "추가행동으로 순간이동하고 이번 턴의 다음 공격에 이점을 얻습니다."
+      },
+      "Lunar Form": {
+        "name": "달의 형태",
+        "description": "야수의 공격이 턴마다 한 번 광휘 추가 피해를 줍니다. 달빛 걸음으로 자발적인 동료를 데려갈 수 있습니다."
+      }
+    },
+    "Circle of the Sea": {
+      "Circle of the Sea Spells": {
+        "name": "바다의 원 주문",
+        "description": "원의 주문이 항상 준비되어 있습니다."
+      },
+      "Wrath of the Sea": {
+        "name": "바다의 분노",
+        "description": "야생 변신을 소모하여 바다의 오라를 만듭니다. 추가행동으로 가까운 크리처에게 피해를 주고 밀칠 수 있습니다."
+      },
+      "Aquatic Affinity": {
+        "name": "수중 친화",
+        "description": "수영 속도를 얻고 바다의 분노 범위를 늘립니다."
+      },
+      "Stormborn": {
+        "name": "폭풍의 자손",
+        "description": "바다의 분노가 비행과 냉기, 번개, 천둥 저항을 부여합니다."
+      },
+      "Oceanic Gift": {
+        "name": "대양의 선물",
+        "description": "자발적인 크리처에게 바다의 분노를 나눕니다. 야생 변신을 추가로 소모하면 자신과 그 크리처 둘 다 보호할 수 있습니다."
+      }
+    },
+    "Circle of the Stars": {
+      "Star Map": {
+        "name": "별 지도",
+        "description": "주문 매개체인 별 지도, 인도, 횟수가 제한된 인도의 화살 무료 시전을 얻습니다."
+      },
+      "Starry Form": {
+        "name": "별의 형태",
+        "description": "야생 변신을 소모하여 궁수, 성배, 용의 별자리 중 하나를 취하고 공격, 치유 또는 집중을 강화합니다."
+      },
+      "Cosmic Omen": {
+        "name": "우주의 징조",
+        "description": "긴 휴식 후 징조를 얻어 반응행동으로 아군의 굴림을 돕거나 적의 굴림을 방해합니다."
+      },
+      "Twinkling Constellations": {
+        "name": "반짝이는 별자리",
+        "description": "별자리의 혜택이 향상되며 매 턴 시작에 별자리를 바꿀 수 있습니다."
+      },
+      "Full of Stars": {
+        "name": "별로 가득한 몸",
+        "description": "별의 형태가 타격, 관통, 참격 피해 저항을 부여합니다."
+      }
+    }
+  },
+  "Fighter": {
+    "Champion": {
+      "Improved Critical": {
+        "name": "향상된 치명타",
+        "description": "무기 및 비무장 공격 굴림에서 d20 결과가 19 또는 20이면 치명타가 됩니다."
+      },
+      "Remarkable Athlete": {
+        "name": "뛰어난 운동선수",
+        "description": "우선권 굴림과 근력(운동) 판정에 이점을 얻습니다. 치명타를 적중시킨 후 기회공격을 유발하지 않고 자신의 이동 속도 절반까지 이동할 수 있습니다."
+      },
+      "Additional Fighting Style": {
+        "name": "추가 전투 유파",
+        "description": "원하는 전투 유파 재주를 하나 더 얻습니다."
+      },
+      "Heroic Warrior": {
+        "name": "영웅적인 전사",
+        "description": "전투 중 자신의 턴을 시작할 때 영웅적 영감이 없다면 자신에게 영웅적 영감을 부여할 수 있습니다."
+      },
+      "Superior Critical": {
+        "name": "상급 치명타",
+        "description": "무기 및 비무장 공격 굴림에서 d20 결과가 18-20이면 치명타가 됩니다."
+      },
+      "Survivor": {
+        "name": "생존자",
+        "description": "죽음 내성 굴림에 이점을 얻고 18-20이 나오면 20으로 취급합니다. 자신의 턴이 시작될 때 생명력이 절반 이하이며 생명력이 최소 1이라면 생명력을 5 + 건강 수정치만큼 회복합니다."
+      }
+    },
+    "Battle Master": {
+      "Combat Superiority": {
+        "name": "전투 우월성",
+        "description": "우월성 주사위를 사용하는 기동을 배웁니다. 주사위는 짧은 휴식 또는 긴 휴식 후 회복됩니다."
+      },
+      "Student of War": {
+        "name": "전쟁의 학도",
+        "description": "기술 하나와 장인 도구 하나에 숙련을 얻습니다."
+      },
+      "Know Your Enemy": {
+        "name": "적을 알라",
+        "description": "추가행동으로 크리처의 피해 면역, 저항, 취약을 알아냅니다."
+      },
+      "Improved Combat Superiority": {
+        "name": "향상된 전투 우월성",
+        "description": "우월성 주사위가 d10이 됩니다."
+      },
+      "Relentless": {
+        "name": "불굴의 전술",
+        "description": "턴마다 한 번, 우월성 주사위를 소모하는 대신 기동에 d8을 사용할 수 있습니다."
+      },
+      "Ultimate Combat Superiority": {
+        "name": "궁극의 전투 우월성",
+        "description": "우월성 주사위가 d12가 됩니다."
+      }
+    },
+    "Eldritch Knight": {
+      "Spellcasting": {
+        "name": "주문 시전",
+        "description": "지능과 하위 클래스의 주문 시전 표를 사용하여 위저드 주문을 준비합니다. 학파 제한은 없습니다."
+      },
+      "War Bond": {
+        "name": "전쟁의 결속",
+        "description": "무기와 결속하여 무장 해제에 저항하고 결속한 무기를 불러올 수 있습니다."
+      },
+      "War Magic": {
+        "name": "전쟁 마법",
+        "description": "공격 행동의 공격 하나를 시전 시간이 행동인 위저드 소마법으로 대체합니다."
+      },
+      "Eldritch Strike": {
+        "name": "신비한 일격",
+        "description": "무기 공격에 명중하면 자신의 마법에 대한 대상의 다음 내성 굴림을 방해합니다."
+      },
+      "Arcane Charge": {
+        "name": "비전 돌진",
+        "description": "행동 연쇄를 사용할 때 순간이동합니다."
+      },
+      "Improved War Magic": {
+        "name": "향상된 전쟁 마법",
+        "description": "공격 둘을 시전 시간이 행동인 1레벨 또는 2레벨 위저드 주문으로 대체합니다."
+      }
+    },
+    "Psi Warrior": {
+      "Psionic Power": {
+        "name": "초능력",
+        "description": "초능력 에너지 주사위를 소모하여 보호장, 초능력 일격, 염동력 이동을 사용합니다."
+      },
+      "Telekinetic Adept": {
+        "name": "염동력 숙련자",
+        "description": "초능력 도약을 얻고 초능력 일격으로 대상을 이동시키거나 넘어뜨릴 수 있습니다."
+      },
+      "Guarded Mind": {
+        "name": "보호받는 정신",
+        "description": "정신 피해 저항을 얻으며 초능력 에너지를 소모하여 매혹 또는 공포 상태를 끝냅니다."
+      },
+      "Bulwark of Force": {
+        "name": "역장의 보루",
+        "description": "가까운 크리처에게 절반 엄폐를 제공하여 보호합니다."
+      },
+      "Telekinetic Master": {
+        "name": "염동력의 달인",
+        "description": "지능을 사용하여 염동력 주문을 시전하고 그 제어 효과와 무기 공격을 결합합니다."
+      }
+    }
+  },
+  "Monk": {
+    "Warrior of the Open Hand": {
+      "Open Hand Technique": {
+        "name": "열린 손 기술",
+        "description": "연타 공격이 적중하면 다음 중 하나를 고릅니다. 대상이 다음 턴까지 기회공격을 하지 못하게 하거나, 근력 내성 실패 시 최대 {{distance:15ft}} 밀어내거나, 민첩 내성 실패 시 넘어짐 상태로 만듭니다."
+      },
+      "Wholeness of Body": {
+        "name": "육체의 온전함",
+        "description": "추가 행동으로 무술 주사위 굴림 결과 + 지혜 수정치(최소 1)만큼 생명력을 회복합니다. 긴 휴식당 지혜 수정치와 같은 횟수(최소 1회) 사용할 수 있습니다."
+      },
+      "Fleet Step": {
+        "name": "신속한 발걸음",
+        "description": "바람의 발걸음이 아닌 추가 행동을 할 때, 직후에 바람의 발걸음도 사용할 수 있습니다."
+      },
+      "Quivering Palm": {
+        "name": "진동장",
+        "description": "비무장 공격이 적중하면 집중점 4점을 소비해 몽크 레벨과 같은 일수 동안 지속되는 진동을 남길 수 있습니다. 같은 차원에 있는 대상에게 행동을 사용하거나 공격 행동의 공격 1회를 포기하여 진동을 끝냅니다. 대상은 건강 내성 굴림에 실패하면 10d12 역장 피해를, 성공하면 절반의 피해를 받습니다. 한 번에 대상 한 명에게만 적용할 수 있습니다."
+      }
+    },
+    "Warrior of Mercy": {
+      "Hand of Harm": {
+        "name": "해악의 손",
+        "description": "턴마다 한 번 집중점을 소모하여 비무장 타격에 사령 피해를 추가합니다."
+      },
+      "Hand of Healing": {
+        "name": "치유의 손",
+        "description": "집중점을 소모하여 접촉한 크리처를 치유하거나 연타의 공격 하나를 치유로 대체합니다."
+      },
+      "Implements of Mercy": {
+        "name": "자비의 도구",
+        "description": "통찰, 의학, 약초학 키트에 숙련을 얻습니다."
+      },
+      "Physician's Touch": {
+        "name": "의사의 손길",
+        "description": "치유의 손은 해로운 상태를 제거하며 해악의 손은 중독 상태를 부여할 수 있습니다."
+      },
+      "Flurry of Healing and Harm": {
+        "name": "치유와 해악의 연타",
+        "description": "연타로 치유와 피해를 추가하면서 해당 능력의 일반적인 집중점 비용을 지불하지 않을 수 있습니다."
+      },
+      "Hand of Ultimate Mercy": {
+        "name": "궁극의 자비의 손",
+        "description": "집중점 5점을 소모하여 죽은 지 24시간 미만인 크리처를 되살립니다. 긴 휴식마다 한 번 사용할 수 있습니다."
+      }
+    },
+    "Warrior of Shadow": {
+      "Shadow Arts": {
+        "name": "그림자 기예",
+        "description": "하급 환영 주문과 암흑시야를 얻습니다. 집중점으로 암흑 주문을 시전하고 위치를 바꾸며 그 어둠 너머를 볼 수 있습니다."
+      },
+      "Shadow Step": {
+        "name": "그림자 걸음",
+        "description": "희미한 빛이나 어둠의 구역 사이로 순간이동하고 다음 근접 공격에 이점을 얻습니다."
+      },
+      "Improved Shadow Step": {
+        "name": "향상된 그림자 걸음",
+        "description": "집중점을 소모하여 그림자 걸음의 조명 제한을 무시하고 순간이동 후 비무장 타격을 합니다."
+      },
+      "Cloak of Shadows": {
+        "name": "그림자 망토",
+        "description": "집중점을 소모하여 그림자가 유지되는 동안 투명화, 크리처를 통과하는 이동, 비용 없는 연타를 얻습니다."
+      }
+    },
+    "Warrior of the Elements": {
+      "Elemental Attunement": {
+        "name": "원소 조율",
+        "description": "집중점을 소모하여 비무장 타격의 근접 공격 범위를 늘리고 원소 피해를 바꾸며 대상을 밀치거나 당깁니다."
+      },
+      "Manipulate Elements": {
+        "name": "원소 조작",
+        "description": "지혜를 사용하여 원소술 주문을 배웁니다."
+      },
+      "Elemental Burst": {
+        "name": "원소 폭발",
+        "description": "집중점을 소모하여 원소 구체 안의 크리처에게 피해를 줍니다."
+      },
+      "Stride of the Elements": {
+        "name": "원소의 발걸음",
+        "description": "원소 조율이 비행 및 수영 속도를 부여합니다."
+      },
+      "Elemental Epitome": {
+        "name": "원소의 극치",
+        "description": "조율로 원소 저항, 피해 증가, 이동하면서 주는 피해를 얻습니다."
+      }
+    }
+  },
+  "Paladin": {
+    "Oath of Devotion": {
+      "Oath of Devotion Spells": {
+        "name": "헌신의 맹세 주문",
+        "description": "항상 준비: 레벨 3 선과 악으로부터 보호, 신앙의 방패; 레벨 5 원조, 진실의 구역; 레벨 9 희망의 봉화, 마법 무효화; 레벨 13 이동의 자유, 신앙의 수호자; 레벨 17 교신, 화염 강타."
+      },
+      "Sacred Weapon": {
+        "name": "신성한 무기",
+        "description": "공격 행동을 할 때 신성 권능을 소비하여 들고 있는 근접 무기 하나를 10분 동안 강화합니다. 해당 무기의 공격 굴림에 매력 수정치(최소 +1)를 더하고, 적중할 때마다 일반 피해 유형 또는 광휘 피해를 선택할 수 있습니다. 무기는 {{distance:20ft}}의 밝은 빛과 그 너머 {{distance:20ft}}의 희미한 빛을 냅니다. 무기를 더 이상 들고 있지 않으면 효과가 끝납니다."
+      },
+      "Aura of Devotion": {
+        "name": "헌신의 오라",
+        "description": "보호의 오라 안에 있는 자신과 아군은 매혹 상태에 면역입니다. 이미 매혹된 아군도 오라 안에 있는 동안에는 그 상태의 영향을 받지 않습니다."
+      },
+      "Smite of Protection": {
+        "name": "보호의 강타",
+        "description": "신성 강타를 시전할 때마다 자신과 보호의 오라 안에 있는 아군은 자신의 다음 턴이 시작될 때까지 절반 엄폐를 얻습니다."
+      },
+      "Holy Nimbus": {
+        "name": "신성한 광휘",
+        "description": "추가 행동으로 보호의 오라를 10분 동안 강화합니다. 악마 또는 언데드가 강요하는 내성 굴림에 이점을 얻고, 오라 안에서 턴을 시작하는 적은 매력 수정치 + 숙련 보너스만큼 광휘 피해를 받으며, 오라의 밝은 빛은 햇빛이 됩니다. 긴 휴식당 1회 사용하거나 레벨 5 주문 슬롯을 소비해 사용 횟수를 회복할 수 있습니다."
+      }
+    },
+    "Oath of Glory": {
+      "Oath of Glory Spells": {
+        "name": "영광의 맹세 주문",
+        "description": "맹세 주문이 항상 준비되어 있습니다."
+      },
+      "Inspiring Smite": {
+        "name": "고무하는 강타",
+        "description": "신성한 강타 후 신성 변환을 소모하여 임시 히트 포인트를 나누어 줍니다."
+      },
+      "Peerless Athlete": {
+        "name": "비할 데 없는 운동선수",
+        "description": "신성 변환을 소모하여 한 시간 동안 신체 활동 판정, 운반 능력, 도약을 강화합니다."
+      },
+      "Aura of Alacrity": {
+        "name": "기민함의 오라",
+        "description": "자신과 보호의 오라 안에 있는 아군의 속도를 높입니다."
+      },
+      "Glorious Defense": {
+        "name": "영광스러운 방어",
+        "description": "반응행동으로 가까운 아군을 보호하고 경우에 따라 반격합니다."
+      },
+      "Living Legend": {
+        "name": "살아 있는 전설",
+        "description": "매력 판정, 공격, 내성 굴림이 강화되는 전설적인 형태를 취합니다."
+      }
+    },
+    "Oath of the Ancients": {
+      "Oath of the Ancients Spells": {
+        "name": "고대인의 맹세 주문",
+        "description": "맹세 주문이 항상 준비되어 있습니다."
+      },
+      "Nature's Wrath": {
+        "name": "자연의 분노",
+        "description": "신성 변환을 소모하여 유령 같은 덩굴로 가까운 적을 구속합니다."
+      },
+      "Aura of Warding": {
+        "name": "수호의 오라",
+        "description": "보호의 오라가 사령, 정신, 광휘 피해 저항을 부여합니다."
+      },
+      "Undying Sentinel": {
+        "name": "불멸의 파수꾼",
+        "description": "히트 포인트가 영이 될 때 큰 치유를 받아 살아남고 노화에 저항합니다."
+      },
+      "Elder Champion": {
+        "name": "고대의 용사",
+        "description": "재생, 더 빠른 주문 시전, 더 강한 마법을 지닌 원초적인 형태를 취합니다."
+      }
+    },
+    "Oath of Vengeance": {
+      "Oath of Vengeance Spells": {
+        "name": "복수의 맹세 주문",
+        "description": "맹세 주문이 항상 준비되어 있습니다."
+      },
+      "Vow of Enmity": {
+        "name": "적대의 서약",
+        "description": "공격 중 신성 변환을 소모하여 적 하나에 대한 이점을 얻습니다. 그 적을 쓰러뜨리면 서약을 옮깁니다."
+      },
+      "Relentless Avenger": {
+        "name": "끈질긴 복수자",
+        "description": "기회공격에 명중하면 대상을 멈추고 자신은 기회공격을 유발하지 않고 이동할 수 있습니다."
+      },
+      "Soul of Vengeance": {
+        "name": "복수의 영혼",
+        "description": "서약한 적의 공격에 반응행동으로 근접 공격을 합니다."
+      },
+      "Avenging Angel": {
+        "name": "복수의 천사",
+        "description": "비행과 공포스러운 오라를 얻습니다. 5레벨 주문 슬롯으로 이 변신을 회복할 수 있습니다."
+      }
+    }
+  },
+  "Ranger": {
+    "Hunter": {
+      "Hunter's Lore": {
+        "name": "사냥꾼의 지식",
+        "description": "사냥꾼의 징표가 걸린 크리처에게 피해 면역, 저항, 취약성이 있는지와 각각의 유형을 알 수 있습니다."
+      },
+      "Hunter's Prey": {
+        "name": "사냥꾼의 먹잇감",
+        "description": "선택지 하나를 고르고 짧은 휴식 또는 긴 휴식 후 변경할 수 있습니다. 거인 살해자: 턴당 1회, 생명력이 줄어든 크리처에게 무기 공격이 적중하면 +1d8 피해를 줍니다. 무리 파괴자: 자신의 턴에 무기로 공격할 때 1회, 원래 대상의 {{distance:5ft}} 이내에 있으며 사거리 안에 있고 이번 턴에 아직 공격하지 않은 다른 크리처를 공격합니다."
+      },
+      "Defensive Tactics": {
+        "name": "방어 전술",
+        "description": "선택지 하나를 고르고 짧은 휴식 또는 긴 휴식 후 변경할 수 있습니다. 무리 탈출: 자신에 대한 기회공격에 불리점을 부여합니다. 연속 공격 방어: 크리처가 자신에게 적중한 후, 그 크리처가 이번 턴에 자신에게 하는 나머지 공격 굴림에 불리점을 부여합니다."
+      },
+      "Superior Hunter's Prey": {
+        "name": "상급 사냥꾼의 먹잇감",
+        "description": "턴당 1회, 사냥꾼의 징표가 걸린 크리처에게 피해를 줄 때 그 크리처의 {{distance:30ft}} 이내에서 볼 수 있는 다른 크리처 한 명에게도 주문의 추가 피해를 줍니다."
+      },
+      "Superior Hunter's Defense": {
+        "name": "상급 사냥꾼의 방어",
+        "description": "피해를 받을 때 반응행동으로 그 피해와 같은 유형의 다른 피해에 현재 턴이 끝날 때까지 저항을 얻습니다."
+      }
+    },
+    "Beast Master": {
+      "Primal Companion": {
+        "name": "원초적 동료",
+        "description": "땅, 바다, 하늘의 야수 중 하나를 소환합니다. 추가행동 또는 공격 하나를 사용하여 명령합니다."
+      },
+      "Exceptional Training": {
+        "name": "뛰어난 훈련",
+        "description": "동료가 추가적인 기동 행동을 하고 역장 피해를 줄 수 있습니다."
+      },
+      "Bestial Fury": {
+        "name": "야수의 분노",
+        "description": "동료가 두 번 공격하며 자신의 사냥꾼의 표식 피해 혜택을 받습니다."
+      },
+      "Share Spells": {
+        "name": "주문 공유",
+        "description": "자신이 시전하여 자신을 대상으로 하는 주문은 가까운 동료에게도 영향을 줄 수 있습니다."
+      }
+    },
+    "Fey Wanderer": {
+      "Dreadful Strikes": {
+        "name": "두려운 일격",
+        "description": "무기 명중에 정신 추가 피해를 줍니다. 매 턴 대상마다 한 번 적용됩니다."
+      },
+      "Fey Wanderer Spells": {
+        "name": "페이 방랑자의 주문",
+        "description": "페이 주문이 항상 준비되어 있습니다."
+      },
+      "Otherworldly Glamour": {
+        "name": "이세계의 매력",
+        "description": "매력 판정에 자신의 지혜 수정치(최소 +1)를 더하고 사교 기술 하나에 숙련을 얻습니다."
+      },
+      "Beguiling Twist": {
+        "name": "매혹의 역전",
+        "description": "매혹과 공포에 저항하며 가까운 크리처가 이 효과에 저항했을 때 다른 대상에게 돌립니다."
+      },
+      "Fey Reinforcements": {
+        "name": "페이 지원군",
+        "description": "페이 소환, 무료 시전, 집중을 없애는 선택지를 얻습니다."
+      },
+      "Misty Wanderer": {
+        "name": "안개 방랑자",
+        "description": "횟수가 제한된 안개 걸음 무료 시전을 하며 가까운 동료를 데려갈 수 있습니다."
+      }
+    },
+    "Gloom Stalker": {
+      "Dread Ambusher": {
+        "name": "공포의 매복자",
+        "description": "우선권과 전투 시작 시 이동을 강화합니다. 두려운 일격이 횟수가 제한된 정신 추가 피해를 줍니다."
+      },
+      "Gloom Stalker Spells": {
+        "name": "어둠 추적자의 주문",
+        "description": "어둠 주문이 항상 준비되어 있습니다."
+      },
+      "Umbral Sight": {
+        "name": "어둠의 시야",
+        "description": "암흑시야를 얻으며 어둠 속에서 자신을 보기 위해 암흑시야에 의존하는 크리처의 눈을 피합니다."
+      },
+      "Iron Mind": {
+        "name": "강철 정신",
+        "description": "지혜 내성 굴림 숙련을 얻습니다. 이미 숙련되어 있다면 조건에 맞는 다른 내성 굴림 숙련을 얻습니다."
+      },
+      "Stalker's Flurry": {
+        "name": "추적자의 연타",
+        "description": "두려운 일격으로 추가 공격을 하거나 가까운 적에게 공포를 줄 수 있습니다."
+      },
+      "Shadowy Dodge": {
+        "name": "그림자 회피",
+        "description": "반응행동으로 자신을 향한 공격을 방해하고 순간이동합니다."
+      }
+    }
+  },
+  "Rogue": {
+    "Thief": {
+      "Fast Hands": {
+        "name": "빠른 손",
+        "description": "추가 행동으로 도둑 도구를 사용해 자물쇠를 열거나 함정을 해제하는 민첩(손재주) 판정 또는 소매치기 판정을 하거나, 사용 행동을 하거나, 필요한 마법 아이템을 사용하기 위한 마법 행동을 할 수 있습니다."
+      },
+      "Second-Story Work": {
+        "name": "2층 작업",
+        "description": "등반 속도가 이동 속도와 같아지고, 점프 거리를 결정할 때 근력 대신 민첩을 사용할 수 있습니다."
+      },
+      "Supreme Sneak": {
+        "name": "최상의 은신",
+        "description": "교활한 공격의 선택지로 은밀한 공격(비용 1d6)을 얻습니다. 숨기로 투명 상태가 된 채 공격했더라도 턴을 3/4 엄폐 또는 완전 엄폐 뒤에서 끝내면 투명 상태를 유지합니다."
+      },
+      "Use Magic Device": {
+        "name": "마법 장치 사용",
+        "description": "마법 아이템 네 개에 조율할 수 있습니다. 아이템 충전 횟수를 소비할 때 1d6을 굴려 6이 나오면 충전 횟수가 소비되지 않습니다. 지능을 시전 능력치로 사용하여 어떤 주문 두루마리든 사용할 수 있습니다. 레벨 1보다 높은 주문은 먼저 지능(비전학) 판정(DC 10 + 주문 레벨)에 성공해야 하며, 실패하면 두루마리가 분해됩니다."
+      },
+      "Thief's Reflexes": {
+        "name": "도둑의 반사신경",
+        "description": "전투 첫 라운드에 자신의 일반 우선권과 그보다 10 낮은 우선권에서 각각 턴을 가져, 총 두 번 행동합니다."
+      }
+    },
+    "Arcane Trickster": {
+      "Spellcasting": {
+        "name": "주문 시전",
+        "description": "지능을 사용하여 위저드 주문을 준비하고 마법사의 손 및 다른 소마법을 배웁니다."
+      },
+      "Mage Hand Legerdemain": {
+        "name": "능숙한 마법사의 손",
+        "description": "투명한 마법사의 손으로 섬세한 작업을 하며 교활한 행동으로 조작할 수 있습니다."
+      },
+      "Magical Ambush": {
+        "name": "마법 매복",
+        "description": "숨어서 주문을 시전하면 그 주문에 대한 적의 내성 굴림에 불리점을 줄 수 있습니다."
+      },
+      "Versatile Trickster": {
+        "name": "다재다능한 사기꾼",
+        "description": "교활한 일격의 넘어뜨리기로 마법사의 손 근처의 다른 크리처를 대상으로 삼을 수 있습니다."
+      },
+      "Spell Thief": {
+        "name": "주문 도둑",
+        "description": "적의 주문에 저항한 후 반응행동으로 조건에 맞는 그 주문을 훔칩니다."
+      }
+    },
+    "Assassin": {
+      "Assassinate": {
+        "name": "암살",
+        "description": "우선권 이점, 첫 라운드 공격 혜택, 로그 레벨만큼의 암습 추가 피해를 얻습니다."
+      },
+      "Assassin's Tools": {
+        "name": "암살자의 도구",
+        "description": "변장 키트와 독살자 키트에 숙련을 얻습니다."
+      },
+      "Infiltration Expertise": {
+        "name": "침투 전문가",
+        "description": "다른 사람을 사칭하는 능력을 강화하고 흔들림 없는 조준 후에도 이동을 유지합니다."
+      },
+      "Envenom Weapons": {
+        "name": "무기 독 바르기",
+        "description": "교활한 일격의 독이 추가 독 피해를 주고 독 저항을 무시합니다."
+      },
+      "Death Strike": {
+        "name": "죽음의 일격",
+        "description": "첫 라운드의 암습이 대상의 건강 내성 굴림 실패 시 두 배 피해를 줄 수 있습니다."
+      }
+    },
+    "Soulknife": {
+      "Psionic Power": {
+        "name": "초능력",
+        "description": "초능력 에너지 주사위로 숙련된 판정의 실패를 보완하고 정신감응 통신을 연결합니다."
+      },
+      "Psychic Blades": {
+        "name": "정신 칼날",
+        "description": "교란 무기 마스터리 효과를 지닌 정신 칼날을 만들어 기회공격을 포함한 공격에 사용합니다."
+      },
+      "Soul Blades": {
+        "name": "영혼의 칼날",
+        "description": "초능력 에너지로 빗나간 칼날 공격을 유도하거나 순간이동합니다."
+      },
+      "Psychic Veil": {
+        "name": "정신의 장막",
+        "description": "투명 상태가 됩니다. 크리처에게 피해를 주거나 내성 굴림을 강요하면 효과가 끝납니다."
+      },
+      "Rend Mind": {
+        "name": "정신 찢기",
+        "description": "정신 칼날로 암습하면 대상을 기절시킬 수 있습니다."
+      }
+    }
+  },
+  "Sorcerer": {
+    "Draconic Sorcery": {
+      "Draconic Resilience": {
+        "name": "용의 회복력",
+        "description": "소서러 레벨 3에서 최대 생명력이 3 증가하고 이후 소서러 레벨마다 1 증가합니다. 갑옷을 입지 않은 경우 기본 방어도는 10 + 민첩 수정치 + 매력 수정치입니다."
+      },
+      "Draconic Spells": {
+        "name": "용의 주문",
+        "description": "항상 준비: 레벨 3 변신, 색채 구슬, 명령, 용의 숨결; 레벨 5 공포, 비행; 레벨 7 비전의 눈, 괴물 매혹; 레벨 9 전설 지식, 용 소환."
+      },
+      "Elemental Affinity": {
+        "name": "원소 친화력",
+        "description": "산성, 냉기, 화염, 번개, 독 중 하나를 고릅니다. 해당 피해 유형에 저항을 얻고, 그 유형의 피해를 주는 주문의 피해 굴림 하나에 매력 수정치를 더할 수 있습니다."
+      },
+      "Dragon Wings": {
+        "name": "용의 날개",
+        "description": "추가 행동으로 날개와 {{distance:60ft}} 비행 속도를 1시간 동안 얻으며, 원할 때 해제할 수 있습니다. 긴 휴식당 1회 사용하거나 소서리 점수 3점을 소비해 사용 횟수를 회복할 수 있습니다."
+      },
+      "Dragon Companion": {
+        "name": "용 동료",
+        "description": "물질 구성요소 없이 용 소환을 시전할 수 있으며, 긴 휴식당 1회 슬롯 없이 시전할 수 있습니다. 시전할 때 집중 필요 조건을 없앨 수 있으며, 그러한 시전은 1분 동안 지속됩니다."
+      }
+    },
+    "Aberrant Sorcery": {
+      "Psionic Spells": {
+        "name": "초능력 주문",
+        "description": "초능력 주문이 항상 준비되어 있습니다."
+      },
+      "Telepathic Speech": {
+        "name": "정신감응 대화",
+        "description": "다른 크리처와 일시적인 양방향 정신감응 연결을 만듭니다."
+      },
+      "Psionic Sorcery": {
+        "name": "초능력 마법",
+        "description": "주문 슬롯 대신 소서리 포인트로 초능력 주문을 시전하고 대부분의 구성요소를 생략합니다."
+      },
+      "Psychic Defenses": {
+        "name": "정신 방어",
+        "description": "정신 피해 저항과 매혹 및 공포 상태에 대한 이점을 얻습니다."
+      },
+      "Revelation in Flesh": {
+        "name": "육신의 계시",
+        "description": "소서리 포인트를 소모하여 초자연적인 감각, 비행, 수영 또는 형태가 유동적인 몸을 얻습니다."
+      },
+      "Warping Implosion": {
+        "name": "왜곡 붕괴",
+        "description": "순간이동하고 가까운 크리처를 자신의 이전 위치로 끌어당기며 역장 피해를 줍니다."
+      }
+    },
+    "Clockwork Sorcery": {
+      "Clockwork Spells": {
+        "name": "태엽 주문",
+        "description": "태엽 주문이 항상 준비되어 있습니다."
+      },
+      "Restore Balance": {
+        "name": "균형 회복",
+        "description": "반응행동으로 가까운 크리처의 d20 굴림에 대한 이점 또는 불리점을 없앱니다."
+      },
+      "Bastion of Law": {
+        "name": "법칙의 보루",
+        "description": "소서리 포인트를 소모하여 피해를 줄이는 보호 주사위를 부여합니다."
+      },
+      "Trance of Order": {
+        "name": "질서의 황홀경",
+        "description": "적의 이점을 무효화하고 자신의 낮은 d20 결과를 10으로 취급하는 상태에 들어갑니다."
+      },
+      "Clockwork Cavalcade": {
+        "name": "태엽 행렬",
+        "description": "치유, 물건 수리, 조건에 맞는 주문 해제를 하는 정령을 소환합니다."
+      }
+    },
+    "Wild Magic Sorcery": {
+      "Wild Magic Surge": {
+        "name": "야생 마법 쇄도",
+        "description": "자신의 주문이 야생 마법 쇄도 표 굴림을 유발할 수 있습니다."
+      },
+      "Tides of Chaos": {
+        "name": "혼돈의 물결",
+        "description": "d20 판정에 이점을 얻습니다. 이후 주문이 쇄도를 유발하고 이 혜택을 회복합니다."
+      },
+      "Bend Luck": {
+        "name": "행운 비틀기",
+        "description": "반응행동으로 소서리 포인트 1점을 소모하여 다른 크리처의 d20 굴림에 1d4를 더하거나 뺍니다."
+      },
+      "Controlled Chaos": {
+        "name": "통제된 혼돈",
+        "description": "야생 마법 쇄도를 두 번 굴리고 결과를 고릅니다."
+      },
+      "Tamed Surge": {
+        "name": "길들인 쇄도",
+        "description": "긴 휴식마다 한 번, 굴림 대신 조건에 맞는 야생 마법 쇄도 결과를 고릅니다."
+      }
+    }
+  },
+  "Warlock": {
+    "Fiend Patron": {
+      "Dark One's Blessing": {
+        "name": "어둠의 자의 축복",
+        "description": "적의 생명력을 0으로 줄이면 매력 수정치 + 워락 레벨(최소 1)만큼 임시 생명력을 얻습니다. 다른 이가 자신의 {{distance:10ft}} 이내에 있는 적의 생명력을 0으로 줄여도 같은 임시 생명력을 얻습니다."
+      },
+      "Fiend Spells": {
+        "name": "악마 주문",
+        "description": "항상 준비: 레벨 3 불타는 손, 명령, 작열 광선, 암시; 레벨 5 화염구, 악취 구름; 레벨 7 화염 방패, 불벽; 레벨 9 기아스, 곤충 역병."
+      },
+      "Dark One's Own Luck": {
+        "name": "어둠의 자의 행운",
+        "description": "능력 판정이나 내성 굴림 결과를 본 뒤 효과가 발생하기 전에 굴림에 1d10을 더합니다. 긴 휴식당 매력 수정치와 같은 횟수(최소 1회) 사용할 수 있으며 굴림 하나당 한 번만 사용할 수 있습니다."
+      },
+      "Fiendish Resilience": {
+        "name": "악마적 회복력",
+        "description": "짧은 휴식이나 긴 휴식 후 역장을 제외한 피해 유형 하나를 고릅니다. 이 능력으로 다른 유형을 선택할 때까지 그 유형에 저항을 얻습니다."
+      },
+      "Hurl Through Hell": {
+        "name": "지옥으로 내던지기",
+        "description": "턴당 1회, 공격 굴림으로 크리처에게 적중한 뒤 대상은 자신의 주문 내성 DC에 대한 매력 내성 굴림을 합니다. 실패하면 사라지고 다음 턴이 끝날 때까지 행동불능 상태가 되며, 이전 공간 또는 가장 가까운 빈 공간에 돌아옵니다. 악마가 아니라면 8d10 정신 피해를 받습니다. 긴 휴식당 1회 사용하거나 계약 마법 슬롯을 소비해 사용 횟수를 회복할 수 있습니다."
+      }
+    },
+    "Archfey Patron": {
+      "Archfey Spells": {
+        "name": "대요정 주문",
+        "description": "후원자 주문이 항상 준비되어 있습니다."
+      },
+      "Steps of the Fey": {
+        "name": "페이의 발걸음",
+        "description": "안개 걸음 무료 시전과 순간이동 시 추가 효과를 얻습니다."
+      },
+      "Misty Escape": {
+        "name": "안개 탈출",
+        "description": "피해를 받았을 때 반응행동으로 안개 걸음 주문을 시전하고 추가 순간이동 효과를 얻습니다."
+      },
+      "Beguiling Defenses": {
+        "name": "매혹의 방어",
+        "description": "매혹 상태에 면역을 얻습니다. 받는 피해를 줄이고 경우에 따라 다른 대상에게 돌릴 수 있습니다."
+      },
+      "Bewitching Magic": {
+        "name": "홀리는 마법",
+        "description": "시전 시간이 행동인 환혹 또는 환영 주문을 시전할 때 안개 걸음 무료 시전을 포함할 수 있습니다."
+      }
+    },
+    "Celestial Patron": {
+      "Celestial Spells": {
+        "name": "천상 주문",
+        "description": "후원자 주문과 추가 소마법이 항상 준비되어 있습니다."
+      },
+      "Healing Light": {
+        "name": "치유의 빛",
+        "description": "추가행동으로 비축한 d6 주사위를 소모하여 가까운 크리처를 치유합니다."
+      },
+      "Radiant Soul": {
+        "name": "광휘의 영혼",
+        "description": "광휘 피해 저항을 얻습니다. 자신의 주문이 화염 또는 광휘 피해를 줄 때 턴마다 한 번, 대상 하나에 대한 피해에 자신의 매력 수정치를 더할 수 있습니다."
+      },
+      "Celestial Resilience": {
+        "name": "천상의 회복력",
+        "description": "마법의 기지와 휴식으로 자신과 동료에게 임시 히트 포인트를 부여합니다."
+      },
+      "Searing Vengeance": {
+        "name": "불타는 복수",
+        "description": "자신이나 아군이 죽음 내성 굴림을 하기 직전에 치유와 광휘 폭발로 그 크리처를 구합니다."
+      }
+    },
+    "Great Old One Patron": {
+      "Great Old One Spells": {
+        "name": "위대한 옛 존재의 주문",
+        "description": "후원자 주문이 항상 준비되어 있습니다."
+      },
+      "Awakened Mind": {
+        "name": "깨어난 정신",
+        "description": "양방향 정신감응 연결을 만듭니다."
+      },
+      "Psychic Spells": {
+        "name": "정신 주문",
+        "description": "주문 피해를 정신 피해로 바꾸고 워락의 환혹 또는 환영 주문을 언어 및 동작 구성요소 없이 시전합니다."
+      },
+      "Clairvoyant Combatant": {
+        "name": "예지하는 전투원",
+        "description": "깨어난 정신으로 크리처의 공격을 예측하고 그 크리처에 대한 자신의 공격을 강화합니다."
+      },
+      "Eldritch Hex": {
+        "name": "신비한 주박",
+        "description": "주술 주문이 선택한 능력치의 내성 굴림도 방해합니다."
+      },
+      "Thought Shield": {
+        "name": "생각의 방패",
+        "description": "정신 피해 저항을 얻고 생각을 보호하며 정신 피해를 반사합니다."
+      },
+      "Create Thrall": {
+        "name": "종복 만들기",
+        "description": "이형 소환 주문의 집중 요구를 줄이고 임시 활력과 주술 연계를 더해 강화합니다."
+      }
+    }
+  },
+  "Wizard": {
+    "Evoker": {
+      "Evocation Savant": {
+        "name": "방출술 대가",
+        "description": "위저드 방출술 주문 중 레벨 1 또는 2 주문 두 개를 무료로 주문책에 추가합니다. 이 클래스에서 새로운 주문 슬롯 레벨을 사용할 수 있게 될 때마다 시전할 수 있는 레벨의 위저드 방출술 주문 하나를 무료로 추가합니다."
+      },
+      "Potent Cantrip": {
+        "name": "강력한 소마법",
+        "description": "피해를 주는 소마법의 공격 굴림이 빗나가거나 대상이 내성 굴림에 성공해도 대상은 소마법 피해의 절반을 받습니다. 그 밖의 효과는 적용되지 않습니다."
+      },
+      "Sculpt Spells": {
+        "name": "주문 조형",
+        "description": "볼 수 있는 크리처에게 영향을 주는 방출술 주문을 시전할 때 최대 1 + 주문 레벨만큼의 크리처를 선택합니다. 선택한 대상은 내성 굴림에 자동 성공하며, 성공 시 보통 피해가 절반이 되는 주문이라면 피해를 전혀 받지 않습니다."
+      },
+      "Empowered Evocation": {
+        "name": "강화된 방출술",
+        "description": "자신이 시전한 위저드 방출술 주문의 피해 굴림 하나에 지능 수정치를 더합니다."
+      },
+      "Overchannel": {
+        "name": "최대 방출",
+        "description": "레벨 1-5 슬롯을 사용해 피해를 주는 위저드 주문을 시전할 때, 시전한 턴의 피해를 최대로 만듭니다. 긴 휴식 후 첫 사용은 안전하지만, 이후 사용하면 슬롯 레벨당 2d12 사령 피해를 자신이 받으며 다음 긴 휴식 전 추가 사용할 때마다 슬롯 레벨당 1d12씩 더 증가합니다. 이 피해에는 저항과 면역이 적용되지 않습니다."
+      }
+    },
+    "Abjurer": {
+      "Abjuration Savant": {
+        "name": "방호술 학자",
+        "description": "이 능력을 얻을 때와 새로운 주문 레벨을 사용할 수 있게 될 때 주문책에 방호술 주문을 무료로 추가합니다."
+      },
+      "Arcane Ward": {
+        "name": "비전 보호막",
+        "description": "방호술 주문이 보호막을 만들며 주문 슬롯으로 직접 회복시킬 수 있습니다."
+      },
+      "Projected Ward": {
+        "name": "투사한 보호막",
+        "description": "반응행동으로 가까운 크리처가 받는 피해를 자신의 보호막이 흡수하게 합니다."
+      },
+      "Spell Breaker": {
+        "name": "주문 파괴자",
+        "description": "역주문 및 마법 해제 주문이 항상 준비되어 있습니다. 시전이 실패하면 슬롯을 보존하며 마법 해제 주문을 추가행동으로 시전할 수 있습니다."
+      },
+      "Spell Resistance": {
+        "name": "주문 저항",
+        "description": "주문에 대한 내성 굴림에 이점을 얻고 주문 피해에 저항을 얻습니다."
+      }
+    },
+    "Diviner": {
+      "Divination Savant": {
+        "name": "예지술 학자",
+        "description": "이 능력을 얻을 때와 새로운 주문 레벨을 사용할 수 있게 될 때 주문책에 예지술 주문을 무료로 추가합니다."
+      },
+      "Portent": {
+        "name": "예조",
+        "description": "긴 휴식 후 d20을 두 번 굴려 기록하고 조건에 맞는 d20 판정을 그 결과로 대체합니다."
+      },
+      "Expert Divination": {
+        "name": "예지술 전문가",
+        "description": "슬롯으로 예지술 주문을 시전하면 더 낮은 레벨의 주문 슬롯을 회복합니다."
+      },
+      "The Third Eye": {
+        "name": "제삼의 눈",
+        "description": "추가행동으로 강화된 암흑시야나 투명체 감지 등 초자연적인 시야 선택지를 얻습니다."
+      },
+      "Greater Portent": {
+        "name": "향상된 예조",
+        "description": "예조 굴림을 둘 대신 셋 기록합니다."
+      }
+    },
+    "Illusionist": {
+      "Illusion Savant": {
+        "name": "환영술 학자",
+        "description": "이 능력을 얻을 때와 새로운 주문 레벨을 사용할 수 있게 될 때 주문책에 환영술 주문을 무료로 추가합니다."
+      },
+      "Improved Illusions": {
+        "name": "향상된 환영",
+        "description": "하급 환영 주문을 강화하고 환영 주문의 언어 구성요소를 생략하며 조건에 맞는 주문의 사거리를 늘립니다."
+      },
+      "Phantasmal Creatures": {
+        "name": "환상의 크리처",
+        "description": "야수 소환 및 페이 소환 주문을 얻습니다. 변형된 크리처를 사용하는 환영 기반 무료 시전도 얻습니다."
+      },
+      "Illusory Self": {
+        "name": "환영 분신",
+        "description": "반응행동으로 발동 계기가 된 명중을 빗나가게 합니다. 2레벨 이상 주문 슬롯으로 이 능력을 회복합니다."
+      },
+      "Illusory Reality": {
+        "name": "환영의 현실",
+        "description": "환영 안의 비마법 물체 하나를 일시적으로 실체화합니다. 직접적인 피해를 줄 수는 없습니다."
+      }
+    }
+  }
+}

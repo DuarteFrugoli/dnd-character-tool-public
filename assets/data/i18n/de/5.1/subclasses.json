@@ -1,0 +1,186 @@
+{
+  "Barbarian": {
+    "Path of the Berserker": {
+      "name": "Pfad des Berserkers",
+      "description": "Verwandle deinen Kampfrausch in wilde Raserei. Wenn du in Kampfrausch gerätst, kannst du in Raserei verfallen und in jedem Zug als Bonusaktion einen zusätzlichen Nahkampfangriff ausführen, allerdings auf Kosten anschließender Erschöpfung."
+    },
+    "Path of the Totem Warrior": {
+      "name": "Pfad des Totemkriegers",
+      "description": "Verbinde dich mit einem Tiergeist als deinem Führer und erlange magische Kräfte. Wähle zwischen Bär (Resistenz gegen jeglichen Schaden), Adler (Rückzug als Bonusaktion) oder Wolf (Verbündete sind bei Nahkampfangriffen gegen Feinde in deiner Nähe im Vorteil)."
+    }
+  },
+  "Bard": {
+    "College of Lore": {
+      "name": "Kolleg des Wissens",
+      "description": "Ein Meister des Wissens und der Geheimnisse. Erhalte Übung in drei zusätzlichen Fertigkeiten, behindere Feinde mit Schneidenden Worten und stiehl magische Geheimnisse anderer Klassen."
+    },
+    "College of Valor": {
+      "name": "Kolleg der Tapferkeit",
+      "description": "Ein kampfbereiter Künstler, der Verbündete im Kampf inspiriert. Erhalte Übung im Umgang mit mittelschweren Rüstungen, Schilden und Kampfwaffen und gewähre Verbündeten schließlich mit deiner Bardischen Inspiration einen zusätzlichen Angriff."
+    }
+  },
+  "Cleric": {
+    "Knowledge Domain": {
+      "name": "Domäne des Wissens",
+      "description": "Gelehrter der Geheimnisse und der göttlichen Weisheit. Erhalte Übung in zwei zusätzlichen Fertigkeiten, lerne zwei zusätzliche Sprachen, lies Erinnerungen aus Gegenständen und erfahre die Gedanken anderer."
+    },
+    "Life Domain": {
+      "name": "Domäne des Lebens",
+      "description": "Heiler und Beschützer, gesegnet von den Göttern des Lebens. Übung mit schwerer Rüstung, verbesserte Heilung und die Fähigkeit, Leben am Rande des Todes zu bewahren."
+    },
+    "Light Domain": {
+      "name": "Domäne des Lichts",
+      "description": "Kanalisiere die göttliche Flamme gegen die Dunkelheit. Zusätzlicher Feuer-Zaubertrick, Schützendes Aufleuchten, um Angreifer abzuwehren, und eine strahlende Korona des Lichts auf hohen Stufen."
+    },
+    "Nature Domain": {
+      "name": "Domäne der Natur",
+      "description": "Hüter wilder Orte und wachsender Dinge. Übung mit schwerer Rüstung, ein zusätzlicher Druiden-Zaubertrick und die Fähigkeit, Tiere und Pflanzen zu bezaubern."
+    },
+    "Tempest Domain": {
+      "name": "Domäne des Sturms",
+      "description": "Zorn von Sturm und Meer. Übung mit schwerer Rüstung und Kampfwaffen, Zorn des Sturms zur Bestrafung von Angreifern sowie zerstörerische Wind- und Blitzmagie."
+    },
+    "Trickery Domain": {
+      "name": "Domäne der List",
+      "description": "Gottheit der Täuschung und Illusion. Nutze „Duplizität hervorrufen“, um eine illusorische Kopie von dir selbst zu erschaffen, und greife auf eine Reihe von Zaubern zur Irreführung und Heimlichkeit zurück."
+    },
+    "War Domain": {
+      "name": "Domäne des Krieges",
+      "description": "Krieger der Götter. Übung mit schwerer Rüstung und Kampfwaffen, zusätzliche Kriegspriester-Angriffe als Bonusaktion und mächtige Kampfzauber."
+    }
+  },
+  "Druid": {
+    "Circle of the Land": {
+      "name": "Zirkel des Landes",
+      "description": "Hüter alter Traditionen und Naturgeheimnisse. Erhalte bei einer kurzen Rast Zauberplätze zurück, widerstehe der Bezauberung und Furcht durch Feenwesen und Elementare und erhalte je nach gewähltem Gelände zusätzliche Zauber."
+    },
+    "Circle of the Moon": {
+      "name": "Zirkel des Mondes",
+      "description": "Mächtiger Gestaltwandler. Verwandle dich mit Wilder Form ab HG 1 in kampfbereite Tiere (auf höheren Stufen bis HG 6) und schließlich in elementare Formen."
+    }
+  },
+  "Fighter": {
+    "Champion": {
+      "name": "Champion",
+      "description": "Der vollendete Krieger. Verbesserte kritische Trefferquote (19–20), bemerkenswerter Athlet für körperliche Herausforderungen und schließlich ein zweiter Kampfstil – der einfachste und mächtigste Kampfstil."
+    },
+    "Battle Master": {
+      "name": "Kampfmeister",
+      "description": "Taktisches Genie. Setze Überlegenheitswürfel für eine Vielzahl von Kampfmanövern ein – zu Fall bringen, entwaffnen, parieren und Verbündete dirigieren – und erhalte sie bei einer kurzen Rast zurück."
+    },
+    "Eldritch Knight": {
+      "name": "Mystischer Ritter",
+      "description": "Eine Zauberklinge, die Kampfausbildung mit arkaner Macht verbindet. Lerne Abschwörungs- und Evokationszauber, binde Waffen an deine Hand und wirke schließlich Zauber als Bonusaktion."
+    }
+  },
+  "Monk": {
+    "Way of the Open Hand": {
+      "name": "Weg der offenen Hand",
+      "description": "Meister des waffenlosen Kampfes. Mit „Technik der offenen Hand“ kannst du Gegner niederwerfen, wegstoßen oder ihre Reaktionen verhindern; „Bebende Handfläche“ verursacht schließlich mit einer einzigen Berührung massiven Schaden."
+    },
+    "Way of Shadow": {
+      "name": "Weg des Schattens",
+      "description": "Ein Ninja-ähnlicher Krieger, der Kampfkunst mit Schattenmagie verbindet. Gib Ki aus, um Dunkelheit und Stille zu erzeugen und spurlos vorbeizugehen, und teleportiere dich dann zwischen den Schatten."
+    },
+    "Way of the Four Elements": {
+      "name": "Weg der vier Elemente",
+      "description": "Kanalisiere die Elemente selbst. Gib Ki aus, um elementare Disziplinen einzusetzen – Feuer schleudern, Wasser kontrollieren, Steinmauern errichten und auf dem Wind reiten."
+    }
+  },
+  "Paladin": {
+    "Oath of Devotion": {
+      "name": "Eid der Hingabe",
+      "description": "Der klassische Ritter der Gerechtigkeit und Ordnung. Heilige Waffe, um Angriffe zu verstärken, Heiliger Nimbus, um Unholden und Untoten Schaden zuzufügen, und mächtige Schutz- und Schlagzauber."
+    },
+    "Oath of the Ancients": {
+      "name": "Eid der Alten",
+      "description": "Hüter des Lichts und der Natur. Zorn der Natur, um Feinde festzuhalten, die Verwandlung zum Uralten Champion und Schutz vor Elementar- und magischem Schaden."
+    },
+    "Oath of Vengeance": {
+      "name": "Eid der Rache",
+      "description": "Ein unerbittlicher Bestrafer des großen Bösen. Gelübde der Feindschaft für Vorteile bei Angriffen, Racheengel-Transformation und Verfolgungszauber zur Jagd auf die Bösen."
+    }
+  },
+  "Ranger": {
+    "Hunter": {
+      "name": "Jäger",
+      "description": "Meisterlicher Fährtenleser und Jäger. Wähle aus den Optionen von Beute des Jägers (Kolosstöter, Riesentöter, Hordenbrecher) und Verteidigungstaktiken, um jeder Bedrohung zu begegnen."
+    },
+    "Beast Master": {
+      "name": "Bestienmeister",
+      "description": "Verbinde dich eng mit einem tierischen Gefährten, der an deiner Seite kämpft. Das Tier handelt in deinem Zug und gewinnt mit deinem Stufenaufstieg an Macht."
+    }
+  },
+  "Rogue": {
+    "Thief": {
+      "name": "Dieb",
+      "description": "Meistereinbrecher und Opportunist. Schnelle Hände für die schnelle Verwendung von Gegenständen als Bonusaktion, Fassadenkletterer für überlegene Klettergeschwindigkeit und Magische Geräte verwenden auf höheren Stufen."
+    },
+    "Assassin": {
+      "name": "Attentäter",
+      "description": "Tödlicher Hinterhalt. Vorteil und Bonusschaden gegen überraschte Ziele, jeden Tag eine neue Verkleidungsidentität und die Fähigkeit, die Sprache einer beliebigen Kreatur nachzuahmen."
+    },
+    "Arcane Trickster": {
+      "name": "Arkaner Trickster",
+      "description": "Ein zaubernder Schurke, der Magie mit List verbindet. Lerne Illusions- und Verzauberungszauber, nutze „Geschickte Magierhand“ und stiehl schließlich Zaubereffekte von anderen Zauberwirkern."
+    }
+  },
+  "Sorcerer": {
+    "Draconic Bloodline": {
+      "name": "Drakonische Blutlinie",
+      "description": "Macht aus drakonischer Abstammung. Zusätzliche Trefferpunkte, natürliche Rüstung (AC 13 + DEX ohne Rüstung), eine elementare Affinität für Schaden und wachsende Drachenflügel auf hohen Stufen."
+    },
+    "Wild Magic": {
+      "name": "Wilde Magie",
+      "description": "Chaotische Wellen unvorhersehbarer Macht. Gezeiten des Chaos für einen Vorteil bei einem Wurf, zufällige Effekte der Welle wilder Magie und die Fähigkeit, Verbündeten im Notfall dabei zu helfen, Zaubereipunkte zurückzugewinnen."
+    }
+  },
+  "Warlock": {
+    "The Archfey": {
+      "name": "Die Erzfee",
+      "description": "Ein Feenfürst der Emotionen und des Glamours. Feenpräsenz, um Kreaturen in der Nähe zu bezaubern oder zu erschrecken, neblige Flucht, die bei einem Treffer verschwindet, und verzauberungsorientierte Magie."
+    },
+    "The Fiend": {
+      "name": "Der Unhold",
+      "description": "Ein mächtiger Teufel oder Dämon. „Segen des Dunklen“ gewährt beim Töten vorübergehende Trefferpunkte und eine Reihe von Feuer- und nekrotischen Zaubersprüchen, die mit „Durch die Hölle schleudern“ enden."
+    },
+    "The Great Old One": {
+      "name": "Der Große Alte",
+      "description": "Ein außerirdisches kosmisches Wesen, das unvorstellbar ist. Telepathische Kommunikation, erwachter Geist, um Geist zu Geist zu sprechen und schließlich bewusstseinsverändernde und realitätsverändernde Magie zu meistern."
+    }
+  },
+  "Wizard": {
+    "School of Abjuration": {
+      "name": "Schule der Abschwörung",
+      "description": "Meister der Schutzmagie. „Arkaner Schutz“ absorbiert Schaden für dich, „Projizierter Schutz“ erweitert den Schutz auf Verbündete, und deine Abschwörungen sind maximal wirksam."
+    },
+    "School of Conjuration": {
+      "name": "Schule der Beschwörung",
+      "description": "Meister der Beschwörung und des Transports. Gutartige Transposition zum Teleportieren oder Austauschen einer Beschwörung, fokussierte Beschwörung für ununterbrochene Konzentration und langlebige beschworene Kreaturen."
+    },
+    "School of Divination": {
+      "name": "Schule der Wahrsagerei",
+      "description": "Seher und Orakel. Mit „Vorzeichen“ kannst du im Morgengrauen zwei W20 würfeln und damit jeden Wurf im Spiel ersetzen – was den Ausgang entscheidender Momente verändern kann."
+    },
+    "School of Enchantment": {
+      "name": "Schule der Verzauberung",
+      "description": "Meister des Geistes und der Emotionen. „Hypnotischer Blick“, um eine Kreatur in jeder Runde zu betäuben, „Zweifel einflößen“, um Nachteile zu verursachen, und schließlich „Erinnerungen verändern“, um zu löschen, was Feinde erlebt haben."
+    },
+    "School of Evocation": {
+      "name": "Schule der Evokation",
+      "description": "Der arkane Sprengmeister. Forme Zauber, um Verbündete von deinen Flächeneffekten auszunehmen, „Starker Zaubertrick“ für halben Schaden bei Rettungswürfen und „Kraftvolle Evokation“, um einen Schadenswurf zu maximieren."
+    },
+    "School of Illusion": {
+      "name": "Schule der Illusion",
+      "description": "Meister der Täuschung und der falschen Realitäten. Verbesserte kleine Illusion, formbare Illusionen, um sie in Echtzeit umzuformen, und illusorisches Selbst als Schutzschild gegen Angriffe."
+    },
+    "School of Necromancy": {
+      "name": "Schule der Nekromantie",
+      "description": "Meister der Todesmagie. „Grimmige Ernte“, um Trefferpunkte zurückzuerhalten, wenn du mit Zaubern tötest, „Untote Leibeigene“ für mächtigere untote Diener und „Untote befehligen“ auf hohen Stufen."
+    },
+    "School of Transmutation": {
+      "name": "Schule der Transmutation",
+      "description": "Meister der Verwandlung. „Stein des Transmuters“ für dauerhafte Stärkungen, „Gestaltwandler“, um dich selbst zu verwandeln, und „Meistertransmuter“, um durch den Verbrauch deines Steins wundersame Effekte zu erzielen."
+    }
+  }
+}

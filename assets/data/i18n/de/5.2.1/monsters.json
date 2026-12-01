@@ -1,0 +1,987 @@
+{
+  "Ape": {
+    "name": "Menschenaffe",
+    "actions": {
+      "fist": {
+        "name": "Faust",
+        "description": "Nahkampfangriffswurf: +5, Reichweite {{distance:5ft}}. Treffer: 5 (1d4 + 3) Wuchtschaden."
+      },
+      "rock": {
+        "name": "Felsbrocken",
+        "description": "Fernkampfangriffswurf: +5, Reichweite {{distance:25/50ft}}. Treffer: 10 (2d6 + 3) Wuchtschaden."
+      },
+      "multiattack": {
+        "name": "Mehrfachangriff",
+        "description": "Der Menschenaffe führt zwei Angriffe mit Faust aus."
+      }
+    }
+  },
+  "Baboon": {
+    "name": "Pavian",
+    "actions": {
+      "bite": {
+        "name": "Biss",
+        "description": "Nahkampfangriffswurf: +1, Reichweite {{distance:5ft}}. Treffer: 1 (1d4 - 1) Stichschaden."
+      }
+    },
+    "traits": {
+      "pack_tactics": {
+        "name": "Rudeltaktik",
+        "description": "Der Pavian hat Vorteil bei einem Angriffswurf gegen eine Kreatur, wenn sich mindestens ein Verbündeter des Pavians innerhalb von {{distance:5ft|dat}} von der Kreatur befindet und dieser Verbündete nicht den Zustand Handlungsunfähig hat."
+      }
+    }
+  },
+  "Badger": {
+    "name": "Dachs",
+    "actions": {
+      "bite": {
+        "name": "Biss",
+        "description": "Nahkampfangriffswurf: +2, Reichweite {{distance:5ft}}. Treffer: 1 Stichschaden."
+      }
+    }
+  },
+  "Bat": {
+    "name": "Fledermaus",
+    "actions": {
+      "bite": {
+        "name": "Biss",
+        "description": "Nahkampfangriffswurf: +4, Reichweite {{distance:5ft}}. Treffer: 1 Stichschaden."
+      }
+    }
+  },
+  "Black Bear": {
+    "name": "Schwarzbär",
+    "actions": {
+      "rend": {
+        "name": "Zerfetzen",
+        "description": "Nahkampfangriffswurf: +4, Reichweite {{distance:5ft}}. Treffer: 5 (1d6 + 2) Hiebschaden."
+      },
+      "multiattack": {
+        "name": "Mehrfachangriff",
+        "description": "Der Bär führt zwei Angriffe mit Zerfetzen aus."
+      }
+    }
+  },
+  "Blood Hawk": {
+    "name": "Blutfalke",
+    "actions": {
+      "beak": {
+        "name": "Schnabel",
+        "description": "Nahkampfangriffswurf: +4, Reichweite {{distance:5ft}}. Treffer: 4 (1d4 + 2) Stichschaden oder 6 (1d8 + 2) Stichschaden, wenn das Ziel Blutend ist."
+      }
+    },
+    "traits": {
+      "pack_tactics": {
+        "name": "Rudeltaktik",
+        "description": "Der Falke hat Vorteil bei einem Angriffswurf gegen eine Kreatur, wenn sich mindestens ein Verbündeter des Falken innerhalb von {{distance:5ft|dat}} von der Kreatur befindet und dieser Verbündete nicht den Zustand Handlungsunfähig hat."
+      }
+    }
+  },
+  "Boar": {
+    "name": "Wildschwein",
+    "actions": {
+      "gore": {
+        "name": "Aufspießen",
+        "description": "Nahkampfangriffswurf: +3, Reichweite {{distance:5ft}}. Treffer: 4 (1d6 + 1) Stichschaden. Ist das Ziel eine mittelgroße oder kleinere Kreatur und hat sich das Wildschwein unmittelbar vor dem Treffer mindestens {{distance:20+ft}} geradlinig auf sie zubewegt, erleidet das Ziel zusätzlich 3 (1d6) Stichschaden und erhält den Zustand Liegend."
+      }
+    },
+    "traits": {
+      "bloodied_fury": {
+        "name": "Blutende Wut",
+        "description": "Solange das Wildschwein Blutend ist, hat es Vorteil bei Angriffswürfen."
+      }
+    }
+  },
+  "Brown Bear": {
+    "name": "Braunbär",
+    "actions": {
+      "bite": {
+        "name": "Biss",
+        "description": "Nahkampfangriffswurf: +5, Reichweite {{distance:5ft}}. Treffer: 7 (1d8 + 3) Stichschaden."
+      },
+      "claw": {
+        "name": "Klaue",
+        "description": "Nahkampfangriffswurf: +5, Reichweite {{distance:5ft}}. Treffer: 5 (1d4 + 3) Hiebschaden. Ist das Ziel eine große oder kleinere Kreatur, erhält es den Zustand Liegend."
+      },
+      "multiattack": {
+        "name": "Mehrfachangriff",
+        "description": "Der Bär führt einen Angriff mit Biss und einen Angriff mit Klaue aus."
+      }
+    }
+  },
+  "Camel": {
+    "name": "Kamel",
+    "actions": {
+      "bite": {
+        "name": "Biss",
+        "description": "Nahkampfangriffswurf: +4, Reichweite {{distance:5ft}}. Treffer: 4 (1d4 + 2) Wuchtschaden."
+      }
+    }
+  },
+  "Cat": {
+    "name": "Katze",
+    "actions": {
+      "scratch": {
+        "name": "Kratzen",
+        "description": "Nahkampfangriffswurf: +4, Reichweite {{distance:5ft}}. Treffer: 1 Hiebschaden."
+      }
+    },
+    "traits": {
+      "jumper": {
+        "name": "Springer",
+        "description": "Die Sprungweite der Katze wird anhand ihrer Geschicklichkeit statt ihrer Stärke bestimmt."
+      }
+    }
+  },
+  "Constrictor Snake": {
+    "name": "Würgeschlange",
+    "actions": {
+      "bite": {
+        "name": "Biss",
+        "description": "Nahkampfangriffswurf: +4, Reichweite {{distance:5ft}}. Treffer: 6 (1d8 + 2) Stichschaden."
+      },
+      "constrict": {
+        "name": "Umschlingen",
+        "description": "Stärkerettungswurf: SG 12, eine mittelgroße oder kleinere Kreatur, die die Schlange innerhalb von {{distance:5ft|dat}} sehen kann. Misserfolg: 7 (3d4) Wuchtschaden, und das Ziel erhält den Zustand Gepackt (Entkommen SG 12)."
+      }
+    }
+  },
+  "Crab": {
+    "name": "Krabbe",
+    "actions": {
+      "claw": {
+        "name": "Klaue",
+        "description": "Nahkampfangriffswurf: +2, Reichweite {{distance:5ft}}. Treffer: 1 Wuchtschaden."
+      }
+    },
+    "traits": {
+      "amphibious": {
+        "name": "Amphibisch",
+        "description": "Die Krabbe kann Luft und Wasser atmen."
+      }
+    }
+  },
+  "Crocodile": {
+    "name": "Krokodil",
+    "actions": {
+      "bite": {
+        "name": "Biss",
+        "description": "Nahkampfangriffswurf: +4, Reichweite {{distance:5ft}}. Treffer: 6 (1d8 + 2) Stichschaden. Ist das Ziel eine mittelgroße oder kleinere Kreatur, erhält es den Zustand Gepackt (Entkommen SG 12). Solange das Ziel gepackt ist, hat es den Zustand Festgesetzt."
+      }
+    },
+    "traits": {
+      "hold_breath": {
+        "name": "Atem anhalten",
+        "description": "Das Krokodil kann 1 Stunde lang den Atem anhalten."
+      }
+    }
+  },
+  "Deer": {
+    "name": "Hirsch",
+    "actions": {
+      "ram": {
+        "name": "Rammen",
+        "description": "Nahkampfangriffswurf: +2, Reichweite {{distance:5ft}}. Treffer: 2 (1d4) Wuchtschaden."
+      }
+    },
+    "traits": {
+      "agile": {
+        "name": "Wendig",
+        "description": "Der Hirsch löst keinen Gelegenheitsangriff aus, wenn er sich aus der Reichweite eines Feindes bewegt."
+      }
+    }
+  },
+  "Dire Wolf": {
+    "name": "Schreckenswolf",
+    "actions": {
+      "bite": {
+        "name": "Biss",
+        "description": "Nahkampfangriffswurf: +5, Reichweite {{distance:5ft}}. Treffer: 8 (1d10 + 3) Stichschaden. Ist das Ziel eine große oder kleinere Kreatur, erhält es den Zustand Liegend."
+      }
+    },
+    "traits": {
+      "pack_tactics": {
+        "name": "Rudeltaktik",
+        "description": "Der Wolf hat Vorteil bei einem Angriffswurf gegen eine Kreatur, wenn sich mindestens ein Verbündeter des Wolfs innerhalb von {{distance:5ft|dat}} von der Kreatur befindet und dieser Verbündete nicht den Zustand Handlungsunfähig hat."
+      }
+    }
+  },
+  "Draft Horse": {
+    "name": "Zugpferd",
+    "actions": {
+      "hooves": {
+        "name": "Hufe",
+        "description": "Nahkampfangriffswurf: +6, Reichweite {{distance:5ft}}. Treffer: 6 (1d4 + 4) Wuchtschaden."
+      }
+    }
+  },
+  "Eagle": {
+    "name": "Adler",
+    "actions": {
+      "talons": {
+        "name": "Krallen",
+        "description": "Nahkampfangriffswurf: +4, Reichweite {{distance:5ft}}. Treffer: 4 (1d4 + 2) Hiebschaden."
+      }
+    }
+  },
+  "Elk": {
+    "name": "Elch",
+    "actions": {
+      "ram": {
+        "name": "Rammen",
+        "description": "Nahkampfangriffswurf: +5, Reichweite {{distance:5ft}}. Treffer: 6 (1d6 + 3) Wuchtschaden. Ist das Ziel eine große oder kleinere Kreatur und hat sich der Elch unmittelbar vor dem Treffer mindestens {{distance:20+ft}} geradlinig auf sie zubewegt, erleidet das Ziel zusätzlich 3 (1d6) Wuchtschaden und erhält den Zustand Liegend."
+      }
+    }
+  },
+  "Frog": {
+    "name": "Frosch",
+    "actions": {
+      "bite": {
+        "name": "Biss",
+        "description": "Nahkampfangriffswurf: +3, Reichweite {{distance:5ft}}. Treffer: 1 Stichschaden."
+      }
+    },
+    "traits": {
+      "amphibious": {
+        "name": "Amphibisch",
+        "description": "Der Frosch kann Luft und Wasser atmen."
+      },
+      "standing_leap": {
+        "name": "Sprung aus dem Stand",
+        "description": "Der Weitsprung des Frosches beträgt bis zu {{distance:10ft}} und sein Hochsprung bis zu {{distance:5ft}}, mit oder ohne Anlauf."
+      }
+    }
+  },
+  "Giant Badger": {
+    "name": "Riesendachs",
+    "actions": {
+      "bite": {
+        "name": "Biss",
+        "description": "Nahkampfangriffswurf: +3, Reichweite {{distance:5ft}}. Treffer: 6 (2d4 + 1) Stichschaden."
+      }
+    }
+  },
+  "Giant Bat": {
+    "name": "Riesenfledermaus",
+    "actions": {
+      "bite": {
+        "name": "Biss",
+        "description": "Nahkampfangriffswurf: +5, Reichweite {{distance:5ft}}. Treffer: 6 (1d6 + 3) Stichschaden."
+      }
+    }
+  },
+  "Giant Centipede": {
+    "name": "Riesenhundertfüßer",
+    "actions": {
+      "bite": {
+        "name": "Biss",
+        "description": "Nahkampfangriffswurf: +4, Reichweite {{distance:5ft}}. Treffer: 4 (1d4 + 2) Stichschaden, und das Ziel erhält bis zum Beginn des nächsten Zuges des Hundertfüßers den Zustand Vergiftet."
+      }
+    }
+  },
+  "Giant Crab": {
+    "name": "Riesenkrabbe",
+    "actions": {
+      "claw": {
+        "name": "Klaue",
+        "description": "Nahkampfangriffswurf: +3, Reichweite {{distance:5ft}}. Treffer: 4 (1d6 + 1) Wuchtschaden. Ist das Ziel eine mittelgroße oder kleinere Kreatur, erhält es durch eine von zwei Scheren den Zustand Gepackt (Entkommen SG 11)."
+      }
+    },
+    "traits": {
+      "amphibious": {
+        "name": "Amphibisch",
+        "description": "Die Krabbe kann Luft und Wasser atmen."
+      }
+    }
+  },
+  "Giant Fire Beetle": {
+    "name": "Riesenfeuerkäfer",
+    "actions": {
+      "bite": {
+        "name": "Biss",
+        "description": "Nahkampfangriffswurf: +1, Reichweite {{distance:5ft}}. Treffer: 1 Feuerschaden."
+      }
+    },
+    "traits": {
+      "illumination": {
+        "name": "Leuchten",
+        "description": "Der Käfer spendet in einem Radius von {{distance:10ft|dat}} helles Licht und weitere {{distance:10ft}} weit dämmriges Licht."
+      }
+    }
+  },
+  "Giant Frog": {
+    "name": "Riesenfrosch",
+    "actions": {
+      "bite": {
+        "name": "Biss",
+        "description": "Nahkampfangriffswurf: +3, Reichweite {{distance:5ft}}. Treffer: 5 (1d6 + 2) Stichschaden. Ist das Ziel eine mittelgroße oder kleinere Kreatur, erhält es den Zustand Gepackt (Entkommen SG 11)."
+      },
+      "swallow": {
+        "name": "Verschlucken",
+        "description": "Der Frosch verschluckt ein kleines oder kleineres Ziel, das er gepackt hält. Solange das Ziel verschluckt ist, ist es nicht gepackt, hat aber die Zustände Geblendet und Festgesetzt sowie vollständige Deckung gegen Angriffe und andere Effekte von außerhalb des Frosches. Solange der Frosch das Ziel verschluckt hat, kann er Biss nicht einsetzen, und stirbt der Frosch, ist das verschluckte Ziel nicht mehr festgesetzt und kann mit {{distance:5ft}} Bewegung aus dem Kadaver entkommen, wobei es mit dem Zustand Liegend herauskommt. Am Ende des nächsten Zuges des Frosches erleidet das verschluckte Ziel 5 (2d4) Säureschaden. Tötet dieser Schaden es nicht, würgt der Frosch es wieder hervor, sodass es mit dem Zustand Liegend herauskommt."
+      }
+    },
+    "traits": {
+      "amphibious": {
+        "name": "Amphibisch",
+        "description": "Der Frosch kann Luft und Wasser atmen."
+      },
+      "standing_leap": {
+        "name": "Sprung aus dem Stand",
+        "description": "Der Weitsprung des Frosches beträgt bis zu {{distance:20ft}} und sein Hochsprung bis zu {{distance:10ft}}, mit oder ohne Anlauf."
+      }
+    }
+  },
+  "Giant Goat": {
+    "name": "Riesenziege",
+    "actions": {
+      "ram": {
+        "name": "Rammen",
+        "description": "Nahkampfangriffswurf: +5, Reichweite {{distance:5ft}}. Treffer: 6 (1d6 + 3) Wuchtschaden. Ist das Ziel eine große oder kleinere Kreatur und hat sich die Ziege unmittelbar vor dem Treffer mindestens {{distance:20+ft}} geradlinig auf sie zubewegt, erleidet das Ziel zusätzlich 5 (2d4) Wuchtschaden und erhält den Zustand Liegend."
+      }
+    }
+  },
+  "Giant Hyena": {
+    "name": "Riesenhyäne",
+    "actions": {
+      "bite": {
+        "name": "Biss",
+        "description": "Nahkampfangriffswurf: +5, Reichweite {{distance:5ft}}. Treffer: 10 (2d6 + 3) Stichschaden."
+      }
+    },
+    "bonusActions": {
+      "rampage": {
+        "name": "Raserei",
+        "description": "Unmittelbar nachdem die Hyäne einer Kreatur, die bereits Blutend war, Schaden zugefügt hat, kann sie sich bis zur Hälfte ihrer Bewegungsrate bewegen und führt einen Angriff mit Biss aus."
+      }
+    }
+  },
+  "Giant Lizard": {
+    "name": "Riesenechse",
+    "actions": {
+      "bite": {
+        "name": "Biss",
+        "description": "Nahkampfangriffswurf: +4, Reichweite {{distance:5ft}}. Treffer: 6 (1d8 + 2) Stichschaden."
+      }
+    },
+    "traits": {
+      "spider_climb": {
+        "name": "Spinnenklettern",
+        "description": "Die Echse kann an schwierigen Oberflächen klettern, auch an Decken entlang, ohne eine Attributsprobe ablegen zu müssen."
+      }
+    }
+  },
+  "Giant Octopus": {
+    "name": "Riesenkrake",
+    "actions": {
+      "tentacles": {
+        "name": "Tentakel",
+        "description": "Nahkampfangriffswurf: +5, Reichweite {{distance:10ft}}. Treffer: 10 (2d6 + 3) Wuchtschaden. Ist das Ziel eine mittelgroße oder kleinere Kreatur, erhält es durch alle acht Tentakel den Zustand Gepackt (Entkommen SG 13). Solange das Ziel gepackt ist, hat es den Zustand Festgesetzt."
+      }
+    },
+    "traits": {
+      "water_breathing": {
+        "name": "Wasseratmung",
+        "description": "Der Krake kann nur unter Wasser atmen. Außerhalb des Wassers kann er 1 Stunde lang den Atem anhalten."
+      }
+    },
+    "reactions": {
+      "ink_cloud": {
+        "name": "Tintenwolke",
+        "description": "Auslöser: Der Krake erleidet unter Wasser Schaden. Reaktion: Der Krake stößt Tinte aus, die einen Würfel mit {{distance:10ft}} Kantenlänge mit ihm im Zentrum füllt, und bewegt sich bis zu seiner Schwimmbewegungsrate. Der Würfel ist 1 Minute lang stark verschleiert oder bis eine starke Strömung oder ein ähnlicher Effekt die Tinte zerstreut."
+      }
+    }
+  },
+  "Giant Rat": {
+    "name": "Riesenratte",
+    "actions": {
+      "bite": {
+        "name": "Biss",
+        "description": "Nahkampfangriffswurf: +5, Reichweite {{distance:5ft}}. Treffer: 5 (1d4 + 3) Stichschaden."
+      }
+    },
+    "traits": {
+      "pack_tactics": {
+        "name": "Rudeltaktik",
+        "description": "Die Ratte hat Vorteil bei einem Angriffswurf gegen eine Kreatur, wenn sich mindestens ein Verbündeter der Ratte innerhalb von {{distance:5ft|dat}} von der Kreatur befindet und dieser Verbündete nicht den Zustand Handlungsunfähig hat."
+      }
+    }
+  },
+  "Giant Seahorse": {
+    "name": "Riesenseepferdchen",
+    "actions": {
+      "ram": {
+        "name": "Rammen",
+        "description": "Nahkampfangriffswurf: +4, Reichweite {{distance:5ft}}. Treffer: 9 (2d6 + 2) Wuchtschaden oder 11 (2d8 + 2) Wuchtschaden, wenn sich das Seepferdchen unmittelbar vor dem Treffer mindestens {{distance:20+ft}} geradlinig auf das Ziel zubewegt hat."
+      }
+    },
+    "traits": {
+      "water_breathing": {
+        "name": "Wasseratmung",
+        "description": "Das Seepferdchen kann nur unter Wasser atmen."
+      }
+    },
+    "bonusActions": {
+      "bubble_dash": {
+        "name": "Blasenspurt",
+        "description": "Unter Wasser bewegt sich das Seepferdchen bis zur Hälfte seiner Schwimmbewegungsrate, ohne Gelegenheitsangriffe auszulösen."
+      }
+    }
+  },
+  "Giant Spider": {
+    "name": "Riesenspinne",
+    "actions": {
+      "bite": {
+        "name": "Biss",
+        "description": "Nahkampfangriffswurf: +5, Reichweite {{distance:5ft}}. Treffer: 7 (1d8 + 3) Stichschaden plus 7 (2d6) Giftschaden."
+      },
+      "web": {
+        "name": "Netz",
+        "description": "Geschicklichkeitsrettungswurf: SG 13, eine Kreatur, die die Spinne innerhalb von {{distance:60ft|dat}} sehen kann. Misserfolg: Das Ziel hat den Zustand Festgesetzt, bis das Netz zerstört wird (RK 10; TP 5; Verwundbarkeit gegen Feuerschaden; Immunität gegen Gift- und psychischen Schaden)."
+      }
+    },
+    "traits": {
+      "spider_climb": {
+        "name": "Spinnenklettern",
+        "description": "Die Spinne kann an schwierigen Oberflächen klettern, auch an Decken entlang, ohne eine Attributsprobe ablegen zu müssen."
+      },
+      "web_walker": {
+        "name": "Netzläufer",
+        "description": "Die Spinne ignoriert Bewegungseinschränkungen durch Netze und kennt den Aufenthaltsort jeder anderen Kreatur, die mit demselben Netz in Kontakt ist."
+      }
+    }
+  },
+  "Giant Toad": {
+    "name": "Riesenkröte",
+    "actions": {
+      "bite": {
+        "name": "Biss",
+        "description": "Nahkampfangriffswurf: +4, Reichweite {{distance:5ft}}. Treffer: 5 (1d6 + 2) Stichschaden plus 5 (2d4) Giftschaden. Ist das Ziel eine mittelgroße oder kleinere Kreatur, erhält es den Zustand Gepackt (Entkommen SG 12)."
+      },
+      "swallow": {
+        "name": "Verschlucken",
+        "description": "Die Kröte verschluckt ein mittelgroßes oder kleineres Ziel, das sie gepackt hält. Solange das Ziel verschluckt ist, ist es nicht gepackt, hat aber die Zustände Geblendet und Festgesetzt sowie vollständige Deckung gegen Angriffe und andere Effekte von außerhalb der Kröte. Außerdem erleidet das Ziel am Ende jedes Zuges der Kröte 10 (3d6) Säureschaden. Die Kröte kann jeweils nur ein Ziel verschluckt haben und kann Biss nicht einsetzen, solange sie ein verschlucktes Ziel hat. Stirbt die Kröte, ist eine verschluckte Kreatur nicht mehr festgesetzt und kann mit {{distance:5ft}} Bewegung aus dem Kadaver entkommen, wobei sie mit dem Zustand Liegend herauskommt."
+      }
+    },
+    "traits": {
+      "amphibious": {
+        "name": "Amphibisch",
+        "description": "Die Kröte kann Luft und Wasser atmen."
+      },
+      "standing_leap": {
+        "name": "Sprung aus dem Stand",
+        "description": "Der Weitsprung der Kröte beträgt bis zu {{distance:20ft}} und ihr Hochsprung bis zu {{distance:10ft}}, mit oder ohne Anlauf."
+      }
+    }
+  },
+  "Giant Venomous Snake": {
+    "name": "Riesengiftschlange",
+    "actions": {
+      "bite": {
+        "name": "Biss",
+        "description": "Nahkampfangriffswurf: +6, Reichweite {{distance:10ft}}. Treffer: 6 (1d4 + 4) Stichschaden plus 4 (1d8) Giftschaden."
+      }
+    }
+  },
+  "Giant Wasp": {
+    "name": "Riesenwespe",
+    "actions": {
+      "sting": {
+        "name": "Stachel",
+        "description": "Nahkampfangriffswurf: +4, Reichweite {{distance:5ft}}. Treffer: 5 (1d6 + 2) Stichschaden plus 5 (2d4) Giftschaden."
+      }
+    },
+    "traits": {
+      "flyby": {
+        "name": "Vorbeifliegen",
+        "description": "Die Wespe löst keinen Gelegenheitsangriff aus, wenn sie aus der Reichweite eines Feindes fliegt."
+      }
+    }
+  },
+  "Giant Weasel": {
+    "name": "Riesenwiesel",
+    "actions": {
+      "bite": {
+        "name": "Biss",
+        "description": "Nahkampfangriffswurf: +5, Reichweite {{distance:5ft}}. Treffer: 5 (1d4 + 3) Stichschaden."
+      }
+    }
+  },
+  "Giant Wolf Spider": {
+    "name": "Riesenwolfsspinne",
+    "actions": {
+      "bite": {
+        "name": "Biss",
+        "description": "Nahkampfangriffswurf: +5, Reichweite {{distance:5ft}}. Treffer: 5 (1d4 + 3) Stichschaden plus 5 (2d4) Giftschaden."
+      }
+    },
+    "traits": {
+      "spider_climb": {
+        "name": "Spinnenklettern",
+        "description": "Die Spinne kann an schwierigen Oberflächen klettern, auch an Decken entlang, ohne eine Attributsprobe ablegen zu müssen."
+      }
+    }
+  },
+  "Goat": {
+    "name": "Ziege",
+    "actions": {
+      "ram": {
+        "name": "Rammen",
+        "description": "Nahkampfangriffswurf: +2, Reichweite {{distance:5ft}}. Treffer: 1 Wuchtschaden oder 2 (1d4) Wuchtschaden, wenn sich die Ziege unmittelbar vor dem Treffer mindestens {{distance:20+ft}} geradlinig auf das Ziel zubewegt hat."
+      }
+    }
+  },
+  "Hawk": {
+    "name": "Falke",
+    "actions": {
+      "talons": {
+        "name": "Krallen",
+        "description": "Nahkampfangriffswurf: +5, Reichweite {{distance:5ft}}. Treffer: 1 Hiebschaden."
+      }
+    }
+  },
+  "Hyena": {
+    "name": "Hyäne",
+    "actions": {
+      "bite": {
+        "name": "Biss",
+        "description": "Nahkampfangriffswurf: +2, Reichweite {{distance:5ft}}. Treffer: 3 (1d6) Stichschaden."
+      }
+    },
+    "traits": {
+      "pack_tactics": {
+        "name": "Rudeltaktik",
+        "description": "Die Hyäne hat Vorteil bei einem Angriffswurf gegen eine Kreatur, wenn sich mindestens ein Verbündeter der Hyäne innerhalb von {{distance:5ft|dat}} von der Kreatur befindet und dieser Verbündete nicht den Zustand Handlungsunfähig hat."
+      }
+    }
+  },
+  "Jackal": {
+    "name": "Schakal",
+    "actions": {
+      "bite": {
+        "name": "Biss",
+        "description": "Nahkampfangriffswurf: +1, Reichweite {{distance:5ft}}. Treffer: 1 (1d4 - 1) Stichschaden."
+      }
+    }
+  },
+  "Lion": {
+    "name": "Löwe",
+    "actions": {
+      "rend": {
+        "name": "Zerfetzen",
+        "description": "Nahkampfangriffswurf: +5, Reichweite {{distance:5ft}}. Treffer: 7 (1d8 + 3) Hiebschaden."
+      },
+      "multiattack": {
+        "name": "Mehrfachangriff",
+        "description": "Der Löwe führt zwei Angriffe mit Zerfetzen aus. Er kann einen Angriff durch einen Einsatz von Brüllen ersetzen."
+      },
+      "roar": {
+        "name": "Brüllen",
+        "description": "Weisheitsrettungswurf: SG 11, eine Kreatur innerhalb von {{distance:15ft|dat}}. Misserfolg: Das Ziel hat bis zum Beginn des nächsten Zuges des Löwen den Zustand Verängstigt."
+      }
+    },
+    "traits": {
+      "pack_tactics": {
+        "name": "Rudeltaktik",
+        "description": "Der Löwe hat Vorteil bei einem Angriffswurf gegen eine Kreatur, wenn sich mindestens ein Verbündeter des Löwen innerhalb von {{distance:5ft|dat}} von der Kreatur befindet und dieser Verbündete nicht den Zustand Handlungsunfähig hat."
+      },
+      "running_leap": {
+        "name": "Sprung mit Anlauf",
+        "description": "Mit {{distance:10ft}} Anlauf kann der Löwe einen Weitsprung von bis zu {{distance:25ft}} ausführen."
+      }
+    }
+  },
+  "Lizard": {
+    "name": "Echse",
+    "actions": {
+      "bite": {
+        "name": "Biss",
+        "description": "Nahkampfangriffswurf: +2, Reichweite {{distance:5ft}}. Treffer: 1 Stichschaden."
+      }
+    },
+    "traits": {
+      "spider_climb": {
+        "name": "Spinnenklettern",
+        "description": "Die Echse kann an schwierigen Oberflächen klettern, auch an Decken entlang, ohne eine Attributsprobe ablegen zu müssen."
+      }
+    }
+  },
+  "Mastiff": {
+    "name": "Mastiff",
+    "actions": {
+      "bite": {
+        "name": "Biss",
+        "description": "Nahkampfangriffswurf: +3, Reichweite {{distance:5ft}}. Treffer: 4 (1d6 + 1) Stichschaden. Ist das Ziel eine mittelgroße oder kleinere Kreatur, erhält es den Zustand Liegend."
+      }
+    }
+  },
+  "Mule": {
+    "name": "Maultier",
+    "actions": {
+      "hooves": {
+        "name": "Hufe",
+        "description": "Nahkampfangriffswurf: +4, Reichweite {{distance:5ft}}. Treffer: 4 (1d4 + 2) Wuchtschaden."
+      }
+    },
+    "traits": {
+      "beast_of_burden": {
+        "name": "Lasttier",
+        "description": "Das Maultier gilt zur Bestimmung seiner Tragkraft als eine Größenkategorie größer."
+      }
+    }
+  },
+  "Octopus": {
+    "name": "Krake",
+    "actions": {
+      "tentacles": {
+        "name": "Tentakel",
+        "description": "Nahkampfangriffswurf: +4, Reichweite {{distance:5ft}}. Treffer: 1 Wuchtschaden."
+      }
+    },
+    "traits": {
+      "compression": {
+        "name": "Zusammenpressen",
+        "description": "Der Krake kann sich durch einen Zwischenraum bewegen, der nur {{distance:1in}} breit ist, ohne dafür zusätzliche Bewegung aufzuwenden."
+      },
+      "water_breathing": {
+        "name": "Wasseratmung",
+        "description": "Der Krake kann nur unter Wasser atmen."
+      }
+    },
+    "reactions": {
+      "ink_cloud": {
+        "name": "Tintenwolke",
+        "description": "Auslöser: Eine Kreatur beendet ihren Zug innerhalb von {{distance:5ft|dat}} um den Kraken, während dieser unter Wasser ist. Reaktion: Der Krake stößt Tinte aus, die einen Würfel mit {{distance:5ft}} Kantenlänge mit ihm im Zentrum füllt, und bewegt sich bis zu seiner Schwimmbewegungsrate. Der Würfel ist 1 Minute lang stark verschleiert oder bis eine starke Strömung oder ein ähnlicher Effekt die Tinte zerstreut."
+      }
+    }
+  },
+  "Owl": {
+    "name": "Eule",
+    "actions": {
+      "talons": {
+        "name": "Krallen",
+        "description": "Nahkampfangriffswurf: +3, Reichweite {{distance:5ft}}. Treffer: 1 Hiebschaden."
+      }
+    },
+    "traits": {
+      "flyby": {
+        "name": "Vorbeifliegen",
+        "description": "Die Eule löst keinen Gelegenheitsangriff aus, wenn sie aus der Reichweite eines Feindes fliegt."
+      }
+    }
+  },
+  "Panther": {
+    "name": "Panther",
+    "actions": {
+      "rend": {
+        "name": "Zerfetzen",
+        "description": "Nahkampfangriffswurf: +5, Reichweite {{distance:5ft}}. Treffer: 6 (1d6 + 3) Hiebschaden."
+      }
+    },
+    "bonusActions": {
+      "nimble_escape": {
+        "name": "Flinke Flucht",
+        "description": "Der Panther führt die Aktion Rückzug oder Verstecken aus."
+      }
+    }
+  },
+  "Piranha": {
+    "name": "Piranha",
+    "actions": {
+      "bite": {
+        "name": "Biss",
+        "description": "Nahkampfangriffswurf: +5 (mit Vorteil, wenn das Ziel nicht alle seine Trefferpunkte hat), Reichweite {{distance:5ft}}. Treffer: 1 Stichschaden."
+      }
+    },
+    "traits": {
+      "water_breathing": {
+        "name": "Wasseratmung",
+        "description": "Der Piranha kann nur unter Wasser atmen."
+      }
+    }
+  },
+  "Pony": {
+    "name": "Pony",
+    "actions": {
+      "hooves": {
+        "name": "Hufe",
+        "description": "Nahkampfangriffswurf: +4, Reichweite {{distance:5ft}}. Treffer: 4 (1d4 + 2) Wuchtschaden."
+      }
+    }
+  },
+  "Pteranodon": {
+    "name": "Pteranodon",
+    "actions": {
+      "bite": {
+        "name": "Biss",
+        "description": "Nahkampfangriffswurf: +4, Reichweite {{distance:5ft}}. Treffer: 6 (1d8 + 2) Stichschaden."
+      }
+    },
+    "traits": {
+      "flyby": {
+        "name": "Vorbeifliegen",
+        "description": "Der Pteranodon löst keinen Gelegenheitsangriff aus, wenn er aus der Reichweite eines Feindes fliegt."
+      }
+    }
+  },
+  "Rat": {
+    "name": "Ratte",
+    "actions": {
+      "bite": {
+        "name": "Biss",
+        "description": "Nahkampfangriffswurf: +2, Reichweite {{distance:5ft}}. Treffer: 1 Stichschaden."
+      }
+    },
+    "traits": {
+      "agile": {
+        "name": "Wendig",
+        "description": "Die Ratte löst keinen Gelegenheitsangriff aus, wenn sie sich aus der Reichweite eines Feindes bewegt."
+      }
+    }
+  },
+  "Raven": {
+    "name": "Rabe",
+    "actions": {
+      "beak": {
+        "name": "Schnabel",
+        "description": "Nahkampfangriffswurf: +4, Reichweite {{distance:5ft}}. Treffer: 1 Stichschaden."
+      }
+    },
+    "traits": {
+      "mimicry": {
+        "name": "Nachahmung",
+        "description": "Der Rabe kann einfache Geräusche nachahmen, die er gehört hat, etwa ein Flüstern oder ein Zirpen. Wer die Geräusche hört, kann mit einer erfolgreichen Probe auf Weisheit (Motiv erkennen) gegen SG 10 erkennen, dass es Nachahmungen sind."
+      }
+    }
+  },
+  "Reef Shark": {
+    "name": "Riffhai",
+    "actions": {
+      "bite": {
+        "name": "Biss",
+        "description": "Nahkampfangriffswurf: +4, Reichweite {{distance:5ft}}. Treffer: 7 (2d4 + 2) Stichschaden."
+      }
+    },
+    "traits": {
+      "pack_tactics": {
+        "name": "Rudeltaktik",
+        "description": "Der Hai hat Vorteil bei einem Angriffswurf gegen eine Kreatur, wenn sich mindestens ein Verbündeter des Hais innerhalb von {{distance:5ft|dat}} von der Kreatur befindet und dieser Verbündete nicht den Zustand Handlungsunfähig hat."
+      },
+      "water_breathing": {
+        "name": "Wasseratmung",
+        "description": "Der Hai kann nur unter Wasser atmen."
+      }
+    }
+  },
+  "Riding Horse": {
+    "name": "Reitpferd",
+    "actions": {
+      "hooves": {
+        "name": "Hufe",
+        "description": "Nahkampfangriffswurf: +5, Reichweite {{distance:5ft}}. Treffer: 7 (1d8 + 3) Wuchtschaden."
+      }
+    }
+  },
+  "Scorpion": {
+    "name": "Skorpion",
+    "actions": {
+      "sting": {
+        "name": "Stachel",
+        "description": "Nahkampfangriffswurf: +2, Reichweite {{distance:5ft}}. Treffer: 1 Stichschaden plus 3 (1d6) Giftschaden."
+      }
+    }
+  },
+  "Seahorse": {
+    "name": "Seepferdchen",
+    "traits": {
+      "water_breathing": {
+        "name": "Wasseratmung",
+        "description": "Das Seepferdchen kann nur unter Wasser atmen."
+      }
+    },
+    "actions": {
+      "bubble_dash": {
+        "name": "Blasenspurt",
+        "description": "Unter Wasser bewegt sich das Seepferdchen bis zu seiner Schwimmbewegungsrate, ohne Gelegenheitsangriffe auszulösen."
+      }
+    }
+  },
+  "Spider": {
+    "name": "Spinne",
+    "actions": {
+      "bite": {
+        "name": "Biss",
+        "description": "Nahkampfangriffswurf: +4, Reichweite {{distance:5ft}}. Treffer: 1 Stichschaden plus 2 (1d4) Giftschaden."
+      }
+    },
+    "traits": {
+      "spider_climb": {
+        "name": "Spinnenklettern",
+        "description": "Die Spinne kann an schwierigen Oberflächen klettern, auch an Decken entlang, ohne eine Attributsprobe ablegen zu müssen."
+      },
+      "web_walker": {
+        "name": "Netzläufer",
+        "description": "Die Spinne ignoriert Bewegungseinschränkungen durch Netze, und sie kennt den Aufenthaltsort jeder anderen Kreatur, die mit demselben Netz in Kontakt ist."
+      }
+    }
+  },
+  "Swarm of Bats": {
+    "name": "Fledermausschwarm",
+    "actions": {
+      "bites": {
+        "name": "Bisse",
+        "description": "Nahkampfangriffswurf: +4, Reichweite {{distance:5ft}}. Treffer: 5 (2d4) Stichschaden oder 2 (1d4) Stichschaden, wenn der Schwarm Blutend ist."
+      }
+    },
+    "traits": {
+      "swarm": {
+        "name": "Schwarm",
+        "description": "Der Schwarm kann den Bereich einer anderen Kreatur besetzen und umgekehrt, und er kann sich durch jede Öffnung bewegen, die groß genug für eine winzige Fledermaus ist. Der Schwarm kann keine Trefferpunkte zurückerhalten und keine temporären Trefferpunkte erhalten."
+      }
+    }
+  },
+  "Swarm of Insects": {
+    "name": "Insektenschwarm",
+    "actions": {
+      "bites": {
+        "name": "Bisse",
+        "description": "Nahkampfangriffswurf: +3, Reichweite {{distance:5ft}}. Treffer: 6 (2d4 + 1) Giftschaden oder 3 (1d4 + 1) Giftschaden, wenn der Schwarm Blutend ist."
+      }
+    },
+    "traits": {
+      "spider_climb": {
+        "name": "Spinnenklettern",
+        "description": "Hat der Schwarm eine Kletterbewegungsrate, kann er an schwierigen Oberflächen klettern, auch an Decken entlang, ohne eine Attributsprobe ablegen zu müssen."
+      },
+      "swarm": {
+        "name": "Schwarm",
+        "description": "Der Schwarm kann den Bereich einer anderen Kreatur besetzen und umgekehrt, und er kann sich durch jede Öffnung bewegen, die groß genug für ein winziges Insekt ist. Der Schwarm kann keine Trefferpunkte zurückerhalten und keine temporären Trefferpunkte erhalten."
+      }
+    }
+  },
+  "Swarm of Piranhas": {
+    "name": "Piranhaschwarm",
+    "actions": {
+      "bites": {
+        "name": "Bisse",
+        "description": "Nahkampfangriffswurf: +5 (mit Vorteil, wenn das Ziel nicht alle seine Trefferpunkte hat), Reichweite {{distance:5ft}}. Treffer: 8 (2d4 + 3) Stichschaden oder 5 (1d4 + 3) Stichschaden, wenn der Schwarm Blutend ist."
+      }
+    },
+    "traits": {
+      "swarm": {
+        "name": "Schwarm",
+        "description": "Der Schwarm kann den Bereich einer anderen Kreatur besetzen und umgekehrt, und er kann sich durch jede Öffnung bewegen, die groß genug für einen winzigen Piranha ist. Der Schwarm kann keine Trefferpunkte zurückerhalten und keine temporären Trefferpunkte erhalten."
+      },
+      "water_breathing": {
+        "name": "Wasseratmung",
+        "description": "Der Schwarm kann nur unter Wasser atmen."
+      }
+    }
+  },
+  "Swarm of Rats": {
+    "name": "Rattenschwarm",
+    "actions": {
+      "bites": {
+        "name": "Bisse",
+        "description": "Nahkampfangriffswurf: +2, Reichweite {{distance:5ft}}. Treffer: 5 (2d4) Stichschaden oder 2 (1d4) Stichschaden, wenn der Schwarm Blutend ist."
+      }
+    },
+    "traits": {
+      "swarm": {
+        "name": "Schwarm",
+        "description": "Der Schwarm kann den Bereich einer anderen Kreatur besetzen und umgekehrt, und er kann sich durch jede Öffnung bewegen, die groß genug für eine winzige Ratte ist. Der Schwarm kann keine Trefferpunkte zurückerhalten und keine temporären Trefferpunkte erhalten."
+      }
+    }
+  },
+  "Swarm of Ravens": {
+    "name": "Rabenschwarm",
+    "actions": {
+      "beaks": {
+        "name": "Schnäbel",
+        "description": "Nahkampfangriffswurf: +4, Reichweite {{distance:5ft}}. Treffer: 5 (1d6 + 2) Stichschaden oder 2 (1d4) Stichschaden, wenn der Schwarm Blutend ist."
+      },
+      "cacophony": {
+        "name": "Kakophonie",
+        "description": "Weisheitsrettungswurf: SG 10, eine Kreatur im Bereich des Schwarms. Misserfolg: Das Ziel hat bis zum Beginn des nächsten Zuges des Schwarms den Zustand Taub. Solange es taub ist, hat das Ziel außerdem Nachteil bei Attributsproben und Angriffswürfen."
+      }
+    },
+    "traits": {
+      "swarm": {
+        "name": "Schwarm",
+        "description": "Der Schwarm kann den Bereich einer anderen Kreatur besetzen und umgekehrt, und er kann sich durch jede Öffnung bewegen, die groß genug für einen winzigen Raben ist. Der Schwarm kann keine Trefferpunkte zurückerhalten und keine temporären Trefferpunkte erhalten."
+      }
+    }
+  },
+  "Tiger": {
+    "name": "Tiger",
+    "actions": {
+      "rend": {
+        "name": "Zerfetzen",
+        "description": "Nahkampfangriffswurf: +5, Reichweite {{distance:5ft}}. Treffer: 10 (2d6 + 3) Hiebschaden. Ist das Ziel eine große oder kleinere Kreatur, erhält es den Zustand Liegend."
+      }
+    },
+    "bonusActions": {
+      "nimble_escape": {
+        "name": "Flinke Flucht",
+        "description": "Der Tiger führt die Aktion Rückzug oder Verstecken aus."
+      }
+    }
+  },
+  "Venomous Snake": {
+    "name": "Giftschlange",
+    "actions": {
+      "bite": {
+        "name": "Biss",
+        "description": "Nahkampfangriffswurf: +4, Reichweite {{distance:5ft}}. Treffer: 4 (1d4 + 2) Stichschaden plus 3 (1d6) Giftschaden."
+      }
+    }
+  },
+  "Vulture": {
+    "name": "Geier",
+    "actions": {
+      "beak": {
+        "name": "Schnabel",
+        "description": "Nahkampfangriffswurf: +2, Reichweite {{distance:5ft}}. Treffer: 2 (1d4) Stichschaden."
+      }
+    },
+    "traits": {
+      "pack_tactics": {
+        "name": "Rudeltaktik",
+        "description": "Der Geier hat Vorteil bei einem Angriffswurf gegen eine Kreatur, wenn sich mindestens ein Verbündeter des Geiers innerhalb von {{distance:5ft|dat}} von der Kreatur befindet und dieser Verbündete nicht den Zustand Handlungsunfähig hat."
+      }
+    }
+  },
+  "Warhorse": {
+    "name": "Schlachtross",
+    "actions": {
+      "hooves": {
+        "name": "Hufe",
+        "description": "Nahkampfangriffswurf: +6, Reichweite {{distance:5ft}}. Treffer: 9 (2d4 + 4) Wuchtschaden. Ist das Ziel eine große oder kleinere Kreatur und hat sich das Pferd unmittelbar vor dem Treffer mindestens {{distance:20+ft}} geradlinig auf sie zubewegt, erleidet das Ziel zusätzlich 5 (2d4) Wuchtschaden und erhält den Zustand Liegend."
+      }
+    }
+  },
+  "Weasel": {
+    "name": "Wiesel",
+    "actions": {
+      "bite": {
+        "name": "Biss",
+        "description": "Nahkampfangriffswurf: +5, Reichweite {{distance:5ft}}. Treffer: 1 Stichschaden."
+      }
+    }
+  },
+  "Wolf": {
+    "name": "Wolf",
+    "actions": {
+      "bite": {
+        "name": "Biss",
+        "description": "Nahkampfangriffswurf: +4, Reichweite {{distance:5ft}}. Treffer: 5 (1d6 + 2) Stichschaden. Ist das Ziel eine mittelgroße oder kleinere Kreatur, erhält es den Zustand Liegend."
+      }
+    },
+    "traits": {
+      "pack_tactics": {
+        "name": "Rudeltaktik",
+        "description": "Der Wolf hat Vorteil bei Angriffswürfen gegen eine Kreatur, wenn sich mindestens ein Verbündeter des Wolfs innerhalb von {{distance:5ft|dat}} von der Kreatur befindet und dieser Verbündete nicht den Zustand Handlungsunfähig hat."
+      }
+    }
+  }
+}

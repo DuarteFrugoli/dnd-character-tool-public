@@ -1,0 +1,302 @@
+{
+  "Alert": {
+    "name": "Alerta",
+    "description": "Añade tu Bonificador por Competencia a las tiradas de Iniciativa. Justo después de tirar Iniciativa, puedes intercambiar tu resultado con el de un aliado dispuesto en el mismo combate si ninguno de los dos está Incapacitado."
+  },
+  "Magic Initiate": {
+    "name": "Iniciado en la Magia",
+    "description": "Elige la lista de conjuros de Clérigo, Druida o Mago. Aprende dos trucos y prepara un conjuro de nivel 1 de esa lista. Elige Inteligencia, Sabiduría o Carisma para esos conjuros. Puedes lanzar el conjuro de nivel 1 una vez sin gastar espacio por Descanso Largo o lanzarlo usando un espacio. Al subir de nivel, puedes sustituir un conjuro elegido por otro del mismo nivel y de la misma lista. Cada vez que elijas de nuevo este talento, debes elegir una lista distinta."
+  },
+  "Savage Attacker": {
+    "name": "Atacante Salvaje",
+    "description": "Una vez por turno, cuando impactes con un arma, tira dos veces sus dados de daño y utiliza cualquiera de los resultados."
+  },
+  "Skilled": {
+    "name": "Competente",
+    "description": "Obtén competencia en tres habilidades, herramientas o una combinación de ambas. Puedes elegir este talento más de una vez."
+  },
+  "Ability Score Improvement": {
+    "name": "Mejora de característica",
+    "description": "Aumenta una puntuación de característica en 2 o dos puntuaciones en 1 cada una, hasta un máximo de 20. Puedes elegir este talento más de una vez."
+  },
+  "Grappler": {
+    "name": "Luchador",
+    "description": "Aumenta Fuerza o Destreza en 1, hasta un máximo de 20. Una vez por turno, un Golpe sin Armas realizado como parte de la acción Atacar puede infligir daño y agarrar a la vez. Tienes Ventaja en los ataques contra criaturas que estés agarrando; mover a una criatura agarrada de tu tamaño o menor no cuesta movimiento adicional."
+  },
+  "Archery": {
+    "name": "Tiro con Arco",
+    "description": "Obtienes un bonificador de +2 a las tiradas de ataque con armas a distancia."
+  },
+  "Defense": {
+    "name": "Defensa",
+    "description": "Obtienes +1 a la Clase de Armadura mientras llevas armadura ligera, media o pesada."
+  },
+  "Great Weapon Fighting": {
+    "name": "Combate con Armas Grandes",
+    "description": "Al tirar el daño de un ataque con arma cuerpo a cuerpo sujetando con ambas manos un arma de Dos Manos o Versátil, considera que cada dado de daño que muestre 1 o 2 ha obtenido un 3."
+  },
+  "Two-Weapon Fighting": {
+    "name": "Combate con Dos Armas",
+    "description": "Cuando la propiedad Ligera te conceda un ataque adicional, añade tu modificador de característica al daño de ese ataque si aún no está incluido."
+  },
+  "Boon of Combat Prowess": {
+    "name": "Don de Destreza en Combate",
+    "description": "Aumenta una puntuación de característica en 1, hasta un máximo de 30. Cuando una tirada de ataque falle, puedes hacer que impacte; recuperas este beneficio al inicio de tu siguiente turno."
+  },
+  "Boon of Dimensional Travel": {
+    "name": "Don del Viaje Dimensional",
+    "description": "Aumenta una puntuación de característica en 1, hasta un máximo de 30. Justo después de realizar la acción Atacar o Magia, puedes teletransportarte hasta {{distance:30ft}} a un espacio desocupado que puedas ver."
+  },
+  "Boon of Fate": {
+    "name": "Don del Destino",
+    "description": "Aumenta una puntuación de característica en 1, hasta un máximo de 30. Cuando tú o una criatura a un máximo de {{distance:60ft}} tenga éxito o falle en una Prueba de D20, tira 2d4 y aplica el total como bonificador o penalizador a la tirada. Recuperas el uso cuando tiras Iniciativa o terminas un Descanso Corto o Largo."
+  },
+  "Boon of Irresistible Offense": {
+    "name": "Don de la Ofensiva Irresistible",
+    "description": "Aumenta Fuerza o Destreza en 1, hasta un máximo de 30. Tu daño contundente, perforante y cortante ignora la Resistencia. Si obtienes un 20 natural en una tirada de ataque, infliges daño adicional del mismo tipo que el ataque igual a la puntuación de característica aumentada por este talento."
+  },
+  "Boon of Spell Recall": {
+    "name": "Don del Recuerdo de Conjuros",
+    "description": "Aumenta Inteligencia, Sabiduría o Carisma en 1, hasta un máximo de 30. Siempre que lances un conjuro con un espacio de nivel 1 a 4, tira 1d4; si el resultado coincide con el nivel del espacio, este no se gasta."
+  },
+  "Boon of the Night Spirit": {
+    "name": "Don del Espíritu Nocturno",
+    "description": "Aumenta una puntuación de característica en 1, hasta un máximo de 30. En Luz Tenue u Oscuridad, puedes volverte Invisible como Acción Adicional hasta que realices una acción, Acción Adicional o Reacción. En esas condiciones de iluminación, tienes Resistencia a todo el daño salvo el psíquico y el radiante."
+  },
+  "Boon of Truesight": {
+    "name": "Don de la Visión Verdadera",
+    "description": "Aumenta una puntuación de característica en 1, hasta un máximo de 30. Obtienes Visión Verdadera hasta {{distance:60ft}}."
+  },
+  "Crafter": {
+    "name": "Artesano",
+    "description": "Obtienes competencia con tres herramientas de artesano distintas de la lista de Fabricación rápida. Los objetos no mágicos que compras te cuestan un 20% menos. Al terminar un Descanso Largo, puedes usar una de esas herramientas para fabricar una pieza de equipo sencilla asociada, como una escalera, pala o lámpara; se deshace cuando terminas tu siguiente Descanso Largo."
+  },
+  "Healer": {
+    "name": "Sanador",
+    "description": "Con un equipo de sanador, usa la acción Utilizar y gasta un uso del equipo para atender a una criatura a {{distance:5ft}} o menos. Puede gastar un Dado de Golpe; tú lo tiras y la criatura recupera tantos Puntos de Golpe como el resultado más tu Bonificador por Competencia. Siempre que tires dados para recuperar Puntos de Golpe con un conjuro o esta dote, puedes repetir cualquier dado cuyo resultado sea 1 y debes usar el nuevo resultado."
+  },
+  "Lucky": {
+    "name": "Afortunado",
+    "description": "Tienes tantos Puntos de suerte como tu Bonificador por Competencia y los recuperas todos al terminar un Descanso Largo. Gasta uno para tener Ventaja en una Prueba de D20 o imponer Desventaja a una tirada de ataque realizada contra ti."
+  },
+  "Musician": {
+    "name": "Músico",
+    "description": "Obtienes competencia con tres instrumentos musicales a tu elección. Al terminar un Descanso Corto o Largo, puedes tocar uno de ellos y otorgar Inspiración Heroica a aliados que oigan la canción, hasta un número igual a tu Bonificador por Competencia."
+  },
+  "Tavern Brawler": {
+    "name": "Luchador de taberna",
+    "description": "Tu Golpe sin Armas puede causar daño Contundente igual a 1d4 + tu modificador de Fuerza. Puedes repetir un resultado de 1 en ese dado y debes usar el nuevo resultado. Tienes competencia con armas improvisadas. Una vez por turno, al impactar a una criatura con un Golpe sin Armas como parte de la acción Atacar, también puedes empujarla {{distance:5ft}} en línea recta alejándola de ti."
+  },
+  "Tough": {
+    "name": "Duro",
+    "description": "Tu máximo de Puntos de Golpe aumenta en el doble de tu nivel de personaje al obtener esta dote y en 2 más cada vez que ganes otro nivel de personaje."
+  },
+  "Blind Fighting": {
+    "name": "Combate a ciegas",
+    "description": "Tienes Vista ciega con un alcance de {{distance:10ft}}."
+  },
+  "Dueling": {
+    "name": "Duelo",
+    "description": "Mientras empuñes un arma Cuerpo a Cuerpo en una mano y ninguna otra arma, obtienes un bonificador de +2 a las tiradas de daño con esa arma."
+  },
+  "Interception": {
+    "name": "Intercepción",
+    "description": "Cuando una criatura que puedes ver impacta, mediante una tirada de ataque, a otra criatura a {{distance:5ft}} o menos de ti, puedes usar una Reacción para reducir el daño que recibe el objetivo en 1d10 + tu Bonificador por Competencia. Debes empuñar un Escudo o un arma Sencilla o Marcial."
+  },
+  "Protection": {
+    "name": "Protección",
+    "description": "Mientras empuñes un Escudo, cuando una criatura que puedes ver ataca a un objetivo distinto de ti a {{distance:5ft}} o menos de ti, puedes usar una Reacción para imponer Desventaja a esa tirada de ataque y a todas las demás contra el objetivo hasta el inicio de tu siguiente turno, siempre que permanezcas a {{distance:5ft}} o menos de él."
+  },
+  "Thrown Weapon Fighting": {
+    "name": "Combate con Armas Arrojadizas",
+    "description": "Cuando impactes con una tirada de ataque a distancia usando un arma con la propiedad Arrojadiza, obtienes un bonificador de +2 a la tirada de daño."
+  },
+  "Unarmed Fighting": {
+    "name": "Combate sin armas",
+    "description": "Cuando impactes con un Golpe sin Armas, puedes infligir daño Contundente igual a 1d6 + tu modificador de Fuerza en lugar del daño normal, o 1d8 + tu modificador de Fuerza si no empuñas armas ni Escudo al atacar. Al inicio de cada uno de tus turnos, puedes infligir 1d4 de daño Contundente a una criatura que tengas Agarrada."
+  },
+  "Actor": {
+    "name": "Actor",
+    "description": "Aumenta Carisma en 1, hasta un máximo de 20. Mientras estés disfrazado de una persona real o ficticia, tienes Ventaja en las pruebas de Carisma (Engaño o Interpretación) para hacerte pasar por ella. Puedes imitar el habla o los sonidos de una criatura que hayas escuchado durante al menos 1 minuto; quien te escuche puede detectar la imitación con una prueba de Sabiduría (Perspicacia) contra una CD de 8 + tu modificador de Carisma + tu Bonificador por Competencia."
+  },
+  "Athlete": {
+    "name": "Atleta",
+    "description": "Aumenta Fuerza o Destreza en 1, hasta un máximo de 20. Obtienes una velocidad de Trepar igual a tu Velocidad. Levantarte del estado Derribado solo te cuesta {{distance:5ft}} de movimiento, y puedes realizar un salto de longitud o de altura con carrerilla tras moverte solo {{distance:5ft}}."
+  },
+  "Charger": {
+    "name": "Embestida",
+    "description": "Aumenta Fuerza o Destreza en 1, hasta un máximo de 20. Cuando realizas la acción de Correr, tu Velocidad aumenta en {{distance:10ft}} para esa acción. Una vez por turno, si te mueves al menos {{distance:10ft}} en línea recta hacia un objetivo y luego lo impactas con un ataque cuerpo a cuerpo como parte de la acción de Atacar, elige entre infligir 1d8 de daño adicional o, si no te supera en más de una categoría de tamaño, empujarlo hasta {{distance:10ft}} alejándolo de ti."
+  },
+  "Chef": {
+    "name": "Chef",
+    "description": "Aumenta Constitución o Sabiduría en 1, hasta un máximo de 20, y obtén competencia con Utensilios de cocina. Durante un Descanso Corto, puedes cocinar para un número de criaturas de hasta 4 + tu Bonificador por Competencia; cada una que gaste Dados de Golpe durante ese descanso recupera 1d8 Puntos de Golpe adicionales. Con 1 hora de trabajo o al terminar un Descanso Largo, puedes preparar una cantidad de tentempiés igual a tu Bonificador por Competencia, que duran 8 horas; una criatura puede comerse uno como Acción Adicional para obtener Puntos de Golpe Temporales iguales a tu Bonificador por Competencia."
+  },
+  "Crossbow Expert": {
+    "name": "Experto en ballestas",
+    "description": "Aumenta Destreza en 1, hasta un máximo de 20. Ignoras la propiedad Recarga de las ballestas y puedes cargarlas sin una mano libre. Estar a {{distance:5ft}} o menos de un enemigo no te impone Desventaja en las tiradas de ataque con ballestas. Cuando realizas el ataque adicional de la propiedad Ligera con una Ballesta de Mano, añades tu modificador de característica al daño si aún no lo hacías."
+  },
+  "Crusher": {
+    "name": "Aplastador",
+    "description": "Aumenta Fuerza o Constitución en 1, hasta un máximo de 20. Una vez por turno, cuando impactas a una criatura y le infliges daño Contundente, puedes moverla {{distance:5ft}} a un espacio desocupado, siempre que no te supere en más de una categoría de tamaño. Cuando consigues un Impacto Crítico que inflige daño Contundente, las tiradas de ataque contra esa criatura tienen Ventaja hasta el inicio de tu siguiente turno."
+  },
+  "Defensive Duelist": {
+    "name": "Duelista defensivo",
+    "description": "Aumenta Destreza en 1, hasta un máximo de 20. Mientras empuñes un arma con la propiedad Sutil, cuando una criatura te impacte con un ataque cuerpo a cuerpo, puedes usar una Reacción para añadir tu Bonificador por Competencia a tu Clase de Armadura, lo que podría hacer que el ataque falle. El bonificador se aplica contra los ataques cuerpo a cuerpo hasta el inicio de tu siguiente turno."
+  },
+  "Dual Wielder": {
+    "name": "Combate con dos armas",
+    "description": "Aumenta Fuerza o Destreza en 1, hasta un máximo de 20. Cuando realizas la acción de Atacar y atacas con un arma Ligera, puedes realizar un ataque adicional como Acción Adicional más tarde en ese turno con otra arma cuerpo a cuerpo que no tenga la propiedad A Dos Manos; no añades tu modificador de característica al daño de ese ataque, salvo que sea negativo. Puedes desenvainar o guardar dos de estas armas cuando pudieras desenvainar o guardar una."
+  },
+  "Durable": {
+    "name": "Duradero",
+    "description": "Aumenta Constitución en 1, hasta un máximo de 20. Tienes Ventaja en las Tiradas de Salvación contra Muerte. Como Acción Adicional, puedes gastar un Dado de Golpe, tirarlo y recuperar esa cantidad de Puntos de Golpe."
+  },
+  "Elemental Adept": {
+    "name": "Adepto elemental",
+    "description": "Aumenta Inteligencia, Sabiduría o Carisma en 1, hasta un máximo de 20. Elige Ácido, Frío, Fuego, Relámpago o Trueno. Tus conjuros ignoran la Resistencia a ese tipo de daño y, cuando tiras daño de ese tipo para un conjuro, puedes tratar cualquier resultado de 1 en un dado de daño como un 2. Puedes elegir esta dote más de una vez, escogiendo un tipo de daño distinto cada vez."
+  },
+  "Fey Touched": {
+    "name": "Tocado por las hadas",
+    "description": "Aumenta Inteligencia, Sabiduría o Carisma en 1, hasta un máximo de 20. Siempre tienes preparados Paso brumoso y un conjuro de nivel 1 de Adivinación o Encantamiento de tu elección. Puedes lanzar cada uno una vez sin gastar un espacio de conjuro, recuperando ese uso al terminar un Descanso Largo, y también puedes lanzarlos con espacios de conjuro. La característica aumentada por esta dote es tu característica de lanzamiento de conjuros para ellos."
+  },
+  "Great Weapon Master": {
+    "name": "Gran maestro de armas",
+    "description": "Aumenta Fuerza en 1, hasta un máximo de 20. Cuando impactas a una criatura con un arma Pesada como parte de la acción de Atacar, el ataque inflige daño adicional igual a tu Bonificador por Competencia. Inmediatamente después de conseguir un Impacto Crítico con un arma cuerpo a cuerpo o de reducir a una criatura a 0 Puntos de Golpe con ella, puedes realizar un ataque con la misma arma como Acción Adicional."
+  },
+  "Heavily Armored": {
+    "name": "Entrenamiento con armaduras pesadas",
+    "description": "Aumenta Constitución o Fuerza en 1, hasta un máximo de 20. Obtienes entrenamiento con armaduras Pesadas."
+  },
+  "Heavy Armor Master": {
+    "name": "Maestro de armaduras pesadas",
+    "description": "Aumenta Constitución o Fuerza en 1, hasta un máximo de 20. Mientras lleves una armadura Pesada, el daño Contundente, Perforante y Cortante de un ataque que te impacte se reduce en una cantidad igual a tu Bonificador por Competencia."
+  },
+  "Inspiring Leader": {
+    "name": "Líder inspirador",
+    "description": "Aumenta Sabiduría o Carisma en 1, hasta un máximo de 20. Cuando terminas un Descanso Corto o Largo, puedes realizar una actuación inspiradora: hasta seis aliados, entre los que puedes incluirte, a {{distance:30ft}} o menos que la presencien obtienen Puntos de Golpe Temporales iguales a tu nivel de personaje + el modificador de la característica aumentada por esta dote."
+  },
+  "Keen Mind": {
+    "name": "Mente aguda",
+    "description": "Aumenta Inteligencia en 1, hasta un máximo de 20. Elige Arcanos, Historia, Investigación, Naturaleza o Religión: obtienes competencia en esa habilidad, o Pericia si ya tienes competencia en ella. Puedes realizar la acción de Estudiar como Acción Adicional."
+  },
+  "Lightly Armored": {
+    "name": "Entrenamiento con armaduras ligeras",
+    "description": "Aumenta Fuerza o Destreza en 1, hasta un máximo de 20. Obtienes entrenamiento con armaduras Ligeras y Escudos."
+  },
+  "Mage Slayer": {
+    "name": "Asesino de magos",
+    "description": "Aumenta Fuerza o Destreza en 1, hasta un máximo de 20. Cuando infliges daño a una criatura que esté concentrándose, tiene Desventaja en la tirada de salvación para mantener la Concentración. Cuando fallas una tirada de salvación de Inteligencia, Sabiduría o Carisma, puedes superarla en su lugar; una vez que uses este beneficio, no puedes volver a usarlo hasta terminar un Descanso Corto o Largo."
+  },
+  "Martial Weapon Training": {
+    "name": "Entrenamiento con armas marciales",
+    "description": "Aumenta Fuerza o Destreza en 1, hasta un máximo de 20. Obtienes competencia con armas Marciales."
+  },
+  "Medium Armor Master": {
+    "name": "Maestro de armaduras medias",
+    "description": "Aumenta Fuerza o Destreza en 1, hasta un máximo de 20. Mientras lleves una armadura Media, puedes añadir hasta 3, en lugar de 2, a tu Clase de Armadura por Destreza, si tu Destreza es de 16 o más."
+  },
+  "Moderately Armored": {
+    "name": "Entrenamiento con armaduras medias",
+    "description": "Aumenta Fuerza o Destreza en 1, hasta un máximo de 20. Obtienes entrenamiento con armaduras Medias."
+  },
+  "Mounted Combatant": {
+    "name": "Combatiente montado",
+    "description": "Aumenta Fuerza, Destreza o Sabiduría en 1, hasta un máximo de 20. Mientras estés montado, tienes Ventaja en las tiradas de ataque contra una criatura que no esté montada, se encuentre a {{distance:5ft}} o menos de tu montura y sea al menos una categoría de tamaño menor que ella. Si tu montura realiza una tirada de salvación de Destreza para recibir solo la mitad del daño, no recibe daño si la supera y recibe la mitad si la falla, mientras la cabalgues y ninguno de los dos esté Incapacitado. Mientras estés montado y no estés Incapacitado, puedes hacer que un ataque que impacte a tu montura te impacte a ti en su lugar."
+  },
+  "Observant": {
+    "name": "Observador",
+    "description": "Aumenta Inteligencia o Sabiduría en 1, hasta un máximo de 20. Elige Perspicacia, Investigación o Percepción: obtienes competencia en esa habilidad, o Pericia si ya tienes competencia en ella. Puedes realizar la acción de Buscar como Acción Adicional."
+  },
+  "Piercer": {
+    "name": "Perforador",
+    "description": "Aumenta Fuerza o Destreza en 1, hasta un máximo de 20. Una vez por turno, cuando impactas a una criatura con un ataque que inflige daño Perforante, puedes volver a tirar uno de sus dados de daño y debes usar el nuevo resultado. Cuando consigues un Impacto Crítico que inflige daño Perforante, tiras un dado de daño adicional para el daño Perforante extra."
+  },
+  "Poisoner": {
+    "name": "Envenenador",
+    "description": "Aumenta Destreza o Inteligencia en 1, hasta un máximo de 20, y obtén competencia con Kit de envenenador. El daño de Veneno que infliges ignora la Resistencia al daño de Veneno. Con 1 hora de trabajo y 50 PO en materiales, puedes preparar una cantidad de dosis de veneno igual a tu Bonificador por Competencia. Como Acción Adicional, puedes recubrir un arma o munición con una dosis durante 1 minuto o hasta que inflija daño; una criatura a la que impacte realiza una tirada de salvación de Constitución contra una CD de 8 + el modificador de la característica aumentada por esta dote + tu Bonificador por Competencia y, si la falla, recibe 2d8 de daño de Veneno y queda Envenenada hasta el final de tu siguiente turno."
+  },
+  "Polearm Master": {
+    "name": "Maestro de armas de asta",
+    "description": "Aumenta Fuerza o Destreza en 1, hasta un máximo de 20. Inmediatamente después de realizar la acción de Atacar con un Bastón, una Lanza o un arma con las propiedades Pesada y Alcance, puedes realizar un ataque como Acción Adicional con el extremo opuesto del arma, que inflige daño Contundente con un dado de daño d4. Mientras empuñes una de estas armas, puedes usar una Reacción para realizar un ataque cuerpo a cuerpo contra una criatura que entre en tu alcance."
+  },
+  "Resilient": {
+    "name": "Resiliente",
+    "description": "Aumenta en 1 una puntuación de característica en la que no tengas competencia en tiradas de salvación, hasta un máximo de 20. Obtienes competencia en las tiradas de salvación de esa característica."
+  },
+  "Ritual Caster": {
+    "name": "Conjurador ritual",
+    "description": "Aumenta Inteligencia, Sabiduría o Carisma en 1, hasta un máximo de 20. Elige una cantidad de conjuros de nivel 1 con la etiqueta Ritual igual a tu Bonificador por Competencia; siempre los tienes preparados y puedes lanzarlos con cualquier espacio de conjuro que tengas, usando la característica aumentada por esta dote. Cada vez que tu Bonificador por Competencia aumenta, puedes añadir otro conjuro de ese tipo. Una vez por Descanso Largo, puedes lanzar un conjuro Ritual preparado con su tiempo de lanzamiento normal sin gastar un espacio de conjuro."
+  },
+  "Sentinel": {
+    "name": "Centinela",
+    "description": "Aumenta Fuerza o Destreza en 1, hasta un máximo de 20. Inmediatamente después de que una criatura a {{distance:5ft}} o menos de ti realice la acción de Destrabarse o impacte con un ataque a un objetivo distinto de ti, puedes realizar un Ataque de Oportunidad contra ella. Cuando impactas a una criatura con un Ataque de Oportunidad, su Velocidad pasa a ser 0 durante el resto del turno actual."
+  },
+  "Shadow Touched": {
+    "name": "Tocado por las sombras",
+    "description": "Aumenta Inteligencia, Sabiduría o Carisma en 1, hasta un máximo de 20. Siempre tienes preparados Invisibilidad y un conjuro de nivel 1 de Ilusión o Nigromancia de tu elección. Puedes lanzar cada uno una vez sin gastar un espacio de conjuro, recuperando ese uso al terminar un Descanso Largo, y también puedes lanzarlos con espacios de conjuro. La característica aumentada por esta dote es tu característica de lanzamiento de conjuros para ellos."
+  },
+  "Sharpshooter": {
+    "name": "Tirador de primera",
+    "description": "Aumenta Destreza en 1, hasta un máximo de 20. Tus ataques con armas a distancia ignoran la Cobertura Media y la Cobertura de Tres Cuartos. Estar a {{distance:5ft}} o menos de un enemigo no te impone Desventaja en las tiradas de ataque con armas a distancia, y atacar a alcance largo tampoco te impone Desventaja en ellas."
+  },
+  "Shield Master": {
+    "name": "Maestro del escudo",
+    "description": "Aumenta Fuerza en 1, hasta un máximo de 20. Una vez por turno, cuando impactas a una criatura a {{distance:5ft}} o menos con un ataque cuerpo a cuerpo como parte de la acción de Atacar, puedes golpearla con tu Escudo: realiza una tirada de salvación de Fuerza contra una CD de 8 + tu modificador de Fuerza + tu Bonificador por Competencia o es empujada {{distance:5ft}} o queda Derribada, a tu elección. Mientras empuñes un Escudo, si un efecto te permite realizar una tirada de salvación de Destreza para recibir la mitad del daño, puedes usar una Reacción para no recibir daño si la superas."
+  },
+  "Skill Expert": {
+    "name": "Experto en habilidades",
+    "description": "Aumenta una puntuación de característica de tu elección en 1, hasta un máximo de 20. Obtienes competencia en una habilidad de tu elección y Pericia en una habilidad en la que tengas competencia, pero aún no tengas Pericia."
+  },
+  "Skulker": {
+    "name": "Merodeador",
+    "description": "Aumenta Destreza en 1, hasta un máximo de 20. Tienes Visión Ciega con un alcance de {{distance:10ft}}. Tienes Ventaja en las pruebas de Destreza (Sigilo) realizadas como parte de la acción de Esconderse durante el combate. Si realizas una tirada de ataque mientras estás escondido y fallas, el ataque no revela tu ubicación."
+  },
+  "Slasher": {
+    "name": "Rebanador",
+    "description": "Aumenta Fuerza o Destreza en 1, hasta un máximo de 20. Una vez por turno, cuando impactas a una criatura con un ataque que inflige daño Cortante, puedes reducir su Velocidad en {{distance:10ft}} hasta el inicio de tu siguiente turno. Cuando consigues un Impacto Crítico que inflige daño Cortante, el objetivo tiene Desventaja en las tiradas de ataque hasta el inicio de tu siguiente turno."
+  },
+  "Speedy": {
+    "name": "Veloz",
+    "description": "Aumenta Destreza o Constitución en 1, hasta un máximo de 20. Tu Velocidad aumenta en {{distance:10ft}}. Cuando realizas la acción de Correr en tu turno, el Terreno Difícil no te cuesta movimiento adicional durante el resto de ese turno. Los Ataques de Oportunidad contra ti tienen Desventaja."
+  },
+  "Spell Sniper": {
+    "name": "Francotirador de conjuros",
+    "description": "Aumenta Inteligencia, Sabiduría o Carisma en 1, hasta un máximo de 20. Tus ataques de conjuro ignoran la Cobertura Media y la Cobertura de Tres Cuartos, y estar a {{distance:5ft}} o menos de un enemigo no te impone Desventaja en las tiradas de ataque de conjuro. Un conjuro con un alcance de al menos {{distance:10ft}} que requiera una tirada de ataque aumenta su alcance en {{distance:60ft}}."
+  },
+  "Telekinetic": {
+    "name": "Telequinético",
+    "description": "Aumenta Inteligencia, Sabiduría o Carisma en 1, hasta un máximo de 20. Aprendes Mano de mago y puedes lanzarlo sin componentes Verbales ni Somáticos; puedes hacer que la mano sea Invisible, y tanto el alcance del conjuro como la distancia máxima a la que la mano puede estar de ti aumentan en {{distance:30ft}} cada uno. Como Acción Adicional, puedes empujar a una criatura que puedas ver a {{distance:30ft}} o menos: realiza una tirada de salvación de Fuerza contra una CD de 8 + el modificador de la característica aumentada por esta dote + tu Bonificador por Competencia o es desplazada {{distance:5ft}} hacia ti o en dirección contraria. La característica aumentada es tu característica de lanzamiento de conjuros para esta dote."
+  },
+  "Telepathic": {
+    "name": "Telepático",
+    "description": "Aumenta Inteligencia, Sabiduría o Carisma en 1, hasta un máximo de 20. Puedes hablar telepáticamente con cualquier criatura que puedas ver a {{distance:60ft}} o menos; solo te entiende si conoce el idioma que usas y no puede responder telepáticamente. Siempre tienes preparado Detectar pensamientos y puedes lanzarlo una vez sin espacio de conjuro ni componentes, recuperando ese uso al terminar un Descanso Largo; también puedes lanzarlo con espacios de conjuro. La característica aumentada por esta dote es tu característica de lanzamiento de conjuros para él."
+  },
+  "War Caster": {
+    "name": "Conjurador de guerra",
+    "description": "Aumenta Inteligencia, Sabiduría o Carisma en 1, hasta un máximo de 20. Tienes Ventaja en las tiradas de salvación de Constitución para mantener la Concentración. Cuando una criatura provoca un Ataque de Oportunidad tuyo al salir de tu alcance, puedes usar una Reacción para lanzar un conjuro sobre ella en lugar del ataque, siempre que el conjuro tenga un tiempo de lanzamiento de una acción y solo tenga como objetivo a esa criatura. Puedes realizar los componentes Somáticos de los conjuros mientras empuñas armas o un Escudo."
+  },
+  "Weapon Master": {
+    "name": "Maestro de armas",
+    "description": "Aumenta Fuerza o Destreza en 1, hasta un máximo de 20. Puedes usar la propiedad de maestría de un tipo de arma Sencilla o Marcial de tu elección con el que tengas competencia. Cada vez que termines un Descanso Largo, puedes cambiar el tipo de arma."
+  },
+  "Boon of Energy Resistance": {
+    "name": "Don de resistencia a la energía",
+    "description": "Aumenta una puntuación de característica en 1, hasta un máximo de 30. Tienes Resistencia a dos tipos de daño de tu elección entre Ácido, Frío, Fuego, Relámpago, Necrótico, Veneno, Psíquico, Radiante y Trueno; puedes cambiarlos cada vez que termines un Descanso Largo. Cuando recibes daño de uno de esos tipos, puedes usar una Reacción para dirigir daño del mismo tipo a otra criatura que puedas ver a {{distance:60ft}} o menos y que no esté tras una Cobertura Total: realiza una tirada de salvación de Destreza contra una CD de 8 + tu modificador de Constitución + tu Bonificador por Competencia y, si la falla, recibe 2d12 + tu modificador de Constitución de daño de ese tipo."
+  },
+  "Boon of Fortitude": {
+    "name": "Don de fortaleza",
+    "description": "Aumenta una puntuación de característica en 1, hasta un máximo de 30. Tu máximo de Puntos de Golpe aumenta en 40. Cada vez que recuperas Puntos de Golpe, puedes recuperar Puntos de Golpe adicionales iguales a tu modificador de Constitución; una vez que uses este beneficio, no puedes volver a usarlo hasta el inicio de tu siguiente turno."
+  },
+  "Boon of Recovery": {
+    "name": "Don de recuperación",
+    "description": "Aumenta una puntuación de característica en 1, hasta un máximo de 30. Cuando fueras a quedar reducido a 0 Puntos de Golpe, puedes quedarte con 1 Punto de Golpe en su lugar y recuperar Puntos de Golpe iguales a la mitad de tu máximo de Puntos de Golpe; una vez que uses este beneficio, no puedes volver a usarlo hasta terminar un Descanso Largo. También tienes una reserva de diez d10: como Acción Adicional, puedes gastar cualquier cantidad de ellos, tirarlos y recuperar Puntos de Golpe iguales al total. Recuperas todos los dados gastados al terminar un Descanso Largo."
+  },
+  "Boon of Skill": {
+    "name": "Don de habilidad",
+    "description": "Aumenta una puntuación de característica en 1, hasta un máximo de 30. Obtienes competencia en todas las habilidades y Pericia en una habilidad de tu elección en la que aún no tengas Pericia."
+  },
+  "Boon of Speed": {
+    "name": "Don de velocidad",
+    "description": "Aumenta una puntuación de característica en 1, hasta un máximo de 30. Como Acción Adicional, puedes realizar la acción de Destrabarse, que también pone fin al estado Agarrado que te afecte. Tu Velocidad aumenta en {{distance:30ft}}."
+  }
+}

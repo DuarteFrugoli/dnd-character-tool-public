@@ -1,0 +1,1086 @@
+{
+  "Barbarian": {
+    "Path of the Berserker": {
+      "Frenzy": {
+        "name": "Çılgınlık",
+        "description": "Öfkeliyken Gözü Kara Saldırı kullanırsan, turunda Güce dayalı saldırıyla vurduğun ilk hedef, Öfke Hasarı bonusun kadar d6 ek hasar alır. Hasar türü saldırınınkiyle aynıdır."
+      },
+      "Mindless Rage": {
+        "name": "Akılsız Öfke",
+        "description": "Öfkeliyken Büyülenmiş ve Korkmuş durumlarına bağışıksın. Öfkeye girmek üzerindeki bu durumlardan birini sona erdirir."
+      },
+      "Retaliation": {
+        "name": "Misilleme",
+        "description": "{{distance:5ft}} içindeki bir yaratık sana hasar verdiğinde Tepki kullanarak ona bir silah veya Silahsız Vuruşla yakın dövüş saldırısı yapabilirsin."
+      },
+      "Intimidating Presence": {
+        "name": "Korkutucu Varlık",
+        "description": "Bonus Eylemle {{distance:30ft|lik}} Yayılımındaki seçtiğin yaratıklar Bilgelik kurtarma atışı yapar (SG 8 + Güç değiştiricisi + Yeterlilik Bonusu), başarısız olanlar 1 dakika Korkmuş olur; her turun sonunda yeniden denerler. Uzun Dinlenme başına bir kez veya kullanımı yenilemek için bir Öfke kullanımı harca."
+      }
+    },
+    "Path of the Wild Heart": {
+      "Animal Speaker": {
+        "name": "Hayvanlarla Konuşan",
+        "description": "Bilgelik kullanarak Hayvan Duyuları ve Hayvanlarla Konuşma büyülerini ritüel olarak yap."
+      },
+      "Rage of the Wilds": {
+        "name": "Yabanın Öfkesi",
+        "description": "Her Öfkeye girişinde direnç, hareketlilik veya müttefik saldırılarına yarar sağlamak için Ayı, Kartal ya da Kurt seç."
+      },
+      "Aspect of the Wilds": {
+        "name": "Yabanın Sureti",
+        "description": "Algını, tırmanmanı veya yüzmeni geliştirmek için Uzun Dinlenmeden sonra Baykuş, Panter ya da Somon seç."
+      },
+      "Nature Speaker": {
+        "name": "Doğayla Konuşan",
+        "description": "Bilgelik kullanarak Doğayla İletişim büyüsünü ritüel olarak yap."
+      },
+      "Power of the Wilds": {
+        "name": "Yabanın Gücü",
+        "description": "Öfkeye girerken uçuş, koruma veya düşmanları Yere Düşürme için Şahin, Aslan ya da Koç seç."
+      }
+    },
+    "Path of the World Tree": {
+      "Vitality of the Tree": {
+        "name": "Ağacın Canlılığı",
+        "description": "Öfkeye girmek Geçici Can Puanı verir; Öfke sırasında yakındaki müttefiklerle geçici canlılığı paylaş."
+      },
+      "Branches of the Tree": {
+        "name": "Ağacın Dalları",
+        "description": "Öfkeliyken Tepki kullanarak yakındaki bir yaratığı yanına ışınla ve koşullar uygunsa hareketini durdur."
+      },
+      "Battering Roots": {
+        "name": "Ezici Kökler",
+        "description": "Ağır veya Çok Yönlü Yakın Dövüş silahlarının erişimi artar ve İtme veya Devirme ustalığı eklenebilir."
+      },
+      "Travel Along the Tree": {
+        "name": "Ağaç Boyunca Yolculuk",
+        "description": "Öfke sırasında ışınlan; daha uzun bir yolculukla yakındaki istekli yoldaşları da yanında götürebilirsin."
+      }
+    },
+    "Path of the Zealot": {
+      "Divine Fury": {
+        "name": "İlahi Hiddet",
+        "description": "Öfkeliyken her tur ilk silah veya Silahsız Darbe isabetin ek Işın ya da Nekrotik hasar verir."
+      },
+      "Warrior of the Gods": {
+        "name": "Tanrıların Savaşçısı",
+        "description": "Bonus Eylemle iyileşme zarları harcayarak Can Puanı yenile; zar havuzu Uzun Dinlenmeden sonra yenilenir."
+      },
+      "Fanatical Focus": {
+        "name": "Bağnaz Odak",
+        "description": "Öfke başına bir kez başarısız bir kurtarma atışını yeniden at ve Öfke Hasarı bonusunu ekle."
+      },
+      "Zealous Presence": {
+        "name": "Coşkulu Varlık",
+        "description": "Bonus Eylem, yakındaki müttefiklere sonraki turuna kadar saldırı ve kurtarma atışlarında Avantaj verir."
+      },
+      "Rage of the Gods": {
+        "name": "Tanrıların Öfkesi",
+        "description": "Bir Öfkeyi uçuş ve dirençlerle güçlendir; düşmek üzere olan bir müttefiki kurtarmak için Öfke harca."
+      }
+    }
+  },
+  "Bard": {
+    "College of Lore": {
+      "Bonus Proficiencies": {
+        "name": "Ek Yeterlilikler",
+        "description": "Seçtiğin üç beceride yeterlilik kazan."
+      },
+      "Cutting Words": {
+        "name": "Keskin Sözler",
+        "description": "{{distance:60ft}} içindeki görebildiğin bir yaratık hasar attığında veya nitelik kontrolü ya da saldırı atışında başarılı olduğunda Tepki ve bir Ozan İlhamı kullan. İlham zarını atıp sonuçtan çıkar; başarıyı başarısızlığa çevirebilirsin."
+      },
+      "Magical Discoveries": {
+        "name": "Büyülü Keşifler",
+        "description": "Rahip, Druid veya Büyücü listelerinden yapabildiğin seviyelerde iki basit büyü ya da büyü seç. Her zaman hazırdırlar. Her Ozan seviyesi kazandığında birini uygun başka büyüyle değiştirebilirsin."
+      },
+      "Peerless Skill": {
+        "name": "Eşsiz Beceri",
+        "description": "Bir nitelik kontrolü veya saldırı atışında başarısız olduğunda Ozan İlhamı harcayıp zarını d20'ye ekle; başarılı olabilirsin. Yine başarısız olursan kullanım harcanmaz."
+      }
+    },
+    "College of Dance": {
+      "Dazzling Footwork": {
+        "name": "Göz Kamaştıran Ayak Oyunları",
+        "description": "Zırhsız savunma, dansla ilgili yetkinlik yararları ve Ozan İlhamıyla güçlenen Silahsız Darbeler kazan."
+      },
+      "Inspiring Movement": {
+        "name": "İlham Veren Hareket",
+        "description": "Tepki olarak Ozan İlhamı harcayarak kendini ve bir müttefiki Fırsat Saldırıları tetiklemeden hareket ettir."
+      },
+      "Tandem Footwork": {
+        "name": "Eşli Ayak Oyunları",
+        "description": "Girişim atarken Ozan İlhamı harcayarak yakındaki müttefiklerin Girişimini artır."
+      },
+      "Leading Evasion": {
+        "name": "Yol Gösteren Sıyrılış",
+        "description": "Başarılı Çeviklik kurtarma atışları hasarı önler; yakındaki yoldaşlar bu korumayı paylaşabilir."
+      }
+    },
+    "College of Glamour": {
+      "Beguiling Magic": {
+        "name": "Büyüleyici Sihir",
+        "description": "Efsun ve İllüzyon büyüleri bir tanığı Büyülenmiş veya Korkmuş yapabilir; Kişiyi Büyüleme ve Ayna Görüntüsü kazan."
+      },
+      "Mantle of Inspiration": {
+        "name": "İlham Örtüsü",
+        "description": "Ozan İlhamı harcayarak Geçici Can Puanı ver ve müttefiklerin konum değiştirmesini sağla."
+      },
+      "Mantle of Majesty": {
+        "name": "Haşmet Örtüsü",
+        "description": "Büyülü bir örtü aracılığıyla Emir yap; seviye 3 veya üstü bir büyü yuvası kullanımını yenileyebilir."
+      },
+      "Unbreakable Majesty": {
+        "name": "Sarsılmaz Haşmet",
+        "description": "Sana yönelen saldırıları ıskalatabilen fey haşmetini ortaya çıkar."
+      }
+    },
+    "College of Valor": {
+      "Combat Inspiration": {
+        "name": "Savaş İlhamı",
+        "description": "Ozan İlhamın silah hasarını veya Zırh Sınıfını artırabilir."
+      },
+      "Martial Training": {
+        "name": "Savaş Eğitimi",
+        "description": "Askerî silah yetkinliği, Orta zırh ve Kalkan eğitimi kazan; silahlar büyü odağı olabilir."
+      },
+      "Extra Attack": {
+        "name": "Ek Saldırı",
+        "description": "İki kez saldır; bir saldırıyı yapım süresi bir eylem olan bir numarayla değiştirebilirsin."
+      },
+      "Battle Magic": {
+        "name": "Savaş Büyüsü",
+        "description": "Yapım süresi bir eylem olan bir büyüden sonra Bonus Eylemle bir silah saldırısı yap."
+      }
+    }
+  },
+  "Cleric": {
+    "Life Domain": {
+      "Disciple of Life": {
+        "name": "Yaşam Müridi",
+        "description": "Büyü yuvasıyla yaptığın bir büyü Can Puanı yenilerse, hedef büyüyü yaptığın turda 2 + yuva seviyesi kadar ek Can Puanı kazanır."
+      },
+      "Life Domain Spells": {
+        "name": "Yaşam Alanı Büyüleri",
+        "description": "Her zaman hazır: seviye 3 Yardım, Kutsama, Yaraları İyileştir, Küçük Onarım; seviye 5 Toplu İyileştirici Söz, Diriltme; seviye 7 Yaşam Aurası, Ölüm Koruması; seviye 9 Büyük Onarım, Toplu Yaraları İyileştir."
+      },
+      "Preserve Life": {
+        "name": "Yaşamı Koru",
+        "description": "Büyü eylemiyle Kutsal Güç Aktarmayı harcayarak Rahip seviyenin 5 katı toplam Can Puanını {{distance:30ft}} içindeki Yaralı yaratıklara, kendin dahil, paylaştır. Bu yolla hiçbiri azami Can Puanının yarısının üstüne iyileştirilemez."
+      },
+      "Blessed Healer": {
+        "name": "Kutsanmış Şifacı",
+        "description": "Yuva kullanarak kendinden başka birine Can Puanı yenileyen büyü yaptıktan sonra 2 + yuva seviyesi kadar Can Puanı yenile."
+      },
+      "Supreme Healing": {
+        "name": "Yüce Şifa",
+        "description": "Bir büyü veya Kutsal Güç Aktarma Can Puanı yenilemek için zar atacaksa her iyileştirme zarının azami sonucunu kullan."
+      }
+    },
+    "Light Domain": {
+      "Light Domain Spells": {
+        "name": "Işık Alanı Büyüleri",
+        "description": "Alan büyülerin daima hazırdır."
+      },
+      "Warding Flare": {
+        "name": "Koruyucu Parıltı",
+        "description": "Tepkiyle yakındaki bir yaratığa yapılan saldırıya Dezavantaj ver."
+      },
+      "Radiance of the Dawn": {
+        "name": "Şafağın Işıltısı",
+        "description": "İlahi Gücü Yönlendirme harcayarak büyülü karanlığı dağıt ve yakındaki düşmanlara Işın hasarı ver."
+      },
+      "Improved Warding Flare": {
+        "name": "Gelişmiş Koruyucu Parıltı",
+        "description": "Koruyucu Parıltı ayrıca Geçici Can Puanı verir ve Kısa Dinlenmelerde kullanımları yenilenir."
+      },
+      "Corona of Light": {
+        "name": "Işık Tacı",
+        "description": "Ateş, Işın ve Şafağın Işıltısı etkilerine karşı kurtarma atışlarını zayıflatan parlak bir aura oluştur."
+      }
+    },
+    "Trickery Domain": {
+      "Trickery Domain Spells": {
+        "name": "Hile Alanı Büyüleri",
+        "description": "Alan büyülerin daima hazırdır."
+      },
+      "Blessing of the Trickster": {
+        "name": "Düzenbazın Kutsaması",
+        "description": "Sonraki Uzun Dinlenmene kadar kendine veya başka bir yaratığa Gizlilik kontrollerinde Avantaj ver."
+      },
+      "Invoke Duplicity": {
+        "name": "Suret Çağırma",
+        "description": "Bonus Eylemle İlahi Gücü Yönlendirme harcayarak Konsantrasyon gerektirmeyen bir suret oluştur."
+      },
+      "Trickster's Transposition": {
+        "name": "Düzenbazın Yer Değişimi",
+        "description": "Suretini oluştururken veya hareket ettirirken onunla yer değiştir."
+      },
+      "Improved Duplicity": {
+        "name": "Gelişmiş Suret",
+        "description": "Suret, müttefiklerin yakındaki düşmanlara saldırmasını kolaylaştırır ve sona erdiğinde Can Puanı yenileyebilir."
+      }
+    },
+    "War Domain": {
+      "War Domain Spells": {
+        "name": "Savaş Alanı Büyüleri",
+        "description": "Alan büyülerin daima hazırdır."
+      },
+      "War Priest": {
+        "name": "Savaş Rahibi",
+        "description": "Bonus Eylemle bir silah saldırısı veya Silahsız Darbe yap; kullanımlar Kısa veya Uzun Dinlenmelerde yenilenir."
+      },
+      "Guided Strike": {
+        "name": "Güdümlü Darbe",
+        "description": "İlahi Gücü Yönlendirme harcayarak ıskalayan bir saldırı atışına +10 ekle."
+      },
+      "War God's Blessing": {
+        "name": "Savaş Tanrısının Kutsaması",
+        "description": "İlahi Gücü Yönlendirme harcayarak büyü yuvası ve Konsantrasyon olmadan İnanç Kalkanı veya Ruhani Silah yap."
+      },
+      "Avatar of Battle": {
+        "name": "Savaşın Tezahürü",
+        "description": "Ezme, Delme ve Kesme hasarına Direnç kazan."
+      }
+    }
+  },
+  "Druid": {
+    "Circle of the Land": {
+      "Circle of the Land Spells": {
+        "name": "Toprak Çemberi Büyüleri",
+        "description": "Her Uzun Dinlenmeden sonra Kurak, Kutup, Ilıman veya Tropik toprak seç; seviyene kadar olan büyüleri her zaman hazırdır. Kurak: seviye 3 Bulanıklık, Yanan Eller, Ateş Oku; 5 Ateş Topu; 7 Soldurma; 9 Taş Duvar. Kutup: 3 Sis Bulutu, Kişiyi Tut, Don Işını; 5 Sulu Kar Fırtınası; 7 Buz Fırtınası; 9 Soğuk Konisi. Ilıman: 3 Sisli Adım, Şok Tutuşu, Uyku; 5 Şimşek; 7 Hareket Özgürlüğü; 9 Ağaçlar Arası Geçiş. Tropik: 3 Asit Sıçraması, Hastalık Işını, Ağ; 5 Kokuşmuş Bulut; 7 Dönüşüm; 9 Böcek Sürüsü."
+      },
+      "Land's Aid": {
+        "name": "Toprağın Yardımı",
+        "description": "Büyü eylemiyle Vahşi Biçim harcayıp {{distance:60ft}} içinde yarıçapı {{distance:10ft}} olan Küre oluştur. Seçtiğin yaratıklar Dayanıklılık kurtarma atışında başarısızsa 2d6 Nekrotik hasar, başarılıysa yarısını alır; oradaki bir yaratık da 2d6 Can Puanı yeniler. Her ikisi Druid seviyesi 10'da 3d6, 14'te 4d6 olur."
+      },
+      "Natural Recovery": {
+        "name": "Doğal İyileşme",
+        "description": "Uzun Dinlenme başına bir kez, hazırladığın 1+ seviyeli Çember büyüsünü yuvasız yap. Ayrıca Uzun Dinlenme başına bir kez, Kısa Dinlenme sonunda toplam seviyeleri Druid seviyenin yarısını (yukarı yuvarla) aşmayan kullanılmış yuvaları geri al; hiçbiri seviye 6 veya üstü olamaz."
+      },
+      "Nature's Ward": {
+        "name": "Doğanın Koruması",
+        "description": "Zehirlenmiş durumuna bağışıksın ve güncel toprağına göre bir hasar türüne Direncin var: Kurak Ateş, Kutup Soğuk, Ilıman Yıldırım, Tropik Zehir."
+      },
+      "Nature's Sanctuary": {
+        "name": "Doğanın Sığınağı",
+        "description": "Büyü eylemiyle Vahşi Biçim harcayıp {{distance:120ft}} içinde zeminde {{distance:15ft|lik}} bir Küpü 1 dakikalığına oluştur; Etkisiz olursan veya ölürsen biter. İçindeki sen ve müttefiklerin Yarım Siper kazanır; müttefikler Doğanın Koruması Direncini de kazanır. Bonus Eylemle Küpü {{distance:120ft}} içindeki zemine {{distance:60ft|dat}} kadar taşı."
+      }
+    },
+    "Circle of the Moon": {
+      "Circle Forms": {
+        "name": "Çember Biçimleri",
+        "description": "Vahşi Biçim, Druid seviyenin üçe bölümü kadar Zorluk Derecesine, gelişmiş Zırh Sınıfına ve seviyenin üç katı Geçici Can Puanına izin verir."
+      },
+      "Circle of the Moon Spells": {
+        "name": "Ay Çemberi Büyüleri",
+        "description": "Çember büyülerin daima hazırdır ve Vahşi Biçimde yapılabilir."
+      },
+      "Improved Circle Forms": {
+        "name": "Gelişmiş Çember Biçimleri",
+        "description": "Hayvan saldırıları Işın hasarı verebilir; dönüşmüşken Dayanıklılık kurtarma atışlarına Bilgelik değiştiricini ekleyebilirsin."
+      },
+      "Moonlight Step": {
+        "name": "Ay Işığı Adımı",
+        "description": "Bonus Eylemle ışınlan ve bu turdaki sonraki saldırında Avantaj kazan."
+      },
+      "Lunar Form": {
+        "name": "Ay Biçimi",
+        "description": "Hayvan saldırıları tur başına bir kez ek Işın hasarı verir; Ay Işığı Adımı istekli bir yoldaşı taşıyabilir."
+      }
+    },
+    "Circle of the Sea": {
+      "Circle of the Sea Spells": {
+        "name": "Deniz Çemberi Büyüleri",
+        "description": "Çember büyülerin daima hazırdır."
+      },
+      "Wrath of the Sea": {
+        "name": "Denizin Gazabı",
+        "description": "Okyanus aurası için Vahşi Biçim harca; Bonus Eylemle yakındaki bir yaratığa hasar verebilir ve onu itebilirsin."
+      },
+      "Aquatic Affinity": {
+        "name": "Suyla Uyum",
+        "description": "Yüzme Hızı kazan ve Denizin Gazabının erişimini artır."
+      },
+      "Stormborn": {
+        "name": "Fırtınadan Doğan",
+        "description": "Denizin Gazabı uçuş ve Soğuk, Yıldırım ve Gök Gürültüsü hasarına Direnç verir."
+      },
+      "Oceanic Gift": {
+        "name": "Okyanus Armağanı",
+        "description": "Denizin Gazabını istekli bir yaratıkla paylaş; ikinizi de korumak için ek Vahşi Biçim kullanımı harca."
+      }
+    },
+    "Circle of the Stars": {
+      "Star Map": {
+        "name": "Yıldız Haritası",
+        "description": "Harita biçimli bir odak, Rehberlik ve sınırlı ücretsiz Yol Gösteren Işın kullanımları kazan."
+      },
+      "Starry Form": {
+        "name": "Yıldızlı Biçim",
+        "description": "Vahşi Biçim harcayarak saldırı, iyileştirme veya konsantrasyonu geliştiren Okçu, Kadeh ya da Ejderha takımyıldızını al."
+      },
+      "Cosmic Omen": {
+        "name": "Kozmik Alamet",
+        "description": "Uzun Dinlenmeden sonra bir alamet, Tepkilerle müttefik atışlarını iyileştirmene veya düşmanları engellemene izin verir."
+      },
+      "Twinkling Constellations": {
+        "name": "Parıldayan Takımyıldızlar",
+        "description": "Takımyıldızının yararlarını geliştir ve her turun başında takımyıldızını değiştir."
+      },
+      "Full of Stars": {
+        "name": "Yıldızlarla Dolu",
+        "description": "Yıldızlı Biçim Ezme, Delme ve Kesme hasarına Direnç verir."
+      }
+    }
+  },
+  "Fighter": {
+    "Champion": {
+      "Improved Critical": {
+        "name": "Geliştirilmiş Kritik",
+        "description": "Silah ve Silahsız Vuruş saldırıların d20'de 19 veya 20 ile Kritik Vuruş yapar."
+      },
+      "Remarkable Athlete": {
+        "name": "Olağanüstü Atlet",
+        "description": "İnisiyatif atışlarında ve Güç (Atletizm) kontrollerinde Avantajın var. Kritik Vuruştan sonra Fırsat Saldırısı tetiklemeden Hızının yarısı kadar hareket edebilirsin."
+      },
+      "Additional Fighting Style": {
+        "name": "Ek Dövüş Tarzı",
+        "description": "Seçtiğin başka bir Dövüş Tarzı yeteneği kazan."
+      },
+      "Heroic Warrior": {
+        "name": "Kahraman Savaşçı",
+        "description": "Çatışmada turuna Kahramanca İlhamın olmadan başlarsan kendine Kahramanca İlham verebilirsin."
+      },
+      "Superior Critical": {
+        "name": "Üstün Kritik",
+        "description": "Silah ve Silahsız Vuruş saldırıların artık d20'de 18–20 ile Kritik Vuruş yapar."
+      },
+      "Survivor": {
+        "name": "Hayatta Kalan",
+        "description": "Ölüm kurtarma atışlarında Avantajın var; 18–20 atmak 20 sayılır. Turunun başında Yaralıysan ve en az 1 Can Puanın varsa 5 + Dayanıklılık değiştiricin kadar Can Puanı yenile."
+      }
+    },
+    "Battle Master": {
+      "Combat Superiority": {
+        "name": "Savaş Üstünlüğü",
+        "description": "Üstünlük Zarları kullanan manevralar öğren; zarlar Kısa veya Uzun Dinlenmeden sonra yenilenir."
+      },
+      "Student of War": {
+        "name": "Savaş Öğrencisi",
+        "description": "Bir beceri ve bir zanaatkâr aletinde yetkinlik kazan."
+      },
+      "Know Your Enemy": {
+        "name": "Düşmanını Tanı",
+        "description": "Bonus Eylem bir yaratığın hasar Bağışıklıklarını, Dirençlerini ve Zayıflıklarını ortaya çıkarır."
+      },
+      "Improved Combat Superiority": {
+        "name": "Gelişmiş Savaş Üstünlüğü",
+        "description": "Üstünlük Zarların d10 olur."
+      },
+      "Relentless": {
+        "name": "Yılmak Bilmez",
+        "description": "Tur başına bir kez bir manevrada Üstünlük Zarı harcamak yerine d8 kullan."
+      },
+      "Ultimate Combat Superiority": {
+        "name": "Üstün Savaş Ustalığı",
+        "description": "Üstünlük Zarların d12 olur."
+      }
+    },
+    "Eldritch Knight": {
+      "Spellcasting": {
+        "name": "Büyü Yapma",
+        "description": "Zekâ ve alt sınıfın büyü tablosunu kullanarak okul kısıtlaması olmadan Büyücü büyüleri hazırla."
+      },
+      "War Bond": {
+        "name": "Savaş Bağı",
+        "description": "Silahsızlandırmaya direnmek ve bağlı bir silahı çağırmak için silahlarla bağ kur."
+      },
+      "War Magic": {
+        "name": "Savaş Sihri",
+        "description": "Saldırı eyleminin bir saldırısını yapım süresi bir eylem olan bir Büyücü numarasıyla değiştir."
+      },
+      "Eldritch Strike": {
+        "name": "Arkan Darbe",
+        "description": "Bir silah isabeti hedefin senin büyüne karşı sonraki kurtarma atışını zorlaştırır."
+      },
+      "Arcane Charge": {
+        "name": "Arkan Atılım",
+        "description": "Eylem Patlaması kullandığında ışınlan."
+      },
+      "Improved War Magic": {
+        "name": "Gelişmiş Savaş Sihri",
+        "description": "İki saldırıyı yapım süresi bir eylem olan seviye 1 veya 2 bir Büyücü büyüsüyle değiştir."
+      }
+    },
+    "Psi Warrior": {
+      "Psionic Power": {
+        "name": "Psiyonik Güç",
+        "description": "Koruyucu Alan, Psiyonik Darbe ve Telekinetik Hareket için Psiyonik Enerji Zarları harca."
+      },
+      "Telekinetic Adept": {
+        "name": "Telekinezi Ustası",
+        "description": "Psi Destekli Sıçrama ve Psiyonik Darbeyle hedefleri hareket ettirme veya devirme yeteneği kazan."
+      },
+      "Guarded Mind": {
+        "name": "Korunan Zihin",
+        "description": "Psişik hasara Direnç kazan ve Büyülenmiş veya Korkmuş durumunu bitirmek için psiyonik enerji harca."
+      },
+      "Bulwark of Force": {
+        "name": "Kuvvet Siperi",
+        "description": "Yakındaki yaratıkları Yarım Siperle koru."
+      },
+      "Telekinetic Master": {
+        "name": "Telekinezi Efendisi",
+        "description": "Zekâ kullanarak Telekinezi yap ve kontrolünü silah saldırılarıyla birleştir."
+      }
+    }
+  },
+  "Monk": {
+    "Warrior of the Open Hand": {
+      "Open Hand Technique": {
+        "name": "Açık El Tekniği",
+        "description": "Darbe Sağanağı isabet ettiğinde seç: hedef sonraki turuna kadar Fırsat Saldırısı yapamaz; Güç kurtarma atışında başarısızsa onu {{distance:15ft|dat}} kadar it; ya da Çeviklik kurtarma atışında başarısızsa Yere Düşmüş olur."
+      },
+      "Wholeness of Body": {
+        "name": "Beden Bütünlüğü",
+        "description": "Bonus Eylemle bir Dövüş Sanatı zarı + Bilgelik değiştiricisi (en az 1) kadar Can Puanı yenile. Uzun Dinlenme başına kullanım sayısı Bilgelik değiştiricine eşit (en az bir)."
+      },
+      "Fleet Step": {
+        "name": "Hızlı Adım",
+        "description": "Rüzgâr Adımı dışındaki bir Bonus Eylemi yaptığında hemen ardından Rüzgâr Adımını da kullanabilirsin."
+      },
+      "Quivering Palm": {
+        "name": "Titreşen Avuç",
+        "description": "Silahsız Vuruşla isabet ettiğinde 4 Odak Puanı harcayıp Keşiş seviyen kadar gün süren titreşimler yerleştir. Aynı düzlemde onları bitirmek için bir eylem yap veya Saldırı eylemindeki bir saldırıdan vazgeç; hedef Dayanıklılık kurtarma atışında başarısızsa 10d12 Kuvvet hasarı, başarılıysa yarısını alır. Aynı anda tek hedef."
+      }
+    },
+    "Warrior of Mercy": {
+      "Hand of Harm": {
+        "name": "Zarar Veren El",
+        "description": "Tur başına bir kez Odak Puanı harcayarak bir Silahsız Darbeye Nekrotik hasar ekle."
+      },
+      "Hand of Healing": {
+        "name": "İyileştiren El",
+        "description": "Odak Puanı harcayarak dokunduğun bir yaratığı iyileştir veya bir Darbe Yağmuru vuruşunu iyileştirmeyle değiştir."
+      },
+      "Implements of Mercy": {
+        "name": "Merhamet Araçları",
+        "description": "Sezgi, Tıp ve Bitkicilik setinde yetkinlik kazan."
+      },
+      "Physician's Touch": {
+        "name": "Hekimin Dokunuşu",
+        "description": "İyileştiren El zararlı durumları kaldırır; Zarar Veren El Zehirlenmiş durumunu verebilir."
+      },
+      "Flurry of Healing and Harm": {
+        "name": "İyileştirme ve Zarar Yağmuru",
+        "description": "Darbe Yağmuru bu yeteneklerin olağan Odak Puanı maliyetleri olmadan ek iyileştirme ve zarar sağlayabilir."
+      },
+      "Hand of Ultimate Mercy": {
+        "name": "Yüce Merhametin Eli",
+        "description": "24 saatten kısa süredir ölü olan bir yaratığı diriltmek için 5 Odak Puanı harca; Uzun Dinlenme başına bir kez."
+      }
+    },
+    "Warrior of Shadow": {
+      "Shadow Arts": {
+        "name": "Gölge Sanatları",
+        "description": "Küçük Yanılsama öğren, Karanlık Görüş kazan ve içini görebildiğin Karanlık büyüsünü yapmak ve yerini değiştirmek için Odak Puanı harca."
+      },
+      "Shadow Step": {
+        "name": "Gölge Adımı",
+        "description": "Loş Işık veya Karanlık alanlar arasında ışınlan ve sonraki yakın dövüş saldırında Avantaj kazan."
+      },
+      "Improved Shadow Step": {
+        "name": "Gelişmiş Gölge Adımı",
+        "description": "Odak Puanı harcayarak Gölge Adımının aydınlatma kısıtını yok say ve ışınlandıktan sonra Silahsız Darbe yap."
+      },
+      "Cloak of Shadows": {
+        "name": "Gölge Pelerini",
+        "description": "Gölgeler sürerken görünmezlik, yaratıkların içinden geçiş ve ücretsiz Darbe Yağmuru için Odak Puanı harca."
+      }
+    },
+    "Warrior of the Elements": {
+      "Elemental Attunement": {
+        "name": "Element Uyumu",
+        "description": "Silahsız Darbe erişimini artırmak, element hasarını değiştirmek ve hedefleri itmek veya çekmek için Odak Puanı harca."
+      },
+      "Manipulate Elements": {
+        "name": "Elementleri Şekillendirme",
+        "description": "Bilgelik kullanarak Elementçilik öğren."
+      },
+      "Elemental Burst": {
+        "name": "Element Patlaması",
+        "description": "Element Küresindeki yaratıklara hasar vermek için Odak Puanı harca."
+      },
+      "Stride of the Elements": {
+        "name": "Elementlerin Adımı",
+        "description": "Element Uyumu Uçma ve Yüzme Hızı verir."
+      },
+      "Elemental Epitome": {
+        "name": "Elementlerin Doruk Noktası",
+        "description": "Uyum element Direnci, artırılmış hasar ve hasar veren hareket sağlar."
+      }
+    }
+  },
+  "Paladin": {
+    "Oath of Devotion": {
+      "Oath of Devotion Spells": {
+        "name": "Bağlılık Yemini Büyüleri",
+        "description": "Her zaman hazır: seviye 3 İyi ve Kötüden Korunma, İnanç Kalkanı; seviye 5 Yardım, Gerçek Bölgesi; seviye 9 Umut Feneri, Büyü Boz; seviye 13 Hareket Özgürlüğü, İnanç Koruyucusu; seviye 17 Haberleşme, Alev Darbesi."
+      },
+      "Sacred Weapon": {
+        "name": "Kutsal Silah",
+        "description": "Saldırı eyleminde tuttuğun Yakın Dövüş silahını 10 dakikalığına güçlendirmek için Kutsal Güç Aktarmayı harca. Saldırı atışlarına Karizma değiştiricini (en az +1) ekle; her isabet normal türde veya Işınsal hasar verebilir. {{distance:20ft}} Parlak Işık ve ek {{distance:20ft}} Loş Işık yayar; taşımayı bırakırsan biter."
+      },
+      "Aura of Devotion": {
+        "name": "Bağlılık Aurası",
+        "description": "Koruma Aurandaki sen ve müttefiklerin Büyülenmiş durumuna bağışıktır; daha önce Büyülenmiş bir müttefik aura içindeyken etkilenmez."
+      },
+      "Smite of Protection": {
+        "name": "Koruyucu Darbe",
+        "description": "İlahi Darbe büyüsünü her yaptığında sen ve Koruma Aurandaki müttefiklerin sonraki turunun başına kadar Yarım Siper kazanır."
+      },
+      "Holy Nimbus": {
+        "name": "Kutsal Işıltı",
+        "description": "Bonus Eylemle Koruma Auranı 10 dakikalığına güçlendir. İfrit veya Hortlak kaynaklı kurtarma atışlarında Avantajın var; aurada turuna başlayan düşmanlar Karizma değiştiricisi + Yeterlilik Bonusu kadar Işınsal hasar alır; Parlak Işık güneş ışığıdır. Uzun Dinlenme başına bir kez veya kullanımı yenilemek için seviye 5 yuva harca."
+      }
+    },
+    "Oath of Glory": {
+      "Oath of Glory Spells": {
+        "name": "Şan Yemini Büyüleri",
+        "description": "Yemin büyülerin daima hazırdır."
+      },
+      "Inspiring Smite": {
+        "name": "İlham Veren Vuruş",
+        "description": "İlahi Darbe sonrasında İlahi Gücü Yönlendirme harcayarak Geçici Can Puanı dağıt."
+      },
+      "Peerless Athlete": {
+        "name": "Eşsiz Atlet",
+        "description": "Bir saat boyunca atletik kontrolleri, taşıma kapasitesini ve sıçramayı geliştirmek için İlahi Gücü Yönlendirme harca."
+      },
+      "Aura of Alacrity": {
+        "name": "Çeviklik Aurası",
+        "description": "Kendi Hızını ve Koruma Aurasındaki müttefiklerin Hızını artır."
+      },
+      "Glorious Defense": {
+        "name": "Şanlı Savunma",
+        "description": "Tepkiyle yakındaki bir müttefiki koru ve koşullar uygunsa karşı saldırı yap."
+      },
+      "Living Legend": {
+        "name": "Yaşayan Efsane",
+        "description": "Gelişmiş Karizma kontrolleri, saldırılar ve kurtarma atışları sağlayan efsanevi bir biçim al."
+      }
+    },
+    "Oath of the Ancients": {
+      "Oath of the Ancients Spells": {
+        "name": "Kadimlerin Yemini Büyüleri",
+        "description": "Yemin büyülerin daima hazırdır."
+      },
+      "Nature's Wrath": {
+        "name": "Doğanın Gazabı",
+        "description": "Hayalet sarmaşıklarla yakındaki düşmanları Kısıtlamak için İlahi Gücü Yönlendirme harca."
+      },
+      "Aura of Warding": {
+        "name": "Koruyucu Aura",
+        "description": "Koruma Auran Nekrotik, Psişik ve Işın hasarına Direnç verir."
+      },
+      "Undying Sentinel": {
+        "name": "Ölümsüz Nöbetçi",
+        "description": "Can Puanın sıfıra düştüğünde önemli miktarda iyileşmeyle hayatta kal; yaşlanmaya diren."
+      },
+      "Elder Champion": {
+        "name": "Kadim Şampiyon",
+        "description": "Yenilenme, daha hızlı büyü yapma ve güçlü sihir sağlayan kadim bir biçim al."
+      }
+    },
+    "Oath of Vengeance": {
+      "Oath of Vengeance Spells": {
+        "name": "İntikam Yemini Büyüleri",
+        "description": "Yemin büyülerin daima hazırdır."
+      },
+      "Vow of Enmity": {
+        "name": "Düşmanlık Andı",
+        "description": "Bir saldırı sırasında İlahi Gücü Yönlendirme harcayarak düşmana karşı Avantaj kazan; yenilmesinden sonra andı aktar."
+      },
+      "Relentless Avenger": {
+        "name": "Amansız İntikamcı",
+        "description": "Fırsat Saldırısı isabetleri hedefi durdurur ve senin fırsat saldırısı tetiklemeden hareket etmeni sağlar."
+      },
+      "Soul of Vengeance": {
+        "name": "İntikam Ruhu",
+        "description": "Ant içtiğin düşmanın saldırısına Tepkiyle yakın dövüş saldırısı yaparak karşılık ver."
+      },
+      "Avenging Angel": {
+        "name": "İntikam Meleği",
+        "description": "Uçuş ve korkutucu bir aura kazan; seviye 5 büyü yuvası bu dönüşümü yeniler."
+      }
+    }
+  },
+  "Ranger": {
+    "Hunter": {
+      "Hunter's Lore": {
+        "name": "Avcının Bilgisi",
+        "description": "Bir yaratık Avcı İşaretinle işaretliyken hasar Bağışıklığı, Direnci veya Zayıflığı olup olmadığını ve türlerini öğrenirsin."
+      },
+      "Hunter's Prey": {
+        "name": "Avcının Avı",
+        "description": "Kısa veya Uzun Dinlenmeden sonra değiştirilebilen seçenek seç. Dev Katili: tur başına bir kez Can Puanı eksilmiş yaratığa silah isabeti +1d8 hasar verir. Sürü Kıran: turunda bir kez silahla saldırdığında ilk hedefin {{distance:5ft}} yakınında, erişimindeki ve bu tur saldırmadığın farklı bir yaratığa saldır."
+      },
+      "Defensive Tactics": {
+        "name": "Savunma Taktikleri",
+        "description": "Kısa veya Uzun Dinlenmeden sonra değiştirilebilen seçenek seç. Sürüden Kaçış: sana karşı Fırsat Saldırıları Dezavantajlıdır. Çoklu Saldırı Savunması: bir yaratık sana isabet ettikten sonra aynı turdaki diğer saldırıları Dezavantajlıdır."
+      },
+      "Superior Hunter's Prey": {
+        "name": "Üstün Avcı Avı",
+        "description": "Tur başına bir kez Avcı İşaretiyle işaretli yaratığa hasar verdiğinde, büyünün ek hasarını işaretlinin {{distance:30ft}} içindeki görebildiğin farklı bir yaratığa ver."
+      },
+      "Superior Hunter's Defense": {
+        "name": "Üstün Avcı Savunması",
+        "description": "Hasar aldığında Tepki kullanarak mevcut turun sonuna kadar o hasara ve aynı türdeki diğer hasarlara Direnç kazan."
+      }
+    },
+    "Beast Master": {
+      "Primal Companion": {
+        "name": "Kadim Yoldaş",
+        "description": "Kara, Deniz veya Gök Hayvanı çağır; Bonus Eylemle veya bir saldırı harcayarak emir ver."
+      },
+      "Exceptional Training": {
+        "name": "Olağanüstü Eğitim",
+        "description": "Yoldaşın ek hareketlilik eylemleri yapabilir ve Kuvvet hasarı verebilir."
+      },
+      "Bestial Fury": {
+        "name": "Hayvani Hiddet",
+        "description": "Yoldaş iki kez saldırır ve Avcı Damgası büyünün hasarından yararlanır."
+      },
+      "Share Spells": {
+        "name": "Büyü Paylaşımı",
+        "description": "Kendi üzerine yaptığın büyüler yakındaki yoldaşını da etkileyebilir."
+      }
+    },
+    "Fey Wanderer": {
+      "Dreadful Strikes": {
+        "name": "Dehşetli Darbeler",
+        "description": "Silah isabetleri her tur hedef başına bir kez ek Psişik hasar verir."
+      },
+      "Fey Wanderer Spells": {
+        "name": "Fey Gezgini Büyüleri",
+        "description": "Fey büyülerin daima hazırdır."
+      },
+      "Otherworldly Glamour": {
+        "name": "Öte Diyar Cazibesi",
+        "description": "Karizma kontrollerine Bilgelik değiştiricini (en az +1) ekle ve bir sosyal beceride yetkinlik kazan."
+      },
+      "Beguiling Twist": {
+        "name": "Büyüleyici Dönüş",
+        "description": "Büyülenmeye ve korkuya diren; yakındaki yaratıklar bu etkilere direndiğinde etkileri başka hedefe yönlendir."
+      },
+      "Fey Reinforcements": {
+        "name": "Fey Takviyesi",
+        "description": "Fey Ruhu Çağırma, ücretsiz bir kullanım ve Konsantrasyonu kaldırma seçeneği kazan."
+      },
+      "Misty Wanderer": {
+        "name": "Sis Gezgini",
+        "description": "Sisli Adım büyüsünü sınırlı sayıda ücretsiz yap ve yakındaki bir yoldaşı yanında götür."
+      }
+    },
+    "Gloom Stalker": {
+      "Dread Ambusher": {
+        "name": "Dehşetli Pusucu",
+        "description": "Girişimini ve başlangıç hareketini geliştir; Dehşetli Darbe sınırlı sayıda ek Psişik hasar verir."
+      },
+      "Gloom Stalker Spells": {
+        "name": "Kasvet Avcısı Büyüleri",
+        "description": "Kasvet büyülerin daima hazırdır."
+      },
+      "Umbral Sight": {
+        "name": "Gölge Görüşü",
+        "description": "Karanlık Görüş kazan ve karanlıkta seni görmek için Karanlık Görüşe dayanan yaratıklardan gizlen."
+      },
+      "Iron Mind": {
+        "name": "Demir Zihin",
+        "description": "Bilgelik kurtarma atışlarında yetkinlik kazan; zaten yetkinsen uygun başka bir kurtarma atışını seç."
+      },
+      "Stalker's Flurry": {
+        "name": "Avcının Darbe Yağmuru",
+        "description": "Dehşetli Darbe ek saldırı tetikleyebilir veya yakındaki düşmanları korkutabilir."
+      },
+      "Shadowy Dodge": {
+        "name": "Gölgeli Sakınma",
+        "description": "Tepkiyle sana gelen bir saldırıyı zorlaştır ve ışınlan."
+      }
+    }
+  },
+  "Rogue": {
+    "Thief": {
+      "Fast Hands": {
+        "name": "Hızlı Eller",
+        "description": "Bonus Eylemle Hırsız Aletleriyle kilit açma veya tuzak etkisizleştirme ya da cep karıştırma için Çeviklik (El Çabukluğu) kontrolü yap; Kullan eylemi yap; ya da bunu gerektiren büyülü eşya için Büyü eylemi yap."
+      },
+      "Second-Story Work": {
+        "name": "İkinci Kat Çalışması",
+        "description": "Tırmanma Hızın Hızına eşittir ve atlama mesafesi için Güç yerine Çeviklik kullanabilirsin."
+      },
+      "Supreme Sneak": {
+        "name": "Üstün Gizlilik",
+        "description": "Sinsi Saldırıyı Kurnaz Vuruş seçeneği olarak kazan (maliyet 1d6). Saklanmadan Gelen Görünmezlik sırasında saldırırsan, turu Dörtte Üç veya Tam Siper ardında bitirdiğinde Görünmez kalırsın."
+      },
+      "Use Magic Device": {
+        "name": "Büyülü Cihaz Kullanımı",
+        "description": "Dört büyülü eşyaya uyumlanabilirsin. Eşya yükü harcadığında 1d6 at; 6 gelirse yük harcanmaz. Her Büyü Tomarını Zekâyı büyü yapma niteliği olarak kullanarak kullanabilirsin; seviye 1 üstü büyüde önce SG 10 + büyü seviyesi Zekâ (Gizem) kontrolünde başarılı ol, yoksa tomar dağılır."
+      },
+      "Thief's Reflexes": {
+        "name": "Hırsız Refleksleri",
+        "description": "Çatışmanın ilk raundunda normal İnisiyatifinde ve İnisiyatifin eksi 10'da iki tur yap."
+      }
+    },
+    "Arcane Trickster": {
+      "Spellcasting": {
+        "name": "Büyü Yapma",
+        "description": "Zekâyla Büyücü büyüleri hazırla; Büyücü Eli ve ek numaralar öğren."
+      },
+      "Mage Hand Legerdemain": {
+        "name": "Büyücü Elinin Hüneri",
+        "description": "Görünmez Büyücü Eli hassas işleri yapabilir ve Kurnaz Eylemle yönetilebilir."
+      },
+      "Magical Ambush": {
+        "name": "Büyülü Pusu",
+        "description": "Gizliyken büyü yapmak, düşmanların büyüne karşı kurtarma atışlarına Dezavantaj verebilir."
+      },
+      "Versatile Trickster": {
+        "name": "Çok Yönlü Düzenbaz",
+        "description": "Kurnaz Darbenin Çelme seçeneği Büyücü Eli yakınındaki başka bir yaratığı hedef alabilir."
+      },
+      "Spell Thief": {
+        "name": "Büyü Hırsızı",
+        "description": "Direndiğin uygun bir düşman büyüsünü Tepkiyle çal."
+      }
+    },
+    "Assassin": {
+      "Assassinate": {
+        "name": "Suikast",
+        "description": "Girişimde Avantaj, ilk rauntta saldırı yararları ve Haydut seviyen kadar ek Sinsi Saldırı hasarı kazan."
+      },
+      "Assassin's Tools": {
+        "name": "Suikastçının Araçları",
+        "description": "Kılık değiştirme seti ve Zehirci setinde yetkinlik kazan."
+      },
+      "Infiltration Expertise": {
+        "name": "Sızma Uzmanlığı",
+        "description": "Başkasını taklit etmeyi geliştir ve Sabit Nişandan sonra hareketini koru."
+      },
+      "Envenom Weapons": {
+        "name": "Silah Zehirleme",
+        "description": "Kurnaz Darbenin Zehir seçeneği ek Zehir hasarı verir ve Zehir Direncini yok sayar."
+      },
+      "Death Strike": {
+        "name": "Ölüm Darbesi",
+        "description": "İlk raunt Sinsi Saldırıları, hedef başarısız bir Dayanıklılık kurtarma atışı yaparsa iki kat hasar verebilir."
+      }
+    },
+    "Soulknife": {
+      "Psionic Power": {
+        "name": "Psiyonik Güç",
+        "description": "Yetkin olduğun başarısız kontrolleri geliştirmek ve telepatik iletişim kurmak için Psiyonik Enerji Zarları kullan."
+      },
+      "Psychic Blades": {
+        "name": "Psişik Bıçaklar",
+        "description": "Zor Duruma Sokma ustalığına sahip Psişik bıçaklar oluştur; Fırsat Saldırıları dahil saldırılarda kullan."
+      },
+      "Soul Blades": {
+        "name": "Ruh Bıçakları",
+        "description": "Iskalayan bıçak saldırılarını yönlendirmek veya ışınlanmak için psiyonik enerji kullan."
+      },
+      "Psychic Veil": {
+        "name": "Psişik Peçe",
+        "description": "Görünmez ol; bir yaratığa hasar verdiğinde veya kurtarma atışı yaptırdığında etki sona erer."
+      },
+      "Rend Mind": {
+        "name": "Zihin Yırtma",
+        "description": "Psişik Bıçakla yapılan Sinsi Saldırı hedefi Sersemletebilir."
+      }
+    }
+  },
+  "Sorcerer": {
+    "Draconic Sorcery": {
+      "Draconic Resilience": {
+        "name": "Ejderha Dayanıklılığı",
+        "description": "Azami Can Puanın Büyücü seviyesi 3'te 3, sonraki her Büyücü seviyesinde 1 artar. Zırhsızken temel Zırh Sınıfın 10 + Çeviklik değiştiricisi + Karizma değiştiricisidir."
+      },
+      "Draconic Spells": {
+        "name": "Ejderha Büyüleri",
+        "description": "Her zaman hazır: seviye 3 Kendini Değiştir, Renkli Küre, Emir, Ejderha Nefesi; seviye 5 Korku, Uçuş; seviye 7 Gizemli Göz, Canavarı Büyüle; seviye 9 Efsane Bilgisi, Ejderha Çağır."
+      },
+      "Elemental Affinity": {
+        "name": "Elemental Yakınlık",
+        "description": "Asit, Soğuk, Ateş, Yıldırım veya Zehir seç. Bu hasar türüne Direncin olur ve o türde hasar veren büyünün bir hasar atışına Karizma değiştiricini ekleyebilirsin."
+      },
+      "Dragon Wings": {
+        "name": "Ejderha Kanatları",
+        "description": "Bonus Eylemle kanatlar ve 1 saatliğine veya kaldırana kadar {{distance:60ft}} Uçuş Hızı kazan. Uzun Dinlenme başına bir kez veya kullanımı yenilemek için 3 Büyücülük Puanı harca."
+      },
+      "Dragon Companion": {
+        "name": "Ejderha Yoldaş",
+        "description": "Ejderha Çağır büyüsünü Maddi bileşeni olmadan ve Uzun Dinlenme başına bir kez yuvasız yap. Yaparken Konsantrasyon şartını kaldırabilirsin; bu kullanım 1 dakika sürer."
+      }
+    },
+    "Aberrant Sorcery": {
+      "Psionic Spells": {
+        "name": "Psiyonik Büyüler",
+        "description": "Psiyonik büyülerin daima hazırdır."
+      },
+      "Telepathic Speech": {
+        "name": "Telepatik Konuşma",
+        "description": "Başka bir yaratıkla geçici iki yönlü telepatik bağ kur."
+      },
+      "Psionic Sorcery": {
+        "name": "Psiyonik Büyücülük",
+        "description": "Psiyonik büyüleri yuvalar yerine Büyücülük Puanlarıyla yap ve çoğu bileşeni atla."
+      },
+      "Psychic Defenses": {
+        "name": "Psişik Savunmalar",
+        "description": "Psişik hasara Direnç ve Büyülenmiş ile Korkmuş durumlarına karşı Avantaj kazan."
+      },
+      "Revelation in Flesh": {
+        "name": "Bedende Tezahür",
+        "description": "Doğaüstü duyular, uçuş, yüzme veya şekilsiz bir beden için Büyücülük Puanları harca."
+      },
+      "Warping Implosion": {
+        "name": "Çarpıtıcı Çöküş",
+        "description": "Işınlan ve yakındaki yaratıkları Kuvvet hasarıyla eski konumuna doğru çek."
+      }
+    },
+    "Clockwork Sorcery": {
+      "Clockwork Spells": {
+        "name": "Saat Mekanizması Büyüleri",
+        "description": "Saat mekanizması büyülerin daima hazırdır."
+      },
+      "Restore Balance": {
+        "name": "Dengeyi Yenileme",
+        "description": "Tepkiyle yakındaki bir yaratığın d20 atışındaki Avantaj veya Dezavantajı iptal et."
+      },
+      "Bastion of Law": {
+        "name": "Yasa Burcu",
+        "description": "Büyücülük Puanları harcayarak hasarı azaltan koruyucu zarlar ver."
+      },
+      "Trance of Order": {
+        "name": "Düzen Transı",
+        "description": "Düşman Avantajını etkisiz kılan ve düşük d20 atışlarını 10 sayan bir duruma gir."
+      },
+      "Clockwork Cavalcade": {
+        "name": "Saat Mekanizması Alayı",
+        "description": "İyileştiren, nesneleri onaran ve uygun büyüleri bitiren ruhlar çağır."
+      }
+    },
+    "Wild Magic Sorcery": {
+      "Wild Magic Surge": {
+        "name": "Vahşi Sihir Dalgası",
+        "description": "Büyülerin Vahşi Sihir Dalgası tablosunda atış tetikleyebilir."
+      },
+      "Tides of Chaos": {
+        "name": "Kaos Dalgaları",
+        "description": "Bir d20 Testinde Avantaj kazan; daha sonraki bir büyü dalga tetikler ve bu yararı yeniler."
+      },
+      "Bend Luck": {
+        "name": "Şansı Bükme",
+        "description": "Tepkiyle 1 Büyücülük Puanı harcayarak başka bir yaratığın d20 atışına 1d4 ekle veya atıştan çıkar."
+      },
+      "Controlled Chaos": {
+        "name": "Kontrollü Kaos",
+        "description": "Vahşi Sihir Dalgası için iki kez at ve sonucu seç."
+      },
+      "Tamed Surge": {
+        "name": "Ehlileşmiş Dalga",
+        "description": "Uzun Dinlenme başına bir kez atış yapmak yerine uygun bir Vahşi Sihir Dalgası sonucu seç."
+      }
+    }
+  },
+  "Warlock": {
+    "Fiend Patron": {
+      "Dark One's Blessing": {
+        "name": "Karanlık Efendinin Kutsaması",
+        "description": "Bir düşmanı 0 Can Puanına düşürdüğünde Karizma değiştiricin + Warlock seviyen kadar Geçici Can Puanı kazan (en az 1). {{distance:10ft}} içindeki düşmanı başka biri 0'a düşürürse de kazanırsın."
+      },
+      "Fiend Spells": {
+        "name": "İfrit Büyüleri",
+        "description": "Her zaman hazır: seviye 3 Yanan Eller, Emir, Kavuran Işın, Öneri; seviye 5 Ateş Topu, Kokuşmuş Bulut; seviye 7 Ateş Kalkanı, Ateş Duvarı; seviye 9 Geas, Böcek Sürüsü."
+      },
+      "Dark One's Own Luck": {
+        "name": "Karanlık Efendinin Şansı",
+        "description": "Nitelik kontrolü veya kurtarma atışını gördükten fakat etkilerinden önce atışa 1d10 ekle. Uzun Dinlenme başına Karizma değiştiricin kadar (en az bir), atış başına en fazla bir kez."
+      },
+      "Fiendish Resilience": {
+        "name": "İfrit Dayanıklılığı",
+        "description": "Kısa veya Uzun Dinlenmeden sonra Kuvvet dışındaki bir hasar türü seç. Bu özellikle başka tür seçene kadar ona Direncin var."
+      },
+      "Hurl Through Hell": {
+        "name": "Cehenneme Fırlat",
+        "description": "Tur başına bir kez saldırı atışıyla isabetten sonra hedef büyü kurtarma SG'ne karşı Karizma kurtarma atışı yapar. Başarısızsa kaybolur, sonraki turunun sonuna kadar Etkisiz olur ve eski ya da en yakın boş alana döner; İfrit değilse 8d10 Psişik hasar alır. Uzun Dinlenme başına bir kez veya kullanımı yenilemek için Pakt Büyüsü yuvası harca."
+      }
+    },
+    "Archfey Patron": {
+      "Archfey Spells": {
+        "name": "Başfey Büyüleri",
+        "description": "Hami büyülerin daima hazırdır."
+      },
+      "Steps of the Fey": {
+        "name": "Fey Adımları",
+        "description": "Ücretsiz Sisli Adım kullanımları ve ışınlanırken ek etkiler kazan."
+      },
+      "Misty Escape": {
+        "name": "Sisli Kaçış",
+        "description": "Hasar almaya Tepki olarak ek ışınlanma etkileriyle Sisli Adım yap."
+      },
+      "Beguiling Defenses": {
+        "name": "Büyüleyici Savunmalar",
+        "description": "Büyülenmiş durumuna bağışık ol; gelen hasarı azalt ve koşullar uygunsa başka hedefe yönlendir."
+      },
+      "Bewitching Magic": {
+        "name": "Efsunlayıcı Sihir",
+        "description": "Yapım süresi bir eylem olan Efsun veya İllüzyon büyüsü yapmak, ücretsiz Sisli Adım içerebilir."
+      }
+    },
+    "Celestial Patron": {
+      "Celestial Spells": {
+        "name": "Göksel Büyüler",
+        "description": "Hami büyülerin ve ek numaraların daima hazırdır."
+      },
+      "Healing Light": {
+        "name": "İyileştiren Işık",
+        "description": "Bonus Eylemle bir d6 havuzundan zar harcayarak yakındaki bir yaratığı iyileştir."
+      },
+      "Radiant Soul": {
+        "name": "Işıldayan Ruh",
+        "description": "Işın hasarına Direnç kazan. Kendi büyün Ateş veya Işın hasarı verdiğinde tur başına bir kez tek bir hedefe verilen hasara Karizma değiştiricini ekleyebilirsin."
+      },
+      "Celestial Resilience": {
+        "name": "Göksel Dayanıklılık",
+        "description": "Büyüsel Kurnazlık ve dinlenmeler sana ve yoldaşlarına Geçici Can Puanı verir."
+      },
+      "Searing Vengeance": {
+        "name": "Yakıcı İntikam",
+        "description": "Sen veya bir müttefikin ölüm kurtarma atışı yapmak üzereyken o yaratığı iyileştirme ve parlak bir patlamayla kurtar."
+      }
+    },
+    "Great Old One Patron": {
+      "Great Old One Spells": {
+        "name": "Büyük Kadimin Büyüleri",
+        "description": "Hami büyülerin daima hazırdır."
+      },
+      "Awakened Mind": {
+        "name": "Uyanmış Zihin",
+        "description": "İki yönlü telepatik bağ kur."
+      },
+      "Psychic Spells": {
+        "name": "Psişik Büyüler",
+        "description": "Büyü hasarını Psişik yap ve Pakt Büyücüsünün Efsun veya İllüzyon büyülerini Sözel ya da Bedensel bileşen olmadan yap."
+      },
+      "Clairvoyant Combatant": {
+        "name": "Öngörülü Savaşçı",
+        "description": "Uyanmış Zihinle bir yaratığın saldırılarını öngör ve ona karşı kendi saldırılarını geliştir."
+      },
+      "Eldritch Hex": {
+        "name": "Arkan Lanet",
+        "description": "Uğursuz Damga seçilen özelliğin kurtarma atışlarını da zorlaştırır."
+      },
+      "Thought Shield": {
+        "name": "Düşünce Kalkanı",
+        "description": "Psişik hasara Direnç kazan, düşüncelerini koru ve Psişik hasarı yansıt."
+      },
+      "Create Thrall": {
+        "name": "Hizmetkâr Yaratma",
+        "description": "Aberasyon Ruhu Çağırma büyüsünü azaltılmış Konsantrasyon gereksinimi, geçici canlılık ve Uğursuz Damga uyumuyla güçlendir."
+      }
+    }
+  },
+  "Wizard": {
+    "Evoker": {
+      "Evocation Savant": {
+        "name": "Çağırma Ustası",
+        "description": "Büyü kitabına ücretsiz iki seviye 1 veya 2 Büyücü Çağırma büyüsü ekle. Bu sınıfta yeni yuva seviyesine eriştiğinde yapabildiğin seviyede bir Büyücü Çağırma büyüsünü ücretsiz ekle."
+      },
+      "Potent Cantrip": {
+        "name": "Güçlü Basit Büyü",
+        "description": "Hasar veren basit büyün saldırıda ıskalarsa veya hedef kurtarma atışında başarılı olursa hedef yine de büyü hasarının yarısını alır, başka etkilerini almaz."
+      },
+      "Sculpt Spells": {
+        "name": "Büyüleri Şekillendir",
+        "description": "Görebildiğin yaratıkları etkileyen Çağırma büyüsü yaptığında en fazla 1 + büyü seviyesi kadarını seç. Kurtarma atışlarında otomatik başarılı olur ve başarı normalde hasarı yarıya indirecekse hiç hasar almazlar."
+      },
+      "Empowered Evocation": {
+        "name": "Güçlendirilmiş Çağırma",
+        "description": "Yaptığın Büyücü Çağırma büyüsünün bir hasar atışına Zekâ değiştiricini ekle."
+      },
+      "Overchannel": {
+        "name": "Aşırı Kanalize Et",
+        "description": "Seviye 1–5 yuvasıyla hasar veren Büyücü büyüsü yaptığında yapıldığı turdaki hasarı azami kıl. Uzun Dinlenmeden sonraki ilk kullanım güvenlidir; sonrakiler sana yuva seviyesi başına 2d12 Nekrotik hasar verir, sonraki her ek kullanım için seviye başına 1d12 daha artar. Hasar Direnç ve Bağışıklığı yok sayar."
+      }
+    },
+    "Abjurer": {
+      "Abjuration Savant": {
+        "name": "Koruma Bilgini",
+        "description": "Şimdi ve yeni büyü seviyeleri açıldığında büyü kitabına ücretsiz Koruma büyüleri ekle."
+      },
+      "Arcane Ward": {
+        "name": "Arkan Koruma",
+        "description": "Koruma büyüleri bir savunma kalkanı oluşturur; büyü yuvaları bunu doğrudan yenileyebilir."
+      },
+      "Projected Ward": {
+        "name": "Yansıtılan Koruma",
+        "description": "Tepkiyle korumanın yakındaki bir yaratığın aldığı hasarı emmesini sağla."
+      },
+      "Spell Breaker": {
+        "name": "Büyü Bozan",
+        "description": "Karşı Büyü ve Büyü Bozma daima hazırdır; başarısız kullanımlar yuvaları korur ve Büyü Bozma Bonus Eylemle yapılabilir."
+      },
+      "Spell Resistance": {
+        "name": "Büyü Direnci",
+        "description": "Büyülere karşı kurtarma atışlarında Avantaj ve büyü hasarına Direnç kazan."
+      }
+    },
+    "Diviner": {
+      "Divination Savant": {
+        "name": "Kehanet Bilgini",
+        "description": "Şimdi ve yeni büyü seviyeleri açıldığında büyü kitabına ücretsiz Kehanet büyüleri ekle."
+      },
+      "Portent": {
+        "name": "Alamet",
+        "description": "Uzun Dinlenmeden sonra iki d20 atışını kaydet ve uygun d20 Testlerinin yerine kullan."
+      },
+      "Expert Divination": {
+        "name": "Uzman Kehanet",
+        "description": "Yuvayla yapılan bir Kehanet büyüsü daha düşük seviyeli bir büyü yuvasını yeniler."
+      },
+      "The Third Eye": {
+        "name": "Üçüncü Göz",
+        "description": "Bonus Eylem gelişmiş Karanlık Görüş veya Görünmezi Görme gibi doğaüstü bir görüş seçeneği verir."
+      },
+      "Greater Portent": {
+        "name": "Büyük Alamet",
+        "description": "İki yerine üç Alamet atışı kaydet."
+      }
+    },
+    "Illusionist": {
+      "Illusion Savant": {
+        "name": "İllüzyon Bilgini",
+        "description": "Şimdi ve yeni büyü seviyeleri açıldığında büyü kitabına ücretsiz İllüzyon büyüleri ekle."
+      },
+      "Improved Illusions": {
+        "name": "Gelişmiş İllüzyonlar",
+        "description": "Küçük Yanılsama büyüsünü geliştir, İllüzyonların Sözel bileşenlerini yok say ve uygun büyülerin menzilini artır."
+      },
+      "Phantasmal Creatures": {
+        "name": "Hayali Yaratıklar",
+        "description": "Hayvan Ruhu Çağırma ve Fey Ruhu Çağırma kazan; değiştirilmiş yaratıklarla illüzyon temelli ücretsiz kullanımlar da dahildir."
+      },
+      "Illusory Self": {
+        "name": "Hayali Benlik",
+        "description": "Tepkiyle tetikleyen isabeti ıskalat; seviye 2 veya üstü bir büyü yuvası bu yeteneği yeniler."
+      },
+      "Illusory Reality": {
+        "name": "Hayali Gerçeklik",
+        "description": "Bir illüzyondaki büyülü olmayan bir nesneyi doğrudan zarar vermeden geçici olarak gerçek yap."
+      }
+    }
+  }
+}

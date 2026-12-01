@@ -1,0 +1,592 @@
+{
+  "Barbarian": {
+    "name": "Barbaro",
+    "subclassFeatureName": "Cammino Primordiale",
+    "weaponProficiencies": [
+      "semplice",
+      "marziale"
+    ],
+    "startingEquipment": {
+      "fixed": [
+        "Dotazione da esploratore",
+        "4 giavellotti"
+      ],
+      "choices": [
+        {
+          "options": [
+            [
+              "Ascia bipenne"
+            ],
+            [
+              "una qualsiasi arma da mischia marziale"
+            ]
+          ]
+        },
+        {
+          "options": [
+            [
+              "Ascia",
+              "Ascia"
+            ],
+            [
+              "qualsiasi arma semplice"
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  "Bard": {
+    "name": "Bardo",
+    "subclassFeatureName": "Collegio Bardico",
+    "weaponProficiencies": [
+      "semplice",
+      "balestra a mano",
+      "spada lunga",
+      "stocco",
+      "spada corta"
+    ],
+    "startingEquipment": {
+      "fixed": [
+        "Armatura di cuoio",
+        "Pugnale"
+      ],
+      "choices": [
+        {
+          "options": [
+            [
+              "Stocco"
+            ],
+            [
+              "Spada lunga"
+            ],
+            [
+              "qualsiasi arma semplice"
+            ]
+          ]
+        },
+        {
+          "options": [
+            [
+              "Dotazione da diplomatico"
+            ],
+            [
+              "Dotazione da intrattenitore"
+            ]
+          ]
+        },
+        {
+          "options": [
+            [
+              "Liuto"
+            ],
+            [
+              "qualsiasi strumento musicale"
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  "Cleric": {
+    "name": "Chierico",
+    "subclassFeatureName": "Dominio Divino",
+    "weaponProficiencies": [
+      "semplice"
+    ],
+    "startingEquipment": {
+      "fixed": [
+        "Scudo",
+        "Simbolo sacro"
+      ],
+      "choices": [
+        {
+          "options": [
+            [
+              "Mazza"
+            ],
+            [
+              "Martello da guerra"
+            ]
+          ]
+        },
+        {
+          "options": [
+            [
+              "Corazza a scaglie"
+            ],
+            [
+              "Armatura di cuoio"
+            ],
+            [
+              "Cotta di maglia"
+            ]
+          ]
+        },
+        {
+          "options": [
+            [
+              "Balestra leggera",
+              "20 quadrelli"
+            ],
+            [
+              "qualsiasi arma semplice"
+            ]
+          ]
+        },
+        {
+          "options": [
+            [
+              "Dotazione da sacerdote"
+            ],
+            [
+              "Dotazione da esploratore"
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  "Druid": {
+    "name": "Druido",
+    "subclassFeatureName": "Circolo Druidico",
+    "weaponProficiencies": [
+      "randelli",
+      "pugnali",
+      "dardi",
+      "giavellotti",
+      "mazze",
+      "bastoni ferrati",
+      "scimitarre",
+      "falci",
+      "fionde",
+      "lance"
+    ],
+    "startingEquipment": {
+      "fixed": [
+        "Armatura di cuoio",
+        "Dotazione da esploratore",
+        "Focus druidico"
+      ],
+      "choices": [
+        {
+          "options": [
+            [
+              "Scudo di legno"
+            ],
+            [
+              "qualsiasi arma semplice"
+            ]
+          ]
+        },
+        {
+          "options": [
+            [
+              "Scimitarra"
+            ],
+            [
+              "qualsiasi arma da mischia semplice"
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  "Fighter": {
+    "name": "Guerriero",
+    "subclassFeatureName": "Archetipo marziale",
+    "weaponProficiencies": [
+      "semplice",
+      "marziale"
+    ],
+    "startingEquipment": {
+      "fixed": [],
+      "choices": [
+        {
+          "options": [
+            [
+              "Cotta di maglia"
+            ],
+            [
+              "Armatura di cuoio",
+              "Arco lungo",
+              "20 frecce"
+            ]
+          ]
+        },
+        {
+          "options": [
+            [
+              "una qualsiasi arma marziale",
+              "Scudo"
+            ],
+            [
+              "una qualsiasi arma marziale",
+              "una qualsiasi arma marziale"
+            ]
+          ]
+        },
+        {
+          "options": [
+            [
+              "Balestra leggera",
+              "20 quadrelli"
+            ],
+            [
+              "Ascia",
+              "Ascia"
+            ]
+          ]
+        },
+        {
+          "options": [
+            [
+              "Dotazione da speleologo"
+            ],
+            [
+              "Dotazione da esploratore"
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  "Monk": {
+    "name": "Monaco",
+    "subclassFeatureName": "Tradizione monastica",
+    "weaponProficiencies": [
+      "armi semplici",
+      "spade corte"
+    ],
+    "startingEquipment": {
+      "fixed": [
+        "10 freccette"
+      ],
+      "choices": [
+        {
+          "options": [
+            [
+              "Spada corta"
+            ],
+            [
+              "qualsiasi arma semplice"
+            ]
+          ]
+        },
+        {
+          "options": [
+            [
+              "Dotazione da speleologo"
+            ],
+            [
+              "Dotazione da esploratore"
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  "Paladin": {
+    "name": "Paladino",
+    "subclassFeatureName": "Giuramento sacro",
+    "weaponProficiencies": [
+      "semplice",
+      "marziale"
+    ],
+    "startingEquipment": {
+      "fixed": [
+        "Cotta di maglia",
+        "Simbolo sacro"
+      ],
+      "choices": [
+        {
+          "options": [
+            [
+              "una qualsiasi arma marziale",
+              "Scudo"
+            ],
+            [
+              "una qualsiasi arma marziale",
+              "una qualsiasi arma marziale"
+            ]
+          ]
+        },
+        {
+          "options": [
+            [
+              "5 giavellotti"
+            ],
+            [
+              "qualsiasi arma da mischia semplice"
+            ]
+          ]
+        },
+        {
+          "options": [
+            [
+              "Dotazione da sacerdote"
+            ],
+            [
+              "Dotazione da esploratore"
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  "Ranger": {
+    "name": "Ranger",
+    "subclassFeatureName": "Archetipo del Ranger",
+    "weaponProficiencies": [
+      "semplice",
+      "marziale"
+    ],
+    "startingEquipment": {
+      "fixed": [
+        "Arco lungo",
+        "Faretra con 20 frecce"
+      ],
+      "choices": [
+        {
+          "options": [
+            [
+              "Corazza a scaglie"
+            ],
+            [
+              "Armatura di cuoio"
+            ]
+          ]
+        },
+        {
+          "options": [
+            [
+              "Spada corta",
+              "Spada corta"
+            ],
+            [
+              "qualsiasi arma da mischia semplice",
+              "qualsiasi arma da mischia semplice"
+            ]
+          ]
+        },
+        {
+          "options": [
+            [
+              "Dotazione da speleologo"
+            ],
+            [
+              "Dotazione da esploratore"
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  "Rogue": {
+    "name": "Ladro",
+    "subclassFeatureName": "Archetipo Ladresco",
+    "weaponProficiencies": [
+      "armi semplici",
+      "balestre a mano",
+      "spade lunghe",
+      "stocchi",
+      "spade corte"
+    ],
+    "startingEquipment": {
+      "fixed": [
+        "Armatura di cuoio",
+        "Pugnale",
+        "Pugnale",
+        "Strumenti dei ladri"
+      ],
+      "choices": [
+        {
+          "options": [
+            [
+              "Stocco"
+            ],
+            [
+              "Spada corta"
+            ]
+          ]
+        },
+        {
+          "options": [
+            [
+              "Arco corto",
+              "Faretra con 20 frecce"
+            ],
+            [
+              "Spada corta"
+            ]
+          ]
+        },
+        {
+          "options": [
+            [
+              "Dotazione da scassinatore"
+            ],
+            [
+              "Dotazione da speleologo"
+            ],
+            [
+              "Dotazione da esploratore"
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  "Sorcerer": {
+    "name": "Stregone",
+    "subclassFeatureName": "Origine stregonesca",
+    "weaponProficiencies": [
+      "pugnali",
+      "freccette",
+      "fionde",
+      "bastoni ferrati",
+      "balestre leggere"
+    ],
+    "startingEquipment": {
+      "fixed": [
+        "Pugnale",
+        "Pugnale"
+      ],
+      "choices": [
+        {
+          "options": [
+            [
+              "Balestra leggera",
+              "20 quadrelli"
+            ],
+            [
+              "qualsiasi arma semplice"
+            ]
+          ]
+        },
+        {
+          "options": [
+            [
+              "Custodia per componenti"
+            ],
+            [
+              "Focus arcano"
+            ]
+          ]
+        },
+        {
+          "options": [
+            [
+              "Dotazione da speleologo"
+            ],
+            [
+              "Dotazione da esploratore"
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  "Warlock": {
+    "name": "Warlock",
+    "subclassFeatureName": "Patrono ultraterreno",
+    "weaponProficiencies": [
+      "semplice"
+    ],
+    "startingEquipment": {
+      "fixed": [
+        "Armatura di cuoio",
+        "Pugnale",
+        "Pugnale"
+      ],
+      "choices": [
+        {
+          "options": [
+            [
+              "Balestra leggera",
+              "20 quadrelli"
+            ],
+            [
+              "qualsiasi arma semplice"
+            ]
+          ]
+        },
+        {
+          "options": [
+            [
+              "Custodia per componenti"
+            ],
+            [
+              "Focus arcano"
+            ]
+          ]
+        },
+        {
+          "options": [
+            [
+              "Dotazione da studioso"
+            ],
+            [
+              "Dotazione da speleologo"
+            ]
+          ]
+        },
+        {
+          "options": [
+            [
+              "qualsiasi arma semplice"
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  "Wizard": {
+    "name": "Mago",
+    "subclassFeatureName": "Tradizione Arcana",
+    "weaponProficiencies": [
+      "pugnali",
+      "freccette",
+      "fionde",
+      "bastoni ferrati",
+      "balestre leggere"
+    ],
+    "startingEquipment": {
+      "fixed": [
+        "Libro degli incantesimi"
+      ],
+      "choices": [
+        {
+          "options": [
+            [
+              "Bastone ferrato"
+            ],
+            [
+              "Pugnale"
+            ]
+          ]
+        },
+        {
+          "options": [
+            [
+              "Custodia per componenti"
+            ],
+            [
+              "Focus arcano"
+            ]
+          ]
+        },
+        {
+          "options": [
+            [
+              "Dotazione da studioso"
+            ],
+            [
+              "Dotazione da esploratore"
+            ]
+          ]
+        }
+      ]
+    }
+  }
+}

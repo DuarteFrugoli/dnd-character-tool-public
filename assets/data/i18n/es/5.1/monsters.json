@@ -1,0 +1,1795 @@
+{
+  "Ape": {
+    "name": "Simio",
+    "actions": {
+      "fist": {
+        "name": "Puño",
+        "description": "Ataque con arma cuerpo a cuerpo: +5 al impacto, alcance {{distance:5ft}}, un objetivo. Impacto: 6 (1d6 + 3) de daño contundente."
+      },
+      "rock": {
+        "name": "Roca",
+        "description": "Ataque con arma a distancia: +5 al impacto, alcance {{distance:25/50ft}}, un objetivo. Impacto: 6 (1d6 + 3) de daño contundente."
+      },
+      "multiattack": {
+        "name": "Ataque múltiple",
+        "description": "El simio realiza dos ataques de puño."
+      }
+    }
+  },
+  "Axe Beak": {
+    "name": "Picohacha",
+    "actions": {
+      "beak": {
+        "name": "Pico",
+        "description": "Ataque con arma cuerpo a cuerpo: +4 al impacto, alcance {{distance:5ft}}, un objetivo. Impacto: 6 (1d8 + 2) de daño cortante."
+      }
+    }
+  },
+  "Baboon": {
+    "name": "Babuino",
+    "actions": {
+      "bite": {
+        "name": "Mordisco",
+        "description": "Ataque con arma cuerpo a cuerpo: +1 al impacto, alcance {{distance:5ft}}, un objetivo. Impacto: 1 (1d4 - 1) de daño perforante."
+      }
+    },
+    "traits": {
+      "pack_tactics": {
+        "name": "Tácticas de manada",
+        "description": "El babuino tiene ventaja en una tirada de ataque contra una criatura si al menos uno de sus aliados está a {{distance:5ft}} o menos de ella y ese aliado no está incapacitado."
+      }
+    }
+  },
+  "Badger": {
+    "name": "Tejón",
+    "actions": {
+      "bite": {
+        "name": "Mordisco",
+        "description": "Ataque con arma cuerpo a cuerpo: +2 al impacto, alcance {{distance:5ft}}, un objetivo. Impacto: 1 de daño perforante."
+      }
+    },
+    "traits": {
+      "keen_smell": {
+        "name": "Olfato agudo",
+        "description": "El tejón tiene ventaja en las pruebas de Sabiduría (Percepción) que dependan del olfato."
+      }
+    }
+  },
+  "Bat": {
+    "name": "Murciélago",
+    "actions": {
+      "bite": {
+        "name": "Mordisco",
+        "description": "Ataque con arma cuerpo a cuerpo: +0 al impacto, alcance {{distance:5ft}}, una criatura. Impacto: 1 de daño perforante."
+      }
+    },
+    "traits": {
+      "echolocation": {
+        "name": "Ecolocalización",
+        "description": "El murciélago no puede usar su vista ciega mientras esté ensordecido."
+      },
+      "keen_hearing": {
+        "name": "Oído agudo",
+        "description": "El murciélago tiene ventaja en las pruebas de Sabiduría (Percepción) que dependan del oído."
+      }
+    }
+  },
+  "Black Bear": {
+    "name": "Oso negro",
+    "actions": {
+      "bite": {
+        "name": "Mordisco",
+        "description": "Ataque con arma cuerpo a cuerpo: +4 al impacto, alcance {{distance:5ft}}, un objetivo. Impacto: 5 (1d6 + 2) de daño perforante."
+      },
+      "claws": {
+        "name": "Garras",
+        "description": "Ataque con arma cuerpo a cuerpo: +4 al impacto, alcance {{distance:5ft}}, un objetivo. Impacto: 7 (2d4 + 2) de daño cortante."
+      },
+      "multiattack": {
+        "name": "Ataque múltiple",
+        "description": "El oso realiza dos ataques: uno con su mordisco y otro con sus garras."
+      }
+    },
+    "traits": {
+      "keen_smell": {
+        "name": "Olfato agudo",
+        "description": "El oso tiene ventaja en las pruebas de Sabiduría (Percepción) que dependan del olfato."
+      }
+    }
+  },
+  "Blood Hawk": {
+    "name": "Halcón sanguinario",
+    "actions": {
+      "beak": {
+        "name": "Pico",
+        "description": "Ataque con arma cuerpo a cuerpo: +4 al impacto, alcance {{distance:5ft}}, un objetivo. Impacto: 4 (1d4 + 2) de daño perforante."
+      }
+    },
+    "traits": {
+      "keen_sight": {
+        "name": "Vista aguda",
+        "description": "El halcón tiene ventaja en las pruebas de Sabiduría (Percepción) que dependan de la vista."
+      },
+      "pack_tactics": {
+        "name": "Tácticas de manada",
+        "description": "El halcón tiene ventaja en una tirada de ataque contra una criatura si al menos uno de sus aliados está a {{distance:5ft}} o menos de ella y ese aliado no está incapacitado."
+      }
+    }
+  },
+  "Boar": {
+    "name": "Jabalí",
+    "actions": {
+      "tusk": {
+        "name": "Colmillo",
+        "description": "Ataque con arma cuerpo a cuerpo: +3 al impacto, alcance {{distance:5ft}}, un objetivo. Impacto: 4 (1d6 + 1) de daño cortante."
+      }
+    },
+    "traits": {
+      "charge": {
+        "name": "Carga",
+        "description": "Si el jabalí se mueve al menos {{distance:20ft}} en línea recta hacia un objetivo y luego lo impacta con un ataque de colmillo en el mismo turno, el objetivo sufre 3 (1d6) de daño cortante adicional. Si el objetivo es una criatura, debe superar una tirada de salvación de Fuerza de CD 11 o quedar derribado."
+      },
+      "relentless": {
+        "name": "Implacable",
+        "description": "Si el jabalí recibe 7 de daño o menos que lo reduciría a 0 puntos de golpe, en su lugar queda reducido a 1 punto de golpe."
+      }
+    }
+  },
+  "Brown Bear": {
+    "name": "Oso pardo",
+    "actions": {
+      "bite": {
+        "name": "Mordisco",
+        "description": "Ataque con arma cuerpo a cuerpo: +6 al impacto, alcance {{distance:5ft}}, un objetivo. Impacto: 8 (1d8 + 4) de daño perforante."
+      },
+      "claws": {
+        "name": "Garras",
+        "description": "Ataque con arma cuerpo a cuerpo: +6 al impacto, alcance {{distance:5ft}}, un objetivo. Impacto: 11 (2d6 + 4) de daño cortante."
+      },
+      "multiattack": {
+        "name": "Ataque múltiple",
+        "description": "El oso realiza dos ataques: uno con su mordisco y otro con sus garras."
+      }
+    },
+    "traits": {
+      "keen_smell": {
+        "name": "Olfato agudo",
+        "description": "El oso tiene ventaja en las pruebas de Sabiduría (Percepción) que dependan del olfato."
+      }
+    }
+  },
+  "Camel": {
+    "name": "Camello",
+    "actions": {
+      "bite": {
+        "name": "Mordisco",
+        "description": "Ataque con arma cuerpo a cuerpo: +5 al impacto, alcance {{distance:5ft}}, un objetivo. Impacto: 2 (1d4) de daño contundente."
+      }
+    }
+  },
+  "Cat": {
+    "name": "Gato",
+    "actions": {
+      "claws": {
+        "name": "Garras",
+        "description": "Ataque con arma cuerpo a cuerpo: +0 al impacto, alcance {{distance:5ft}}, un objetivo. Impacto: 1 de daño cortante."
+      }
+    },
+    "traits": {
+      "keen_smell": {
+        "name": "Olfato agudo",
+        "description": "El gato tiene ventaja en las pruebas de Sabiduría (Percepción) que dependan del olfato."
+      }
+    }
+  },
+  "Constrictor Snake": {
+    "name": "Serpiente constrictora",
+    "actions": {
+      "bite": {
+        "name": "Mordisco",
+        "description": "Ataque con arma cuerpo a cuerpo: +4 al impacto, alcance {{distance:5ft}}, una criatura. Impacto: 5 (1d6 + 2) de daño perforante."
+      },
+      "constrict": {
+        "name": "Constreñir",
+        "description": "Ataque con arma cuerpo a cuerpo: +4 al impacto, alcance {{distance:5ft}}, una criatura. Impacto: 6 (1d8 + 2) de daño contundente, y el objetivo queda agarrado (escapar CD 14). Hasta que termine este agarre, la criatura está apresada y la serpiente no puede constreñir a otro objetivo."
+      }
+    }
+  },
+  "Crab": {
+    "name": "Cangrejo",
+    "actions": {
+      "claw": {
+        "name": "Garra",
+        "description": "Ataque con arma cuerpo a cuerpo: +0 al impacto, alcance {{distance:5ft}}, un objetivo. Impacto: 1 de daño contundente."
+      }
+    },
+    "traits": {
+      "amphibious": {
+        "name": "Anfibio",
+        "description": "El cangrejo puede respirar aire y agua."
+      }
+    }
+  },
+  "Crocodile": {
+    "name": "Cocodrilo",
+    "actions": {
+      "bite": {
+        "name": "Mordisco",
+        "description": "Ataque con arma cuerpo a cuerpo: +4 al impacto, alcance {{distance:5ft}}, una criatura. Impacto: 7 (1d10 + 2) de daño perforante, y el objetivo queda agarrado (escapar CD 12). Hasta que termine este agarre, el objetivo está apresado y el cocodrilo no puede morder a otro objetivo."
+      }
+    },
+    "traits": {
+      "hold_breath": {
+        "name": "Contener la respiración",
+        "description": "El cocodrilo puede contener la respiración durante 15 minutos."
+      }
+    }
+  },
+  "Deer": {
+    "name": "Ciervo",
+    "actions": {
+      "bite": {
+        "name": "Mordisco",
+        "description": "Ataque con arma cuerpo a cuerpo: +2 al impacto, alcance {{distance:5ft}}, un objetivo. Impacto: 2 (1d4) de daño perforante."
+      }
+    }
+  },
+  "Dire Wolf": {
+    "name": "Lobo terrible",
+    "actions": {
+      "bite": {
+        "name": "Mordisco",
+        "description": "Ataque con arma cuerpo a cuerpo: +5 al impacto, alcance {{distance:5ft}}, un objetivo. Impacto: 10 (2d6 + 3) de daño perforante. Si el objetivo es una criatura, debe superar una tirada de salvación de Fuerza de CD 13 o quedar derribado."
+      }
+    },
+    "traits": {
+      "keen_hearing_and_smell": {
+        "name": "Oído y olfato agudos",
+        "description": "El lobo tiene ventaja en las pruebas de Sabiduría (Percepción) que dependan del oído o del olfato."
+      },
+      "pack_tactics": {
+        "name": "Tácticas de manada",
+        "description": "El lobo tiene ventaja en una tirada de ataque contra una criatura si al menos uno de sus aliados está a {{distance:5ft}} o menos de ella y ese aliado no está incapacitado."
+      }
+    }
+  },
+  "Draft Horse": {
+    "name": "Caballo de tiro",
+    "actions": {
+      "hooves": {
+        "name": "Cascos",
+        "description": "Ataque con arma cuerpo a cuerpo: +6 al impacto, alcance {{distance:5ft}}, un objetivo. Impacto: 9 (2d4 + 4) de daño contundente."
+      }
+    }
+  },
+  "Eagle": {
+    "name": "Águila",
+    "actions": {
+      "talons": {
+        "name": "Zarpas",
+        "description": "Ataque con arma cuerpo a cuerpo: +4 al impacto, alcance {{distance:5ft}}, un objetivo. Impacto: 4 (1d4 + 2) de daño cortante."
+      }
+    },
+    "traits": {
+      "keen_sight": {
+        "name": "Vista aguda",
+        "description": "El águila tiene ventaja en las pruebas de Sabiduría (Percepción) que dependan de la vista."
+      }
+    }
+  },
+  "Elk": {
+    "name": "Alce",
+    "actions": {
+      "ram": {
+        "name": "Embestida",
+        "description": "Ataque con arma cuerpo a cuerpo: +5 al impacto, alcance {{distance:5ft}}, un objetivo. Impacto: 6 (1d6 + 3) de daño contundente."
+      },
+      "hooves": {
+        "name": "Cascos",
+        "description": "Ataque con arma cuerpo a cuerpo: +5 al impacto, alcance {{distance:5ft}}, una criatura derribada. Impacto: 8 (2d4 + 3) de daño contundente."
+      }
+    },
+    "traits": {
+      "charge": {
+        "name": "Carga",
+        "description": "Si el alce se mueve al menos {{distance:20ft}} en línea recta hacia un objetivo y luego lo impacta con un ataque de embestida en el mismo turno, el objetivo sufre 7 (2d6) de daño adicional. Si el objetivo es una criatura, debe superar una tirada de salvación de Fuerza de CD 13 o quedar derribado."
+      }
+    }
+  },
+  "Flying Snake": {
+    "name": "Serpiente voladora",
+    "actions": {
+      "bite": {
+        "name": "Mordisco",
+        "description": "Ataque con arma cuerpo a cuerpo: +6 al impacto, alcance {{distance:5ft}}, un objetivo. Impacto: 1 de daño perforante más 7 (3d4) de daño de veneno."
+      }
+    },
+    "traits": {
+      "flyby": {
+        "name": "Vuelo rasante",
+        "description": "La serpiente no provoca ataques de oportunidad cuando sale volando del alcance de un enemigo."
+      }
+    }
+  },
+  "Frog": {
+    "name": "Rana",
+    "traits": {
+      "amphibious": {
+        "name": "Anfibio",
+        "description": "La rana puede respirar aire y agua."
+      },
+      "standing_leap": {
+        "name": "Salto sin carrerilla",
+        "description": "El salto de longitud de la rana es de hasta {{distance:10ft}} y su salto de altura de hasta {{distance:5ft}}, con o sin carrerilla."
+      }
+    }
+  },
+  "Giant Badger": {
+    "name": "Tejón gigante",
+    "actions": {
+      "bite": {
+        "name": "Mordisco",
+        "description": "Ataque con arma cuerpo a cuerpo: +3 al impacto, alcance {{distance:5ft}}, un objetivo. Impacto: 4 (1d6 + 1) de daño perforante."
+      },
+      "claws": {
+        "name": "Garras",
+        "description": "Ataque con arma cuerpo a cuerpo: +3 al impacto, alcance {{distance:5ft}}, un objetivo. Impacto: 6 (2d4 + 1) de daño cortante."
+      },
+      "multiattack": {
+        "name": "Ataque múltiple",
+        "description": "El tejón realiza dos ataques: uno con su mordisco y otro con sus garras."
+      }
+    },
+    "traits": {
+      "keen_smell": {
+        "name": "Olfato agudo",
+        "description": "El tejón tiene ventaja en las pruebas de Sabiduría (Percepción) que dependan del olfato."
+      }
+    }
+  },
+  "Giant Bat": {
+    "name": "Murciélago gigante",
+    "actions": {
+      "bite": {
+        "name": "Mordisco",
+        "description": "Ataque con arma cuerpo a cuerpo: +4 al impacto, alcance {{distance:5ft}}, una criatura. Impacto: 5 (1d6 + 2) de daño perforante."
+      }
+    },
+    "traits": {
+      "echolocation": {
+        "name": "Ecolocalización",
+        "description": "El murciélago no puede usar su vista ciega mientras esté ensordecido."
+      },
+      "keen_hearing": {
+        "name": "Oído agudo",
+        "description": "El murciélago tiene ventaja en las pruebas de Sabiduría (Percepción) que dependan del oído."
+      }
+    }
+  },
+  "Giant Centipede": {
+    "name": "Ciempiés gigante",
+    "actions": {
+      "bite": {
+        "name": "Mordisco",
+        "description": "Ataque con arma cuerpo a cuerpo: +4 al impacto, alcance {{distance:5ft}}, una criatura. Impacto: 4 (1d4 + 2) de daño perforante, y el objetivo debe superar una tirada de salvación de Constitución de CD 11 o sufrir 10 (3d6) de daño de veneno. Si el daño de veneno reduce al objetivo a 0 puntos de golpe, el objetivo queda estable pero envenenado durante 1 hora, incluso después de recuperar puntos de golpe, y está paralizado mientras esté envenenado de este modo."
+      }
+    }
+  },
+  "Giant Crab": {
+    "name": "Cangrejo gigante",
+    "actions": {
+      "claw": {
+        "name": "Garra",
+        "description": "Ataque con arma cuerpo a cuerpo: +3 al impacto, alcance {{distance:5ft}}, un objetivo. Impacto: 4 (1d6 + 1) de daño contundente, y el objetivo queda agarrado (escapar CD 11). El cangrejo tiene dos pinzas, y cada una solo puede agarrar a un objetivo."
+      }
+    },
+    "traits": {
+      "amphibious": {
+        "name": "Anfibio",
+        "description": "El cangrejo puede respirar aire y agua."
+      }
+    }
+  },
+  "Giant Eagle": {
+    "name": "Águila gigante",
+    "actions": {
+      "beak": {
+        "name": "Pico",
+        "description": "Ataque con arma cuerpo a cuerpo: +5 al impacto, alcance {{distance:5ft}}, un objetivo. Impacto: 6 (1d6 + 3) de daño perforante."
+      },
+      "talons": {
+        "name": "Zarpas",
+        "description": "Ataque con arma cuerpo a cuerpo: +5 al impacto, alcance {{distance:5ft}}, un objetivo. Impacto: 10 (2d6 + 3) de daño cortante."
+      },
+      "multiattack": {
+        "name": "Ataque múltiple",
+        "description": "El águila realiza dos ataques: uno con su pico y otro con sus zarpas."
+      }
+    },
+    "traits": {
+      "keen_sight": {
+        "name": "Vista aguda",
+        "description": "El águila tiene ventaja en las pruebas de Sabiduría (Percepción) que dependan de la vista."
+      }
+    },
+    "languages": [
+      "Águila gigante; entiende Común y Aurano, pero no puede hablarlos"
+    ]
+  },
+  "Giant Fire Beetle": {
+    "name": "Escarabajo de fuego gigante",
+    "actions": {
+      "bite": {
+        "name": "Mordisco",
+        "description": "Ataque con arma cuerpo a cuerpo: +1 al impacto, alcance {{distance:5ft}}, un objetivo. Impacto: 2 (1d6 - 1) de daño cortante."
+      }
+    },
+    "traits": {
+      "illumination": {
+        "name": "Iluminación",
+        "description": "El escarabajo emite luz brillante en un radio de {{distance:10ft}} y luz tenue {{distance:10ft}} más allá."
+      }
+    }
+  },
+  "Giant Frog": {
+    "name": "Rana gigante",
+    "actions": {
+      "bite": {
+        "name": "Mordisco",
+        "description": "Ataque con arma cuerpo a cuerpo: +3 al impacto, alcance {{distance:5ft}}, un objetivo. Impacto: 4 (1d6 + 1) de daño perforante, y el objetivo queda agarrado (escapar CD 11). Hasta que termine este agarre, el objetivo está apresado y la rana no puede morder a otro objetivo."
+      },
+      "swallow": {
+        "name": "Tragar",
+        "description": "La rana realiza un ataque de mordisco contra un objetivo Pequeño o más pequeño al que esté agarrando. Si el ataque impacta, el objetivo es tragado y el agarre termina. El objetivo tragado está cegado y apresado, tiene cobertura total contra ataques y otros efectos procedentes del exterior de la rana, y sufre 5 (2d4) de daño de ácido al comienzo de cada turno de la rana. La rana solo puede tener un objetivo tragado a la vez."
+      }
+    },
+    "traits": {
+      "amphibious": {
+        "name": "Anfibio",
+        "description": "La rana puede respirar aire y agua."
+      },
+      "standing_leap": {
+        "name": "Salto sin carrerilla",
+        "description": "El salto de longitud de la rana es de hasta {{distance:20ft}} y su salto de altura de hasta {{distance:10ft}}, con o sin carrerilla."
+      }
+    }
+  },
+  "Giant Goat": {
+    "name": "Cabra gigante",
+    "actions": {
+      "ram": {
+        "name": "Embestida",
+        "description": "Ataque con arma cuerpo a cuerpo: +5 al impacto, alcance {{distance:5ft}}, un objetivo. Impacto: 8 (2d4 + 3) de daño contundente."
+      }
+    },
+    "traits": {
+      "charge": {
+        "name": "Carga",
+        "description": "Si la cabra se mueve al menos {{distance:20ft}} en línea recta hacia un objetivo y luego lo impacta con un ataque de embestida en el mismo turno, el objetivo sufre 5 (2d4) de daño contundente adicional. Si el objetivo es una criatura, debe superar una tirada de salvación de Fuerza de CD 13 o quedar derribado."
+      },
+      "sure_footed": {
+        "name": "Paso firme",
+        "description": "La cabra tiene ventaja en las tiradas de salvación de Fuerza y Destreza contra efectos que la derribarían."
+      }
+    }
+  },
+  "Giant Hyena": {
+    "name": "Hiena gigante",
+    "actions": {
+      "bite": {
+        "name": "Mordisco",
+        "description": "Ataque con arma cuerpo a cuerpo: +5 al impacto, alcance {{distance:5ft}}, un objetivo. Impacto: 10 (2d6 + 3) de daño perforante."
+      }
+    },
+    "traits": {
+      "rampage": {
+        "name": "Desenfreno",
+        "description": "Cuando la hiena reduce a una criatura a 0 puntos de golpe con un ataque cuerpo a cuerpo en su turno, puede usar una acción adicional para moverse hasta la mitad de su velocidad y realizar un ataque de mordisco."
+      }
+    }
+  },
+  "Giant Lizard": {
+    "name": "Lagarto gigante",
+    "actions": {
+      "bite": {
+        "name": "Mordisco",
+        "description": "Ataque con arma cuerpo a cuerpo: +4 al impacto, alcance {{distance:5ft}}, un objetivo. Impacto: 6 (1d8 + 2) de daño perforante."
+      }
+    }
+  },
+  "Giant Octopus": {
+    "name": "Pulpo gigante",
+    "actions": {
+      "tentacles": {
+        "name": "Tentáculos",
+        "description": "Ataque con arma cuerpo a cuerpo: +5 al impacto, alcance {{distance:15ft}}, un objetivo. Impacto: 10 (2d6 + 3) de daño contundente. Si el objetivo es una criatura, queda agarrado (escapar CD 16). Hasta que termine este agarre, el objetivo está apresado y el pulpo no puede usar sus tentáculos contra otro objetivo."
+      },
+      "ink_cloud": {
+        "name": "Nube de tinta",
+        "description": "Si el pulpo está bajo el agua, una nube de tinta de {{distance:20ft}} de radio se extiende a su alrededor. El área queda muy oscurecida durante 1 minuto, aunque una corriente considerable puede dispersar la tinta. Tras liberar la tinta, el pulpo puede usar la acción de Correr como acción adicional."
+      }
+    },
+    "traits": {
+      "hold_breath": {
+        "name": "Contener la respiración",
+        "description": "Fuera del agua, el pulpo puede contener la respiración durante 1 hora."
+      },
+      "underwater_camouflage": {
+        "name": "Camuflaje subacuático",
+        "description": "El pulpo tiene ventaja en las pruebas de Destreza (Sigilo) que realice bajo el agua."
+      },
+      "water_breathing": {
+        "name": "Respiración acuática",
+        "description": "El pulpo solo puede respirar bajo el agua."
+      }
+    }
+  },
+  "Giant Owl": {
+    "name": "Búho gigante",
+    "actions": {
+      "talons": {
+        "name": "Zarpas",
+        "description": "Ataque con arma cuerpo a cuerpo: +3 al impacto, alcance {{distance:5ft}}, un objetivo. Impacto: 8 (2d6 + 1) de daño cortante."
+      }
+    },
+    "traits": {
+      "flyby": {
+        "name": "Vuelo rasante",
+        "description": "El búho no provoca ataques de oportunidad cuando sale volando del alcance de un enemigo."
+      },
+      "keen_hearing_and_sight": {
+        "name": "Oído y vista agudos",
+        "description": "El búho tiene ventaja en las pruebas de Sabiduría (Percepción) que dependan del oído o de la vista."
+      }
+    },
+    "languages": [
+      "Búho gigante; entiende Común, Élfico y Selvático, pero no puede hablarlos"
+    ]
+  },
+  "Giant Poisonous Snake": {
+    "name": "Serpiente venenosa gigante",
+    "actions": {
+      "bite": {
+        "name": "Mordisco",
+        "description": "Ataque con arma cuerpo a cuerpo: +6 al impacto, alcance {{distance:10ft}}, un objetivo. Impacto: 6 (1d4 + 4) de daño perforante, y el objetivo debe realizar una tirada de salvación de Constitución de CD 11; sufre 10 (3d6) de daño de veneno si falla, o la mitad de ese daño si tiene éxito."
+      }
+    }
+  },
+  "Giant Rat": {
+    "name": "Rata gigante",
+    "actions": {
+      "bite": {
+        "name": "Mordisco",
+        "description": "Ataque con arma cuerpo a cuerpo: +4 al impacto, alcance {{distance:5ft}}, un objetivo. Impacto: 4 (1d4 + 2) de daño perforante."
+      }
+    },
+    "traits": {
+      "keen_smell": {
+        "name": "Olfato agudo",
+        "description": "La rata tiene ventaja en las pruebas de Sabiduría (Percepción) que dependan del olfato."
+      },
+      "pack_tactics": {
+        "name": "Tácticas de manada",
+        "description": "La rata tiene ventaja en una tirada de ataque contra una criatura si al menos uno de sus aliados está a {{distance:5ft}} o menos de ella y ese aliado no está incapacitado."
+      }
+    }
+  },
+  "Giant Sea Horse": {
+    "name": "Caballito de mar gigante",
+    "actions": {
+      "ram": {
+        "name": "Embestida",
+        "description": "Ataque con arma cuerpo a cuerpo: +3 al impacto, alcance {{distance:5ft}}, un objetivo. Impacto: 4 (1d6 + 1) de daño contundente."
+      }
+    },
+    "traits": {
+      "charge": {
+        "name": "Carga",
+        "description": "Si el caballito de mar se mueve al menos {{distance:20ft}} en línea recta hacia un objetivo y luego lo impacta con un ataque de embestida en el mismo turno, el objetivo sufre 7 (2d6) de daño contundente adicional. Si el objetivo es una criatura, debe superar una tirada de salvación de Fuerza de CD 11 o quedar derribado."
+      },
+      "water_breathing": {
+        "name": "Respiración acuática",
+        "description": "El caballito de mar solo puede respirar bajo el agua."
+      }
+    }
+  },
+  "Giant Spider": {
+    "name": "Araña gigante",
+    "actions": {
+      "bite": {
+        "name": "Mordisco",
+        "description": "Ataque con arma cuerpo a cuerpo: +5 al impacto, alcance {{distance:5ft}}, una criatura. Impacto: 7 (1d8 + 3) de daño perforante, y el objetivo debe realizar una tirada de salvación de Constitución de CD 11; sufre 9 (2d8) de daño de veneno si falla, o la mitad de ese daño si tiene éxito. Si el daño de veneno reduce al objetivo a 0 puntos de golpe, el objetivo queda estable pero envenenado durante 1 hora, incluso después de recuperar puntos de golpe, y está paralizado mientras esté envenenado de este modo."
+      },
+      "web": {
+        "name": "Telaraña",
+        "description": "Ataque con arma a distancia: +5 al impacto, alcance {{distance:30/60ft}}, una criatura. Impacto: el objetivo queda apresado por la telaraña. Como acción, el objetivo apresado puede realizar una prueba de Fuerza de CD 12 y, si tiene éxito, rompe la telaraña. La telaraña también puede ser atacada y destruida (CA 10; PG 5; vulnerabilidad al daño de fuego; inmunidad al daño contundente, de veneno y psíquico)."
+      }
+    },
+    "traits": {
+      "spider_climb": {
+        "name": "Trepar como una araña",
+        "description": "La araña puede trepar por superficies difíciles, incluso boca abajo por los techos, sin necesidad de hacer una prueba de característica."
+      },
+      "web_sense": {
+        "name": "Sentir telarañas",
+        "description": "Mientras está en contacto con una telaraña, la araña conoce la ubicación exacta de cualquier otra criatura que esté en contacto con la misma telaraña."
+      },
+      "web_walker": {
+        "name": "Caminante de telarañas",
+        "description": "La araña ignora las restricciones de movimiento causadas por las telarañas."
+      }
+    }
+  },
+  "Giant Toad": {
+    "name": "Sapo gigante",
+    "actions": {
+      "bite": {
+        "name": "Mordisco",
+        "description": "Ataque con arma cuerpo a cuerpo: +4 al impacto, alcance {{distance:5ft}}, un objetivo. Impacto: 7 (1d10 + 2) de daño perforante más 5 (1d10) de daño de veneno, y el objetivo queda agarrado (escapar CD 13). Hasta que termine este agarre, el objetivo está apresado y el sapo no puede morder a otro objetivo."
+      },
+      "swallow": {
+        "name": "Tragar",
+        "description": "El sapo realiza un ataque de mordisco contra un objetivo Mediano o más pequeño al que esté agarrando. Si el ataque impacta, el objetivo es tragado y el agarre termina. El objetivo tragado está cegado y apresado, tiene cobertura total contra ataques y otros efectos procedentes del exterior del sapo, y sufre 10 (3d6) de daño de ácido al comienzo de cada turno del sapo. El sapo solo puede tener un objetivo tragado a la vez."
+      }
+    },
+    "traits": {
+      "amphibious": {
+        "name": "Anfibio",
+        "description": "El sapo puede respirar aire y agua."
+      },
+      "standing_leap": {
+        "name": "Salto sin carrerilla",
+        "description": "El salto de longitud del sapo es de hasta {{distance:20ft}} y su salto de altura de hasta {{distance:10ft}}, con o sin carrerilla."
+      }
+    }
+  },
+  "Giant Vulture": {
+    "name": "Buitre gigante",
+    "actions": {
+      "beak": {
+        "name": "Pico",
+        "description": "Ataque con arma cuerpo a cuerpo: +4 al impacto, alcance {{distance:5ft}}, un objetivo. Impacto: 7 (2d4 + 2) de daño perforante."
+      },
+      "talons": {
+        "name": "Zarpas",
+        "description": "Ataque con arma cuerpo a cuerpo: +4 al impacto, alcance {{distance:5ft}}, un objetivo. Impacto: 9 (2d6 + 2) de daño cortante."
+      },
+      "multiattack": {
+        "name": "Ataque múltiple",
+        "description": "El buitre realiza dos ataques: uno con su pico y otro con sus zarpas."
+      }
+    },
+    "traits": {
+      "keen_sight_and_smell": {
+        "name": "Vista y olfato agudos",
+        "description": "El buitre tiene ventaja en las pruebas de Sabiduría (Percepción) que dependan de la vista o del olfato."
+      },
+      "pack_tactics": {
+        "name": "Tácticas de manada",
+        "description": "El buitre tiene ventaja en una tirada de ataque contra una criatura si al menos uno de sus aliados está a {{distance:5ft}} o menos de ella y ese aliado no está incapacitado."
+      }
+    },
+    "languages": [
+      "entiende Común, pero no puede hablarlo"
+    ]
+  },
+  "Giant Wasp": {
+    "name": "Avispa gigante",
+    "actions": {
+      "sting": {
+        "name": "Aguijón",
+        "description": "Ataque con arma cuerpo a cuerpo: +4 al impacto, alcance {{distance:5ft}}, una criatura. Impacto: 5 (1d6 + 2) de daño perforante, y el objetivo debe realizar una tirada de salvación de Constitución de CD 11; sufre 10 (3d6) de daño de veneno si falla, o la mitad de ese daño si tiene éxito. Si el daño de veneno reduce al objetivo a 0 puntos de golpe, el objetivo queda estable pero envenenado durante 1 hora, incluso después de recuperar puntos de golpe, y está paralizado mientras esté envenenado de este modo."
+      }
+    }
+  },
+  "Giant Weasel": {
+    "name": "Comadreja gigante",
+    "actions": {
+      "bite": {
+        "name": "Mordisco",
+        "description": "Ataque con arma cuerpo a cuerpo: +5 al impacto, alcance {{distance:5ft}}, un objetivo. Impacto: 5 (1d4 + 3) de daño perforante."
+      }
+    },
+    "traits": {
+      "keen_hearing_and_smell": {
+        "name": "Oído y olfato agudos",
+        "description": "La comadreja tiene ventaja en las pruebas de Sabiduría (Percepción) que dependan del oído o del olfato."
+      }
+    }
+  },
+  "Giant Wolf Spider": {
+    "name": "Araña lobo gigante",
+    "actions": {
+      "bite": {
+        "name": "Mordisco",
+        "description": "Ataque con arma cuerpo a cuerpo: +3 al impacto, alcance {{distance:5ft}}, una criatura. Impacto: 4 (1d6 + 1) de daño perforante, y el objetivo debe realizar una tirada de salvación de Constitución de CD 11; sufre 7 (2d6) de daño de veneno si falla, o la mitad de ese daño si tiene éxito. Si el daño de veneno reduce al objetivo a 0 puntos de golpe, el objetivo queda estable pero envenenado durante 1 hora, incluso después de recuperar puntos de golpe, y está paralizado mientras esté envenenado de este modo."
+      }
+    },
+    "traits": {
+      "spider_climb": {
+        "name": "Trepar como una araña",
+        "description": "La araña puede trepar por superficies difíciles, incluso boca abajo por los techos, sin necesidad de hacer una prueba de característica."
+      },
+      "web_sense": {
+        "name": "Sentir telarañas",
+        "description": "Mientras está en contacto con una telaraña, la araña conoce la ubicación exacta de cualquier otra criatura que esté en contacto con la misma telaraña."
+      },
+      "web_walker": {
+        "name": "Caminante de telarañas",
+        "description": "La araña ignora las restricciones de movimiento causadas por las telarañas."
+      }
+    }
+  },
+  "Goat": {
+    "name": "Cabra",
+    "actions": {
+      "ram": {
+        "name": "Embestida",
+        "description": "Ataque con arma cuerpo a cuerpo: +3 al impacto, alcance {{distance:5ft}}, un objetivo. Impacto: 3 (1d4 + 1) de daño contundente."
+      }
+    },
+    "traits": {
+      "charge": {
+        "name": "Carga",
+        "description": "Si la cabra se mueve al menos {{distance:20ft}} en línea recta hacia un objetivo y luego lo impacta con un ataque de embestida en el mismo turno, el objetivo sufre 2 (1d4) de daño contundente adicional. Si el objetivo es una criatura, debe superar una tirada de salvación de Fuerza de CD 10 o quedar derribado."
+      },
+      "sure_footed": {
+        "name": "Paso firme",
+        "description": "La cabra tiene ventaja en las tiradas de salvación de Fuerza y Destreza contra efectos que la derribarían."
+      }
+    }
+  },
+  "Hawk": {
+    "name": "Halcón",
+    "actions": {
+      "talons": {
+        "name": "Zarpas",
+        "description": "Ataque con arma cuerpo a cuerpo: +5 al impacto, alcance {{distance:5ft}}, un objetivo. Impacto: 1 de daño cortante."
+      }
+    },
+    "traits": {
+      "keen_sight": {
+        "name": "Vista aguda",
+        "description": "El halcón tiene ventaja en las pruebas de Sabiduría (Percepción) que dependan de la vista."
+      }
+    }
+  },
+  "Hyena": {
+    "name": "Hiena",
+    "actions": {
+      "bite": {
+        "name": "Mordisco",
+        "description": "Ataque con arma cuerpo a cuerpo: +2 al impacto, alcance {{distance:5ft}}, un objetivo. Impacto: 3 (1d6) de daño perforante."
+      }
+    },
+    "traits": {
+      "pack_tactics": {
+        "name": "Tácticas de manada",
+        "description": "La hiena tiene ventaja en una tirada de ataque contra una criatura si al menos uno de sus aliados está a {{distance:5ft}} o menos de ella y ese aliado no está incapacitado."
+      }
+    }
+  },
+  "Jackal": {
+    "name": "Chacal",
+    "actions": {
+      "bite": {
+        "name": "Mordisco",
+        "description": "Ataque con arma cuerpo a cuerpo: +1 al impacto, alcance {{distance:5ft}}, un objetivo. Impacto: 1 (1d4 - 1) de daño perforante."
+      }
+    },
+    "traits": {
+      "keen_hearing_and_smell": {
+        "name": "Oído y olfato agudos",
+        "description": "El chacal tiene ventaja en las pruebas de Sabiduría (Percepción) que dependan del oído o del olfato."
+      },
+      "pack_tactics": {
+        "name": "Tácticas de manada",
+        "description": "El chacal tiene ventaja en una tirada de ataque contra una criatura si al menos uno de sus aliados está a {{distance:5ft}} o menos de ella y ese aliado no está incapacitado."
+      }
+    }
+  },
+  "Lion": {
+    "name": "León",
+    "actions": {
+      "bite": {
+        "name": "Mordisco",
+        "description": "Ataque con arma cuerpo a cuerpo: +5 al impacto, alcance {{distance:5ft}}, un objetivo. Impacto: 7 (1d8 + 3) de daño perforante."
+      },
+      "claw": {
+        "name": "Garra",
+        "description": "Ataque con arma cuerpo a cuerpo: +5 al impacto, alcance {{distance:5ft}}, un objetivo. Impacto: 6 (1d6 + 3) de daño cortante."
+      }
+    },
+    "traits": {
+      "keen_smell": {
+        "name": "Olfato agudo",
+        "description": "El león tiene ventaja en las pruebas de Sabiduría (Percepción) que dependan del olfato."
+      },
+      "pack_tactics": {
+        "name": "Tácticas de manada",
+        "description": "El león tiene ventaja en una tirada de ataque contra una criatura si al menos uno de sus aliados está a {{distance:5ft}} o menos de ella y ese aliado no está incapacitado."
+      },
+      "pounce": {
+        "name": "Abalanzarse",
+        "description": "Si el león se mueve al menos {{distance:20ft}} en línea recta hacia una criatura y luego la impacta con un ataque de garra en el mismo turno, el objetivo debe superar una tirada de salvación de Fuerza de CD 13 o quedar derribado. Si el objetivo está derribado, el león puede realizar un ataque de mordisco contra él como acción adicional."
+      },
+      "running_leap": {
+        "name": "Salto con carrerilla",
+        "description": "Con una carrerilla de {{distance:10ft}}, el león puede realizar un salto de longitud de hasta {{distance:25ft}}."
+      }
+    }
+  },
+  "Lizard": {
+    "name": "Lagarto",
+    "actions": {
+      "bite": {
+        "name": "Mordisco",
+        "description": "Ataque con arma cuerpo a cuerpo: +0 al impacto, alcance {{distance:5ft}}, un objetivo. Impacto: 1 de daño perforante."
+      }
+    }
+  },
+  "Mastiff": {
+    "name": "Mastín",
+    "actions": {
+      "bite": {
+        "name": "Mordisco",
+        "description": "Ataque con arma cuerpo a cuerpo: +3 al impacto, alcance {{distance:5ft}}, un objetivo. Impacto: 4 (1d6 + 1) de daño perforante. Si el objetivo es una criatura, debe superar una tirada de salvación de Fuerza de CD 11 o quedar derribado."
+      }
+    },
+    "traits": {
+      "keen_hearing_and_smell": {
+        "name": "Oído y olfato agudos",
+        "description": "El mastín tiene ventaja en las pruebas de Sabiduría (Percepción) que dependan del oído o del olfato."
+      }
+    }
+  },
+  "Mule": {
+    "name": "Mula",
+    "actions": {
+      "hooves": {
+        "name": "Cascos",
+        "description": "Ataque con arma cuerpo a cuerpo: +2 al impacto, alcance {{distance:5ft}}, un objetivo. Impacto: 4 (1d4 + 2) de daño contundente."
+      }
+    },
+    "traits": {
+      "beast_of_burden": {
+        "name": "Bestia de carga",
+        "description": "La mula se considera un animal Grande a efectos de determinar su capacidad de carga."
+      },
+      "sure_footed": {
+        "name": "Paso firme",
+        "description": "La mula tiene ventaja en las tiradas de salvación de Fuerza y Destreza contra efectos que la derribarían."
+      }
+    }
+  },
+  "Octopus": {
+    "name": "Pulpo",
+    "actions": {
+      "tentacles": {
+        "name": "Tentáculos",
+        "description": "Ataque con arma cuerpo a cuerpo: +4 al impacto, alcance {{distance:5ft}}, un objetivo. Impacto: 1 de daño contundente, y el objetivo queda agarrado (escapar CD 10). Hasta que termine este agarre, el pulpo no puede usar sus tentáculos contra otro objetivo."
+      },
+      "ink_cloud": {
+        "name": "Nube de tinta",
+        "description": "Si el pulpo está bajo el agua, una nube de tinta de {{distance:5ft}} de radio se extiende a su alrededor. El área queda muy oscurecida durante 1 minuto, aunque una corriente considerable puede dispersar la tinta. Tras liberar la tinta, el pulpo puede usar la acción de Correr como acción adicional."
+      }
+    },
+    "traits": {
+      "hold_breath": {
+        "name": "Contener la respiración",
+        "description": "Fuera del agua, el pulpo puede contener la respiración durante 30 minutos."
+      },
+      "underwater_camouflage": {
+        "name": "Camuflaje subacuático",
+        "description": "El pulpo tiene ventaja en las pruebas de Destreza (Sigilo) que realice bajo el agua."
+      },
+      "water_breathing": {
+        "name": "Respiración acuática",
+        "description": "El pulpo solo puede respirar bajo el agua."
+      }
+    }
+  },
+  "Owl": {
+    "name": "Búho",
+    "actions": {
+      "talons": {
+        "name": "Zarpas",
+        "description": "Ataque con arma cuerpo a cuerpo: +3 al impacto, alcance {{distance:5ft}}, un objetivo. Impacto: 1 de daño cortante."
+      }
+    },
+    "traits": {
+      "flyby": {
+        "name": "Vuelo rasante",
+        "description": "El búho no provoca ataques de oportunidad cuando sale volando del alcance de un enemigo."
+      },
+      "keen_hearing_and_sight": {
+        "name": "Oído y vista agudos",
+        "description": "El búho tiene ventaja en las pruebas de Sabiduría (Percepción) que dependan del oído o de la vista."
+      }
+    }
+  },
+  "Panther": {
+    "name": "Pantera",
+    "actions": {
+      "bite": {
+        "name": "Mordisco",
+        "description": "Ataque con arma cuerpo a cuerpo: +4 al impacto, alcance {{distance:5ft}}, un objetivo. Impacto: 5 (1d6 + 2) de daño perforante."
+      },
+      "claw": {
+        "name": "Garra",
+        "description": "Ataque con arma cuerpo a cuerpo: +4 al impacto, alcance {{distance:5ft}}, un objetivo. Impacto: 4 (1d4 + 2) de daño cortante."
+      }
+    },
+    "traits": {
+      "keen_smell": {
+        "name": "Olfato agudo",
+        "description": "La pantera tiene ventaja en las pruebas de Sabiduría (Percepción) que dependan del olfato."
+      },
+      "pounce": {
+        "name": "Abalanzarse",
+        "description": "Si la pantera se mueve al menos {{distance:20ft}} en línea recta hacia una criatura y luego la impacta con un ataque de garra en el mismo turno, el objetivo debe superar una tirada de salvación de Fuerza de CD 12 o quedar derribado. Si el objetivo está derribado, la pantera puede realizar un ataque de mordisco contra él como acción adicional."
+      }
+    }
+  },
+  "Poisonous Snake": {
+    "name": "Serpiente venenosa",
+    "actions": {
+      "bite": {
+        "name": "Mordisco",
+        "description": "Ataque con arma cuerpo a cuerpo: +5 al impacto, alcance {{distance:5ft}}, un objetivo. Impacto: 1 de daño perforante, y el objetivo debe realizar una tirada de salvación de Constitución de CD 10; sufre 5 (2d4) de daño de veneno si falla, o la mitad de ese daño si tiene éxito."
+      }
+    }
+  },
+  "Pony": {
+    "name": "Poni",
+    "actions": {
+      "hooves": {
+        "name": "Cascos",
+        "description": "Ataque con arma cuerpo a cuerpo: +4 al impacto, alcance {{distance:5ft}}, un objetivo. Impacto: 7 (2d4 + 2) de daño contundente."
+      }
+    }
+  },
+  "Quipper": {
+    "name": "Quipper",
+    "actions": {
+      "bite": {
+        "name": "Mordisco",
+        "description": "Ataque con arma cuerpo a cuerpo: +5 al impacto, alcance {{distance:5ft}}, un objetivo. Impacto: 1 de daño perforante."
+      }
+    },
+    "traits": {
+      "blood_frenzy": {
+        "name": "Frenesí sanguinario",
+        "description": "El quipper tiene ventaja en las tiradas de ataque cuerpo a cuerpo contra cualquier criatura a la que le falten puntos de golpe."
+      },
+      "water_breathing": {
+        "name": "Respiración acuática",
+        "description": "El quipper solo puede respirar bajo el agua."
+      }
+    }
+  },
+  "Rat": {
+    "name": "Rata",
+    "actions": {
+      "bite": {
+        "name": "Mordisco",
+        "description": "Ataque con arma cuerpo a cuerpo: +0 al impacto, alcance {{distance:5ft}}, un objetivo. Impacto: 1 de daño perforante."
+      }
+    },
+    "traits": {
+      "keen_smell": {
+        "name": "Olfato agudo",
+        "description": "La rata tiene ventaja en las pruebas de Sabiduría (Percepción) que dependan del olfato."
+      }
+    }
+  },
+  "Raven": {
+    "name": "Cuervo",
+    "actions": {
+      "beak": {
+        "name": "Pico",
+        "description": "Ataque con arma cuerpo a cuerpo: +4 al impacto, alcance {{distance:5ft}}, un objetivo. Impacto: 1 de daño perforante."
+      }
+    },
+    "traits": {
+      "mimicry": {
+        "name": "Imitación",
+        "description": "El cuervo puede imitar sonidos sencillos que haya oído, como el susurro de una persona, el llanto de un bebé o el chillido de un animal. Una criatura que oiga los sonidos puede darse cuenta de que son imitaciones si supera una prueba de Sabiduría (Perspicacia) de CD 10."
+      }
+    }
+  },
+  "Reef Shark": {
+    "name": "Tiburón de arrecife",
+    "actions": {
+      "bite": {
+        "name": "Mordisco",
+        "description": "Ataque con arma cuerpo a cuerpo: +4 al impacto, alcance {{distance:5ft}}, un objetivo. Impacto: 6 (1d8 + 2) de daño perforante."
+      }
+    },
+    "traits": {
+      "pack_tactics": {
+        "name": "Tácticas de manada",
+        "description": "El tiburón tiene ventaja en una tirada de ataque contra una criatura si al menos uno de sus aliados está a {{distance:5ft}} o menos de ella y ese aliado no está incapacitado."
+      },
+      "water_breathing": {
+        "name": "Respiración acuática",
+        "description": "El tiburón solo puede respirar bajo el agua."
+      }
+    }
+  },
+  "Riding Horse": {
+    "name": "Caballo de monta",
+    "actions": {
+      "hooves": {
+        "name": "Cascos",
+        "description": "Ataque con arma cuerpo a cuerpo: +5 al impacto, alcance {{distance:5ft}}, un objetivo. Impacto: 8 (2d4 + 3) de daño contundente."
+      }
+    }
+  },
+  "Scorpion": {
+    "name": "Escorpión",
+    "actions": {
+      "sting": {
+        "name": "Aguijón",
+        "description": "Ataque con arma cuerpo a cuerpo: +2 al impacto, alcance {{distance:5ft}}, una criatura. Impacto: 1 de daño perforante, y el objetivo debe realizar una tirada de salvación de Constitución de CD 9; sufre 4 (1d8) de daño de veneno si falla, o la mitad de ese daño si tiene éxito."
+      }
+    }
+  },
+  "Sea Horse": {
+    "name": "Caballito de mar",
+    "traits": {
+      "water_breathing": {
+        "name": "Respiración acuática",
+        "description": "El caballito de mar solo puede respirar bajo el agua."
+      }
+    }
+  },
+  "Spider": {
+    "name": "Araña",
+    "actions": {
+      "bite": {
+        "name": "Mordisco",
+        "description": "Ataque con arma cuerpo a cuerpo: +4 al impacto, alcance {{distance:5ft}}, una criatura. Impacto: 1 de daño perforante, y el objetivo debe superar una tirada de salvación de Constitución de CD 9 o sufrir 2 (1d4) de daño de veneno."
+      }
+    },
+    "traits": {
+      "spider_climb": {
+        "name": "Trepar como una araña",
+        "description": "La araña puede trepar por superficies difíciles, incluso boca abajo por los techos, sin necesidad de hacer una prueba de característica."
+      },
+      "web_sense": {
+        "name": "Sentir telarañas",
+        "description": "Mientras está en contacto con una telaraña, la araña conoce la ubicación exacta de cualquier otra criatura que esté en contacto con la misma telaraña."
+      },
+      "web_walker": {
+        "name": "Caminante de telarañas",
+        "description": "La araña ignora las restricciones de movimiento causadas por las telarañas."
+      }
+    }
+  },
+  "Stirge": {
+    "name": "Estirge",
+    "actions": {
+      "blood_drain": {
+        "name": "Drenar sangre",
+        "description": "Ataque con arma cuerpo a cuerpo: +5 al impacto, alcance {{distance:5ft}}, una criatura. Impacto: 5 (1d4 + 3) de daño perforante, y el estirge se adhiere al objetivo. Mientras está adherido, el estirge no ataca. En su lugar, al comienzo de cada turno del estirge, el objetivo pierde 5 (1d4 + 3) puntos de golpe debido a la pérdida de sangre."
+      }
+    }
+  },
+  "Swarm of Bats": {
+    "name": "Enjambre de murciélagos",
+    "actions": {
+      "bites": {
+        "name": "Mordiscos",
+        "description": "Ataque con arma cuerpo a cuerpo: +4 al impacto, alcance {{distance:0ft}}, una criatura en el espacio del enjambre. Impacto: 5 (2d4) de daño perforante, o 2 (1d4) de daño perforante si al enjambre le queda la mitad de sus puntos de golpe o menos."
+      }
+    },
+    "traits": {
+      "echolocation": {
+        "name": "Ecolocalización",
+        "description": "El enjambre no puede usar su vista ciega mientras esté ensordecido."
+      },
+      "keen_hearing": {
+        "name": "Oído agudo",
+        "description": "El enjambre tiene ventaja en las pruebas de Sabiduría (Percepción) que dependan del oído."
+      },
+      "swarm": {
+        "name": "Enjambre",
+        "description": "El enjambre puede ocupar el espacio de otra criatura y viceversa, y puede moverse a través de cualquier abertura lo bastante grande para un murciélago Diminuto. El enjambre no puede recuperar puntos de golpe ni obtener puntos de golpe temporales."
+      }
+    }
+  },
+  "Swarm of Insects": {
+    "name": "Enjambre de insectos",
+    "actions": {
+      "bites": {
+        "name": "Mordiscos",
+        "description": "Ataque con arma cuerpo a cuerpo: +3 al impacto, alcance {{distance:0ft}}, un objetivo en el espacio del enjambre. Impacto: 10 (4d4) de daño perforante, o 5 (2d4) de daño perforante si al enjambre le queda la mitad de sus puntos de golpe o menos."
+      }
+    },
+    "traits": {
+      "swarm": {
+        "name": "Enjambre",
+        "description": "El enjambre puede ocupar el espacio de otra criatura y viceversa, y puede moverse a través de cualquier abertura lo bastante grande para un insecto Diminuto. El enjambre no puede recuperar puntos de golpe ni obtener puntos de golpe temporales."
+      }
+    }
+  },
+  "Swarm of Quippers": {
+    "name": "Enjambre de quippers",
+    "actions": {
+      "bites": {
+        "name": "Mordiscos",
+        "description": "Ataque con arma cuerpo a cuerpo: +5 al impacto, alcance {{distance:0ft}}, una criatura en el espacio del enjambre. Impacto: 14 (4d6) de daño perforante, o 7 (2d6) de daño perforante si al enjambre le queda la mitad de sus puntos de golpe o menos."
+      }
+    },
+    "traits": {
+      "blood_frenzy": {
+        "name": "Frenesí sanguinario",
+        "description": "El enjambre tiene ventaja en las tiradas de ataque cuerpo a cuerpo contra cualquier criatura a la que le falten puntos de golpe."
+      },
+      "swarm": {
+        "name": "Enjambre",
+        "description": "El enjambre puede ocupar el espacio de otra criatura y viceversa, y puede moverse a través de cualquier abertura lo bastante grande para un quipper Diminuto. El enjambre no puede recuperar puntos de golpe ni obtener puntos de golpe temporales."
+      },
+      "water_breathing": {
+        "name": "Respiración acuática",
+        "description": "El enjambre solo puede respirar bajo el agua."
+      }
+    }
+  },
+  "Swarm of Rats": {
+    "name": "Enjambre de ratas",
+    "actions": {
+      "bites": {
+        "name": "Mordiscos",
+        "description": "Ataque con arma cuerpo a cuerpo: +2 al impacto, alcance {{distance:0ft}}, un objetivo en el espacio del enjambre. Impacto: 7 (2d6) de daño perforante, o 3 (1d6) de daño perforante si al enjambre le queda la mitad de sus puntos de golpe o menos."
+      }
+    },
+    "traits": {
+      "keen_smell": {
+        "name": "Olfato agudo",
+        "description": "El enjambre tiene ventaja en las pruebas de Sabiduría (Percepción) que dependan del olfato."
+      },
+      "swarm": {
+        "name": "Enjambre",
+        "description": "El enjambre puede ocupar el espacio de otra criatura y viceversa, y puede moverse a través de cualquier abertura lo bastante grande para una rata Diminuta. El enjambre no puede recuperar puntos de golpe ni obtener puntos de golpe temporales."
+      }
+    }
+  },
+  "Swarm of Ravens": {
+    "name": "Enjambre de cuervos",
+    "actions": {
+      "beaks": {
+        "name": "Picotazos",
+        "description": "Ataque con arma cuerpo a cuerpo: +4 al impacto, alcance {{distance:5ft}}, un objetivo en el espacio del enjambre. Impacto: 7 (2d6) de daño perforante, o 3 (1d6) de daño perforante si al enjambre le queda la mitad de sus puntos de golpe o menos."
+      }
+    },
+    "traits": {
+      "swarm": {
+        "name": "Enjambre",
+        "description": "El enjambre puede ocupar el espacio de otra criatura y viceversa, y puede moverse a través de cualquier abertura lo bastante grande para un cuervo Diminuto. El enjambre no puede recuperar puntos de golpe ni obtener puntos de golpe temporales."
+      }
+    }
+  },
+  "Tiger": {
+    "name": "Tigre",
+    "actions": {
+      "bite": {
+        "name": "Mordisco",
+        "description": "Ataque con arma cuerpo a cuerpo: +5 al impacto, alcance {{distance:5ft}}, un objetivo. Impacto: 8 (1d10 + 3) de daño perforante."
+      },
+      "claw": {
+        "name": "Garra",
+        "description": "Ataque con arma cuerpo a cuerpo: +5 al impacto, alcance {{distance:5ft}}, un objetivo. Impacto: 7 (1d8 + 3) de daño cortante."
+      }
+    },
+    "traits": {
+      "keen_smell": {
+        "name": "Olfato agudo",
+        "description": "El tigre tiene ventaja en las pruebas de Sabiduría (Percepción) que dependan del olfato."
+      },
+      "pounce": {
+        "name": "Abalanzarse",
+        "description": "Si el tigre se mueve al menos {{distance:20ft}} en línea recta hacia una criatura y luego la impacta con un ataque de garra en el mismo turno, el objetivo debe superar una tirada de salvación de Fuerza de CD 13 o quedar derribado. Si el objetivo está derribado, el tigre puede realizar un ataque de mordisco contra él como acción adicional."
+      }
+    }
+  },
+  "Vulture": {
+    "name": "Buitre",
+    "actions": {
+      "beak": {
+        "name": "Pico",
+        "description": "Ataque con arma cuerpo a cuerpo: +2 al impacto, alcance {{distance:5ft}}, un objetivo. Impacto: 2 (1d4) de daño perforante."
+      }
+    },
+    "traits": {
+      "keen_sight_and_smell": {
+        "name": "Vista y olfato agudos",
+        "description": "El buitre tiene ventaja en las pruebas de Sabiduría (Percepción) que dependan de la vista o del olfato."
+      },
+      "pack_tactics": {
+        "name": "Tácticas de manada",
+        "description": "El buitre tiene ventaja en una tirada de ataque contra una criatura si al menos uno de sus aliados está a {{distance:5ft}} o menos de ella y ese aliado no está incapacitado."
+      }
+    }
+  },
+  "Warhorse": {
+    "name": "Caballo de guerra",
+    "actions": {
+      "hooves": {
+        "name": "Cascos",
+        "description": "Ataque con arma cuerpo a cuerpo: +6 al impacto, alcance {{distance:5ft}}, un objetivo. Impacto: 11 (2d6 + 4) de daño contundente."
+      }
+    },
+    "traits": {
+      "trampling_charge": {
+        "name": "Carga arrolladora",
+        "description": "Si el caballo se mueve al menos {{distance:20ft}} en línea recta hacia una criatura y luego la impacta con un ataque de cascos en el mismo turno, el objetivo debe superar una tirada de salvación de Fuerza de CD 14 o quedar derribado. Si el objetivo está derribado, el caballo puede realizar otro ataque con sus cascos contra él como acción adicional."
+      }
+    }
+  },
+  "Weasel": {
+    "name": "Comadreja",
+    "actions": {
+      "bite": {
+        "name": "Mordisco",
+        "description": "Ataque con arma cuerpo a cuerpo: +5 al impacto, alcance {{distance:5ft}}, un objetivo. Impacto: 1 de daño perforante."
+      }
+    },
+    "traits": {
+      "keen_hearing_and_smell": {
+        "name": "Oído y olfato agudos",
+        "description": "La comadreja tiene ventaja en las pruebas de Sabiduría (Percepción) que dependan del oído o del olfato."
+      }
+    }
+  },
+  "Wolf": {
+    "name": "Lobo",
+    "actions": {
+      "bite": {
+        "name": "Mordisco",
+        "description": "Ataque con arma cuerpo a cuerpo: +4 al impacto, alcance {{distance:5ft}}, un objetivo. Impacto: 7 (2d4 + 2) de daño perforante. Si el objetivo es una criatura, debe superar una tirada de salvación de Fuerza de CD 11 o quedar derribado."
+      }
+    },
+    "traits": {
+      "keen_hearing_and_smell": {
+        "name": "Oído y olfato agudos",
+        "description": "El lobo tiene ventaja en las pruebas de Sabiduría (Percepción) que dependan del oído o del olfato."
+      },
+      "pack_tactics": {
+        "name": "Tácticas de manada",
+        "description": "El lobo tiene ventaja en las tiradas de ataque contra una criatura si al menos uno de sus aliados está a {{distance:5ft}} o menos de ella y ese aliado no está incapacitado."
+      }
+    }
+  },
+  "Air Elemental": {
+    "name": "Elemental de aire",
+    "traits": {
+      "air_form": {
+        "name": "Forma de aire",
+        "description": "El elemental puede entrar en el espacio de una criatura hostil y detenerse allí. Atraviesa espacios de solo {{distance:1in}} de ancho sin apretujarse."
+      },
+      "nonmagical_resistance": {
+        "name": "Resistencia al daño no mágico",
+        "description": "El elemental tiene resistencia al daño contundente, perforante y cortante de ataques no mágicos."
+      }
+    },
+    "actions": {
+      "multiattack": {
+        "name": "Ataque múltiple",
+        "description": "El elemental realiza dos ataques de golpetazo."
+      },
+      "slam": {
+        "name": "Golpetazo",
+        "description": "Ataque con arma cuerpo a cuerpo: +8 a impactar, alcance {{distance:5ft|short}}, un objetivo. Impacto: 14 (2d8 + 5) de daño contundente."
+      },
+      "whirlwind": {
+        "name": "Torbellino",
+        "description": "Cada criatura en el espacio del elemental realiza una salvación de Fuerza CD 13. Si falla, sufre 15 (3d8 + 2) de daño contundente, es arrojada hasta {{distance:20ft}} en una dirección aleatoria y queda derribada. Si golpea un objeto, como una pared o el suelo, sufre 3 (1d6) de daño contundente por cada {{distance:10ft}} que fue arrojada. Si es lanzada contra otra criatura, esta debe superar una salvación de Destreza CD 13 o sufrir el mismo daño y quedar derribada. Si supera la salvación inicial, sufre la mitad del daño contundente y no es arrojada ni derribada."
+      }
+    }
+  },
+  "Earth Elemental": {
+    "name": "Elemental de tierra",
+    "traits": {
+      "earth_glide": {
+        "name": "Deslizamiento por tierra",
+        "description": "El elemental puede excavar tierra y piedra no mágicas y sin trabajar sin alterar el material que atraviesa."
+      },
+      "siege_monster": {
+        "name": "Monstruo de asedio",
+        "description": "El elemental inflige el doble de daño a objetos y estructuras."
+      },
+      "nonmagical_resistance": {
+        "name": "Resistencia al daño no mágico",
+        "description": "El elemental tiene resistencia al daño contundente, perforante y cortante de ataques no mágicos."
+      }
+    },
+    "actions": {
+      "multiattack": {
+        "name": "Ataque múltiple",
+        "description": "El elemental realiza dos ataques de golpetazo."
+      },
+      "slam": {
+        "name": "Golpetazo",
+        "description": "Ataque con arma cuerpo a cuerpo: +8 a impactar, alcance {{distance:10ft|short}}, un objetivo. Impacto: 14 (2d8 + 5) de daño contundente."
+      }
+    }
+  },
+  "Elephant": {
+    "name": "Elefante",
+    "traits": {
+      "trampling_charge": {
+        "name": "Carga arrolladora",
+        "description": "Si la criatura se mueve al menos {{distance:20ft}} en línea recta hacia un objetivo y lo impacta con cornada en el mismo turno, este debe superar una salvación de Fuerza CD 12 o quedar derribado. Si el objetivo está derribado, la criatura puede realizar un ataque de pisotón contra él como acción adicional."
+      }
+    },
+    "actions": {
+      "gore": {
+        "name": "Cornada",
+        "description": "Ataque con arma cuerpo a cuerpo: +8 a impactar, alcance {{distance:5ft|short}}, un objetivo. Impacto: 19 (3d8 + 6) de daño perforante."
+      },
+      "stomp": {
+        "name": "Pisotón",
+        "description": "Ataque con arma cuerpo a cuerpo: +8 a impactar, alcance {{distance:5ft|short}}, una criatura derribada. Impacto: 22 (3d10 + 6) de daño contundente."
+      }
+    }
+  },
+  "Fire Elemental": {
+    "name": "Elemental de fuego",
+    "traits": {
+      "fire_form": {
+        "name": "Forma de fuego",
+        "description": "El elemental atraviesa espacios de solo {{distance:1in}} de ancho sin apretujarse. Una criatura que lo toca o lo impacta con un ataque cuerpo a cuerpo a {{distance:5ft}} o menos sufre 5 (1d10) de daño de fuego. Puede entrar en el espacio de una criatura hostil y detenerse allí. La primera vez que entra en el espacio de una criatura en un turno, esta sufre 5 (1d10) de daño de fuego y prende; hasta que alguien use una acción para apagar las llamas, sufre 5 (1d10) de daño de fuego al inicio de cada turno."
+      },
+      "illumination": {
+        "name": "Iluminación",
+        "description": "El elemental emite luz brillante en un radio de {{distance:30ft|adj}} y luz tenue durante otros {{distance:30ft}}."
+      },
+      "water_susceptibility": {
+        "name": "Susceptibilidad al agua",
+        "description": "Por cada {{distance:5ft}} que el elemental se mueve por el agua, o por cada galón de agua que se le arroje, sufre 1 de daño de frío."
+      },
+      "nonmagical_resistance": {
+        "name": "Resistencia al daño no mágico",
+        "description": "El elemental tiene resistencia al daño contundente, perforante y cortante de ataques no mágicos."
+      }
+    },
+    "actions": {
+      "multiattack": {
+        "name": "Ataque múltiple",
+        "description": "El elemental realiza dos ataques de toque."
+      },
+      "touch": {
+        "name": "Toque",
+        "description": "Ataque con arma cuerpo a cuerpo: +6 a impactar, alcance {{distance:5ft|short}}, un objetivo. Impacto: 10 (2d6 + 3) de daño de fuego. Si el objetivo es una criatura o un objeto inflamable, prende. Hasta que una criatura use una acción para apagar las llamas, el objetivo sufre 5 (1d10) de daño de fuego al inicio de cada turno."
+      }
+    }
+  },
+  "Giant Boar": {
+    "name": "Jabalí gigante",
+    "traits": {
+      "charge": {
+        "name": "Carga",
+        "description": "Si la criatura se mueve al menos {{distance:20ft}} en línea recta hacia un objetivo y lo impacta con su ataque de colmillo en el mismo turno, este sufre 7 (2d6) de daño cortante adicional. Si es una criatura, debe superar una salvación de Fuerza CD 13 o quedar derribado."
+      },
+      "relentless": {
+        "name": "Implacable",
+        "description": "Si el jabalí sufre 10 de daño o menos que lo reduciría a 0 puntos de golpe, queda con 1 punto de golpe en su lugar."
+      }
+    },
+    "actions": {
+      "tusk": {
+        "name": "Colmillo",
+        "description": "Ataque con arma cuerpo a cuerpo: +5 a impactar, alcance {{distance:5ft|short}}, un objetivo. Impacto: 10 (2d6 + 3) de daño cortante."
+      }
+    }
+  },
+  "Giant Constrictor Snake": {
+    "name": "Serpiente constrictora gigante",
+    "actions": {
+      "bite": {
+        "name": "Mordisco",
+        "description": "Ataque con arma cuerpo a cuerpo: +6 a impactar, alcance {{distance:10ft|short}}, una criatura. Impacto: 11 (2d6 + 4) de daño perforante."
+      },
+      "constrict": {
+        "name": "Constricción",
+        "description": "Ataque con arma cuerpo a cuerpo: +6 a impactar, alcance {{distance:5ft|short}}, una criatura. Impacto: 13 (2d8 + 4) de daño contundente, y el objetivo queda agarrado (CD 16 para escapar). Hasta que termine el agarre, queda apresado y la serpiente no puede constreñir a otro objetivo."
+      }
+    }
+  },
+  "Giant Crocodile": {
+    "name": "Cocodrilo gigante",
+    "traits": {
+      "hold_breath": {
+        "name": "Aguantar la respiración",
+        "description": "La criatura puede aguantar la respiración durante 30 minutos."
+      }
+    },
+    "actions": {
+      "multiattack": {
+        "name": "Ataque múltiple",
+        "description": "El cocodrilo realiza dos ataques: un mordisco y uno con la cola."
+      },
+      "bite": {
+        "name": "Mordisco",
+        "description": "Ataque con arma cuerpo a cuerpo: +8 a impactar, alcance {{distance:5ft|short}}, un objetivo. Impacto: 21 (3d10 + 5) de daño perforante, y el objetivo queda agarrado (CD 16 para escapar). Hasta que termine el agarre, queda apresado y el cocodrilo no puede morder a otro objetivo."
+      },
+      "tail": {
+        "name": "Cola",
+        "description": "Ataque con arma cuerpo a cuerpo: +8 a impactar, alcance {{distance:10ft|short}}, un objetivo no agarrado por el cocodrilo. Impacto: 14 (2d8 + 5) de daño contundente. Si el objetivo es una criatura, debe superar una salvación de Fuerza CD 16 o quedar derribado."
+      }
+    }
+  },
+  "Giant Elk": {
+    "name": "Alce gigante",
+    "traits": {
+      "charge": {
+        "name": "Carga",
+        "description": "Si la criatura se mueve al menos {{distance:20ft}} en línea recta hacia un objetivo y lo impacta con su ataque de embestida en el mismo turno, este sufre 7 (2d6) de daño adicional. Si es una criatura, debe superar una salvación de Fuerza CD 14 o quedar derribado."
+      }
+    },
+    "actions": {
+      "ram": {
+        "name": "Embestida",
+        "description": "Ataque con arma cuerpo a cuerpo: +6 a impactar, alcance {{distance:10ft|short}}, un objetivo. Impacto: 11 (2d6 + 4) de daño contundente."
+      },
+      "hooves": {
+        "name": "Cascos",
+        "description": "Ataque con arma cuerpo a cuerpo: +6 a impactar, alcance {{distance:5ft|short}}, una criatura derribada. Impacto: 22 (4d8 + 4) de daño contundente. El raro y majestuoso alce gigante suele verse como presagio de un acontecimiento importante, como el nacimiento de un rey. Las leyendas hablan de dioses que adoptan esa forma al visitar el Plano Material. Muchas culturas consideran su caza una invitación a la ira divina."
+      }
+    }
+  },
+  "Giant Scorpion": {
+    "name": "Escorpión gigante",
+    "actions": {
+      "multiattack": {
+        "name": "Ataque múltiple",
+        "description": "El escorpión realiza tres ataques: dos con las pinzas y uno con el aguijón."
+      },
+      "claw": {
+        "name": "Pinza",
+        "description": "Ataque con arma cuerpo a cuerpo: +4 a impactar, alcance {{distance:5ft|short}}, un objetivo. Impacto: 6 (1d8 + 2) de daño contundente, y el objetivo queda agarrado (CD 12 para escapar). El escorpión tiene dos pinzas y cada una puede agarrar solo a un objetivo."
+      },
+      "sting": {
+        "name": "Aguijón",
+        "description": "Ataque con arma cuerpo a cuerpo: +4 a impactar, alcance {{distance:5ft|short}}, una criatura. Impacto: 7 (1d10 + 2) de daño perforante, y el objetivo realiza una salvación de Constitución CD 12; sufre 22 (4d10) de daño de veneno si falla, o la mitad si tiene éxito."
+      }
+    }
+  },
+  "Giant Shark": {
+    "name": "Tiburón gigante",
+    "traits": {
+      "blood_frenzy": {
+        "name": "Frenesí sangriento",
+        "description": "El tiburón tiene ventaja en las tiradas de ataque cuerpo a cuerpo contra criaturas que no tengan todos sus puntos de golpe."
+      },
+      "water_breathing": {
+        "name": "Respiración acuática",
+        "description": "El tiburón solo puede respirar bajo el agua."
+      }
+    },
+    "actions": {
+      "bite": {
+        "name": "Mordisco",
+        "description": "Ataque con arma cuerpo a cuerpo: +9 a impactar, alcance {{distance:5ft|short}}, un objetivo. Impacto: 22 (3d10 + 6) de daño perforante. Un tiburón gigante mide {{distance:30ft}} de largo y suele vivir en océanos profundos. Sin miedo, ataca todo lo que cruza su camino, incluidas ballenas y barcos."
+      }
+    }
+  },
+  "Hunter Shark": {
+    "name": "Tiburón cazador",
+    "traits": {
+      "blood_frenzy": {
+        "name": "Frenesí sangriento",
+        "description": "El tiburón tiene ventaja en las tiradas de ataque cuerpo a cuerpo contra criaturas que no tengan todos sus puntos de golpe."
+      },
+      "water_breathing": {
+        "name": "Respiración acuática",
+        "description": "El tiburón solo puede respirar bajo el agua."
+      }
+    },
+    "actions": {
+      "bite": {
+        "name": "Mordisco",
+        "description": "Ataque con arma cuerpo a cuerpo: +6 a impactar, alcance {{distance:5ft|short}}, un objetivo. Impacto: 13 (2d8 + 4) de daño perforante. Mayor y más feroz que un tiburón de arrecife, pero menor que un tiburón gigante, vive en aguas profundas. Suele cazar solo, aunque varios pueden alimentarse en la misma zona. Un adulto mide de {{distance:15ft|num}} a {{distance:20ft}}."
+      }
+    }
+  },
+  "Killer Whale": {
+    "name": "Orca",
+    "traits": {
+      "echolocation": {
+        "name": "Ecolocalización",
+        "description": "La orca no puede usar su vista ciega mientras esté ensordecida."
+      },
+      "hold_breath": {
+        "name": "Aguantar la respiración",
+        "description": "La criatura puede aguantar la respiración durante 30 minutos."
+      },
+      "keen_hearing": {
+        "name": "Oído agudo",
+        "description": "La orca tiene ventaja en las pruebas de Sabiduría (Percepción) que dependan del oído."
+      }
+    },
+    "actions": {
+      "bite": {
+        "name": "Mordisco",
+        "description": "Ataque con arma cuerpo a cuerpo: +6 a impactar, alcance {{distance:5ft|short}}, un objetivo. Impacto: 21 (5d6 + 4) de daño perforante."
+      }
+    }
+  },
+  "Mammoth": {
+    "name": "Mamut",
+    "traits": {
+      "trampling_charge": {
+        "name": "Carga arrolladora",
+        "description": "Si la criatura se mueve al menos {{distance:20ft}} en línea recta hacia un objetivo y lo impacta con cornada en el mismo turno, este debe superar una salvación de Fuerza CD 18 o quedar derribado. Si el objetivo está derribado, la criatura puede realizar un ataque de pisotón contra él como acción adicional."
+      }
+    },
+    "actions": {
+      "gore": {
+        "name": "Cornada",
+        "description": "Ataque con arma cuerpo a cuerpo: +10 a impactar, alcance {{distance:10ft|short}}, un objetivo. Impacto: 25 (4d8 + 7) de daño perforante."
+      },
+      "stomp": {
+        "name": "Pisotón",
+        "description": "Ataque con arma cuerpo a cuerpo: +10 a impactar, alcance {{distance:5ft|short}}, una criatura derribada. Impacto: 29 (4d10 + 7) de daño contundente. El mamut se asemeja a un elefante de pelaje espeso y colmillos largos. Más robusto y feroz que los elefantes corrientes, vive en climas que van del subártico al subtropical."
+      }
+    }
+  },
+  "Plesiosaurus": {
+    "name": "Plesiosaurio",
+    "traits": {
+      "hold_breath": {
+        "name": "Aguantar la respiración",
+        "description": "La criatura puede aguantar la respiración durante 1 hora."
+      }
+    },
+    "actions": {
+      "bite": {
+        "name": "Mordisco",
+        "description": "Ataque con arma cuerpo a cuerpo: +6 a impactar, alcance {{distance:10ft|short}}, un objetivo. Impacto: 14 (3d6 + 4) de daño perforante."
+      }
+    }
+  },
+  "Polar Bear": {
+    "name": "Oso polar",
+    "traits": {
+      "keen_smell": {
+        "name": "Olfato agudo",
+        "description": "La criatura tiene ventaja en las pruebas de Sabiduría (Percepción) que dependan del olfato."
+      }
+    },
+    "actions": {
+      "multiattack": {
+        "name": "Ataque múltiple",
+        "description": "El oso realiza dos ataques: un mordisco y uno con las garras."
+      },
+      "bite": {
+        "name": "Mordisco",
+        "description": "Ataque con arma cuerpo a cuerpo: +7 a impactar, alcance {{distance:5ft|short}}, un objetivo. Impacto: 9 (1d8 + 5) de daño perforante."
+      },
+      "claws": {
+        "name": "Garras",
+        "description": "Ataque con arma cuerpo a cuerpo: +7 a impactar, alcance {{distance:5ft|short}}, un objetivo. Impacto: 12 (2d6 + 5) de daño cortante."
+      }
+    }
+  },
+  "Rhinoceros": {
+    "name": "Rinoceronte",
+    "traits": {
+      "charge": {
+        "name": "Carga",
+        "description": "Si la criatura se mueve al menos {{distance:20ft}} en línea recta hacia un objetivo y lo impacta con su ataque de cornada en el mismo turno, este sufre 9 (2d8) de daño contundente adicional. Si es una criatura, debe superar una salvación de Fuerza CD 15 o quedar derribado."
+      }
+    },
+    "actions": {
+      "gore": {
+        "name": "Cornada",
+        "description": "Ataque con arma cuerpo a cuerpo: +7 a impactar, alcance {{distance:5ft|short}}, un objetivo. Impacto: 14 (2d8 + 5) de daño contundente."
+      }
+    }
+  },
+  "Saber-Toothed Tiger": {
+    "name": "Tigre dientes de sable",
+    "traits": {
+      "keen_smell": {
+        "name": "Olfato agudo",
+        "description": "La criatura tiene ventaja en las pruebas de Sabiduría (Percepción) que dependan del olfato."
+      },
+      "pounce": {
+        "name": "Salto ofensivo",
+        "description": "Si la criatura se mueve al menos {{distance:20ft}} en línea recta hacia un objetivo y lo impacta con garra en el mismo turno, este debe superar una salvación de Fuerza CD 14 o quedar derribado. Si el objetivo está derribado, la criatura puede realizar un ataque de mordisco contra él como acción adicional."
+      }
+    },
+    "actions": {
+      "bite": {
+        "name": "Mordisco",
+        "description": "Ataque con arma cuerpo a cuerpo: +6 a impactar, alcance {{distance:5ft|short}}, un objetivo. Impacto: 10 (1d10 + 5) de daño perforante."
+      },
+      "claw": {
+        "name": "Garra",
+        "description": "Ataque con arma cuerpo a cuerpo: +6 a impactar, alcance {{distance:5ft|short}}, un objetivo. Impacto: 12 (2d6 + 5) de daño cortante."
+      }
+    }
+  },
+  "Swarm of Poisonous Snakes": {
+    "name": "Enjambre de serpientes venenosas",
+    "traits": {
+      "swarm": {
+        "name": "Enjambre",
+        "description": "El enjambre puede ocupar el espacio de otra criatura y viceversa, y atraviesa cualquier abertura lo bastante grande para una serpiente Diminuta. El enjambre no puede recuperar puntos de golpe ni obtener puntos de golpe temporales."
+      }
+    },
+    "actions": {
+      "bites": {
+        "name": "Mordiscos",
+        "description": "Ataque con arma cuerpo a cuerpo: +6 a impactar, alcance {{distance:0ft|short}}, una criatura en el espacio del enjambre. Impacto: 7 (2d6) de daño perforante, o 3 (1d6) de daño perforante si el enjambre tiene la mitad de sus puntos de golpe o menos. El objetivo realiza una salvación de Constitución CD 10; sufre 14 (4d6) de daño de veneno si falla, o la mitad si tiene éxito."
+      }
+    }
+  },
+  "Triceratops": {
+    "name": "Triceratops",
+    "traits": {
+      "trampling_charge": {
+        "name": "Carga arrolladora",
+        "description": "Si la criatura se mueve al menos {{distance:20ft}} en línea recta hacia un objetivo y lo impacta con cornada en el mismo turno, este debe superar una salvación de Fuerza CD 13 o quedar derribado. Si el objetivo está derribado, la criatura puede realizar un ataque de pisotón contra él como acción adicional."
+      }
+    },
+    "actions": {
+      "gore": {
+        "name": "Cornada",
+        "description": "Ataque con arma cuerpo a cuerpo: +9 a impactar, alcance {{distance:5ft|short}}, un objetivo. Impacto: 24 (4d8 + 6) de daño perforante."
+      },
+      "stomp": {
+        "name": "Pisotón",
+        "description": "Ataque con arma cuerpo a cuerpo: +9 a impactar, alcance {{distance:5ft|short}}, una criatura derribada. Impacto: 22 (3d10 + 6) de daño contundente."
+      }
+    }
+  },
+  "Water Elemental": {
+    "name": "Elemental de agua",
+    "traits": {
+      "water_form": {
+        "name": "Forma de agua",
+        "description": "El elemental puede entrar en el espacio de una criatura hostil y detenerse allí. Atraviesa espacios de solo {{distance:1in}} de ancho sin apretujarse."
+      },
+      "freeze": {
+        "name": "Congelación",
+        "description": "Si el elemental sufre daño de frío, se congela parcialmente; su velocidad se reduce en {{distance:20ft}} hasta el final de su siguiente turno."
+      },
+      "nonmagical_resistance": {
+        "name": "Resistencia al daño no mágico",
+        "description": "El elemental tiene resistencia al daño contundente, perforante y cortante de ataques no mágicos."
+      }
+    },
+    "actions": {
+      "multiattack": {
+        "name": "Ataque múltiple",
+        "description": "El elemental realiza dos ataques de golpetazo."
+      },
+      "slam": {
+        "name": "Golpetazo",
+        "description": "Ataque con arma cuerpo a cuerpo: +7 a impactar, alcance {{distance:5ft|short}}, un objetivo. Impacto: 13 (2d8 + 4) de daño contundente."
+      },
+      "whelm": {
+        "name": "Envolver",
+        "description": "Cada criatura en el espacio del elemental realiza una salvación de Fuerza CD 15. Si falla, sufre 13 (2d8 + 4) de daño contundente. Si es Grande o menor, también queda agarrada (CD 14 para escapar). Hasta que termine el agarre, queda apresada y no puede respirar salvo que respire agua. Si supera la salvación, es empujada fuera del espacio del elemental. Este puede agarrar a una criatura Grande o hasta dos Medianas o menores a la vez. Al inicio de cada turno del elemental, cada objetivo agarrado sufre 13 (2d8 + 4) de daño contundente. Una criatura a {{distance:5ft}} o menos puede extraer una criatura u objeto usando una acción y superando una prueba de Fuerza CD 14."
+      }
+    }
+  },
+  "Imp": {
+    "name": "Diablillo",
+    "traits": {
+      "shapechanger": {
+        "name": "Cambiaformas",
+        "description": "El diablillo puede usar su acción para transformarse en una bestia similar a una rata (velocidad de {{distance:20ft|short}}), cuervo ({{distance:20ft|short}}, vuelo de {{distance:60ft|short}}) o araña ({{distance:20ft|short}}, trepar de {{distance:20ft|short}}), o recuperar su forma verdadera. Sus estadísticas no cambian, salvo las velocidades indicadas. Su equipo no se transforma. Recupera su forma verdadera si muere."
+      },
+      "devil_s_sight": {
+        "name": "Visión del Diablo",
+        "description": "La oscuridad mágica no impide la visión en la oscuridad del diablillo."
+      },
+      "magic_resistance": {
+        "name": "Resistencia Mágica",
+        "description": "El diablillo tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos."
+      },
+      "conditional_damage_resistance": {
+        "name": "Resistencia al Daño",
+        "description": "El diablillo tiene resistencia al daño contundente, perforante y cortante de ataques no mágicos que no se realicen con armas de plata."
+      }
+    },
+    "actions": {
+      "sting_bite_in_beast_form": {
+        "name": "Aguijón (Mordisco en Forma de Bestia)",
+        "description": "Ataque de Arma Cuerpo a Cuerpo: +5 a impactar, alcance de {{distance:5ft|short}}, un objetivo. Impacto: 5 (1d4 + 3) de daño perforante. El objetivo debe hacer una tirada de salvación de Constitución CD 11; sufre 10 (3d6) de daño de veneno si falla, o la mitad si tiene éxito."
+      },
+      "invisibility": {
+        "name": "Invisibilidad",
+        "description": "El diablillo se vuelve invisible mágicamente hasta que ataca o pierde la concentración (como si se concentrara en un conjuro). Su equipo también es invisible."
+      }
+    }
+  },
+  "Quasit": {
+    "name": "Quasit",
+    "traits": {
+      "shapechanger": {
+        "name": "Cambiaformas",
+        "description": "El quasit puede usar su acción para transformarse en una bestia similar a un murciélago (velocidad de {{distance:10ft|short}}, vuelo de {{distance:40ft|short}}), ciempiés ({{distance:40ft|short}}, trepar de {{distance:40ft|short}}) o sapo ({{distance:40ft|short}}, nadar de {{distance:40ft|short}}), o recuperar su forma verdadera. Sus estadísticas no cambian, salvo las velocidades indicadas. Su equipo no se transforma. Recupera su forma verdadera si muere."
+      },
+      "magic_resistance": {
+        "name": "Resistencia Mágica",
+        "description": "El quasit tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos."
+      },
+      "nonmagical_damage_resistance": {
+        "name": "Resistencia al Daño No Mágico",
+        "description": "El quasit tiene resistencia al daño contundente, perforante y cortante de ataques no mágicos."
+      }
+    },
+    "actions": {
+      "claws_bite_in_beast_form": {
+        "name": "Garras (Mordisco en Forma de Bestia)",
+        "description": "Ataque de Arma Cuerpo a Cuerpo: +4 a impactar, alcance de {{distance:5ft|short}}, un objetivo. Impacto: 5 (1d4 + 3) de daño perforante. El objetivo debe superar una tirada de salvación de Constitución CD 10 o sufrir 5 (2d4) de daño de veneno y quedar envenenado durante 1 minuto. Puede repetir la tirada al final de cada uno de sus turnos y terminar el efecto si tiene éxito."
+      },
+      "scare": {
+        "name": "Asustar",
+        "description": "Una criatura elegida por el quasit a un máximo de {{distance:20ft}} de él debe superar una tirada de salvación de Sabiduría CD 10 o quedar asustada durante 1 minuto. Puede repetir la tirada al final de cada uno de sus turnos, con desventaja si puede ver al quasit, y terminar el efecto si tiene éxito."
+      },
+      "invisibility": {
+        "name": "Invisibilidad",
+        "description": "El quasit se vuelve invisible mágicamente hasta que ataca, usa Asustar o pierde la concentración (como si se concentrara en un conjuro). Su equipo también es invisible."
+      }
+    }
+  },
+  "Pseudodragon": {
+    "name": "Pseudodragón",
+    "traits": {
+      "keen_senses": {
+        "name": "Sentidos Agudos",
+        "description": "El pseudodragón tiene ventaja en las pruebas de Sabiduría (Percepción) que dependan de la vista, el oído o el olfato."
+      },
+      "magic_resistance": {
+        "name": "Resistencia Mágica",
+        "description": "El pseudodragón tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos."
+      },
+      "limited_telepathy": {
+        "name": "Telepatía Limitada",
+        "description": "El pseudodragón puede comunicar mágicamente ideas sencillas, emociones e imágenes por telepatía a cualquier criatura a un máximo de {{distance:100ft}} de él que comprenda un idioma."
+      }
+    },
+    "actions": {
+      "bite": {
+        "name": "Mordisco",
+        "description": "Ataque de Arma Cuerpo a Cuerpo: +4 a impactar, alcance de {{distance:5ft|short}}, un objetivo. Impacto: 4 (1d4 + 2) de daño perforante."
+      },
+      "sting": {
+        "name": "Aguijón",
+        "description": "Ataque de Arma Cuerpo a Cuerpo: +4 a impactar, alcance de {{distance:5ft|short}}, una criatura. Impacto: 4 (1d4 + 2) de daño perforante. El objetivo debe superar una tirada de salvación de Constitución CD 11 o quedar envenenado durante 1 hora. Si falla por 5 o más, también queda inconsciente durante ese tiempo, hasta que sufre daño o hasta que otra criatura usa una acción para despertarlo."
+      }
+    },
+    "languages": [
+      "entiende común y dracónico, pero no puede hablar"
+    ]
+  },
+  "Sprite": {
+    "name": "Duende",
+    "traits": {},
+    "actions": {
+      "longsword": {
+        "name": "Espada Larga",
+        "description": "Ataque de Arma Cuerpo a Cuerpo: +2 a impactar, alcance de {{distance:5ft|short}}, un objetivo. Impacto: 1 de daño cortante."
+      },
+      "shortbow": {
+        "name": "Arco Corto",
+        "description": "Ataque de Arma a Distancia: +6 a impactar, alcance de {{distance:40/160ft|short}}, un objetivo. Impacto: 1 de daño perforante. El objetivo debe superar una tirada de salvación de Constitución CD 10 o quedar envenenado durante 1 minuto. Si el resultado de la tirada es 5 o menos, el objetivo envenenado también queda inconsciente durante ese tiempo, hasta que sufre daño o hasta que otra criatura usa una acción para despertarlo."
+      },
+      "heart_sight": {
+        "name": "Visión del Corazón",
+        "description": "El duende toca a una criatura y conoce mágicamente su estado emocional actual. Si el objetivo falla una tirada de salvación de Carisma CD 10, el duende también conoce su alineamiento. Los celestiales, infernales y muertos vivientes fallan automáticamente esta tirada."
+      },
+      "invisibility": {
+        "name": "Invisibilidad",
+        "description": "El duende se vuelve invisible mágicamente hasta que ataca, lanza un conjuro o pierde la concentración (como si se concentrara en un conjuro). Su equipo también es invisible."
+      }
+    }
+  }
+}

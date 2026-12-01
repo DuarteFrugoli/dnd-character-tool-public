@@ -1,0 +1,302 @@
+{
+  "Alert": {
+    "name": "Tetikte",
+    "description": "İnisiyatif atışlarına Yeterlilik Bonusunu ekle. İnisiyatif attıktan hemen sonra, aynı çatışmadaki istekli bir müttefikinle sonuçlarını değiştirebilirsin; ikinizden biri Etkisiz durumdaysa bunu yapamazsın."
+  },
+  "Magic Initiate": {
+    "name": "Büyüye Giriş",
+    "description": "Rahip, Druid veya Büyücü büyü listesini seç. Bu listeden iki basit büyü öğren ve 1. seviye bir büyü hazırla. Bu büyüler için Zekâ, Bilgelik veya Karizma seç. 1. seviye büyüyü her Uzun Dinlenme için bir kez büyü yuvası harcamadan ya da bir yuva kullanarak yapabilirsin. Seviye kazandığında seçtiğin bir büyüyü aynı listeden aynı seviyede başka bir büyüyle değiştirebilirsin. Bu yeteneği her yeniden seçişinde farklı bir liste kullanmalısın."
+  },
+  "Savage Attacker": {
+    "name": "Vahşi Saldırgan",
+    "description": "Her turda bir kez, bir silahla isabet ettirdiğinde silahın hasar zarlarını iki kez at ve sonuçlardan birini kullan."
+  },
+  "Skilled": {
+    "name": "Yetenekli",
+    "description": "Üç beceride, alette veya bunların bir birleşiminde yeterlilik kazan. Bu yeteneği birden fazla kez seçebilirsin."
+  },
+  "Ability Score Improvement": {
+    "name": "Nitelik Puanı Artışı",
+    "description": "Bir nitelik puanını 2 veya iki nitelik puanını ayrı ayrı 1 artır; en yüksek değer 20'dir. Bu yeteneği birden fazla kez seçebilirsin."
+  },
+  "Grappler": {
+    "name": "Güreşçi",
+    "description": "Güç veya Çevikliği 1 artır; en yüksek değer 20'dir. Her turda bir kez, Saldırı eyleminin parçası olan bir Silahsız Vuruş hem hasar verebilir hem de hedefi yakalayabilir. Yakaladığın yaratıklara karşı saldırılarda Avantajın vardır; kendi boyutunda veya daha küçük yakalanmış bir yaratığı hareket ettirmek ek hareket gerektirmez."
+  },
+  "Archery": {
+    "name": "Okçuluk",
+    "description": "Menzilli silahlarla yapılan saldırı atışlarına +2 bonus kazan."
+  },
+  "Defense": {
+    "name": "Savunma",
+    "description": "Hafif, Orta veya Ağır zırh giyerken Zırh Sınıfına +1 kazan."
+  },
+  "Great Weapon Fighting": {
+    "name": "Büyük Silah Dövüşü",
+    "description": "İki Elli veya Çok Yönlü bir yakın dövüş silahını iki elinle tutarak yaptığın saldırının hasarını atarken, her hasar zarındaki 1 veya 2 sonucunu 3 kabul et."
+  },
+  "Two-Weapon Fighting": {
+    "name": "Çift Silah Dövüşü",
+    "description": "Hafif özelliği ek saldırı sağladığında, henüz eklenmemişse nitelik değiştiricini bu saldırının hasarına ekle."
+  },
+  "Boon of Combat Prowess": {
+    "name": "Savaş Ustalığı Lütfu",
+    "description": "Bir nitelik puanını 1 artır; en yüksek değer 30'dur. Bir saldırı atışı ıskaladığında onu isabetli hale getirebilirsin; bu faydayı bir sonraki turunun başında geri kazanırsın."
+  },
+  "Boon of Dimensional Travel": {
+    "name": "Boyutlar Arası Yolculuk Lütfu",
+    "description": "Bir nitelik puanını 1 artır; en yüksek değer 30'dur. Saldırı veya Büyü eylemini tamamladıktan hemen sonra, görebildiğin boş bir alana {{distance:30ft}} kadar ışınlanabilirsin."
+  },
+  "Boon of Fate": {
+    "name": "Kader Lütfu",
+    "description": "Bir nitelik puanını 1 artır; en yüksek değer 30'dur. Sen veya {{distance:60ft}} içindeki bir yaratık bir D20 Testinde başarılı ya da başarısız olduğunda 2d4 at ve toplamı o atışa bonus veya ceza olarak uygula. İnisiyatif attığında veya Kısa ya da Uzun Dinlenmeyi bitirdiğinde kullanım hakkın yenilenir."
+  },
+  "Boon of Irresistible Offense": {
+    "name": "Karşı Konulmaz Saldırı Lütfu",
+    "description": "Güç veya Çevikliği 1 artır; en yüksek değer 30'dur. Darbe, delici ve kesici hasarın Direnci yok sayar. Saldırı atışında doğal 20 geldiğinde, bu yeteneğin artırdığı nitelik puanı kadar ve saldırıyla aynı türde ek hasar ver."
+  },
+  "Boon of Spell Recall": {
+    "name": "Büyü Geri Çağırma Lütfu",
+    "description": "Zekâ, Bilgelik veya Karizmayı 1 artır; en yüksek değer 30'dur. 1–4. seviye bir büyü yuvasıyla büyü yaptığında 1d4 at; sonuç yuvanın seviyesine eşitse yuva harcanmaz."
+  },
+  "Boon of the Night Spirit": {
+    "name": "Gece Ruhu Lütfu",
+    "description": "Bir nitelik puanını 1 artır; en yüksek değer 30'dur. Loş Işıkta veya Karanlıkta, bir Bonus Eylemle Görünmez olabilirsin; bir eylem, Bonus Eylem veya Tepki yaptığında bu sona erer. Bu ışık koşullarında psişik ve ışınsal hasar dışındaki tüm hasarlara karşı Direncin vardır."
+  },
+  "Boon of Truesight": {
+    "name": "Gerçek Görüş Lütfu",
+    "description": "Bir nitelik puanını 1 artır; en yüksek değer 30'dur. {{distance:60ft}} menzilli Gerçek Görüş kazan."
+  },
+  "Crafter": {
+    "name": "Zanaatkâr",
+    "description": "Hızlı Üretim listesinden üç farklı zanaatkâr aletinde yetkinlik kazanırsın. Satın aldığın büyüsüz eşyalar sana %20 daha ucuza mal olur. Uzun Dinlenmeyi bitirirken bu aletlerden biriyle ona bağlı basit bir eşya, örneğin merdiven, kürek veya lamba yapabilirsin. Eşya, sonraki Uzun Dinlenmeni bitirdiğinde parçalanır."
+  },
+  "Healer": {
+    "name": "Şifacı",
+    "description": "Şifacı çantasıyla Kullan eylemini yapıp çantanın bir kullanımını harcayarak {{distance:5ft}} mesafe içindeki bir yaratığa yardım edebilirsin. Yaratık bir Can Zarı harcayabilir; zarı sen atarsın ve yaratık sonuç artı senin Yetkinlik Bonusun kadar can puanı iyileştirir. Bir büyü veya bu yetenekle can puanı iyileştirmek için zar attığında, 1 gelen herhangi bir zarı yeniden atabilir ve yeni sonucu kullanmak zorundasın."
+  },
+  "Lucky": {
+    "name": "Şanslı",
+    "description": "Yetkinlik Bonusuna eşit Şans Puanın vardır; Uzun Dinlenmeyi bitirince hepsini geri kazanırsın. Birini harcayarak kendi D20 Testinde Avantaj kazanabilir veya sana karşı yapılan bir saldırı atışına Dezavantaj verebilirsin."
+  },
+  "Musician": {
+    "name": "Müzisyen",
+    "description": "Seçtiğin üç müzik aletinde yetkinlik kazanırsın. Kısa veya Uzun Dinlenmeyi bitirirken bunlardan birini çalıp şarkıyı duyan müttefiklerine Kahramanlık İlhamı verebilirsin. Etkilenebilecek müttefik sayısı en fazla Yetkinlik Bonusuna eşittir."
+  },
+  "Tavern Brawler": {
+    "name": "Meyhane Dövüşçüsü",
+    "description": "Silahsız Saldırın 1d4 + Kuvvet değiştiricin kadar ezici hasar verebilir. Bu zarda 1 gelirse yeniden atabilir ve yeni sonucu kullanmak zorundasın. Doğaçlama silahlarda yetkinliğin vardır. Tur başına bir kez, Saldırı eyleminin parçası olarak Silahsız Saldırıyla bir yaratığa isabet ettirdiğinde onu ayrıca senden düz bir çizgide {{distance:5ft}} uzağa itebilirsin."
+  },
+  "Tough": {
+    "name": "Sağlam",
+    "description": "Bu yeteneği aldığında azami can puanın karakter seviyenin iki katı artar. Sonradan kazandığın her karakter seviyesinde 2 daha artar."
+  },
+  "Blind Fighting": {
+    "name": "Kör Dövüş",
+    "description": "{{distance:10ft}} menzilli Kör Görüşün vardır."
+  },
+  "Dueling": {
+    "name": "Düello",
+    "description": "Bir elinde Yakın Dövüş silahı tutarken başka bir silah tutmuyorsan bu silahla hasar atışlarına +2 bonus kazanırsın."
+  },
+  "Interception": {
+    "name": "Araya Girme",
+    "description": "Görebildiğin bir yaratık, senden {{distance:5ft}} mesafe içindeki başka bir yaratığa saldırı atışıyla isabet ettirdiğinde Tepki kullanarak hedefin aldığı hasarı 1d10 + senin Yetkinlik Bonusun kadar azaltabilirsin. Kalkan ya da Basit veya Askerî silah tutmalısın."
+  },
+  "Protection": {
+    "name": "Koruma",
+    "description": "Kalkan tutarken, görebildiğin bir yaratık senden {{distance:5ft}} mesafe içinde bulunan, senden başka bir hedefe saldırdığında Tepki kullanarak bu saldırı atışına ve hedefe karşı diğer tüm saldırı atışlarına kendi sonraki turunun başına kadar Dezavantaj verebilirsin. Bunun için hedefin {{distance:5ft}} yakınında kalmalısın."
+  },
+  "Thrown Weapon Fighting": {
+    "name": "Fırlatma Silahıyla Dövüş",
+    "description": "Fırlatma özelliği olan bir silahla menzilli saldırı atışında isabet ettirdiğinde hasar atışına +2 bonus kazanırsın."
+  },
+  "Unarmed Fighting": {
+    "name": "Silahsız Dövüş",
+    "description": "Silahsız Saldırıda isabet ettirdiğinde normal hasar yerine 1d6 + Kuvvet değiştiricin kadar ezici hasar verebilirsin; saldırırken silah veya Kalkan tutmuyorsan bu 1d8 + Kuvvet değiştiricin olur. Kendi her turunun başında kavradığın bir yaratığa 1d4 ezici hasar verebilirsin."
+  },
+  "Actor": {
+    "name": "Oyuncu",
+    "description": "Karizma puanını 1 artır; üst sınır 20. Gerçek veya kurgusal bir kişinin kılığına girdiğinde, onun gibi görünmek için yaptığın Karizma (Aldatma veya Gösteri) kontrollerinde Avantajın vardır. En az 1 dakika dinlediğin bir yaratığın konuşmasını veya seslerini taklit edebilirsin. Dinleyen biri, ZS 8 + senin Karizma değiştiricin + senin Yetkinlik Bonusuna karşı bir Bilgelik (Sezgi) kontrolünde başarılı olursa taklidi fark eder."
+  },
+  "Athlete": {
+    "name": "Atlet",
+    "description": "Güç veya Çeviklik puanını 1 artır; üst sınır 20. Hızına eşit bir Tırmanma Hızı kazanırsın. Yere Düşmüş durumundan kalkmak yalnızca {{distance:5ft}} hareket harcatır. Ayrıca yalnızca {{distance:5ft}} ilerledikten sonra koşarak Uzun veya Yüksek Atlama yapabilirsin."
+  },
+  "Charger": {
+    "name": "Hücumcu",
+    "description": "Güç veya Çeviklik puanını 1 artır; üst sınır 20. Atılma eylemini yaptığında, o eylem için Hızın {{distance:10ft}} artar. Her turda bir kez, bir hedefe doğru düz bir çizgide en az {{distance:10ft}} ilerleyip ardından Saldırı eyleminin parçası olarak bir yakın dövüş saldırısıyla ona isabet ettirirsen, fazladan 1d8 hasar verebilir veya hedef senden en fazla bir boyut kategorisi büyükse onu senden {{distance:10ft}} mesafeye kadar uzağa itebilirsin."
+  },
+  "Chef": {
+    "name": "Aşçı",
+    "description": "Dayanıklılık veya Bilgelik puanını 1 artır; üst sınır 20. Ayrıca şu aleti kullanmada Yetkinlik kazanırsın: Aşçı gereçleri. Kısa Dinlenme sırasında en fazla 4 + Yetkinlik Bonusun kadar yaratığa yemek hazırlayabilirsin. Bu dinlenmede Can Zarı harcayan her biri fazladan 1d8 Can Puanı iyileştirir. 1 saat çalışarak veya Uzun Dinlenme sonunda, Yetkinlik Bonusun kadar atıştırmalık hazırlayabilirsin; bunlar 8 saat dayanır. Bir yaratık Bonus Eylemle birini yiyerek aşçının Yetkinlik Bonusu kadar Geçici Can Puanı kazanabilir."
+  },
+  "Crossbow Expert": {
+    "name": "Arbalet Uzmanı",
+    "description": "Çeviklik puanını 1 artır; üst sınır 20. Arbaletlerin Doldurma özelliğini yok sayarsın ve boş bir elin olmadan da bir arbaleti doldurabilirsin. Bir düşmanın {{distance:5ft}} mesafe içinde olması arbalet saldırı atışlarına Dezavantaj vermez. Hafif özelliğinin ek saldırısını bir El Arbaletiyle yaptığında, zaten eklemiyorsan hasara nitelik değiştiricini eklersin."
+  },
+  "Crusher": {
+    "name": "Ezici",
+    "description": "Güç veya Dayanıklılık puanını 1 artır; üst sınır 20. Her turda bir kez, bir yaratığa isabet ettirip Ezici hasar verdiğinde, yaratık senden en fazla bir boyut kategorisi büyükse onu {{distance:5ft}} uzaktaki boş bir alana taşıyabilirsin. Ezici hasar veren bir Kritik İsabet yaptığında, o yaratığa karşı saldırı atışları bir sonraki turunun başına kadar Avantaj kazanır."
+  },
+  "Defensive Duelist": {
+    "name": "Savunmacı Düellocu",
+    "description": "Çeviklik puanını 1 artır; üst sınır 20. Zarif özelliğine sahip bir silah tutarken bir yaratık sana yakın dövüş saldırısıyla isabet ettirdiğinde, Tepki kullanarak Zırh Sınıfına Yetkinlik Bonusunu ekleyebilir ve saldırının ıskalamasını sağlayabilirsin. Bu bonus, bir sonraki turunun başına kadar yakın dövüş saldırılarına karşı geçerlidir."
+  },
+  "Dual Wielder": {
+    "name": "Çift Silah Ustası",
+    "description": "Güç veya Çeviklik puanını 1 artır; üst sınır 20. Saldırı eylemini yapıp Hafif bir silahla saldırdığında, aynı turda daha sonra Bonus Eylem kullanarak İki Elli özelliği olmayan farklı bir yakın dövüş silahıyla bir ek saldırı yapabilirsin. Değiştiricin negatif olmadığı sürece bu saldırının hasarına nitelik değiştiricini eklemezsin. Normalde bu silahlardan birini çekebileceğin veya kaldırabileceğin zaman ikisini çekebilir veya kaldırabilirsin."
+  },
+  "Durable": {
+    "name": "Dayanıklı",
+    "description": "Dayanıklılık puanını 1 artır; üst sınır 20. Ölüm Kurtulma Atışlarında Avantajın vardır. Bonus Eylemle bir Can Zarı harcayıp atabilir ve sonuç kadar Can Puanı iyileştirebilirsin."
+  },
+  "Elemental Adept": {
+    "name": "Element Ustası",
+    "description": "Zekâ, Bilgelik veya Karizma puanını 1 artır; üst sınır 20. Asit, Soğuk, Ateş, Yıldırım veya Gök Gürültüsü seç. Büyülerin bu hasar türüne karşı Direnci yok sayar. Bir büyü için bu türde hasar attığında, hasar zarındaki herhangi bir 1 sonucunu 2 olarak sayabilirsin. Bu yeteneği birden fazla kez alabilirsin; her seferinde farklı bir hasar türü seçmelisin."
+  },
+  "Fey Touched": {
+    "name": "Peri Dokunuşu",
+    "description": "Zekâ, Bilgelik veya Karizma puanını 1 artır; üst sınır 20. Sisli Adım ve seçtiğin 1. seviye bir Kehanet veya Büyüleme büyüsü her zaman hazırdır. Her birini büyü yuvası harcamadan bir kez yapabilir ve bu kullanımı Uzun Dinlenme sonunda geri kazanırsın. Bunları büyü yuvalarıyla da yapabilirsin. Bu yetenekle artırdığın nitelik, bu büyülerin büyü yapma niteliğidir."
+  },
+  "Great Weapon Master": {
+    "name": "Büyük Silah Ustası",
+    "description": "Güç puanını 1 artır; üst sınır 20. Saldırı eyleminin parçası olarak Ağır bir silahla bir yaratığa isabet ettirdiğinde, saldırı Yetkinlik Bonusun kadar ek hasar verir. Bir yakın dövüş silahıyla Kritik İsabet yaptıktan veya böyle bir silahla bir yaratığı 0 Can Puanına düşürdükten hemen sonra, Bonus Eylemle aynı silahla bir saldırı yapabilirsin."
+  },
+  "Heavily Armored": {
+    "name": "Ağır Zırhlı",
+    "description": "Dayanıklılık veya Güç puanını 1 artır; üst sınır 20. Ağır zırh eğitimi kazanırsın."
+  },
+  "Heavy Armor Master": {
+    "name": "Ağır Zırh Ustası",
+    "description": "Dayanıklılık veya Güç puanını 1 artır; üst sınır 20. Ağır zırh giyerken sana isabet eden bir saldırının verdiği Ezici, Delici ve Kesici hasar Yetkinlik Bonusun kadar azalır."
+  },
+  "Inspiring Leader": {
+    "name": "İlham Veren Lider",
+    "description": "Bilgelik veya Karizma puanını 1 artır; üst sınır 20. Kısa veya Uzun Dinlenme sonunda ilham veren bir gösteri sunabilirsin. {{distance:30ft}} mesafe içinde buna tanık olan en fazla altı müttefik, karakter seviyen + bu yetenekle artırdığın niteliğin değiştiricisi kadar Geçici Can Puanı kazanır. Kendini de bu müttefiklere dahil edebilirsin."
+  },
+  "Keen Mind": {
+    "name": "Keskin Zihin",
+    "description": "Zekâ puanını 1 artır; üst sınır 20. Büyü Bilgisi, Tarih, Araştırma, Doğa veya Din seç. Bu beceride Yetkinlik kazanırsın; zaten yetkinsen Uzmanlık kazanırsın. İnceleme eylemini Bonus Eylem olarak yapabilirsin."
+  },
+  "Lightly Armored": {
+    "name": "Hafif Zırhlı",
+    "description": "Güç veya Çeviklik puanını 1 artır; üst sınır 20. Hafif zırh ve Kalkan eğitimi kazanırsın."
+  },
+  "Mage Slayer": {
+    "name": "Büyücü Avcısı",
+    "description": "Güç veya Çeviklik puanını 1 artır; üst sınır 20. Konsantrasyon sürdüren bir yaratığa hasar verdiğinde, yaratık Konsantrasyonunu korumak için yaptığı kurtulma atışında Dezavantaj alır. Zekâ, Bilgelik veya Karizma kurtulma atışında başarısız olduğunda, bunun yerine başarılı olabilirsin. Bunu yaptıktan sonra Kısa veya Uzun Dinlenme bitirene kadar tekrar yapamazsın."
+  },
+  "Martial Weapon Training": {
+    "name": "Askerî Silah Eğitimi",
+    "description": "Güç veya Çeviklik puanını 1 artır; üst sınır 20. Askerî silahlarda Yetkinlik kazanırsın."
+  },
+  "Medium Armor Master": {
+    "name": "Orta Zırh Ustası",
+    "description": "Güç veya Çeviklik puanını 1 artır; üst sınır 20. Orta zırh giyerken, Çevikliğin en az 16 ise Çeviklikten Zırh Sınıfına ekleyebileceğin en yüksek değer 2 yerine 3 olur."
+  },
+  "Moderately Armored": {
+    "name": "Orta Zırhlı",
+    "description": "Güç veya Çeviklik puanını 1 artır; üst sınır 20. Orta zırh eğitimi kazanırsın."
+  },
+  "Mounted Combatant": {
+    "name": "Binekli Savaşçı",
+    "description": "Güç, Çeviklik veya Bilgelik puanını 1 artır; üst sınır 20. Bir bineğe binerken, bineğinin {{distance:5ft}} yakınında olan, kendisi binekte olmayan ve bineğinden en az bir boyut kategorisi küçük yaratıklara karşı saldırı atışlarında Avantajın vardır. Bineğin yarım hasar almak için Çeviklik kurtulma atışı yaparsa, başarılı olduğunda hasar almaz, başarısız olduğunda yarım hasar alır. Bu, sen ona binerken ve ikiniz de Eylemsiz değilken geçerlidir. Binekteyken ve Eylemsiz değilken, bineğine isabet eden bir saldırının bunun yerine sana isabet etmesini sağlayabilirsin."
+  },
+  "Observant": {
+    "name": "Dikkatli",
+    "description": "Zekâ veya Bilgelik puanını 1 artır; üst sınır 20. Sezgi, Araştırma veya Algı seç. Bu beceride Yetkinlik kazanırsın; zaten yetkinsen Uzmanlık kazanırsın. Arama eylemini Bonus Eylem olarak yapabilirsin."
+  },
+  "Piercer": {
+    "name": "Delici",
+    "description": "Güç veya Çeviklik puanını 1 artır; üst sınır 20. Her turda bir kez, Delici hasar veren bir saldırıyla bir yaratığa isabet ettirdiğinde, hasar zarlarından birini yeniden atabilirsin; ancak yeni sonucu kullanmak zorundasın. Delici hasar veren bir Kritik İsabette, ek Delici hasar için bir ek hasar zarı atarsın."
+  },
+  "Poisoner": {
+    "name": "Zehirci",
+    "description": "Çeviklik veya Zekâ puanını 1 artır; üst sınır 20. Ayrıca şu aleti kullanmada Yetkinlik kazanırsın: Zehirci seti. Verdiğin Zehir hasarı, Zehir hasarına karşı Direnci yok sayar. 1 saat çalışıp 50 AP değerinde malzeme kullanarak Yetkinlik Bonusun kadar zehir dozu üretebilirsin. Bonus Eylemle bir silaha veya cephaneye bir doz sürebilirsin; etki 1 dakika veya hasar verene kadar sürer. İsabet alan yaratık, ZS 8 + bu yetenekle artırdığın niteliğin değiştiricisi + senin Yetkinlik Bonusuna karşı Dayanıklılık kurtulma atışı yapar. Başarısız olursa 2d8 Zehir hasarı alır ve bir sonraki senin turunun sonuna kadar Zehirlenmiş olur."
+  },
+  "Polearm Master": {
+    "name": "Sırıklı Silah Ustası",
+    "description": "Güç veya Çeviklik puanını 1 artır; üst sınır 20. Bir Dövüş Asası, Mızrak veya hem Ağır hem Uzun Erişim özelliklerine sahip bir silahla Saldırı eylemini yaptıktan hemen sonra, Bonus Eylemle silahın diğer ucuyla saldırabilirsin. Bu saldırı d4 hasar zarıyla Ezici hasar verir. Böyle bir silah tutarken erişimine giren bir yaratığa Tepkiyle bir yakın dövüş saldırısı yapabilirsin."
+  },
+  "Resilient": {
+    "name": "Dirençli",
+    "description": "Kurtulma atışlarında yetkin olmadığın bir nitelik puanını 1 artır; üst sınır 20. O niteliğin kurtulma atışlarında Yetkinlik kazanırsın."
+  },
+  "Ritual Caster": {
+    "name": "Ritüel Büyücüsü",
+    "description": "Zekâ, Bilgelik veya Karizma puanını 1 artır; üst sınır 20. Ritüel etiketli 1. seviye büyülerden Yetkinlik Bonusun kadarını seç. Bunlar her zaman hazırdır ve sahip olduğun herhangi bir büyü yuvasıyla, bu yetenekle artırdığın niteliği kullanarak yapılabilir. Yetkinlik Bonusun her arttığında böyle bir büyü daha ekleyebilirsin. Her Uzun Dinlenmede bir kez, hazır bir Ritüel büyüsünü normal yapma süresinde büyü yuvası harcamadan yapabilirsin."
+  },
+  "Sentinel": {
+    "name": "Nöbetçi",
+    "description": "Güç veya Çeviklik puanını 1 artır; üst sınır 20. {{distance:5ft}} mesafe içindeki bir yaratık Sıyrılma eylemini yaptıktan veya bir saldırıyla senden başka bir hedefe isabet ettirdikten hemen sonra, ona bir Fırsat Saldırısı yapabilirsin. Bir yaratığa Fırsat Saldırısıyla isabet ettirdiğinde, mevcut turun kalanı boyunca Hızı 0 olur."
+  },
+  "Shadow Touched": {
+    "name": "Gölge Dokunuşu",
+    "description": "Zekâ, Bilgelik veya Karizma puanını 1 artır; üst sınır 20. Görünmezlik ve seçtiğin 1. seviye bir Yanılsama veya Nekromansi büyüsü her zaman hazırdır. Her birini büyü yuvası harcamadan bir kez yapabilir ve bu kullanımı Uzun Dinlenme sonunda geri kazanırsın. Bunları büyü yuvalarıyla da yapabilirsin. Bu yetenekle artırdığın nitelik, bu büyülerin büyü yapma niteliğidir."
+  },
+  "Sharpshooter": {
+    "name": "Keskin Nişancı",
+    "description": "Çeviklik puanını 1 artır; üst sınır 20. Menzilli silah saldırıların Yarım Siperi ve Dörtte Üç Siperi yok sayar. Bir düşmanın {{distance:5ft}} mesafe içinde olması menzilli silah saldırı atışlarına Dezavantaj vermez. Uzun menzilden saldırmak da bu atışlara Dezavantaj vermez."
+  },
+  "Shield Master": {
+    "name": "Kalkan Ustası",
+    "description": "Güç puanını 1 artır; üst sınır 20. Her turda bir kez, Saldırı eyleminin parçası olan bir yakın dövüş saldırısıyla {{distance:5ft}} mesafe içindeki bir yaratığa isabet ettirdiğinde, ona Kalkanınla vurabilirsin. Yaratık, ZS 8 + senin Güç değiştiricin + senin Yetkinlik Bonusuna karşı Güç kurtulma atışında başarısız olursa, senin seçimine göre {{distance:5ft}} itilir veya Yere Düşmüş olur. Kalkan tutarken bir etki yarım hasar için Çeviklik kurtulma atışı yapmana izin veriyorsa, Tepkiyle başarılı olduğunda hiç hasar almayabilirsin."
+  },
+  "Skill Expert": {
+    "name": "Beceri Uzmanı",
+    "description": "Seçtiğin bir nitelik puanını 1 artır; üst sınır 20. Seçtiğin bir beceride Yetkinlik, yetkin olduğun ama henüz Uzmanlık kazanmadığın bir beceride de Uzmanlık kazanırsın."
+  },
+  "Skulker": {
+    "name": "Gölgelerde Gizlenen",
+    "description": "Çeviklik puanını 1 artır; üst sınır 20. {{distance:10ft}} menzilli Kör Görüşün vardır. Çatışma sırasında Saklanma eyleminin parçası olarak yaptığın Çeviklik (Gizlilik) kontrollerinde Avantajın vardır. Gizlenmişken bir saldırı atışı yapıp ıskalarsan, saldırı konumunu açığa çıkarmaz."
+  },
+  "Slasher": {
+    "name": "Kesici",
+    "description": "Güç veya Çeviklik puanını 1 artır; üst sınır 20. Her turda bir kez, Kesici hasar veren bir saldırıyla bir yaratığa isabet ettirdiğinde, bir sonraki turunun başına kadar Hızını {{distance:10ft}} azaltabilirsin. Kesici hasar veren bir Kritik İsabette hedef, bir sonraki turunun başına kadar saldırı atışlarında Dezavantaj alır."
+  },
+  "Speedy": {
+    "name": "Çevik Adım",
+    "description": "Çeviklik veya Dayanıklılık puanını 1 artır; üst sınır 20. Hızın {{distance:10ft}} artar. Kendi turunda Atılma eylemini yaptığında, o turun kalanı boyunca Zorlu Arazi ek hareket harcatmaz. Sana karşı Fırsat Saldırıları Dezavantaj alır."
+  },
+  "Spell Sniper": {
+    "name": "Büyü Keskin Nişancısı",
+    "description": "Zekâ, Bilgelik veya Karizma puanını 1 artır; üst sınır 20. Büyü saldırıların Yarım Siperi ve Dörtte Üç Siperi yok sayar. Bir düşmanın {{distance:5ft}} mesafe içinde olması büyü saldırı atışlarına Dezavantaj vermez. Saldırı atışı gerektiren ve menzili en az {{distance:10ft}} olan bir büyünün menzili {{distance:60ft}} artar."
+  },
+  "Telekinetic": {
+    "name": "Telekinetik",
+    "description": "Zekâ, Bilgelik veya Karizma puanını 1 artır; üst sınır 20. Büyücü Eli büyüsünü öğrenir ve Sözel veya Bedensel bileşen olmadan yapabilirsin. Eli Görünmez yapabilirsin; hem büyünün menzili hem de elin senden uzaklaşabileceği en yüksek mesafe {{distance:30ft}} artar. Bonus Eylemle {{distance:30ft}} mesafe içinde görebildiğin bir yaratığı itebilirsin. Yaratık, ZS 8 + bu yetenekle artırdığın niteliğin değiştiricisi + senin Yetkinlik Bonusuna karşı Güç kurtulma atışında başarısız olursa sana doğru veya senden uzağa {{distance:5ft}} hareket ettirilir. Artırılan nitelik, bu yeteneğin büyü yapma niteliğidir."
+  },
+  "Telepathic": {
+    "name": "Telepatik",
+    "description": "Zekâ, Bilgelik veya Karizma puanını 1 artır; üst sınır 20. {{distance:60ft}} mesafe içinde görebildiğin herhangi bir yaratığa telepatik olarak konuşabilirsin. Yaratık yalnızca kullandığın dili biliyorsa seni anlar ve telepatik yanıt veremez. Düşünceleri Algılama her zaman hazırdır. Bunu büyü yuvası veya bileşen kullanmadan bir kez yapabilir, bu kullanımı Uzun Dinlenme sonunda geri kazanabilirsin. Büyüyü büyü yuvalarıyla da yapabilirsin. Bu yetenekle artırdığın nitelik, büyünün büyü yapma niteliğidir."
+  },
+  "War Caster": {
+    "name": "Savaş Büyücüsü",
+    "description": "Zekâ, Bilgelik veya Karizma puanını 1 artır; üst sınır 20. Konsantrasyonu korumak için yaptığın Dayanıklılık kurtulma atışlarında Avantajın vardır. Bir yaratık erişiminden çıkarak senden Fırsat Saldırısı tetiklediğinde, bu saldırı yerine Tepkiyle ona bir büyü yapabilirsin. Büyünün yapma süresi bir eylem olmalı ve yalnızca o yaratığı hedeflemelidir. Silah veya Kalkan tutarken büyülerin Bedensel bileşenlerini gerçekleştirebilirsin."
+  },
+  "Weapon Master": {
+    "name": "Silah Ustası",
+    "description": "Güç veya Çeviklik puanını 1 artır; üst sınır 20. Yetkin olduğun Basit veya Askerî silahlardan seçtiğin bir türün ustalık özelliğini kullanabilirsin. Her Uzun Dinlenme sonunda silah türünü değiştirebilirsin."
+  },
+  "Boon of Energy Resistance": {
+    "name": "Enerji Direnci Lütfu",
+    "description": "Bir nitelik puanını 1 artır; üst sınır 30. Asit, Soğuk, Ateş, Yıldırım, Nekrotik, Zehir, Psişik, Işıltı ve Gök Gürültüsü arasından seçtiğin iki hasar türüne karşı Direncin vardır. Her Uzun Dinlenme sonunda bunları değiştirebilirsin. Bu türlerden birinde hasar aldığında, Tepkiyle aynı türde hasarı {{distance:60ft}} mesafe içinde görebildiğin ve Tam Siper arkasında olmayan başka bir yaratığa yöneltebilirsin. Yaratık, ZS 8 + senin Dayanıklılık değiştiricin + senin Yetkinlik Bonusuna karşı Çeviklik kurtulma atışı yapar. Başarısız olursa o türde 2d12 + senin Dayanıklılık değiştiricin kadar hasar alır."
+  },
+  "Boon of Fortitude": {
+    "name": "Metanet Lütfu",
+    "description": "Bir nitelik puanını 1 artır; üst sınır 30. En yüksek Can Puanın 40 artar. Can Puanı iyileştirdiğin her seferde, Dayanıklılık değiştiricin kadar ek Can Puanı iyileştirebilirsin. Bunu yaptıktan sonra bir sonraki turunun başına kadar tekrar yapamazsın."
+  },
+  "Boon of Recovery": {
+    "name": "Toparlanma Lütfu",
+    "description": "Bir nitelik puanını 1 artır; üst sınır 30. Can Puanın 0'a düşecekken, bunun yerine 1 Can Puanında kalabilir ve en yüksek Can Puanının yarısı kadar Can Puanı iyileştirebilirsin. Bunu yaptıktan sonra Uzun Dinlenme bitirene kadar tekrar yapamazsın. Ayrıca on d10'dan oluşan bir havuzun vardır. Bonus Eylemle istediğin kadarını harcayıp atabilir ve toplam kadar Can Puanı iyileştirebilirsin. Uzun Dinlenme sonunda harcadığın tüm zarları geri kazanırsın."
+  },
+  "Boon of Skill": {
+    "name": "Beceri Lütfu",
+    "description": "Bir nitelik puanını 1 artır; üst sınır 30. Tüm becerilerde Yetkinlik ve henüz Uzmanlık kazanmadığın bir beceride seçimine göre Uzmanlık kazanırsın."
+  },
+  "Boon of Speed": {
+    "name": "Hız Lütfu",
+    "description": "Bir nitelik puanını 1 artır; üst sınır 30. Bonus Eylem olarak Sıyrılma eylemini yapabilirsin; bu aynı zamanda üzerindeki Kavranmış durumunu da bitirir. Hızın {{distance:30ft}} artar."
+  }
+}

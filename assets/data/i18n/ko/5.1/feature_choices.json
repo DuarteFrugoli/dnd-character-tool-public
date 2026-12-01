@@ -1,0 +1,830 @@
+{
+  "optionSources": {
+    "battle_master_maneuvers": {
+      "commanders_strike": {
+        "name": "커맨더스 스트라이크",
+        "description": "당신이 공격 행동을 취할 때, 한 번의 공격을 포기하고 보너스 행동을 사용하여 당신을 보거나 들을 수 있는 아군이 그 반응을 사용하여 한 번의 무기 공격을 하도록 합니다. 명중하면 공격 피해에 우월 주사위를 추가합니다."
+      },
+      "disarming_attack": {
+        "name": "무장 해제 공격",
+        "description": "무기 공격으로 명중할 때, 우월성 주사위를 소모하여 피해량에 추가합니다. 대상은 자신이 들고 있는 아이템 중 하나를 선택하거나 떨어뜨리거나 근력 내성을 만들어야 합니다."
+      },
+      "distracting_strike": {
+        "name": "주의를 산만하게 하는 일격",
+        "description": "무기 공격으로 명중할 때, 우월성 주사위를 소모하여 피해량에 추가합니다. 당신이 아닌 생물이 목표에 대한 다음 공격 굴림은 당신의 다음 턴이 시작되기 전에 이루어지면 유리합니다."
+      },
+      "evasive_footwork": {
+        "name": "회피적인 발놀림",
+        "description": "이동할 때 우월성 주사위를 소비하고 이동을 멈출 때까지 AC에 굴림을 추가할 수 있습니다."
+      },
+      "feinting_attack": {
+        "name": "페인팅 공격",
+        "description": "보너스 액션과 우월 주사위를 사용하여 {{distance:5ft}} 내의 생물에 대해 페인트칠을 합니다. 당신은 이번 턴에 이에 대한 다음 공격에서 이점을 가지며, 그 공격이 적중하면 피해에 우월성 주사위를 추가합니다."
+      },
+      "goading_attack": {
+        "name": "고딩 공격",
+        "description": "무기 공격으로 명중할 때, 우월성 주사위를 소모하여 피해량에 추가합니다. 대상은 지혜 내성을 굴려야 하며, 그렇지 않으면 당신의 다음 턴이 끝날 때까지 당신 이외의 생물에 대한 공격에 불이익을 받아야 합니다."
+      },
+      "lunging_attack": {
+        "name": "돌진 공격",
+        "description": "근접 무기 공격을 할 때 우월성 주사위를 사용하여 해당 공격에 대한 도달 범위를 {{distance:5ft}} 늘립니다. 공격이 명중하면 피해에 우월성 주사위를 추가합니다."
+      },
+      "maneuvering_attack": {
+        "name": "기동공격",
+        "description": "무기 공격으로 명중할 때, 우월성 주사위를 소모하여 피해량에 추가합니다. 당신을 보거나 들을 수 있는 동맹을 선택하세요. 그 아군은 반응을 이용해 대상의 기회 공격을 유발하지 않고 속도의 절반까지 이동할 수 있습니다."
+      },
+      "menacing_attack": {
+        "name": "위협적인 공격",
+        "description": "무기 공격으로 명중할 때, 우월성 주사위를 소모하여 피해량에 추가합니다. 대상은 지혜 내성을 굴려야 하며 그렇지 않으면 다음 턴이 끝날 때까지 당신을 두려워해야 합니다."
+      },
+      "parry": {
+        "name": "패리",
+        "description": "다른 생물이 근접 공격으로 당신에게 피해를 입힐 때, 당신의 반응을 사용하고 우월성 주사위를 소비하여 주사위 굴림 + 민첩 수정치로 피해를 줄입니다."
+      },
+      "precision_attack": {
+        "name": "정밀 공격",
+        "description": "무기 공격 굴림을 할 때 우월성 주사위를 소모하여 굴림에 추가할 수 있습니다."
+      },
+      "pushing_attack": {
+        "name": "밀어붙이는 공격",
+        "description": "무기 공격으로 명중할 때, 우월성 주사위를 소모하여 피해량에 추가합니다. 대상이 크거나 작다면 근력 내성을 굴려야 하며 그렇지 않으면 당신으로부터 최대 {{distance:15ft}}까지 밀려나야 합니다."
+      },
+      "rally": {
+        "name": "랠리",
+        "description": "당신의 차례에 보너스 액션과 우월성 주사위를 사용하여 당신을 보거나 들을 수 있는 아군에게 주사위 굴림 + 카리스마 수정치와 동일한 임시 히트 포인트를 제공합니다."
+      },
+      "riposte": {
+        "name": "반격",
+        "description": "생물이 근접 공격으로 당신을 놓칠 때, 당신의 반응을 사용하고 우월성 주사위를 사용하여 근접 무기 공격을 가하십시오. 명중하면 피해에 우월성 주사위를 추가합니다."
+      },
+      "sweeping_attack": {
+        "name": "휩쓸기 공격",
+        "description": "근접 무기 공격으로 명중할 때, 우월성 주사위를 소비하여 원래 목표로부터 {{distance:5ft}} 이내에 있고 당신의 도달 범위 내에 있는 다른 생물에게 피해를 줍니다. 원래 공격 굴림이 두 번째 생물을 맞추는 경우 우월 주사위와 동일한 피해를 입습니다."
+      },
+      "trip_attack": {
+        "name": "트립 어택",
+        "description": "무기 공격으로 명중할 때, 우월성 주사위를 소모하여 피해량에 추가합니다. 대상이 크거나 작다면 근력 내성을 굴려야 하며 그렇지 않으면 넘어지기 쉽습니다."
+      }
+    },
+    "fighting_styles_fighter": {
+      "archery": {
+        "name": "양궁",
+        "description": "당신은 원거리 무기로 하는 공격 굴림에 +2 보너스를 얻습니다."
+      },
+      "defense": {
+        "name": "방어",
+        "description": "갑옷을 입고 있는 동안 AC에 +1 보너스를 얻습니다."
+      },
+      "dueling": {
+        "name": "결투",
+        "description": "한 손에 근접 무기를 들고 다른 무기를 사용하지 않으면 해당 무기의 피해 굴림에 +2 보너스를 받습니다."
+      },
+      "great_weapon_fighting": {
+        "name": "위대한 무기 싸움",
+        "description": "양손으로 잡은 근접 무기에 대한 피해 주사위에서 1 또는 2가 나오면 주사위를 다시 굴리고 새 굴림을 사용하십시오. 무기는 양손 또는 다용도 속성을 가지고 있어야 합니다."
+      },
+      "protection": {
+        "name": "보호",
+        "description": "생물이 {{distance:5ft}} 이내에 있는 당신이 아닌 대상을 공격할 때, 당신은 당신의 반응을 사용하여 공격 굴림에 불리함을 부과할 수 있습니다. 방패를 휘두르고 있어야 합니다."
+      },
+      "two_weapon_fighting": {
+        "name": "두 무기 싸움",
+        "description": "두 개의 무기로 싸울 때 두 번째 무기 공격의 피해에 능력 수정치를 추가합니다."
+      }
+    },
+    "fighting_styles_paladin": {
+      "defense": {
+        "name": "방어",
+        "description": "갑옷을 입고 있는 동안 AC에 +1 보너스를 얻습니다."
+      },
+      "dueling": {
+        "name": "결투",
+        "description": "한 손에 근접 무기를 들고 다른 무기를 사용하지 않으면 해당 무기의 피해 굴림에 +2 보너스를 받습니다."
+      },
+      "great_weapon_fighting": {
+        "name": "위대한 무기 싸움",
+        "description": "양손으로 잡은 근접 무기에 대한 피해 주사위에서 1 또는 2가 나오면 주사위를 다시 굴리고 새 굴림을 사용하십시오. 무기는 양손 또는 다용도 속성을 가지고 있어야 합니다."
+      },
+      "protection": {
+        "name": "보호",
+        "description": "생물이 {{distance:5ft}} 이내에 있는 당신이 아닌 대상을 공격할 때, 당신은 당신의 반응을 사용하여 공격 굴림에 불리함을 부과할 수 있습니다. 방패를 휘두르고 있어야 합니다."
+      }
+    },
+    "fighting_styles_ranger": {
+      "archery": {
+        "name": "양궁",
+        "description": "당신은 원거리 무기로 하는 공격 굴림에 +2 보너스를 얻습니다."
+      },
+      "defense": {
+        "name": "방어",
+        "description": "갑옷을 입고 있는 동안 AC에 +1 보너스를 얻습니다."
+      },
+      "dueling": {
+        "name": "결투",
+        "description": "한 손에 근접 무기를 들고 다른 무기를 사용하지 않으면 해당 무기의 피해 굴림에 +2 보너스를 받습니다."
+      },
+      "two_weapon_fighting": {
+        "name": "두 무기 싸움",
+        "description": "두 개의 무기로 싸울 때 두 번째 무기 공격의 피해에 능력 수정치를 추가합니다."
+      }
+    },
+    "metamagic_options": {
+      "careful_spell": {
+        "name": "조심스러운 주문",
+        "description": "마법 포인트 1점을 소비하고 카리스마 수정치(최소 1)까지 생물을 선택하십시오. 선택된 생물은 주문의 내성굴림에 자동으로 성공합니다."
+      },
+      "distant_spell": {
+        "name": "원거리 주문",
+        "description": "주문의 범위가 {{distance:5ft}} 이상인 경우 주문의 범위를 두 배로 늘리려면 마법 포인트 1점을 사용하세요. 주문에 접촉 범위가 있는 경우 범위는 {{distance:30ft|subj}} 됩니다."
+      },
+      "empowered_spell": {
+        "name": "강화된 주문",
+        "description": "마법 포인트 1점을 사용하여 카리스마 수정치(최소 1)까지 주문의 데미지 주사위를 다시 굴립니다. 새 롤을 사용해야 합니다."
+      },
+      "extended_spell": {
+        "name": "확장된 주문",
+        "description": "1분 이상 지속되는 주문의 지속 시간을 두 배로 늘리려면 마법 포인트 1점을 소비하세요. 최대 지속 시간은 24시간입니다."
+      },
+      "heightened_spell": {
+        "name": "강화된 주문",
+        "description": "마법에 대한 첫 번째 내성 굴림에서 대상 하나에게 불이익을 주기 위해 마법 포인트 3점을 소비합니다."
+      },
+      "quickened_spell": {
+        "name": "빨라진 주문",
+        "description": "대신 2마법 포인트를 사용하여 시전 시간이 1액션인 주문을 보너스 액션으로 시전하세요."
+      },
+      "subtle_spell": {
+        "name": "미묘한 주문",
+        "description": "신체적 또는 언어적 요소 없이 주문을 시전하려면 마법 포인트 1점을 사용하세요."
+      },
+      "twinned_spell": {
+        "name": "쌍둥이 주문",
+        "description": "일반적으로 하나의 생물만을 목표로 하고 자신의 범위를 갖지 않는 주문으로 두 번째 생물을 목표로 삼으려면 주문의 레벨과 동일한 마법 포인트 또는 캔 트립의 경우 1 포인트를 소비하십시오."
+      }
+    },
+    "favored_enemies": {
+      "aberrations": {
+        "name": "괴이체",
+        "description": "괴이체를 선호하는 적 유형 중 하나로 선택합니다."
+      },
+      "beasts": {
+        "name": "야수",
+        "description": "야수를 선호하는 적 유형 중 하나로 선택합니다."
+      },
+      "celestials": {
+        "name": "천상체",
+        "description": "천상체를 선호하는 적 유형 중 하나로 선택합니다."
+      },
+      "constructs": {
+        "name": "구조체",
+        "description": "구조체를 선호하는 적 유형 중 하나로 선택합니다."
+      },
+      "dragons": {
+        "name": "용",
+        "description": "용을 선호하는 적 유형 중 하나로 선택합니다."
+      },
+      "elementals": {
+        "name": "정령",
+        "description": "정령을 선호하는 적 유형 중 하나로 선택합니다."
+      },
+      "fey": {
+        "name": "페이",
+        "description": "페이를 선호하는 적 유형 중 하나로 선택합니다."
+      },
+      "fiends": {
+        "name": "악마",
+        "description": "악마를 선호하는 적 유형 중 하나로 선택합니다."
+      },
+      "giants": {
+        "name": "거인",
+        "description": "거인을 선호하는 적 유형 중 하나로 선택합니다."
+      },
+      "monstrosities": {
+        "name": "괴물",
+        "description": "괴물을 선호하는 적 유형 중 하나로 선택합니다."
+      },
+      "oozes": {
+        "name": "점액체",
+        "description": "점액체를 선호하는 적 유형 중 하나로 선택합니다."
+      },
+      "plants": {
+        "name": "식물",
+        "description": "식물을 선호하는 적 유형 중 하나로 선택합니다."
+      },
+      "undead": {
+        "name": "언데드",
+        "description": "언데드를 선호하는 적 유형 중 하나로 선택합니다."
+      }
+    },
+    "favored_terrain": {
+      "arctic": {
+        "name": "북극",
+        "description": "선호하는 지형 중 하나로 북극 지형을 선택하세요."
+      },
+      "coast": {
+        "name": "해안",
+        "description": "선호하는 지형 중 하나로 해안 지형을 선택하세요."
+      },
+      "desert": {
+        "name": "사막",
+        "description": "선호하는 지형 중 하나로 사막 지형을 선택하세요."
+      },
+      "forest": {
+        "name": "숲",
+        "description": "선호하는 지형 중 하나로 숲 지형을 선택하세요."
+      },
+      "grassland": {
+        "name": "목초지",
+        "description": "선호하는 지형 중 하나로 초원 지형을 선택하세요."
+      },
+      "mountain": {
+        "name": "산",
+        "description": "선호하는 지형 중 하나로 산악 지형을 선택하세요."
+      },
+      "swamp": {
+        "name": "늪",
+        "description": "선호하는 지형 중 하나로 늪 지형을 선택하세요."
+      },
+      "underdark": {
+        "name": "언더다크",
+        "description": "선호하는 지형 중 하나로 Underdark를 선택하세요."
+      }
+    },
+    "damage_types_elemental": {
+      "acid": {
+        "name": "산",
+        "description": "이 기능의 영향을 받는 손상 유형으로 산성을 선택하십시오."
+      },
+      "cold": {
+        "name": "추운",
+        "description": "이 기능의 영향을 받는 피해 유형으로 냉기를 선택하세요."
+      },
+      "fire": {
+        "name": "불",
+        "description": "이 기능의 영향을 받는 피해 유형으로 화재를 선택하세요."
+      },
+      "lightning": {
+        "name": "번개",
+        "description": "이 기능의 영향을 받는 피해 유형으로 번개를 선택하세요."
+      },
+      "thunder": {
+        "name": "우뢰",
+        "description": "이 기능의 영향을 받는 피해 유형으로 천둥을 선택하세요."
+      }
+    },
+    "ability_scores": {
+      "strength": {
+        "name": "힘",
+        "description": "이 기능의 능력 증가, 숙련도 또는 DC 저장을 위해 강점을 선택하세요."
+      },
+      "dexterity": {
+        "name": "재치",
+        "description": "이 기능의 능력 증가, 숙련도 또는 DC 저장을 위해 민첩성을 선택하세요."
+      },
+      "constitution": {
+        "name": "건강",
+        "description": "이 기능의 능력 증가, 숙련도 또는 DC 저장을 위해 건강을 선택하세요."
+      },
+      "intelligence": {
+        "name": "지능",
+        "description": "이 기능의 능력 증가, 숙련도 또는 DC 저장을 위해 지능을 선택하세요."
+      },
+      "wisdom": {
+        "name": "지혜",
+        "description": "이 기능의 능력 증가, 숙련도 또는 DC 저장을 위해 지혜를 선택하세요."
+      },
+      "charisma": {
+        "name": "카리스마",
+        "description": "이 기능의 능력 증가, 숙련도 또는 DC 저장을 위해 카리스마를 선택하세요."
+      }
+    },
+    "draconic_ancestry": {
+      "black": {
+        "name": "검은색",
+        "description": "산성 피해와 관련된 흑룡의 조상을 선택하세요."
+      },
+      "blue": {
+        "name": "파란색",
+        "description": "번개 피해와 관련된 청룡의 조상을 선택하세요."
+      },
+      "brass": {
+        "name": "놋쇠",
+        "description": "화재 피해와 관련된 황동 드래곤 조상을 선택하세요."
+      },
+      "bronze": {
+        "name": "청동",
+        "description": "번개 피해와 관련된 브론즈 드래곤 조상을 선택하세요."
+      },
+      "copper": {
+        "name": "구리",
+        "description": "산성 피해와 관련된 구리 드래곤 조상을 선택하세요."
+      },
+      "gold": {
+        "name": "금",
+        "description": "화재 피해와 관련된 골드 드래곤 조상을 선택하세요."
+      },
+      "green": {
+        "name": "녹색",
+        "description": "독 피해와 관련된 그린 드래곤 조상을 선택하세요."
+      },
+      "red": {
+        "name": "빨간색",
+        "description": "화재 피해와 관련된 레드 드래곤 조상을 선택하세요."
+      },
+      "silver": {
+        "name": "은",
+        "description": "냉기 피해와 관련된 실버 드래곤 조상을 선택하세요."
+      },
+      "white": {
+        "name": "하얀색",
+        "description": "냉기 피해와 관련된 백룡의 조상을 선택하세요."
+      }
+    },
+    "eldritch_invocations_2014": {
+      "agonizing_blast": {
+        "name": "고통의 파동",
+        "description": "섬뜩한 파동이 명중할 때마다 피해에 자신의 매력 수정치를 더합니다."
+      },
+      "armor_of_shadows": {
+        "name": "그림자 갑옷",
+        "description": "마법 갑옷을 자신에게 원하는 만큼 시전할 수 있으며 슬롯이나 물질 구성요소를 소모하지 않습니다."
+      },
+      "ascendant_step": {
+        "name": "상승의 발걸음",
+        "description": "공중 부양을 자신에게 원하는 만큼 시전할 수 있으며 슬롯이나 물질 구성요소를 소모하지 않습니다."
+      },
+      "beast_speech": {
+        "name": "야수의 언어",
+        "description": "동물과 대화를 원하는 만큼 시전할 수 있으며 슬롯을 소모하지 않습니다."
+      },
+      "beguiling_influence": {
+        "name": "현혹하는 영향력",
+        "description": "기만과 설득에 숙련을 얻습니다."
+      },
+      "bewitching_whispers": {
+        "name": "매혹의 속삭임",
+        "description": "워락 슬롯을 사용해 강박을 긴 휴식마다 한 번 시전할 수 있습니다."
+      },
+      "book_of_ancient_secrets": {
+        "name": "고대 비밀의 책",
+        "description": "고서의 계약이 필요합니다. 어떤 주문 목록에서든 1레벨 의식 주문 두 개를 책에 추가합니다. 다른 방식으로 배우지 않은 한 의식으로만 시전할 수 있습니다. 이미 아는 워락 주문 중 의식인 주문도 의식으로 시전할 수 있습니다. 발견한 의식 주문의 레벨이 워락 레벨의 절반(올림) 이하라면 베껴 쓸 수 있으며, 주문 레벨마다 2시간과 50gp를 소비합니다."
+      },
+      "chains_of_carceri": {
+        "name": "카르케리의 사슬",
+        "description": "사슬의 계약이 필요합니다. 천상체, 악마류, 정령을 대상으로만 괴물 포박을 슬롯이나 물질 구성요소 없이 원하는 만큼 시전할 수 있습니다. 같은 크리처를 다시 대상으로 삼으려면 긴 휴식을 마쳐야 합니다."
+      },
+      "devil_s_sight": {
+        "name": "악마의 시야",
+        "description": "{{distance:120ft}} 이내의 마법 및 비마법 어둠을 정상적으로 볼 수 있습니다."
+      },
+      "dreadful_word": {
+        "name": "공포의 단어",
+        "description": "워락 슬롯을 사용해 혼란을 긴 휴식마다 한 번 시전할 수 있습니다."
+      },
+      "eldritch_sight": {
+        "name": "섬뜩한 시야",
+        "description": "마법 탐지를 원하는 만큼 시전할 수 있으며 슬롯이나 물질 구성요소를 소모하지 않습니다."
+      },
+      "eldritch_spear": {
+        "name": "섬뜩한 창",
+        "description": "섬뜩한 파동의 사거리는 {{distance:300ft}}입니다."
+      },
+      "eyes_of_the_rune_keeper": {
+        "name": "룬 수호자의 눈",
+        "description": "어떤 문자로 쓰인 글도 읽을 수 있습니다."
+      },
+      "fiendish_vigor": {
+        "name": "악마의 활력",
+        "description": "가짜 생명을 자신에게 1레벨 주문으로 원하는 만큼 시전할 수 있으며 슬롯이나 물질 구성요소를 쓰지 않습니다."
+      },
+      "gaze_of_two_minds": {
+        "name": "두 정신의 시선",
+        "description": "행동을 사용해 동의하는 인간형 크리처를 만지면 자신의 다음 턴 종료까지 그 감각으로 인지할 수 있습니다. 이후 턴에도 행동을 사용해 연결을 연장할 수 있습니다. 그 특수 감각도 얻지만, 연결된 동안 자신의 주변에 대해서는 실명 및 청각 상실 상태가 됩니다."
+      },
+      "lifedrinker": {
+        "name": "생명 흡수",
+        "description": "칼날의 계약이 필요합니다. 계약 무기가 명중하면 매력 수정치와 같은 추가 사령 피해를 주며, 최소 피해는 1입니다."
+      },
+      "mask_of_many_faces": {
+        "name": "다양한 얼굴의 가면",
+        "description": "자기 변장을 원하는 만큼 시전할 수 있으며 슬롯을 소모하지 않습니다."
+      },
+      "master_of_myriad_forms": {
+        "name": "무수한 형상의 대가",
+        "description": "자기 변형을 원하는 만큼 시전할 수 있으며 슬롯을 소모하지 않습니다."
+      },
+      "minions_of_chaos": {
+        "name": "혼돈의 하수인",
+        "description": "워락 슬롯을 사용해 정령 소환을 긴 휴식마다 한 번 시전할 수 있습니다."
+      },
+      "mire_the_mind": {
+        "name": "정신의 수렁",
+        "description": "워락 슬롯을 사용해 감속을 긴 휴식마다 한 번 시전할 수 있습니다."
+      },
+      "misty_visions": {
+        "name": "안개의 환영",
+        "description": "무음 환영을 원하는 만큼 시전할 수 있으며 슬롯이나 물질 구성요소를 소모하지 않습니다."
+      },
+      "one_with_shadows": {
+        "name": "그림자와 하나",
+        "description": "희미한 빛이나 어둠 속에서 행동을 사용해 투명 상태가 될 수 있습니다. 이동하거나 행동 또는 반응행동을 하면 종료됩니다."
+      },
+      "otherworldly_leap": {
+        "name": "이계의 도약",
+        "description": "도약을 자신에게 원하는 만큼 시전할 수 있으며 슬롯이나 물질 구성요소를 소모하지 않습니다."
+      },
+      "repelling_blast": {
+        "name": "밀쳐내는 파동",
+        "description": "섬뜩한 파동이 명중할 때마다 대상을 자신에게서 일직선으로 최대 {{distance:10ft}} 밀어낼 수 있습니다."
+      },
+      "sculptor_of_flesh": {
+        "name": "육체의 조각가",
+        "description": "워락 슬롯을 사용해 변이를 긴 휴식마다 한 번 시전할 수 있습니다."
+      },
+      "sign_of_ill_omen": {
+        "name": "불길한 징조",
+        "description": "워락 슬롯을 사용해 저주 부여를 긴 휴식마다 한 번 시전할 수 있습니다."
+      },
+      "thief_of_five_fates": {
+        "name": "다섯 운명의 도둑",
+        "description": "워락 슬롯을 사용해 액운을 긴 휴식마다 한 번 시전할 수 있습니다."
+      },
+      "thirsting_blade": {
+        "name": "갈증의 칼날",
+        "description": "칼날의 계약이 필요합니다. 공격 행동을 할 때 계약 무기로 한 번 대신 두 번 공격합니다."
+      },
+      "visions_of_distant_realms": {
+        "name": "먼 세계의 환시",
+        "description": "비전의 눈을 원하는 만큼 시전할 수 있으며 슬롯을 소모하지 않습니다."
+      },
+      "voice_of_the_chain_master": {
+        "name": "사슬 주인의 목소리",
+        "description": "사슬의 계약이 필요합니다. 같은 차원에 있는 사역마와 정신으로 의사소통하고 그 감각으로 인지할 수 있습니다. 사역마의 감각을 이용하는 동안 사역마를 통해 자신의 목소리로 말할 수도 있습니다."
+      },
+      "whispers_of_the_grave": {
+        "name": "무덤의 속삭임",
+        "description": "시체와 대화를 원하는 만큼 시전할 수 있으며 슬롯을 소모하지 않습니다."
+      },
+      "witch_sight": {
+        "name": "마녀의 시야",
+        "description": "{{distance:30ft}} 이내에서 시야가 닿는 변신생물과 환영 또는 변환 마법으로 숨겨진 크리처의 진짜 모습을 볼 수 있습니다."
+      }
+    },
+    "elemental_disciplines_2014": {
+      "breath_of_winter": {
+        "name": "겨울의 숨결",
+        "description": "기 6점: 냉기 원뿔을 시전합니다."
+      },
+      "clench_of_the_north_wind": {
+        "name": "북풍의 움켜쥠",
+        "description": "기 3점: 인간형 포박을 시전합니다."
+      },
+      "eternal_mountain_defense": {
+        "name": "영원한 산의 방어",
+        "description": "기 5점: 돌 피부를 자신에게만 시전합니다."
+      },
+      "fangs_of_the_fire_snake": {
+        "name": "불뱀의 송곳니",
+        "description": "공격 행동을 할 때 기 1점을 쓰면 이번 턴 비무장 공격의 사거리가 {{distance:10ft}} 늘어나며 명중 피해가 화염이 됩니다. 명중할 때마다 기 1점을 더 써서 1d10의 추가 화염 피해를 줄 수 있습니다."
+      },
+      "fist_of_four_thunders": {
+        "name": "네 천둥의 주먹",
+        "description": "기 2점: 천둥파를 시전합니다."
+      },
+      "fist_of_unbroken_air": {
+        "name": "꺾이지 않는 바람의 주먹",
+        "description": "행동, 기 2점, {{distance:30ft}} 이내의 대상: 근력 내성 굴림을 합니다. 실패하면 3d10의 타격 피해를 받고 최대 {{distance:20ft}} 밀려나 넘어집니다. 성공하면 피해가 절반이 되고 이동하거나 넘어지지 않습니다. 기 1점을 더 쓸 때마다 피해가 1d10 증가합니다."
+      },
+      "flames_of_the_phoenix": {
+        "name": "불사조의 불꽃",
+        "description": "기 4점: 화염구를 시전합니다."
+      },
+      "gong_of_the_summit": {
+        "name": "정상의 징",
+        "description": "기 3점: 산산조각을 시전합니다."
+      },
+      "mist_stance": {
+        "name": "안개 자세",
+        "description": "기 4점: 기체 형태를 자신에게만 시전합니다."
+      },
+      "ride_the_wind": {
+        "name": "바람 타기",
+        "description": "기 4점: 비행을 자신에게만 시전합니다."
+      },
+      "river_of_hungry_flame": {
+        "name": "굶주린 불꽃의 강",
+        "description": "기 5점: 화염의 벽을 시전합니다."
+      },
+      "rush_of_the_gale_spirits": {
+        "name": "돌풍 정령의 쇄도",
+        "description": "기 2점: 돌풍을 시전합니다."
+      },
+      "shape_the_flowing_river": {
+        "name": "흐르는 강 빚기",
+        "description": "행동, 기 1점: {{distance:120ft}} 이내에서 한 변이 최대 {{distance:30ft}}인 범위의 물이나 얼음을 바꿉니다. 물을 얼리거나 얼음을 녹이고 형태를 바꿀 수 있으며, 높이 변화는 범위 크기의 절반을 넘을 수 없습니다. 크리처를 가두거나 다치게 할 수 없습니다."
+      },
+      "sweeping_cinder_strike": {
+        "name": "재를 휩쓰는 일격",
+        "description": "기 2점: 타오르는 손을 시전합니다."
+      },
+      "water_whip": {
+        "name": "물 채찍",
+        "description": "행동, 기 2점, {{distance:30ft}} 이내에서 보이는 대상: 민첩 내성 굴림을 합니다. 실패하면 3d10의 타격 피해를 받고, 선택에 따라 넘어지거나 최대 {{distance:25ft}} 끌려옵니다. 성공하면 피해가 절반이 되고 이동하거나 넘어지지 않습니다. 기 1점을 더 쓸 때마다 피해가 1d10 증가합니다."
+      },
+      "wave_of_rolling_earth": {
+        "name": "구르는 대지의 파도",
+        "description": "기 6점: 돌의 벽을 시전합니다."
+      }
+    },
+    "circle_lands_2014": {
+      "arctic": {
+        "name": "극지",
+        "description": "드루이드 3, 5, 7, 9레벨에 항상 준비된 회합 주문을 얻습니다. 이 주문은 준비할 수 있는 주문 수에 포함되지 않습니다."
+      },
+      "coast": {
+        "name": "해안",
+        "description": "드루이드 3, 5, 7, 9레벨에 항상 준비된 회합 주문을 얻습니다. 이 주문은 준비할 수 있는 주문 수에 포함되지 않습니다."
+      },
+      "desert": {
+        "name": "사막",
+        "description": "드루이드 3, 5, 7, 9레벨에 항상 준비된 회합 주문을 얻습니다. 이 주문은 준비할 수 있는 주문 수에 포함되지 않습니다."
+      },
+      "forest": {
+        "name": "숲",
+        "description": "드루이드 3, 5, 7, 9레벨에 항상 준비된 회합 주문을 얻습니다. 이 주문은 준비할 수 있는 주문 수에 포함되지 않습니다."
+      },
+      "grassland": {
+        "name": "초원",
+        "description": "드루이드 3, 5, 7, 9레벨에 항상 준비된 회합 주문을 얻습니다. 이 주문은 준비할 수 있는 주문 수에 포함되지 않습니다."
+      },
+      "mountain": {
+        "name": "산악",
+        "description": "드루이드 3, 5, 7, 9레벨에 항상 준비된 회합 주문을 얻습니다. 이 주문은 준비할 수 있는 주문 수에 포함되지 않습니다."
+      },
+      "swamp": {
+        "name": "늪",
+        "description": "드루이드 3, 5, 7, 9레벨에 항상 준비된 회합 주문을 얻습니다. 이 주문은 준비할 수 있는 주문 수에 포함되지 않습니다."
+      },
+      "underdark": {
+        "name": "언더다크",
+        "description": "드루이드 3, 5, 7, 9레벨에 항상 준비된 회합 주문을 얻습니다. 이 주문은 준비할 수 있는 주문 수에 포함되지 않습니다."
+      }
+    },
+    "totem_spirits_2014": {
+      "bear": {
+        "name": "곰",
+        "description": "격노 중 정신 피해를 제외한 모든 피해에 저항을 얻습니다."
+      },
+      "eagle": {
+        "name": "독수리",
+        "description": "중갑을 입지 않은 채 격노 중이면 자신을 향한 기회 공격은 불리점을 받고, 추가행동으로 질주할 수 있습니다."
+      },
+      "wolf": {
+        "name": "늑대",
+        "description": "격노 중 아군은 야만인으로부터 {{distance:5ft}} 이내의 적대적 크리처에 대한 근접 공격에 이점을 받습니다."
+      }
+    },
+    "totem_aspects_2014": {
+      "bear": {
+        "name": "곰",
+        "description": "운반 능력이 두 배가 되며, 물체를 밀고 당기고 들어 올리거나 부수는 근력 판정에 이점을 받습니다."
+      },
+      "eagle": {
+        "name": "독수리",
+        "description": "최대 {{distance:1mi}}까지 어려움 없이 볼 수 있고, 세부 사항은 {{distance:100ft}} 이내에 있는 것처럼 구분합니다. 희미한 빛이 시각에 의존하는 지각 판정에 불리점을 주지 않습니다."
+      },
+      "wolf": {
+        "name": "늑대",
+        "description": "빠른 이동 속도로 추적할 수 있고, 보통 이동 속도로 은밀하게 이동할 수 있습니다."
+      }
+    },
+    "totem_attunements_2014": {
+      "bear": {
+        "name": "곰",
+        "description": "격노 중 야만인으로부터 {{distance:5ft}} 이내의 적대적 크리처는 다른 대상을 공격할 때 불리점을 받습니다. 공포에 면역이거나 야만인을 보지도 그 소리를 듣지도 못하는 크리처는 영향을 받지 않습니다."
+      },
+      "eagle": {
+        "name": "독수리",
+        "description": "격노 중 보행속도와 같은 비행속도를 얻습니다. 다른 효과로 떠 있지 않는 한 턴 종료에 공중에 있으면 추락합니다."
+      },
+      "wolf": {
+        "name": "늑대",
+        "description": "격노 중 근접 무기 공격이 대형 이하의 크리처에게 명중한 뒤, 추가행동을 사용해 그 대상을 넘어짐 상태로 만들 수 있습니다."
+      }
+    }
+  },
+  "classFeatures": {
+    "Warlock": {
+      "Pact Boon": {
+        "choices": {
+          "pact_boon": {
+            "options": {
+              "pact_of_the_chain": {
+                "name": "사슬의 조약",
+                "description": "당신은 의식으로 친숙한 것을 배웁니다. 시전할 때 일반적인 사역마나 임프, 슈도드래곤, 준격, 스프라이트 등 특별한 형태 중 하나를 선택할 수 있습니다."
+              },
+              "pact_of_the_blade": {
+                "name": "칼날의 조약",
+                "description": "빈 손에 조약무기를 만들거나, 마법무기를 조약무기로 묶습니다."
+              },
+              "pact_of_the_tome": {
+                "name": "고서의 조약",
+                "description": "모든 클래스의 주문 목록에서 3개의 캔트립이 포함된 그림자의 책을 획득하세요."
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "subclassFeatures": {
+    "Fighter": {
+      "Battle Master": {
+        "Combat Superiority": {
+          "choices": {
+            "maneuver_dc_ability": {
+              "options": {
+                "strength": {
+                  "name": "힘",
+                  "description": "당신의 기동에 대한 저장 던지기 DC를 계산하려면 힘을 사용하십시오."
+                },
+                "dexterity": {
+                  "name": "재치",
+                  "description": "민첩성을 사용하여 기동에 대한 저장 던지기 DC를 계산하십시오."
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "Ranger": {
+      "Hunter": {
+        "Hunter's Prey": {
+          "choices": {
+            "hunters_prey": {
+              "options": {
+                "colossus_slayer": {
+                  "name": "거상 학살자",
+                  "description": "매 턴마다 한 번씩, 무기 공격으로 히트 포인트 최대치보다 낮은 생물을 공격하면 공격은 1d8의 추가 피해를 입힙니다."
+                },
+                "giant_killer": {
+                  "name": "자이언트 킬러",
+                  "description": "근처에 있는 대형 이상의 생물이 당신을 공격할 때, 공격 후 반응을 사용하여 공격하십시오."
+                },
+                "horde_breaker": {
+                  "name": "호드 파괴자",
+                  "description": "매 턴마다 한 번씩, 원래 목표 근처의 다른 생물에 대해 추가 무기 공격을 가하십시오."
+                }
+              }
+            }
+          }
+        },
+        "Defensive Tactics": {
+          "choices": {
+            "defensive_tactics": {
+              "options": {
+                "escape_the_horde": {
+                  "name": "호드에서 탈출하세요",
+                  "description": "당신에 대한 기회 공격은 불리하게 이루어집니다."
+                },
+                "multiattack_defense": {
+                  "name": "다중공격 방어",
+                  "description": "생물이 공격으로 당신을 때릴 때, 당신은 남은 턴 동안 해당 생물의 모든 이후 공격에 대해 AC에 +4 보너스를 얻습니다."
+                },
+                "steel_will": {
+                  "name": "강철 의지",
+                  "description": "두려움에 맞서 내성 굴림에서 이점을 얻으세요."
+                }
+              }
+            }
+          }
+        },
+        "Multiattack": {
+          "choices": {
+            "multiattack": {
+              "options": {
+                "volley": {
+                  "name": "발리",
+                  "description": "당신의 행동을 사용하여 범위 내의 작은 영역 내에 있는 모든 생물에 대해 원거리 공격을 가하십시오."
+                },
+                "whirlwind_attack": {
+                  "name": "회오리바람 공격",
+                  "description": "당신의 행동을 사용하여 당신으로부터 {{distance:5ft}} 내에 있는 모든 생물에 대해 근접 공격을 가하십시오."
+                }
+              }
+            }
+          }
+        },
+        "Superior Hunter's Defense": {
+          "choices": {
+            "superior_hunters_defense": {
+              "options": {
+                "evasion": {
+                  "name": "회피",
+                  "description": "일반적으로 절반의 피해를 입히는 민첩 내성 굴림에 성공하면 피해를 입지 않습니다."
+                },
+                "stand_against_the_tide": {
+                  "name": "조류에 맞서라",
+                  "description": "적대적인 생물이 근접 공격으로 당신을 놓치면 해당 공격을 다른 생물에게 방향을 바꿉니다."
+                },
+                "uncanny_dodge": {
+                  "name": "언캐니 닷지",
+                  "description": "공격자가 당신을 공격하는 것을 볼 때 반응을 사용하여 공격의 피해를 절반으로 줄이십시오."
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "raceTraits": {
+    "Tool Proficiency": {
+      "choices": {
+        "artisan_tool": {
+          "options": {
+            "smiths_tools": {
+              "name": "대장장이의 도구",
+              "description": "대장장이의 도구를 능숙하게 사용해 보세요."
+            },
+            "brewers_supplies": {
+              "name": "양조업자의 용품",
+              "description": "양조용품에 대한 숙련도를 얻으세요."
+            },
+            "masons_tools": {
+              "name": "석공의 도구",
+              "description": "메이슨의 도구를 능숙하게 사용해 보세요."
+            }
+          }
+        }
+      }
+    }
+  },
+  "feats": {
+    "Magic Initiate": {
+      "choices": {
+        "spell_class": {
+          "options": {
+            "bard": {
+              "name": "음유 시인",
+              "description": "이 업적의 캔트립과 주문에 대한 소스 클래스로 음유시인을 선택하세요."
+            },
+            "cleric": {
+              "name": "성직자",
+              "description": "이 업적의 캔트립과 주문에 대한 소스 클래스로 성직자를 선택하세요."
+            },
+            "druid": {
+              "name": "드루이드",
+              "description": "이 업적의 캔트립과 주문에 대한 소스 클래스로 드루이드를 선택하세요."
+            },
+            "sorcerer": {
+              "name": "마법사",
+              "description": "이 업적의 캔트립과 주문에 대한 소스 클래스로 마법사를 선택하세요."
+            },
+            "warlock": {
+              "name": "요술 장이",
+              "description": "이 업적의 캔트립과 주문에 대한 소스 클래스로 흑마법사를 선택하세요."
+            },
+            "wizard": {
+              "name": "마법사",
+              "description": "이 업적의 캔트립과 주문에 대한 소스 클래스로 마법사를 선택하세요."
+            }
+          }
+        }
+      }
+    },
+    "Martial Adept": {
+      "choices": {
+        "maneuver_dc_ability": {
+          "options": {
+            "strength": {
+              "name": "힘",
+              "description": "당신의 기동에 대한 저장 던지기 DC를 계산하려면 힘을 사용하십시오."
+            },
+            "dexterity": {
+              "name": "재치",
+              "description": "민첩성을 사용하여 기동에 대한 저장 던지기 DC를 계산하십시오."
+            }
+          }
+        }
+      }
+    },
+    "Weapon Master": {
+      "choices": {
+        "ability": {
+          "options": {
+            "strength": {
+              "name": "힘",
+              "description": "이 위업에 대한 근력 점수를 높이세요."
+            },
+            "dexterity": {
+              "name": "재치",
+              "description": "이 업적에 대한 민첩성 점수를 높이십시오."
+            }
+          }
+        }
+      }
+    }
+  }
+}

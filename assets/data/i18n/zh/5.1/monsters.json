@@ -1,0 +1,1791 @@
+{
+  "Ape": {
+    "name": "猿",
+    "actions": {
+      "fist": {
+        "name": "拳击",
+        "description": "近战武器攻击：命中+5，触及{{distance:5ft}}，单一目标。命中：6（1d6 + 3）钝击伤害。"
+      },
+      "rock": {
+        "name": "投石",
+        "description": "远程武器攻击：命中+5，射程{{distance:25/50ft}}，单一目标。命中：6（1d6 + 3）钝击伤害。"
+      },
+      "multiattack": {
+        "name": "多重攻击",
+        "description": "猿进行两次拳击攻击。"
+      }
+    }
+  },
+  "Axe Beak": {
+    "name": "斧喙鸟",
+    "actions": {
+      "beak": {
+        "name": "喙",
+        "description": "近战武器攻击：命中+4，触及{{distance:5ft}}，单一目标。命中：6（1d8 + 2）挥砍伤害。"
+      }
+    }
+  },
+  "Baboon": {
+    "name": "狒狒",
+    "actions": {
+      "bite": {
+        "name": "啮咬",
+        "description": "近战武器攻击：命中+1，触及{{distance:5ft}}，单一目标。命中：1（1d4 - 1）穿刺伤害。"
+      }
+    },
+    "traits": {
+      "pack_tactics": {
+        "name": "集群战术",
+        "description": "如果狒狒至少有一名盟友位于某生物{{distance:5ft}}内，且该盟友未失能，则狒狒对该生物进行的攻击检定具有优势。"
+      }
+    }
+  },
+  "Badger": {
+    "name": "獾",
+    "actions": {
+      "bite": {
+        "name": "啮咬",
+        "description": "近战武器攻击：命中+2，触及{{distance:5ft}}，单一目标。命中：1点穿刺伤害。"
+      }
+    },
+    "traits": {
+      "keen_smell": {
+        "name": "敏锐嗅觉",
+        "description": "獾进行依赖嗅觉的感知（察觉）检定时具有优势。"
+      }
+    }
+  },
+  "Bat": {
+    "name": "蝙蝠",
+    "actions": {
+      "bite": {
+        "name": "啮咬",
+        "description": "近战武器攻击：命中+0，触及{{distance:5ft}}，单一生物。命中：1点穿刺伤害。"
+      }
+    },
+    "traits": {
+      "echolocation": {
+        "name": "回声定位",
+        "description": "蝙蝠处于耳聋状态时无法使用其盲视。"
+      },
+      "keen_hearing": {
+        "name": "敏锐听觉",
+        "description": "蝙蝠进行依赖听觉的感知（察觉）检定时具有优势。"
+      }
+    }
+  },
+  "Black Bear": {
+    "name": "黑熊",
+    "actions": {
+      "bite": {
+        "name": "啮咬",
+        "description": "近战武器攻击：命中+4，触及{{distance:5ft}}，单一目标。命中：5（1d6 + 2）穿刺伤害。"
+      },
+      "claws": {
+        "name": "双爪",
+        "description": "近战武器攻击：命中+4，触及{{distance:5ft}}，单一目标。命中：7（2d4 + 2）挥砍伤害。"
+      },
+      "multiattack": {
+        "name": "多重攻击",
+        "description": "熊进行两次攻击：一次使用啮咬，一次使用爪。"
+      }
+    },
+    "traits": {
+      "keen_smell": {
+        "name": "敏锐嗅觉",
+        "description": "熊进行依赖嗅觉的感知（察觉）检定时具有优势。"
+      }
+    }
+  },
+  "Blood Hawk": {
+    "name": "血鹰",
+    "actions": {
+      "beak": {
+        "name": "喙",
+        "description": "近战武器攻击：命中+4，触及{{distance:5ft}}，单一目标。命中：4（1d4 + 2）穿刺伤害。"
+      }
+    },
+    "traits": {
+      "keen_sight": {
+        "name": "敏锐视觉",
+        "description": "鹰进行依赖视觉的感知（察觉）检定时具有优势。"
+      },
+      "pack_tactics": {
+        "name": "集群战术",
+        "description": "如果鹰至少有一名盟友位于某生物{{distance:5ft}}内，且该盟友未失能，则鹰对该生物进行的攻击检定具有优势。"
+      }
+    }
+  },
+  "Boar": {
+    "name": "野猪",
+    "actions": {
+      "tusk": {
+        "name": "獠牙",
+        "description": "近战武器攻击：命中+3，触及{{distance:5ft}}，单一目标。命中：4（1d6 + 1）挥砍伤害。"
+      }
+    },
+    "traits": {
+      "charge": {
+        "name": "冲锋",
+        "description": "如果野猪朝一个目标直线移动至少{{distance:20ft}}，并在同一回合内用獠牙攻击命中该目标，则目标额外受到3（1d6）挥砍伤害。如果目标是生物，它必须成功通过一次DC 11的力量豁免检定，否则被击倒在地。"
+      },
+      "relentless": {
+        "name": "不屈不挠",
+        "description": "如果野猪受到7点或更少的伤害，且该伤害会使其生命值降至0，则其生命值改为降至1点。"
+      }
+    }
+  },
+  "Brown Bear": {
+    "name": "棕熊",
+    "actions": {
+      "bite": {
+        "name": "啮咬",
+        "description": "近战武器攻击：命中+6，触及{{distance:5ft}}，单一目标。命中：8（1d8 + 4）穿刺伤害。"
+      },
+      "claws": {
+        "name": "双爪",
+        "description": "近战武器攻击：命中+6，触及{{distance:5ft}}，单一目标。命中：11（2d6 + 4）挥砍伤害。"
+      },
+      "multiattack": {
+        "name": "多重攻击",
+        "description": "熊进行两次攻击：一次使用啮咬，一次使用爪。"
+      }
+    },
+    "traits": {
+      "keen_smell": {
+        "name": "敏锐嗅觉",
+        "description": "熊进行依赖嗅觉的感知（察觉）检定时具有优势。"
+      }
+    }
+  },
+  "Camel": {
+    "name": "骆驼",
+    "actions": {
+      "bite": {
+        "name": "啮咬",
+        "description": "近战武器攻击：命中+5，触及{{distance:5ft}}，单一目标。命中：2（1d4）钝击伤害。"
+      }
+    }
+  },
+  "Cat": {
+    "name": "猫",
+    "actions": {
+      "claws": {
+        "name": "双爪",
+        "description": "近战武器攻击：命中+0，触及{{distance:5ft}}，单一目标。命中：1点挥砍伤害。"
+      }
+    },
+    "traits": {
+      "keen_smell": {
+        "name": "敏锐嗅觉",
+        "description": "猫进行依赖嗅觉的感知（察觉）检定时具有优势。"
+      }
+    }
+  },
+  "Constrictor Snake": {
+    "name": "绞蛇",
+    "actions": {
+      "bite": {
+        "name": "啮咬",
+        "description": "近战武器攻击：命中+4，触及{{distance:5ft}}，单一生物。命中：5（1d6 + 2）穿刺伤害。"
+      },
+      "constrict": {
+        "name": "缠绕",
+        "description": "近战武器攻击：命中+4，触及{{distance:5ft}}，单一生物。命中：6（1d8 + 2）钝击伤害，且目标被擒抱（逃脱DC 14）。在此擒抱结束前，该生物受束缚，且蛇无法绞缠其他目标。"
+      }
+    }
+  },
+  "Crab": {
+    "name": "蟹",
+    "actions": {
+      "claw": {
+        "name": "爪",
+        "description": "近战武器攻击：命中+0，触及{{distance:5ft}}，单一目标。命中：1点钝击伤害。"
+      }
+    },
+    "traits": {
+      "amphibious": {
+        "name": "两栖",
+        "description": "蟹能呼吸空气和水。"
+      }
+    }
+  },
+  "Crocodile": {
+    "name": "鳄鱼",
+    "actions": {
+      "bite": {
+        "name": "啮咬",
+        "description": "近战武器攻击：命中+4，触及{{distance:5ft}}，单一生物。命中：7（1d10 + 2）穿刺伤害，且目标被擒抱（逃脱DC 12）。在此擒抱结束前，目标受束缚，且鳄鱼无法啮咬其他目标。"
+      }
+    },
+    "traits": {
+      "hold_breath": {
+        "name": "屏息",
+        "description": "鳄鱼可以屏息15分钟。"
+      }
+    }
+  },
+  "Deer": {
+    "name": "鹿",
+    "actions": {
+      "bite": {
+        "name": "啮咬",
+        "description": "近战武器攻击：命中+2，触及{{distance:5ft}}，单一目标。命中：2（1d4）穿刺伤害。"
+      }
+    }
+  },
+  "Dire Wolf": {
+    "name": "恐狼",
+    "actions": {
+      "bite": {
+        "name": "啮咬",
+        "description": "近战武器攻击：命中+5，触及{{distance:5ft}}，单一目标。命中：10（2d6 + 3）穿刺伤害。如果目标是生物，它必须成功通过一次DC 13的力量豁免检定，否则被击倒在地。"
+      }
+    },
+    "traits": {
+      "keen_hearing_and_smell": {
+        "name": "敏锐听觉与嗅觉",
+        "description": "狼进行依赖听觉或嗅觉的感知（察觉）检定时具有优势。"
+      },
+      "pack_tactics": {
+        "name": "集群战术",
+        "description": "如果狼至少有一名盟友位于某生物{{distance:5ft}}内，且该盟友未失能，则狼对该生物进行的攻击检定具有优势。"
+      }
+    }
+  },
+  "Draft Horse": {
+    "name": "挽马",
+    "actions": {
+      "hooves": {
+        "name": "蹄踢",
+        "description": "近战武器攻击：命中+6，触及{{distance:5ft}}，单一目标。命中：9（2d4 + 4）钝击伤害。"
+      }
+    }
+  },
+  "Eagle": {
+    "name": "雕",
+    "actions": {
+      "talons": {
+        "name": "利爪",
+        "description": "近战武器攻击：命中+4，触及{{distance:5ft}}，单一目标。命中：4（1d4 + 2）挥砍伤害。"
+      }
+    },
+    "traits": {
+      "keen_sight": {
+        "name": "敏锐视觉",
+        "description": "雕进行依赖视觉的感知（察觉）检定时具有优势。"
+      }
+    }
+  },
+  "Elk": {
+    "name": "麋鹿",
+    "actions": {
+      "ram": {
+        "name": "冲撞",
+        "description": "近战武器攻击：命中+5，触及{{distance:5ft}}，单一目标。命中：6（1d6 + 3）钝击伤害。"
+      },
+      "hooves": {
+        "name": "蹄踢",
+        "description": "近战武器攻击：命中+5，触及{{distance:5ft}}，一个倒地的生物。命中：8（2d4 + 3）钝击伤害。"
+      }
+    },
+    "traits": {
+      "charge": {
+        "name": "冲锋",
+        "description": "如果麋鹿朝一个目标直线移动至少{{distance:20ft}}，并在同一回合内用冲撞攻击命中该目标，则目标额外受到7（2d6）伤害。如果目标是生物，它必须成功通过一次DC 13的力量豁免检定，否则被击倒在地。"
+      }
+    }
+  },
+  "Flying Snake": {
+    "name": "飞蛇",
+    "actions": {
+      "bite": {
+        "name": "啮咬",
+        "description": "近战武器攻击：命中+6，触及{{distance:5ft}}，单一目标。命中：1点穿刺伤害加7（3d4）毒素伤害。"
+      }
+    },
+    "traits": {
+      "flyby": {
+        "name": "飞掠",
+        "description": "蛇飞出敌人的触及范围时不会引发借机攻击。"
+      }
+    }
+  },
+  "Frog": {
+    "name": "青蛙",
+    "traits": {
+      "amphibious": {
+        "name": "两栖",
+        "description": "蛙能呼吸空气和水。"
+      },
+      "standing_leap": {
+        "name": "立定跳跃",
+        "description": "无论是否助跑，蛙的跳远距离最多为{{distance:10ft}}，跳高距离最多为{{distance:5ft}}。"
+      }
+    }
+  },
+  "Giant Badger": {
+    "name": "巨獾",
+    "actions": {
+      "bite": {
+        "name": "啮咬",
+        "description": "近战武器攻击：命中+3，触及{{distance:5ft}}，单一目标。命中：4（1d6 + 1）穿刺伤害。"
+      },
+      "claws": {
+        "name": "双爪",
+        "description": "近战武器攻击：命中+3，触及{{distance:5ft}}，单一目标。命中：6（2d4 + 1）挥砍伤害。"
+      },
+      "multiattack": {
+        "name": "多重攻击",
+        "description": "獾进行两次攻击：一次使用啮咬，一次使用爪。"
+      }
+    },
+    "traits": {
+      "keen_smell": {
+        "name": "敏锐嗅觉",
+        "description": "獾进行依赖嗅觉的感知（察觉）检定时具有优势。"
+      }
+    }
+  },
+  "Giant Bat": {
+    "name": "巨蝙蝠",
+    "actions": {
+      "bite": {
+        "name": "啮咬",
+        "description": "近战武器攻击：命中+4，触及{{distance:5ft}}，单一生物。命中：5（1d6 + 2）穿刺伤害。"
+      }
+    },
+    "traits": {
+      "echolocation": {
+        "name": "回声定位",
+        "description": "蝙蝠处于耳聋状态时无法使用其盲视。"
+      },
+      "keen_hearing": {
+        "name": "敏锐听觉",
+        "description": "蝙蝠进行依赖听觉的感知（察觉）检定时具有优势。"
+      }
+    }
+  },
+  "Giant Centipede": {
+    "name": "巨蜈蚣",
+    "actions": {
+      "bite": {
+        "name": "啮咬",
+        "description": "近战武器攻击：命中+4，触及{{distance:5ft}}，单一生物。命中：4（1d4 + 2）穿刺伤害，且目标必须成功通过一次DC 11的体质豁免检定，否则受到10（3d6）毒素伤害。如果毒素伤害使目标的生命值降至0，则目标伤势稳定，但陷入中毒状态1小时，即使恢复生命值也不例外；以此法中毒期间，目标同时处于麻痹状态。"
+      }
+    }
+  },
+  "Giant Crab": {
+    "name": "巨蟹",
+    "actions": {
+      "claw": {
+        "name": "爪",
+        "description": "近战武器攻击：命中+3，触及{{distance:5ft}}，单一目标。命中：4（1d6 + 1）钝击伤害，且目标被擒抱（逃脱DC 11）。蟹有两只螯，每只螯只能擒抱一个目标。"
+      }
+    },
+    "traits": {
+      "amphibious": {
+        "name": "两栖",
+        "description": "蟹能呼吸空气和水。"
+      }
+    }
+  },
+  "Giant Eagle": {
+    "name": "巨雕",
+    "actions": {
+      "beak": {
+        "name": "喙",
+        "description": "近战武器攻击：命中+5，触及{{distance:5ft}}，单一目标。命中：6（1d6 + 3）穿刺伤害。"
+      },
+      "talons": {
+        "name": "利爪",
+        "description": "近战武器攻击：命中+5，触及{{distance:5ft}}，单一目标。命中：10（2d6 + 3）挥砍伤害。"
+      },
+      "multiattack": {
+        "name": "多重攻击",
+        "description": "雕进行两次攻击：一次使用喙，一次使用利爪。"
+      }
+    },
+    "traits": {
+      "keen_sight": {
+        "name": "敏锐视觉",
+        "description": "雕进行依赖视觉的感知（察觉）检定时具有优势。"
+      }
+    },
+    "languages": [
+      "巨雕语，能听懂通用语和风界语但不会说"
+    ]
+  },
+  "Giant Fire Beetle": {
+    "name": "巨火甲虫",
+    "actions": {
+      "bite": {
+        "name": "啮咬",
+        "description": "近战武器攻击：命中+1，触及{{distance:5ft}}，单一目标。命中：2（1d6 - 1）挥砍伤害。"
+      }
+    },
+    "traits": {
+      "illumination": {
+        "name": "照明",
+        "description": "甲虫发出半径{{distance:10ft}}的明亮光照，并在此范围外再发出{{distance:10ft}}的微光光照。"
+      }
+    }
+  },
+  "Giant Frog": {
+    "name": "巨蛙",
+    "actions": {
+      "bite": {
+        "name": "啮咬",
+        "description": "近战武器攻击：命中+3，触及{{distance:5ft}}，单一目标。命中：4（1d6 + 1）穿刺伤害，且目标被擒抱（逃脱DC 11）。在此擒抱结束前，目标受束缚，且蛙无法啮咬其他目标。"
+      },
+      "swallow": {
+        "name": "吞咽",
+        "description": "蛙对一个被其擒抱的小型或更小目标进行一次啮咬攻击。如果攻击命中，目标被吞下，擒抱随之结束。被吞下的目标目盲且受束缚，对来自蛙体外的攻击和其他效应具有完全掩护，并在蛙的每个回合开始时受到5（2d4）强酸伤害。蛙同一时间只能吞下一个目标。"
+      }
+    },
+    "traits": {
+      "amphibious": {
+        "name": "两栖",
+        "description": "蛙能呼吸空气和水。"
+      },
+      "standing_leap": {
+        "name": "立定跳跃",
+        "description": "无论是否助跑，蛙的跳远距离最多为{{distance:20ft}}，跳高距离最多为{{distance:10ft}}。"
+      }
+    }
+  },
+  "Giant Goat": {
+    "name": "巨山羊",
+    "actions": {
+      "ram": {
+        "name": "冲撞",
+        "description": "近战武器攻击：命中+5，触及{{distance:5ft}}，单一目标。命中：8（2d4 + 3）钝击伤害。"
+      }
+    },
+    "traits": {
+      "charge": {
+        "name": "冲锋",
+        "description": "如果山羊朝一个目标直线移动至少{{distance:20ft}}，并在同一回合内用冲撞攻击命中该目标，则目标额外受到5（2d4）钝击伤害。如果目标是生物，它必须成功通过一次DC 13的力量豁免检定，否则被击倒在地。"
+      },
+      "sure_footed": {
+        "name": "稳健步伐",
+        "description": "山羊对抗会使其倒地的效应而进行力量和敏捷豁免检定时具有优势。"
+      }
+    }
+  },
+  "Giant Hyena": {
+    "name": "巨鬣狗",
+    "actions": {
+      "bite": {
+        "name": "啮咬",
+        "description": "近战武器攻击：命中+5，触及{{distance:5ft}}，单一目标。命中：10（2d6 + 3）穿刺伤害。"
+      }
+    },
+    "traits": {
+      "rampage": {
+        "name": "狂暴",
+        "description": "当鬣狗在其回合内以近战攻击使一个生物的生命值降至0时，鬣狗可以用一个附赠动作移动至多其速度一半的距离，并进行一次啮咬攻击。"
+      }
+    }
+  },
+  "Giant Lizard": {
+    "name": "巨蜥蜴",
+    "actions": {
+      "bite": {
+        "name": "啮咬",
+        "description": "近战武器攻击：命中+4，触及{{distance:5ft}}，单一目标。命中：6（1d8 + 2）穿刺伤害。"
+      }
+    }
+  },
+  "Giant Octopus": {
+    "name": "巨章鱼",
+    "actions": {
+      "tentacles": {
+        "name": "触手",
+        "description": "近战武器攻击：命中+5，触及{{distance:15ft}}，单一目标。命中：10（2d6 + 3）钝击伤害。如果目标是生物，则它被擒抱（逃脱DC 16）。在此擒抱结束前，目标受束缚，且章鱼无法对其他目标使用触手。"
+      },
+      "ink_cloud": {
+        "name": "墨云",
+        "description": "如果章鱼位于水下，一团半径{{distance:20ft}}的墨云会在其周围扩散开来。该区域在1分钟内处于重度遮蔽，但一股强劲的水流可以驱散墨汁。释放墨汁后，章鱼可以用一个附赠动作执行疾走动作。"
+      }
+    },
+    "traits": {
+      "hold_breath": {
+        "name": "屏息",
+        "description": "离开水时，章鱼可以屏息1小时。"
+      },
+      "underwater_camouflage": {
+        "name": "水下伪装",
+        "description": "章鱼在水下进行敏捷（隐匿）检定时具有优势。"
+      },
+      "water_breathing": {
+        "name": "水下呼吸",
+        "description": "章鱼只能在水下呼吸。"
+      }
+    }
+  },
+  "Giant Owl": {
+    "name": "巨猫头鹰",
+    "actions": {
+      "talons": {
+        "name": "利爪",
+        "description": "近战武器攻击：命中+3，触及{{distance:5ft}}，单一目标。命中：8（2d6 + 1）挥砍伤害。"
+      }
+    },
+    "traits": {
+      "flyby": {
+        "name": "飞掠",
+        "description": "猫头鹰飞出敌人的触及范围时不会引发借机攻击。"
+      },
+      "keen_hearing_and_sight": {
+        "name": "敏锐听觉与视觉",
+        "description": "猫头鹰进行依赖听觉或视觉的感知（察觉）检定时具有优势。"
+      }
+    },
+    "languages": [
+      "巨猫头鹰语，能听懂通用语、精灵语和妖精语但不会说"
+    ]
+  },
+  "Giant Poisonous Snake": {
+    "name": "巨毒蛇",
+    "actions": {
+      "bite": {
+        "name": "啮咬",
+        "description": "近战武器攻击：命中+6，触及{{distance:10ft}}，单一目标。命中：6（1d4 + 4）穿刺伤害，且目标必须进行一次DC 11的体质豁免检定，失败则受到10（3d6）毒素伤害，成功则伤害减半。"
+      }
+    }
+  },
+  "Giant Rat": {
+    "name": "巨鼠",
+    "actions": {
+      "bite": {
+        "name": "啮咬",
+        "description": "近战武器攻击：命中+4，触及{{distance:5ft}}，单一目标。命中：4（1d4 + 2）穿刺伤害。"
+      }
+    },
+    "traits": {
+      "keen_smell": {
+        "name": "敏锐嗅觉",
+        "description": "鼠进行依赖嗅觉的感知（察觉）检定时具有优势。"
+      },
+      "pack_tactics": {
+        "name": "集群战术",
+        "description": "如果鼠至少有一名盟友位于某生物{{distance:5ft}}内，且该盟友未失能，则鼠对该生物进行的攻击检定具有优势。"
+      }
+    }
+  },
+  "Giant Sea Horse": {
+    "name": "巨海马",
+    "actions": {
+      "ram": {
+        "name": "冲撞",
+        "description": "近战武器攻击：命中+3，触及{{distance:5ft}}，单一目标。命中：4（1d6 + 1）钝击伤害。"
+      }
+    },
+    "traits": {
+      "charge": {
+        "name": "冲锋",
+        "description": "如果海马朝一个目标直线移动至少{{distance:20ft}}，并在同一回合内用冲撞攻击命中该目标，则目标额外受到7（2d6）钝击伤害。如果目标是生物，它必须成功通过一次DC 11的力量豁免检定，否则被击倒在地。"
+      },
+      "water_breathing": {
+        "name": "水下呼吸",
+        "description": "海马只能在水下呼吸。"
+      }
+    }
+  },
+  "Giant Spider": {
+    "name": "巨蜘蛛",
+    "actions": {
+      "bite": {
+        "name": "啮咬",
+        "description": "近战武器攻击：命中+5，触及{{distance:5ft}}，单一生物。命中：7（1d8 + 3）穿刺伤害，且目标必须进行一次DC 11的体质豁免检定，失败则受到9（2d8）毒素伤害，成功则伤害减半。如果毒素伤害使目标的生命值降至0，则目标伤势稳定，但陷入中毒状态1小时，即使恢复生命值也不例外；以此法中毒期间，目标同时处于麻痹状态。"
+      },
+      "web": {
+        "name": "蛛网",
+        "description": "远程武器攻击：命中+5，射程{{distance:30/60ft}}，单一生物。命中：目标被蛛网束缚。受束缚的目标可以用一个动作进行一次DC 12的力量检定，成功则挣破蛛网。蛛网也可以被攻击并摧毁（AC 10；生命值 5；对火焰伤害易伤；免疫钝击、毒素和心灵伤害）。"
+      }
+    },
+    "traits": {
+      "spider_climb": {
+        "name": "蛛行",
+        "description": "蜘蛛可以攀爬困难表面，包括倒挂在天花板上，且无需进行属性检定。"
+      },
+      "web_sense": {
+        "name": "蛛网感知",
+        "description": "与蛛网接触时，蜘蛛能知晓任何其他与同一张蛛网接触的生物的确切位置。"
+      },
+      "web_walker": {
+        "name": "蛛网行者",
+        "description": "蜘蛛无视蛛网造成的移动限制。"
+      }
+    }
+  },
+  "Giant Toad": {
+    "name": "巨蟾蜍",
+    "actions": {
+      "bite": {
+        "name": "啮咬",
+        "description": "近战武器攻击：命中+4，触及{{distance:5ft}}，单一目标。命中：7（1d10 + 2）穿刺伤害加5（1d10）毒素伤害，且目标被擒抱（逃脱DC 13）。在此擒抱结束前，目标受束缚，且蟾蜍无法啮咬其他目标。"
+      },
+      "swallow": {
+        "name": "吞咽",
+        "description": "蟾蜍对一个被其擒抱的中型或更小目标进行一次啮咬攻击。如果攻击命中，目标被吞下，擒抱随之结束。被吞下的目标目盲且受束缚，对来自蟾蜍体外的攻击和其他效应具有完全掩护，并在蟾蜍的每个回合开始时受到10（3d6）强酸伤害。蟾蜍同一时间只能吞下一个目标。"
+      }
+    },
+    "traits": {
+      "amphibious": {
+        "name": "两栖",
+        "description": "蟾蜍能呼吸空气和水。"
+      },
+      "standing_leap": {
+        "name": "立定跳跃",
+        "description": "无论是否助跑，蟾蜍的跳远距离最多为{{distance:20ft}}，跳高距离最多为{{distance:10ft}}。"
+      }
+    }
+  },
+  "Giant Vulture": {
+    "name": "巨秃鹫",
+    "actions": {
+      "beak": {
+        "name": "喙",
+        "description": "近战武器攻击：命中+4，触及{{distance:5ft}}，单一目标。命中：7（2d4 + 2）穿刺伤害。"
+      },
+      "talons": {
+        "name": "利爪",
+        "description": "近战武器攻击：命中+4，触及{{distance:5ft}}，单一目标。命中：9（2d6 + 2）挥砍伤害。"
+      },
+      "multiattack": {
+        "name": "多重攻击",
+        "description": "秃鹫进行两次攻击：一次使用喙，一次使用利爪。"
+      }
+    },
+    "traits": {
+      "keen_sight_and_smell": {
+        "name": "敏锐视觉与嗅觉",
+        "description": "秃鹫进行依赖视觉或嗅觉的感知（察觉）检定时具有优势。"
+      },
+      "pack_tactics": {
+        "name": "集群战术",
+        "description": "如果秃鹫至少有一名盟友位于某生物{{distance:5ft}}内，且该盟友未失能，则秃鹫对该生物进行的攻击检定具有优势。"
+      }
+    },
+    "languages": [
+      "能听懂通用语但不会说"
+    ]
+  },
+  "Giant Wasp": {
+    "name": "巨黄蜂",
+    "actions": {
+      "sting": {
+        "name": "蜇刺",
+        "description": "近战武器攻击：命中+4，触及{{distance:5ft}}，单一生物。命中：5（1d6 + 2）穿刺伤害，且目标必须进行一次DC 11的体质豁免检定，失败则受到10（3d6）毒素伤害，成功则伤害减半。如果毒素伤害使目标的生命值降至0，则目标伤势稳定，但陷入中毒状态1小时，即使恢复生命值也不例外；以此法中毒期间，目标同时处于麻痹状态。"
+      }
+    }
+  },
+  "Giant Weasel": {
+    "name": "巨鼬",
+    "actions": {
+      "bite": {
+        "name": "啮咬",
+        "description": "近战武器攻击：命中+5，触及{{distance:5ft}}，单一目标。命中：5（1d4 + 3）穿刺伤害。"
+      }
+    },
+    "traits": {
+      "keen_hearing_and_smell": {
+        "name": "敏锐听觉与嗅觉",
+        "description": "鼬进行依赖听觉或嗅觉的感知（察觉）检定时具有优势。"
+      }
+    }
+  },
+  "Giant Wolf Spider": {
+    "name": "巨狼蛛",
+    "actions": {
+      "bite": {
+        "name": "啮咬",
+        "description": "近战武器攻击：命中+3，触及{{distance:5ft}}，单一生物。命中：4（1d6 + 1）穿刺伤害，且目标必须进行一次DC 11的体质豁免检定，失败则受到7（2d6）毒素伤害，成功则伤害减半。如果毒素伤害使目标的生命值降至0，则目标伤势稳定，但陷入中毒状态1小时，即使恢复生命值也不例外；以此法中毒期间，目标同时处于麻痹状态。"
+      }
+    },
+    "traits": {
+      "spider_climb": {
+        "name": "蛛行",
+        "description": "蜘蛛可以攀爬困难表面，包括倒挂在天花板上，且无需进行属性检定。"
+      },
+      "web_sense": {
+        "name": "蛛网感知",
+        "description": "与蛛网接触时，蜘蛛能知晓任何其他与同一张蛛网接触的生物的确切位置。"
+      },
+      "web_walker": {
+        "name": "蛛网行者",
+        "description": "蜘蛛无视蛛网造成的移动限制。"
+      }
+    }
+  },
+  "Goat": {
+    "name": "山羊",
+    "actions": {
+      "ram": {
+        "name": "冲撞",
+        "description": "近战武器攻击：命中+3，触及{{distance:5ft}}，单一目标。命中：3（1d4 + 1）钝击伤害。"
+      }
+    },
+    "traits": {
+      "charge": {
+        "name": "冲锋",
+        "description": "如果山羊朝一个目标直线移动至少{{distance:20ft}}，并在同一回合内用冲撞攻击命中该目标，则目标额外受到2（1d4）钝击伤害。如果目标是生物，它必须成功通过一次DC 10的力量豁免检定，否则被击倒在地。"
+      },
+      "sure_footed": {
+        "name": "稳健步伐",
+        "description": "山羊对抗会使其倒地的效应而进行力量和敏捷豁免检定时具有优势。"
+      }
+    }
+  },
+  "Hawk": {
+    "name": "鹰",
+    "actions": {
+      "talons": {
+        "name": "利爪",
+        "description": "近战武器攻击：命中+5，触及{{distance:5ft}}，单一目标。命中：1点挥砍伤害。"
+      }
+    },
+    "traits": {
+      "keen_sight": {
+        "name": "敏锐视觉",
+        "description": "鹰进行依赖视觉的感知（察觉）检定时具有优势。"
+      }
+    }
+  },
+  "Hyena": {
+    "name": "鬣狗",
+    "actions": {
+      "bite": {
+        "name": "啮咬",
+        "description": "近战武器攻击：命中+2，触及{{distance:5ft}}，单一目标。命中：3（1d6）穿刺伤害。"
+      }
+    },
+    "traits": {
+      "pack_tactics": {
+        "name": "集群战术",
+        "description": "如果鬣狗至少有一名盟友位于某生物{{distance:5ft}}内，且该盟友未失能，则鬣狗对该生物进行的攻击检定具有优势。"
+      }
+    }
+  },
+  "Jackal": {
+    "name": "豺",
+    "actions": {
+      "bite": {
+        "name": "啮咬",
+        "description": "近战武器攻击：命中+1，触及{{distance:5ft}}，单一目标。命中：1（1d4 - 1）穿刺伤害。"
+      }
+    },
+    "traits": {
+      "keen_hearing_and_smell": {
+        "name": "敏锐听觉与嗅觉",
+        "description": "豺进行依赖听觉或嗅觉的感知（察觉）检定时具有优势。"
+      },
+      "pack_tactics": {
+        "name": "集群战术",
+        "description": "如果豺至少有一名盟友位于某生物{{distance:5ft}}内，且该盟友未失能，则豺对该生物进行的攻击检定具有优势。"
+      }
+    }
+  },
+  "Lion": {
+    "name": "狮子",
+    "actions": {
+      "bite": {
+        "name": "啮咬",
+        "description": "近战武器攻击：命中+5，触及{{distance:5ft}}，单一目标。命中：7（1d8 + 3）穿刺伤害。"
+      },
+      "claw": {
+        "name": "爪",
+        "description": "近战武器攻击：命中+5，触及{{distance:5ft}}，单一目标。命中：6（1d6 + 3）挥砍伤害。"
+      }
+    },
+    "traits": {
+      "keen_smell": {
+        "name": "敏锐嗅觉",
+        "description": "狮子进行依赖嗅觉的感知（察觉）检定时具有优势。"
+      },
+      "pack_tactics": {
+        "name": "集群战术",
+        "description": "如果狮子至少有一名盟友位于某生物{{distance:5ft}}内，且该盟友未失能，则狮子对该生物进行的攻击检定具有优势。"
+      },
+      "pounce": {
+        "name": "扑击",
+        "description": "如果狮子朝一个生物直线移动至少{{distance:20ft}}，并在同一回合内用爪攻击命中该生物，则该目标必须成功通过一次DC 13的力量豁免检定，否则被击倒在地。如果目标倒地，狮子可以用一个附赠动作对其进行一次啮咬攻击。"
+      },
+      "running_leap": {
+        "name": "助跑跳跃",
+        "description": "助跑{{distance:10ft}}后，狮子的跳远距离最多可达{{distance:25ft}}。"
+      }
+    }
+  },
+  "Lizard": {
+    "name": "蜥蜴",
+    "actions": {
+      "bite": {
+        "name": "啮咬",
+        "description": "近战武器攻击：命中+0，触及{{distance:5ft}}，单一目标。命中：1点穿刺伤害。"
+      }
+    }
+  },
+  "Mastiff": {
+    "name": "獒犬",
+    "actions": {
+      "bite": {
+        "name": "啮咬",
+        "description": "近战武器攻击：命中+3，触及{{distance:5ft}}，单一目标。命中：4（1d6 + 1）穿刺伤害。如果目标是生物，它必须成功通过一次DC 11的力量豁免检定，否则被击倒在地。"
+      }
+    },
+    "traits": {
+      "keen_hearing_and_smell": {
+        "name": "敏锐听觉与嗅觉",
+        "description": "獒犬进行依赖听觉或嗅觉的感知（察觉）检定时具有优势。"
+      }
+    }
+  },
+  "Mule": {
+    "name": "骡",
+    "actions": {
+      "hooves": {
+        "name": "蹄踢",
+        "description": "近战武器攻击：命中+2，触及{{distance:5ft}}，单一目标。命中：4（1d4 + 2）钝击伤害。"
+      }
+    },
+    "traits": {
+      "beast_of_burden": {
+        "name": "驮兽",
+        "description": "在计算负重能力时，骡被视为大型动物。"
+      },
+      "sure_footed": {
+        "name": "稳健步伐",
+        "description": "骡对抗会使其倒地的效应而进行力量和敏捷豁免检定时具有优势。"
+      }
+    }
+  },
+  "Octopus": {
+    "name": "章鱼",
+    "actions": {
+      "tentacles": {
+        "name": "触手",
+        "description": "近战武器攻击：命中+4，触及{{distance:5ft}}，单一目标。命中：1点钝击伤害，且目标被擒抱（逃脱DC 10）。在此擒抱结束前，章鱼无法对其他目标使用触手。"
+      },
+      "ink_cloud": {
+        "name": "墨云",
+        "description": "如果章鱼位于水下，一团半径{{distance:5ft}}的墨云会在其周围扩散开来。该区域在1分钟内处于重度遮蔽，但一股强劲的水流可以驱散墨汁。释放墨汁后，章鱼可以用一个附赠动作执行疾走动作。"
+      }
+    },
+    "traits": {
+      "hold_breath": {
+        "name": "屏息",
+        "description": "离开水时，章鱼可以屏息30分钟。"
+      },
+      "underwater_camouflage": {
+        "name": "水下伪装",
+        "description": "章鱼在水下进行敏捷（隐匿）检定时具有优势。"
+      },
+      "water_breathing": {
+        "name": "水下呼吸",
+        "description": "章鱼只能在水下呼吸。"
+      }
+    }
+  },
+  "Owl": {
+    "name": "猫头鹰",
+    "actions": {
+      "talons": {
+        "name": "利爪",
+        "description": "近战武器攻击：命中+3，触及{{distance:5ft}}，单一目标。命中：1点挥砍伤害。"
+      }
+    },
+    "traits": {
+      "flyby": {
+        "name": "飞掠",
+        "description": "猫头鹰飞出敌人的触及范围时不会引发借机攻击。"
+      },
+      "keen_hearing_and_sight": {
+        "name": "敏锐听觉与视觉",
+        "description": "猫头鹰进行依赖听觉或视觉的感知（察觉）检定时具有优势。"
+      }
+    }
+  },
+  "Panther": {
+    "name": "黑豹",
+    "actions": {
+      "bite": {
+        "name": "啮咬",
+        "description": "近战武器攻击：命中+4，触及{{distance:5ft}}，单一目标。命中：5（1d6 + 2）穿刺伤害。"
+      },
+      "claw": {
+        "name": "爪",
+        "description": "近战武器攻击：命中+4，触及{{distance:5ft}}，单一目标。命中：4（1d4 + 2）挥砍伤害。"
+      }
+    },
+    "traits": {
+      "keen_smell": {
+        "name": "敏锐嗅觉",
+        "description": "黑豹进行依赖嗅觉的感知（察觉）检定时具有优势。"
+      },
+      "pounce": {
+        "name": "扑击",
+        "description": "如果黑豹朝一个生物直线移动至少{{distance:20ft}}，并在同一回合内用爪攻击命中该生物，则该目标必须成功通过一次DC 12的力量豁免检定，否则被击倒在地。如果目标倒地，黑豹可以用一个附赠动作对其进行一次啮咬攻击。"
+      }
+    }
+  },
+  "Poisonous Snake": {
+    "name": "毒蛇",
+    "actions": {
+      "bite": {
+        "name": "啮咬",
+        "description": "近战武器攻击：命中+5，触及{{distance:5ft}}，单一目标。命中：1点穿刺伤害，且目标必须进行一次DC 10的体质豁免检定，失败则受到5（2d4）毒素伤害，成功则伤害减半。"
+      }
+    }
+  },
+  "Pony": {
+    "name": "矮种马",
+    "actions": {
+      "hooves": {
+        "name": "蹄踢",
+        "description": "近战武器攻击：命中+4，触及{{distance:5ft}}，单一目标。命中：7（2d4 + 2）钝击伤害。"
+      }
+    }
+  },
+  "Quipper": {
+    "name": "奎珀鱼",
+    "actions": {
+      "bite": {
+        "name": "啮咬",
+        "description": "近战武器攻击：命中+5，触及{{distance:5ft}}，单一目标。命中：1点穿刺伤害。"
+      }
+    },
+    "traits": {
+      "blood_frenzy": {
+        "name": "嗜血狂乱",
+        "description": "食人鱼对任何生命值未满的生物进行近战攻击检定时具有优势。"
+      },
+      "water_breathing": {
+        "name": "水下呼吸",
+        "description": "食人鱼只能在水下呼吸。"
+      }
+    }
+  },
+  "Rat": {
+    "name": "鼠",
+    "actions": {
+      "bite": {
+        "name": "啮咬",
+        "description": "近战武器攻击：命中+0，触及{{distance:5ft}}，单一目标。命中：1点穿刺伤害。"
+      }
+    },
+    "traits": {
+      "keen_smell": {
+        "name": "敏锐嗅觉",
+        "description": "鼠进行依赖嗅觉的感知（察觉）检定时具有优势。"
+      }
+    }
+  },
+  "Raven": {
+    "name": "渡鸦",
+    "actions": {
+      "beak": {
+        "name": "喙",
+        "description": "近战武器攻击：命中+4，触及{{distance:5ft}}，单一目标。命中：1点穿刺伤害。"
+      }
+    },
+    "traits": {
+      "mimicry": {
+        "name": "模仿",
+        "description": "渡鸦可以模仿它听过的简单声音，例如人的低语、婴儿的啼哭或动物的吱吱叫声。听到这些声音的生物若成功通过一次DC 10的感知（洞悉）检定，便能分辨出它们是模仿的。"
+      }
+    }
+  },
+  "Reef Shark": {
+    "name": "礁鲨",
+    "actions": {
+      "bite": {
+        "name": "啮咬",
+        "description": "近战武器攻击：命中+4，触及{{distance:5ft}}，单一目标。命中：6（1d8 + 2）穿刺伤害。"
+      }
+    },
+    "traits": {
+      "pack_tactics": {
+        "name": "集群战术",
+        "description": "如果鲨鱼至少有一名盟友位于某生物{{distance:5ft}}内，且该盟友未失能，则鲨鱼对该生物进行的攻击检定具有优势。"
+      },
+      "water_breathing": {
+        "name": "水下呼吸",
+        "description": "鲨鱼只能在水下呼吸。"
+      }
+    }
+  },
+  "Riding Horse": {
+    "name": "骑乘马",
+    "actions": {
+      "hooves": {
+        "name": "蹄踢",
+        "description": "近战武器攻击：命中+5，触及{{distance:5ft}}，单一目标。命中：8（2d4 + 3）钝击伤害。"
+      }
+    }
+  },
+  "Scorpion": {
+    "name": "蝎子",
+    "actions": {
+      "sting": {
+        "name": "蜇刺",
+        "description": "近战武器攻击：命中+2，触及{{distance:5ft}}，单一生物。命中：1点穿刺伤害，且目标必须进行一次DC 9的体质豁免检定，失败则受到4（1d8）毒素伤害，成功则伤害减半。"
+      }
+    }
+  },
+  "Sea Horse": {
+    "name": "海马",
+    "traits": {
+      "water_breathing": {
+        "name": "水下呼吸",
+        "description": "海马只能在水下呼吸。"
+      }
+    }
+  },
+  "Spider": {
+    "name": "蜘蛛",
+    "actions": {
+      "bite": {
+        "name": "啮咬",
+        "description": "近战武器攻击：命中+4，触及{{distance:5ft}}，单一生物。命中：1点穿刺伤害，且目标必须成功通过一次DC 9的体质豁免检定，否则受到2（1d4）毒素伤害。"
+      }
+    },
+    "traits": {
+      "spider_climb": {
+        "name": "蛛行",
+        "description": "蜘蛛可以攀爬困难表面，包括倒挂在天花板上，且无需进行属性检定。"
+      },
+      "web_sense": {
+        "name": "蛛网感知",
+        "description": "与蛛网接触时，蜘蛛能知晓任何其他与同一张蛛网接触的生物的确切位置。"
+      },
+      "web_walker": {
+        "name": "蛛网行者",
+        "description": "蜘蛛无视蛛网造成的移动限制。"
+      }
+    }
+  },
+  "Stirge": {
+    "name": "血蚊",
+    "actions": {
+      "blood_drain": {
+        "name": "吸血",
+        "description": "近战武器攻击：命中+5，触及{{distance:5ft}}，单一生物。命中：5（1d4 + 3）穿刺伤害，且吸血蝠吸附在目标身上。吸附期间，吸血蝠不进行攻击；取而代之的是，在吸血蝠的每个回合开始时，目标因失血而失去5（1d4 + 3）点生命值。"
+      }
+    }
+  },
+  "Swarm of Bats": {
+    "name": "蝙蝠群",
+    "actions": {
+      "bites": {
+        "name": "群咬",
+        "description": "近战武器攻击：命中+4，触及{{distance:0ft}}，集群所在空间内的单一生物。命中：5（2d4）穿刺伤害；如果集群的生命值不高于其一半，则改为2（1d4）穿刺伤害。"
+      }
+    },
+    "traits": {
+      "echolocation": {
+        "name": "回声定位",
+        "description": "集群处于耳聋状态时无法使用其盲视。"
+      },
+      "keen_hearing": {
+        "name": "敏锐听觉",
+        "description": "集群进行依赖听觉的感知（察觉）检定时具有优势。"
+      },
+      "swarm": {
+        "name": "集群",
+        "description": "集群可以占据其他生物的空间，反之亦然；集群可以穿过任何足以容纳一只微型蝙蝠的开口。集群无法恢复生命值，也无法获得临时生命值。"
+      }
+    }
+  },
+  "Swarm of Insects": {
+    "name": "虫群",
+    "actions": {
+      "bites": {
+        "name": "群咬",
+        "description": "近战武器攻击：命中+3，触及{{distance:0ft}}，集群所在空间内的单一目标。命中：10（4d4）穿刺伤害；如果集群的生命值不高于其一半，则改为5（2d4）穿刺伤害。"
+      }
+    },
+    "traits": {
+      "swarm": {
+        "name": "集群",
+        "description": "集群可以占据其他生物的空间，反之亦然；集群可以穿过任何足以容纳一只微型昆虫的开口。集群无法恢复生命值，也无法获得临时生命值。"
+      }
+    }
+  },
+  "Swarm of Quippers": {
+    "name": "奎珀鱼群",
+    "actions": {
+      "bites": {
+        "name": "群咬",
+        "description": "近战武器攻击：命中+5，触及{{distance:0ft}}，集群所在空间内的单一生物。命中：14（4d6）穿刺伤害；如果集群的生命值不高于其一半，则改为7（2d6）穿刺伤害。"
+      }
+    },
+    "traits": {
+      "blood_frenzy": {
+        "name": "嗜血狂乱",
+        "description": "集群对任何生命值未满的生物进行近战攻击检定时具有优势。"
+      },
+      "swarm": {
+        "name": "集群",
+        "description": "集群可以占据其他生物的空间，反之亦然；集群可以穿过任何足以容纳一条微型食人鱼的开口。集群无法恢复生命值，也无法获得临时生命值。"
+      },
+      "water_breathing": {
+        "name": "水下呼吸",
+        "description": "集群只能在水下呼吸。"
+      }
+    }
+  },
+  "Swarm of Rats": {
+    "name": "鼠群",
+    "actions": {
+      "bites": {
+        "name": "群咬",
+        "description": "近战武器攻击：命中+2，触及{{distance:0ft}}，集群所在空间内的单一目标。命中：7（2d6）穿刺伤害；如果集群的生命值不高于其一半，则改为3（1d6）穿刺伤害。"
+      }
+    },
+    "traits": {
+      "keen_smell": {
+        "name": "敏锐嗅觉",
+        "description": "集群进行依赖嗅觉的感知（察觉）检定时具有优势。"
+      },
+      "swarm": {
+        "name": "集群",
+        "description": "集群可以占据其他生物的空间，反之亦然；集群可以穿过任何足以容纳一只微型鼠的开口。集群无法恢复生命值，也无法获得临时生命值。"
+      }
+    }
+  },
+  "Swarm of Ravens": {
+    "name": "渡鸦群",
+    "actions": {
+      "beaks": {
+        "name": "群啄",
+        "description": "近战武器攻击：命中+4，触及{{distance:5ft}}，集群所在空间内的单一目标。命中：7（2d6）穿刺伤害；如果集群的生命值不高于其一半，则改为3（1d6）穿刺伤害。"
+      }
+    },
+    "traits": {
+      "swarm": {
+        "name": "集群",
+        "description": "集群可以占据其他生物的空间，反之亦然；集群可以穿过任何足以容纳一只微型渡鸦的开口。集群无法恢复生命值，也无法获得临时生命值。"
+      }
+    }
+  },
+  "Tiger": {
+    "name": "老虎",
+    "actions": {
+      "bite": {
+        "name": "啮咬",
+        "description": "近战武器攻击：命中+5，触及{{distance:5ft}}，单一目标。命中：8（1d10 + 3）穿刺伤害。"
+      },
+      "claw": {
+        "name": "爪",
+        "description": "近战武器攻击：命中+5，触及{{distance:5ft}}，单一目标。命中：7（1d8 + 3）挥砍伤害。"
+      }
+    },
+    "traits": {
+      "keen_smell": {
+        "name": "敏锐嗅觉",
+        "description": "老虎进行依赖嗅觉的感知（察觉）检定时具有优势。"
+      },
+      "pounce": {
+        "name": "扑击",
+        "description": "如果老虎朝一个生物直线移动至少{{distance:20ft}}，并在同一回合内用爪攻击命中该生物，则该目标必须成功通过一次DC 13的力量豁免检定，否则被击倒在地。如果目标倒地，老虎可以用一个附赠动作对其进行一次啮咬攻击。"
+      }
+    }
+  },
+  "Vulture": {
+    "name": "秃鹫",
+    "actions": {
+      "beak": {
+        "name": "喙",
+        "description": "近战武器攻击：命中+2，触及{{distance:5ft}}，单一目标。命中：2（1d4）穿刺伤害。"
+      }
+    },
+    "traits": {
+      "keen_sight_and_smell": {
+        "name": "敏锐视觉与嗅觉",
+        "description": "秃鹫进行依赖视觉或嗅觉的感知（察觉）检定时具有优势。"
+      },
+      "pack_tactics": {
+        "name": "集群战术",
+        "description": "如果秃鹫至少有一名盟友位于某生物{{distance:5ft}}内，且该盟友未失能，则秃鹫对该生物进行的攻击检定具有优势。"
+      }
+    }
+  },
+  "Warhorse": {
+    "name": "战马",
+    "actions": {
+      "hooves": {
+        "name": "蹄踢",
+        "description": "近战武器攻击：命中+6，触及{{distance:5ft}}，单一目标。命中：11（2d6 + 4）钝击伤害。"
+      }
+    },
+    "traits": {
+      "trampling_charge": {
+        "name": "践踏冲锋",
+        "description": "如果马朝一个生物直线移动至少{{distance:20ft}}，并在同一回合内用蹄踢攻击命中该生物，则该目标必须成功通过一次DC 14的力量豁免检定，否则被击倒在地。如果目标倒地，马可以用一个附赠动作再用蹄踢对其进行一次攻击。"
+      }
+    }
+  },
+  "Weasel": {
+    "name": "鼬",
+    "actions": {
+      "bite": {
+        "name": "啮咬",
+        "description": "近战武器攻击：命中+5，触及{{distance:5ft}}，单一目标。命中：1点穿刺伤害。"
+      }
+    },
+    "traits": {
+      "keen_hearing_and_smell": {
+        "name": "敏锐听觉与嗅觉",
+        "description": "鼬进行依赖听觉或嗅觉的感知（察觉）检定时具有优势。"
+      }
+    }
+  },
+  "Wolf": {
+    "name": "狼",
+    "actions": {
+      "bite": {
+        "name": "啮咬",
+        "description": "近战武器攻击：命中+4，触及{{distance:5ft}}，单一目标。命中：7（2d4 + 2）穿刺伤害。如果目标是生物，它必须成功通过一次DC 11的力量豁免检定，否则被击倒在地。"
+      }
+    },
+    "traits": {
+      "keen_hearing_and_smell": {
+        "name": "敏锐听觉与嗅觉",
+        "description": "狼进行依赖听觉或嗅觉的感知（察觉）检定时具有优势。"
+      },
+      "pack_tactics": {
+        "name": "集群战术",
+        "description": "如果狼至少有一名盟友位于某生物{{distance:5ft}}内，且该盟友未失能，则狼对该生物进行的攻击检定具有优势。"
+      }
+    }
+  },
+  "Air Elemental": {
+    "name": "气元素",
+    "traits": {
+      "air_form": {
+        "name": "气体形态",
+        "description": "元素可以进入敌对生物的空间并停留。它可以穿过宽仅{{distance:1in}}的缝隙，无需挤过。"
+      },
+      "nonmagical_resistance": {
+        "name": "非魔法伤害抗性",
+        "description": "元素对非魔法攻击造成的钝击、穿刺和挥砍伤害具有抗性。"
+      }
+    },
+    "actions": {
+      "multiattack": {
+        "name": "多重攻击",
+        "description": "元素进行两次挥击攻击。"
+      },
+      "slam": {
+        "name": "挥击",
+        "description": "近战武器攻击：命中+8，触及{{distance:5ft|short}}，一个目标。命中：14 (2d8 + 5)点钝击伤害。"
+      },
+      "whirlwind": {
+        "name": "旋风",
+        "description": "元素空间内的每个生物进行DC13力量豁免。失败则受到15（3d8 + 2）点钝击伤害，被向随机方向抛出至多{{distance:20ft}}并倒地。若撞上墙壁或地面等物件，每被抛出{{distance:10ft}}便受到3（1d6）点钝击伤害。若撞上另一个生物，该生物必须通过DC13敏捷豁免，否则受到同样伤害并倒地。首次豁免成功的目标只受一半钝击伤害，不会被抛出或倒地。"
+      }
+    }
+  },
+  "Earth Elemental": {
+    "name": "土元素",
+    "traits": {
+      "earth_glide": {
+        "name": "土行",
+        "description": "元素可以掘行穿过非魔法、未经加工的土石，且不会扰动所穿过的物质。"
+      },
+      "siege_monster": {
+        "name": "攻城怪物",
+        "description": "元素对物件与建筑造成双倍伤害。"
+      },
+      "nonmagical_resistance": {
+        "name": "非魔法伤害抗性",
+        "description": "元素对非魔法攻击造成的钝击、穿刺和挥砍伤害具有抗性。"
+      }
+    },
+    "actions": {
+      "multiattack": {
+        "name": "多重攻击",
+        "description": "元素进行两次挥击攻击。"
+      },
+      "slam": {
+        "name": "挥击",
+        "description": "近战武器攻击：命中+8，触及{{distance:10ft|short}}，一个目标。命中：14 (2d8 + 5)点钝击伤害。"
+      }
+    }
+  },
+  "Elephant": {
+    "name": "象",
+    "traits": {
+      "trampling_charge": {
+        "name": "践踏冲锋",
+        "description": "生物朝目标直线移动至少{{distance:20ft}}，并在同一回合以长牙抵撞命中它时，目标必须通过DC12力量豁免，否则倒地。若目标已倒地，生物可以用一个附赠动作对其进行一次践踏攻击。"
+      }
+    },
+    "actions": {
+      "gore": {
+        "name": "长牙抵撞",
+        "description": "近战武器攻击：命中+8，触及{{distance:5ft|short}}，一个目标。命中：19 (3d8 + 6)点穿刺伤害。"
+      },
+      "stomp": {
+        "name": "践踏",
+        "description": "近战武器攻击：命中+8，触及{{distance:5ft|short}}，一个已倒地的生物。命中：22 (3d10 + 6)点钝击伤害。"
+      }
+    }
+  },
+  "Fire Elemental": {
+    "name": "火元素",
+    "traits": {
+      "fire_form": {
+        "name": "火焰形态",
+        "description": "元素可以穿过宽仅{{distance:1in}}的缝隙，无需挤过。触碰它，或在{{distance:5ft}}内以近战攻击命中它的生物受到5（1d10）点火焰伤害。它可以进入敌对生物的空间并停留。每回合首次进入某生物的空间时，该生物受到5（1d10）点火焰伤害并被点燃。燃烧的生物在其每个回合开始时受到5（1d10）点火焰伤害，直到有人用一个动作灭火。"
+      },
+      "illumination": {
+        "name": "照明",
+        "description": "元素发出半径{{distance:30ft|adj}}的明亮光照，以及再向外延伸{{distance:30ft}}的微光。"
+      },
+      "water_susceptibility": {
+        "name": "遇水受损",
+        "description": "元素在水中每移动{{distance:5ft}}，或每被泼上一加仑水，就受到1点冷冻伤害。"
+      },
+      "nonmagical_resistance": {
+        "name": "非魔法伤害抗性",
+        "description": "元素对非魔法攻击造成的钝击、穿刺和挥砍伤害具有抗性。"
+      }
+    },
+    "actions": {
+      "multiattack": {
+        "name": "多重攻击",
+        "description": "元素进行两次触碰攻击。"
+      },
+      "touch": {
+        "name": "触碰",
+        "description": "近战武器攻击：命中+6，触及{{distance:5ft|short}}，一个目标。命中：10 (2d6 + 3)点火焰伤害。若目标是生物或易燃物件，它会被点燃，且在其每个回合开始时受到5（1d10）点火焰伤害，直到有生物用一个动作灭火。"
+      }
+    }
+  },
+  "Giant Boar": {
+    "name": "巨野猪",
+    "traits": {
+      "charge": {
+        "name": "冲锋",
+        "description": "生物朝目标直线移动至少{{distance:20ft}}，并在同一回合以獠牙命中它时，目标受到额外7 (2d6)点挥砍伤害。若目标是生物，它必须通过DC13力量豁免，否则倒地。"
+      },
+      "relentless": {
+        "name": "坚韧不屈",
+        "description": "若不超过10点的伤害会使野猪的生命值降至0，则改为降至1。"
+      }
+    },
+    "actions": {
+      "tusk": {
+        "name": "獠牙",
+        "description": "近战武器攻击：命中+5，触及{{distance:5ft|short}}，一个目标。命中：10 (2d6 + 3)点挥砍伤害。"
+      }
+    }
+  },
+  "Giant Constrictor Snake": {
+    "name": "巨蟒",
+    "actions": {
+      "bite": {
+        "name": "啃咬",
+        "description": "近战武器攻击：命中+6，触及{{distance:10ft|short}}，一个生物。命中：11 (2d6 + 4)点穿刺伤害。"
+      },
+      "constrict": {
+        "name": "缠绕",
+        "description": "近战武器攻击：命中+6，触及{{distance:5ft|short}}，一个生物。命中：13 (2d8 + 4)点钝击伤害。目标还会被擒抱（逃脱DC16）。擒抱持续期间，目标陷入束缚，蛇无法缠绕其他目标。"
+      }
+    }
+  },
+  "Giant Crocodile": {
+    "name": "巨鳄",
+    "traits": {
+      "hold_breath": {
+        "name": "屏息",
+        "description": "生物可以屏息30分钟。"
+      }
+    },
+    "actions": {
+      "multiattack": {
+        "name": "多重攻击",
+        "description": "鳄鱼进行两次攻击：一次啃咬和一次尾击。"
+      },
+      "bite": {
+        "name": "啃咬",
+        "description": "近战武器攻击：命中+8，触及{{distance:5ft|short}}，一个目标。命中：21 (3d10 + 5)点穿刺伤害。目标还会被擒抱（逃脱DC16）。擒抱持续期间，目标陷入束缚，鳄鱼无法啃咬其他目标。"
+      },
+      "tail": {
+        "name": "尾击",
+        "description": "近战武器攻击：命中+8，触及{{distance:10ft|short}}，一个未被鳄鱼擒抱的目标。命中：14 (2d8 + 5)点钝击伤害。若目标是生物，它必须通过DC16力量豁免，否则倒地。"
+      }
+    }
+  },
+  "Giant Elk": {
+    "name": "巨麋鹿",
+    "traits": {
+      "charge": {
+        "name": "冲锋",
+        "description": "生物朝目标直线移动至少{{distance:20ft}}，并在同一回合以冲撞命中它时，目标受到额外7 (2d6)点伤害。若目标是生物，它必须通过DC14力量豁免，否则倒地。"
+      }
+    },
+    "actions": {
+      "ram": {
+        "name": "冲撞",
+        "description": "近战武器攻击：命中+6，触及{{distance:10ft|short}}，一个目标。命中：11 (2d6 + 4)点钝击伤害。"
+      },
+      "hooves": {
+        "name": "蹄击",
+        "description": "近战武器攻击：命中+6，触及{{distance:5ft|short}}，一个已倒地的生物。命中：22 (4d8 + 4)点钝击伤害。威严的巨麋鹿极其罕见，人们常将它的出现视为国王诞生等重大事件的征兆。传说有神祇会以此形态造访物质位面，因此许多文化相信猎杀它会招致神怒。"
+      }
+    }
+  },
+  "Giant Scorpion": {
+    "name": "巨蝎",
+    "actions": {
+      "multiattack": {
+        "name": "多重攻击",
+        "description": "蝎子进行三次攻击：两次钳击和一次蛰刺。"
+      },
+      "claw": {
+        "name": "钳击",
+        "description": "近战武器攻击：命中+4，触及{{distance:5ft|short}}，一个目标。命中：6 (1d8 + 2)点钝击伤害。目标还会被擒抱（逃脱DC12）。蝎子有两只钳子，每只只能擒抱一个目标。"
+      },
+      "sting": {
+        "name": "蛰刺",
+        "description": "近战武器攻击：命中+4，触及{{distance:5ft|short}}，一个生物。命中：7 (1d10 + 2)点穿刺伤害。目标还进行DC12体质豁免，失败则受到22（4d10）点毒素伤害，成功则伤害减半。"
+      }
+    }
+  },
+  "Giant Shark": {
+    "name": "巨鲨",
+    "traits": {
+      "blood_frenzy": {
+        "name": "嗜血狂暴",
+        "description": "鲨鱼对生命值低于上限的生物进行近战攻击检定时具有优势。"
+      },
+      "water_breathing": {
+        "name": "水下呼吸",
+        "description": "鲨鱼只能在水下呼吸。"
+      }
+    },
+    "actions": {
+      "bite": {
+        "name": "啃咬",
+        "description": "近战武器攻击：命中+9，触及{{distance:5ft|short}}，一个目标。命中：22 (3d10 + 6)点穿刺伤害。巨鲨体长{{distance:30ft}}，通常栖息在深海。它毫无畏惧，会攻击任何挡路的事物，包括鲸鱼和船只。"
+      }
+    }
+  },
+  "Hunter Shark": {
+    "name": "猎鲨",
+    "traits": {
+      "blood_frenzy": {
+        "name": "嗜血狂暴",
+        "description": "鲨鱼对生命值低于上限的生物进行近战攻击检定时具有优势。"
+      },
+      "water_breathing": {
+        "name": "水下呼吸",
+        "description": "鲨鱼只能在水下呼吸。"
+      }
+    },
+    "actions": {
+      "bite": {
+        "name": "啃咬",
+        "description": "近战武器攻击：命中+6，触及{{distance:5ft|short}}，一个目标。命中：13 (2d8 + 4)点穿刺伤害。猎鲨比礁鲨更大更凶猛，但比巨鲨小，栖息在深水中。它通常独自狩猎，但多只也可能在同一地点进食。成体长{{distance:15ft|num}}至{{distance:20ft}}。"
+      }
+    }
+  },
+  "Imp": {
+    "name": "小魔鬼",
+    "traits": {
+      "shapechanger": {
+        "name": "变形生物",
+        "description": "小魔鬼可以用一个动作变成类似老鼠（速度{{distance:20ft|short}}）、渡鸦（{{distance:20ft|short}}，飞行{{distance:60ft|short}}）或蜘蛛（{{distance:20ft|short}}，攀爬{{distance:20ft|short}}）的野兽形态，或恢复真身。除所列速度外，其数据不变。穿戴或携带的装备不会变化。死亡时恢复真身。"
+      },
+      "devil_s_sight": {
+        "name": "魔鬼视界",
+        "description": "魔法黑暗不会妨碍小魔鬼的黑暗视觉。"
+      },
+      "magic_resistance": {
+        "name": "魔法抗性",
+        "description": "生物对法术及其他魔法效应进行豁免时具有优势。"
+      },
+      "conditional_damage_resistance": {
+        "name": "条件伤害抗性",
+        "description": "小魔鬼对非魔法且非镀银攻击造成的钝击、穿刺和挥砍伤害具有抗性。"
+      }
+    },
+    "actions": {
+      "sting_bite_in_beast_form": {
+        "name": "蛰刺（野兽形态下为啃咬）",
+        "description": "近战武器攻击：命中+5，触及{{distance:5ft|short}}，一个目标。命中：5（1d4 + 3）点穿刺伤害。目标还进行DC11体质豁免，失败则受到10（3d6）点毒素伤害，成功则伤害减半。"
+      },
+      "invisibility": {
+        "name": "隐形",
+        "description": "小魔鬼以魔法隐形，直到它攻击或专注结束（视同维持法术专注）。它穿戴或携带的装备也一起隐形。"
+      }
+    }
+  },
+  "Killer Whale": {
+    "name": "虎鲸",
+    "traits": {
+      "echolocation": {
+        "name": "回声定位",
+        "description": "虎鲸耳聋时无法使用盲视。"
+      },
+      "hold_breath": {
+        "name": "屏息",
+        "description": "生物可以屏息30分钟。"
+      },
+      "keen_hearing": {
+        "name": "敏锐听觉",
+        "description": "生物进行依赖听觉的感知（察觉）检定时具有优势。"
+      }
+    },
+    "actions": {
+      "bite": {
+        "name": "啃咬",
+        "description": "近战武器攻击：命中+6，触及{{distance:5ft|short}}，一个目标。命中：21 (5d6 + 4)点穿刺伤害。"
+      }
+    }
+  },
+  "Mammoth": {
+    "name": "猛犸象",
+    "traits": {
+      "trampling_charge": {
+        "name": "践踏冲锋",
+        "description": "生物朝目标直线移动至少{{distance:20ft}}，并在同一回合以长牙抵撞命中它时，目标必须通过DC18力量豁免，否则倒地。若目标已倒地，生物可以用一个附赠动作对其进行一次践踏攻击。"
+      }
+    },
+    "actions": {
+      "gore": {
+        "name": "长牙抵撞",
+        "description": "近战武器攻击：命中+10，触及{{distance:10ft|short}}，一个目标。命中：25 (4d8 + 7)点穿刺伤害。"
+      },
+      "stomp": {
+        "name": "践踏",
+        "description": "近战武器攻击：命中+10，触及{{distance:5ft|short}}，一个已倒地的生物。命中：29 (4d10 + 7)点钝击伤害。猛犸象类似披着厚毛、长有长牙的象，比普通象更粗壮凶猛，生活在从亚寒带到亚热带的多种气候中。"
+      }
+    }
+  },
+  "Plesiosaurus": {
+    "name": "蛇颈龙",
+    "traits": {
+      "hold_breath": {
+        "name": "屏息",
+        "description": "生物可以屏息1小时。"
+      }
+    },
+    "actions": {
+      "bite": {
+        "name": "啃咬",
+        "description": "近战武器攻击：命中+6，触及{{distance:10ft|short}}，一个目标。命中：14 (3d6 + 4)点穿刺伤害。"
+      }
+    }
+  },
+  "Polar Bear": {
+    "name": "北极熊",
+    "traits": {
+      "keen_smell": {
+        "name": "敏锐嗅觉",
+        "description": "生物进行依赖嗅觉的感知（察觉）检定时具有优势。"
+      }
+    },
+    "actions": {
+      "multiattack": {
+        "name": "多重攻击",
+        "description": "熊进行两次攻击：一次啃咬和一次爪击。"
+      },
+      "bite": {
+        "name": "啃咬",
+        "description": "近战武器攻击：命中+7，触及{{distance:5ft|short}}，一个目标。命中：9 (1d8 + 5)点穿刺伤害。"
+      },
+      "claws": {
+        "name": "爪击",
+        "description": "近战武器攻击：命中+7，触及{{distance:5ft|short}}，一个目标。命中：12 (2d6 + 5)点挥砍伤害。"
+      }
+    }
+  },
+  "Pseudodragon": {
+    "name": "伪龙",
+    "traits": {
+      "keen_senses": {
+        "name": "敏锐感官",
+        "description": "伪龙进行依赖视觉、听觉或嗅觉的感知（察觉）检定时具有优势。"
+      },
+      "magic_resistance": {
+        "name": "魔法抗性",
+        "description": "生物对法术及其他魔法效应进行豁免时具有优势。"
+      },
+      "limited_telepathy": {
+        "name": "有限心灵感应",
+        "description": "伪龙可以用魔法心灵感应，向{{distance:100ft}}内任何至少能理解一种语言的生物传达简单的想法、情绪和图像。"
+      }
+    },
+    "actions": {
+      "bite": {
+        "name": "啃咬",
+        "description": "近战武器攻击：命中+4，触及{{distance:5ft|short}}，一个目标。命中：4 (1d4 + 2)点穿刺伤害。"
+      },
+      "sting": {
+        "name": "蛰刺",
+        "description": "近战武器攻击：命中+4，触及{{distance:5ft|short}}，一个生物。命中：4（1d4 + 2）点穿刺伤害。目标必须通过DC11体质豁免，否则中毒1小时。若豁免结果比DC低5或更多，还会昏迷同样的时间；受到伤害，或其他生物用一个动作将其摇醒时，此昏迷状态结束。"
+      }
+    }
+  },
+  "Quasit": {
+    "name": "夸塞魔",
+    "traits": {
+      "shapechanger": {
+        "name": "变形生物",
+        "description": "夸塞魔可以用一个动作变成类似蝙蝠（速度{{distance:10ft|short}}，飞行{{distance:40ft|short}}）、蜈蚣（{{distance:40ft|short}}，攀爬{{distance:40ft|short}}）或蟾蜍（{{distance:40ft|short}}，游泳{{distance:40ft|short}}）的野兽形态，或恢复真身。除所列速度外，其数据不变。穿戴或携带的装备不会变化。死亡时恢复真身。"
+      },
+      "magic_resistance": {
+        "name": "魔法抗性",
+        "description": "生物对法术及其他魔法效应进行豁免时具有优势。"
+      },
+      "nonmagical_damage_resistance": {
+        "name": "非魔法伤害抗性",
+        "description": "夸塞魔对非魔法攻击造成的钝击、穿刺和挥砍伤害具有抗性。"
+      }
+    },
+    "actions": {
+      "claws_bite_in_beast_form": {
+        "name": "爪击（野兽形态下为啃咬）",
+        "description": "近战武器攻击：命中+4，触及{{distance:5ft|short}}，一个目标。命中：5（1d4 + 3）点穿刺伤害。目标必须通过DC10体质豁免，否则受到5（2d4）点毒素伤害并中毒1分钟。目标可以在其每个回合结束时重复豁免，成功则结束自身所受的效应。"
+      },
+      "scare": {
+        "name": "惊吓",
+        "description": "夸塞魔选择{{distance:20ft}}内的一个生物。目标必须通过DC10感知豁免，否则恐慌1分钟。目标可以在其每个回合结束时重复豁免；若夸塞魔位于其视线内，则该次豁免具有劣势。成功则结束目标所受的效应。"
+      },
+      "invisibility": {
+        "name": "隐形",
+        "description": "夸塞魔以魔法隐形，直到它攻击、使用惊吓，或专注结束（视同维持法术专注）。它穿戴或携带的装备也一起隐形。"
+      }
+    }
+  },
+  "Rhinoceros": {
+    "name": "犀牛",
+    "traits": {
+      "charge": {
+        "name": "冲锋",
+        "description": "生物朝目标直线移动至少{{distance:20ft}}，并在同一回合以抵撞命中它时，目标受到额外9 (2d8)点钝击伤害。若目标是生物，它必须通过DC15力量豁免，否则倒地。"
+      }
+    },
+    "actions": {
+      "gore": {
+        "name": "抵撞",
+        "description": "近战武器攻击：命中+7，触及{{distance:5ft|short}}，一个目标。命中：14 (2d8 + 5)点钝击伤害。"
+      }
+    }
+  },
+  "Saber-Toothed Tiger": {
+    "name": "剑齿虎",
+    "traits": {
+      "keen_smell": {
+        "name": "敏锐嗅觉",
+        "description": "生物进行依赖嗅觉的感知（察觉）检定时具有优势。"
+      },
+      "pounce": {
+        "name": "猛扑",
+        "description": "生物朝目标直线移动至少{{distance:20ft}}，并在同一回合以爪击命中它时，目标必须通过DC14力量豁免，否则倒地。若目标已倒地，生物可以用一个附赠动作对其进行一次啃咬攻击。"
+      }
+    },
+    "actions": {
+      "bite": {
+        "name": "啃咬",
+        "description": "近战武器攻击：命中+6，触及{{distance:5ft|short}}，一个目标。命中：10 (1d10 + 5)点穿刺伤害。"
+      },
+      "claw": {
+        "name": "爪击",
+        "description": "近战武器攻击：命中+6，触及{{distance:5ft|short}}，一个目标。命中：12 (2d6 + 5)点挥砍伤害。"
+      }
+    }
+  },
+  "Sprite": {
+    "name": "小妖精",
+    "actions": {
+      "longsword": {
+        "name": "长剑",
+        "description": "近战武器攻击：命中+2，触及{{distance:5ft|short}}，一个目标。命中：1点挥砍伤害。"
+      },
+      "shortbow": {
+        "name": "短弓",
+        "description": "远程武器攻击：命中+6，射程{{distance:40/160ft|short}}，一个目标。命中：1点穿刺伤害。目标必须通过DC10体质豁免，否则中毒1分钟。若豁免总结果不超过5，中毒的目标还会昏迷同样的时间；受到伤害，或其他生物用一个动作将其摇醒时，此昏迷状态结束。"
+      },
+      "heart_sight": {
+        "name": "观心",
+        "description": "小妖精触碰一个生物，以魔法得知其当前情绪状态。若目标未通过DC10魅力豁免，小妖精还会得知其阵营。天界生物、邪魔和不死生物自动失败。"
+      },
+      "invisibility": {
+        "name": "隐形",
+        "description": "小妖精以魔法隐形，直到它攻击、施法或专注结束（视同维持法术专注）。它穿戴或携带的装备也一起隐形。"
+      }
+    }
+  },
+  "Swarm of Poisonous Snakes": {
+    "name": "毒蛇集群",
+    "traits": {
+      "swarm": {
+        "name": "集群",
+        "description": "集群可以占据其他生物的空间，反之亦然。它可以通过任何能容纳一条微型蛇的开口。集群不能恢复生命值或获得临时生命值。"
+      }
+    },
+    "actions": {
+      "bites": {
+        "name": "群咬",
+        "description": "近战武器攻击：命中+6，触及{{distance:0ft|short}}，集群空间内的一个生物。命中：7 (2d6)点穿刺伤害。若集群的生命值不超过上限的一半，则改为造成3（1d6）点穿刺伤害。目标进行DC10体质豁免，失败则受到14（4d6）点毒素伤害，成功则伤害减半。"
+      }
+    }
+  },
+  "Triceratops": {
+    "name": "三角龙",
+    "traits": {
+      "trampling_charge": {
+        "name": "践踏冲锋",
+        "description": "生物朝目标直线移动至少{{distance:20ft}}，并在同一回合以抵撞命中它时，目标必须通过DC13力量豁免，否则倒地。若目标已倒地，生物可以用一个附赠动作对其进行一次践踏攻击。"
+      }
+    },
+    "actions": {
+      "gore": {
+        "name": "抵撞",
+        "description": "近战武器攻击：命中+9，触及{{distance:5ft|short}}，一个目标。命中：24 (4d8 + 6)点穿刺伤害。"
+      },
+      "stomp": {
+        "name": "践踏",
+        "description": "近战武器攻击：命中+9，触及{{distance:5ft|short}}，一个已倒地的生物。命中：22 (3d10 + 6)点钝击伤害。"
+      }
+    }
+  },
+  "Water Elemental": {
+    "name": "水元素",
+    "traits": {
+      "water_form": {
+        "name": "水体形态",
+        "description": "元素可以进入敌对生物的空间并停留。它可以穿过宽仅{{distance:1in}}的缝隙，无需挤过。"
+      },
+      "freeze": {
+        "name": "冻结",
+        "description": "元素受到冷冻伤害时会部分冻结，速度降低{{distance:20ft}}，直到其下个回合结束。"
+      },
+      "nonmagical_resistance": {
+        "name": "非魔法伤害抗性",
+        "description": "元素对非魔法攻击造成的钝击、穿刺和挥砍伤害具有抗性。"
+      }
+    },
+    "actions": {
+      "multiattack": {
+        "name": "多重攻击",
+        "description": "元素进行两次挥击攻击。"
+      },
+      "slam": {
+        "name": "挥击",
+        "description": "近战武器攻击：命中+7，触及{{distance:5ft|short}}，一个目标。命中：13 (2d8 + 4)点钝击伤害。"
+      },
+      "whelm": {
+        "name": "淹没",
+        "description": "元素空间内的每个生物进行DC15力量豁免。失败则受到13（2d8 + 4）点钝击伤害；若体型为大型或更小，还会被元素擒抱（逃脱DC14）。被擒抱期间，目标陷入束缚，且除非能在水下呼吸，否则无法呼吸。豁免成功则被推出元素的空间。元素同时可擒抱一个大型生物，或至多两个中型或更小的生物。在元素的每个回合开始时，被它擒抱的每个目标受到13（2d8 + 4）点钝击伤害。元素周围{{distance:5ft}}内的生物可以用一个动作进行DC14力量检定，成功则从中拉出一个生物或物件。"
+      }
+    }
+  }
+}

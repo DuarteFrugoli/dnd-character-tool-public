@@ -1,0 +1,684 @@
+{
+  "Club": {
+    "name": "クラブ"
+  },
+  "Dagger": {
+    "name": "短剣"
+  },
+  "Greatclub": {
+    "name": "グレートクラブ"
+  },
+  "Handaxe": {
+    "name": "ハンドアックス"
+  },
+  "Javelin": {
+    "name": "ジャヴェリン"
+  },
+  "Light Hammer": {
+    "name": "ライトハンマー"
+  },
+  "Mace": {
+    "name": "メース"
+  },
+  "Quarterstaff": {
+    "name": "クォータースタッフ"
+  },
+  "Sickle": {
+    "name": "鎌"
+  },
+  "Spear": {
+    "name": "槍"
+  },
+  "Crossbow, Light": {
+    "name": "ライト・クロスボウ"
+  },
+  "Dart": {
+    "name": "ダーツ"
+  },
+  "Shortbow": {
+    "name": "ショートボウ"
+  },
+  "Sling": {
+    "name": "スリング"
+  },
+  "Battleaxe": {
+    "name": "戦斧"
+  },
+  "Flail": {
+    "name": "フレイル"
+  },
+  "Glaive": {
+    "name": "グレイブ"
+  },
+  "Greataxe": {
+    "name": "グレートアックス"
+  },
+  "Greatsword": {
+    "name": "大剣"
+  },
+  "Halberd": {
+    "name": "ハルバード"
+  },
+  "Lance": {
+    "name": "ランス"
+  },
+  "Longsword": {
+    "name": "ロングソード"
+  },
+  "Maul": {
+    "name": "モール"
+  },
+  "Morningstar": {
+    "name": "モーニングスター"
+  },
+  "Pike": {
+    "name": "パイク"
+  },
+  "Rapier": {
+    "name": "レイピア"
+  },
+  "Scimitar": {
+    "name": "シミター"
+  },
+  "Shortsword": {
+    "name": "ショートソード"
+  },
+  "Trident": {
+    "name": "トライデント"
+  },
+  "War Pick": {
+    "name": "ウォーピック"
+  },
+  "Warhammer": {
+    "name": "ウォーハンマー"
+  },
+  "Whip": {
+    "name": "ホイップ"
+  },
+  "Blowgun": {
+    "name": "吹き矢"
+  },
+  "Crossbow, Hand": {
+    "name": "ハンド・クロスボウ"
+  },
+  "Crossbow, Heavy": {
+    "name": "ヘヴィ・クロスボウ"
+  },
+  "Longbow": {
+    "name": "ロングボウ"
+  },
+  "Net": {
+    "name": "ネット"
+  },
+  "Padded": {
+    "name": "パデッド・アーマー"
+  },
+  "Leather": {
+    "name": "レザー・アーマー"
+  },
+  "Studded Leather": {
+    "name": "スタデッド・レザー"
+  },
+  "Hide": {
+    "name": "ハイド・アーマー"
+  },
+  "Chain Shirt": {
+    "name": "チェイン・シャツ"
+  },
+  "Scale Mail": {
+    "name": "スケールメール"
+  },
+  "Breastplate": {
+    "name": "胸当て"
+  },
+  "Half Plate": {
+    "name": "ハーフプレート"
+  },
+  "Ring Mail": {
+    "name": "リングメール"
+  },
+  "Chain Mail": {
+    "name": "チェーンメール"
+  },
+  "Splint": {
+    "name": "スプリント・アーマー"
+  },
+  "Plate": {
+    "name": "プレート・アーマー"
+  },
+  "Shield": {
+    "name": "シールド"
+  },
+  "Abacus": {
+    "name": "そろばん",
+    "description": "計算に使用する計数ツール。"
+  },
+  "Acid (vial)": {
+    "name": "酸（バイアル）",
+    "description": "アクションとして、この小瓶の中身を{{distance:5ft}}以内のクリーチャーに浴びせるか、最大{{distance:20ft}}まで投げて衝撃で割ることができる。命中すると、クリーチャーは2d6の酸ダメージを受ける。"
+  },
+  "Alchemist's Fire": {
+    "name": "錬金術師の火",
+    "description": "この粘りつく液体は空気に触れると発火する。燃えている間、クリーチャーは自身の各ターンの開始時に1d4の火ダメージを受ける。アクションと難易度10の【敏捷力】判定で消火できる。"
+  },
+  "Arrows (20)": {
+    "name": "矢 (20)",
+    "description": "ショートボウとロングボウの弾薬。"
+  },
+  "Blowgun Needles (50)": {
+    "name": "吹き矢の針 (50)",
+    "description": "吹き矢用の弾薬。"
+  },
+  "Crossbow Bolts (20)": {
+    "name": "クロスボウボルト (20)",
+    "description": "クロスボウ用の弾薬。"
+  },
+  "Sling Bullets (20)": {
+    "name": "スリング弾 (20)",
+    "description": "スリング用の弾薬。"
+  },
+  "Antitoxin (vial)": {
+    "name": "抗毒素（バイアル）",
+    "description": "この小瓶の液体を飲んだクリーチャーは、1時間、毒に対するセーヴィング・スローに有利を得る。"
+  },
+  "Backpack": {
+    "name": "バックパック",
+    "description": "30ポンド/{{volume:1cuft}}まで収容できる。"
+  },
+  "Burglar's Pack": {
+    "name": "泥棒パック",
+    "description": "ボールベアリング、紐、ベル、キャンドル、バール、ハンマー、ピトン、フード付きランタン、油、食料、火口箱、水袋、麻縄が入ったバックパック。"
+  },
+  "Diplomat's Pack": {
+    "name": "外交官パック",
+    "description": "地図または巻物ケース、高級衣類、インク、インクペン、ランプ、油、紙、香水、封蝋、石鹸が入ったチェスト。"
+  },
+  "Dungeoneer's Pack": {
+    "name": "ダンジョンニアパック",
+    "description": "バール、ハンマー、ピトン、たいまつ、火口箱、食料、水袋、麻縄が入ったバックパック。"
+  },
+  "Entertainer's Pack": {
+    "name": "エンターテイナーズパック",
+    "description": "寝巻き、衣装、キャンドル、食糧、水袋、変装キットが入ったバックパック。"
+  },
+  "Explorer's Pack": {
+    "name": "エクスプローラーズパック",
+    "description": "寝巻き、散らかり道具、火口箱、たいまつ、食料、水袋、麻縄が入ったバックパック。"
+  },
+  "Priest's Pack": {
+    "name": "司祭のパック",
+    "description": "毛布、ろうそく、火口箱、施し箱、お香、香炉、祭服、食料、水袋が入ったバックパック。"
+  },
+  "Scholar's Pack": {
+    "name": "学者パック",
+    "description": "本、インク、インクペン、羊皮紙、砂、小さなナイフが入ったバックパック。"
+  },
+  "Ball Bearings (bag of 1000)": {
+    "name": "ボールベアリング（1000個入り袋）",
+    "description": "アクションとして、この小さな金属球をばらまく。クリーチャーは難易度10の【敏捷力】セーヴィング・スローに成功しなければ伏せ状態になる。"
+  },
+  "Barrel": {
+    "name": "バレル",
+    "description": "液体{{volume:40gal}}または固体{{volume:4cuft}}を収容できる。"
+  },
+  "Basket": {
+    "name": "バスケット",
+    "description": "{{volume:2cuft}}/40ポンドまで収容できる。"
+  },
+  "Bedroll": {
+    "name": "ベッドロール",
+    "description": "詰め物をした寝床用のマット。"
+  },
+  "Bell": {
+    "name": "ベル",
+    "description": "小さな鐘。"
+  },
+  "Blanket": {
+    "name": "ブランケット",
+    "description": "暖かい毛布。"
+  },
+  "Block and Tackle": {
+    "name": "ブロック＆タックル",
+    "description": "重い荷を持ち上げるのに必要な力を減らす、ケーブル付きの滑車一式。"
+  },
+  "Book": {
+    "name": "本",
+    "description": "GM が選んだ主題に関する情報を含む伝承の本。"
+  },
+  "Bottle, glass": {
+    "name": "ボトル、グラス",
+    "description": "液体{{volume:1.5pint}}を収容できる。"
+  },
+  "Bucket": {
+    "name": "バケツ",
+    "description": "{{volume:3gal}}を収容できる。"
+  },
+  "Caltrops (bag of 20)": {
+    "name": "まきびし（20個入り）",
+    "description": "{{distance:5ft}}の範囲にばらまく。通過するクリーチャーは難易度15の【敏捷力】セーヴを行わなければならず、失敗すると停止して1の刺突ダメージを受ける（回復するまで速度が{{distance:10ft}}減少する）。"
+  },
+  "Candle": {
+    "name": "キャンドル",
+    "description": "1時間、半径{{distance:5ft}}を明るい光で、さらに{{distance:5ft}}を薄暗い光で照らす。"
+  },
+  "Case, crossbow bolt": {
+    "name": "ケース、クロスボウボルト",
+    "description": "クロスボウボルトを20本収納可能。"
+  },
+  "Case, map or scroll": {
+    "name": "事件、地図、巻物",
+    "description": "地図や巻物を入れる円筒形のケース。"
+  },
+  "Censer": {
+    "name": "香炉",
+    "description": "お香を焚くための器。"
+  },
+  "Chain (10 feet)": {
+    "name": "チェーン (10 フィート)",
+    "description": "ヒットポイントは10。難易度20の強度チェックでバースト可能。"
+  },
+  "Chalk (1 piece)": {
+    "name": "チョーク(1本)",
+    "description": "チョークを書く。"
+  },
+  "Chest": {
+    "name": "胸",
+    "description": "{{volume:12cuft}}/300ポンドまで収容できる。"
+  },
+  "Climber's Kit": {
+    "name": "クライマーズキット",
+    "description": "専用のピトン、ブーツの先金具、手袋、ハーネスが含まれる。登攀のための判定に有利を与える。"
+  },
+  "Clothes, common": {
+    "name": "服装、共通",
+    "description": "シンプルな日常着。"
+  },
+  "Clothes, costume": {
+    "name": "洋服、コスチューム",
+    "description": "演劇や変装の衣装。"
+  },
+  "Clothes, fine": {
+    "name": "上等な服",
+    "description": "貴族にふさわしい優雅な衣装。"
+  },
+  "Clothes, traveler's": {
+    "name": "衣類、旅行者用",
+    "description": "旅行用に作られた丈夫な衣服。"
+  },
+  "Component Pouch": {
+    "name": "コンポーネントポーチ",
+    "description": "特定のコストを持つコンポーネントを除く、呪文のすべての材料コンポーネントを収納するためのコンパートメントを備えた小さな防水ポーチ。"
+  },
+  "Crowbar": {
+    "name": "バール",
+    "description": "てこを利かせられる【筋力】判定に有利を与える。"
+  },
+  "Druidic Focus": {
+    "name": "ドルイドの焦点",
+    "description": "ヤドリギの小枝、トーテム、木製の杖、イチイのワンドのいずれかで、ドルイドの呪文発動焦点として機能する。"
+  },
+  "Flask or tankard": {
+    "name": "フラスコまたはジョッキ",
+    "description": "液体{{volume:1pint}}を収容できる。"
+  },
+  "Grappling Hook": {
+    "name": "グラップリングフック",
+    "description": "投げて、ロープを表面に固定することができる。"
+  },
+  "Hammer": {
+    "name": "ハンマー",
+    "description": "大工のハンマー。"
+  },
+  "Hammer, sledge": {
+    "name": "ハンマー、そり",
+    "description": "重いハンマー。"
+  },
+  "Healer's Kit": {
+    "name": "ヒーラーキット",
+    "description": "10回使用できる。アクションとして、【判断力】〈医術〉判定なしでヒット・ポイントが0のクリーチャー1体を安定させる。"
+  },
+  "Holy Symbol": {
+    "name": "ホーリーシンボル",
+    "description": "アミュレット、紋章、聖遺物箱のいずれかで、クレリックとパラディンの呪文発動焦点として機能する。"
+  },
+  "Holy Water (flask)": {
+    "name": "聖水（フラスコ）",
+    "description": "アクションとして、{{distance:5ft}}以内のクリーチャーに浴びせるか、最大{{distance:20ft}}まで投げる。命中すると、フィーンドまたはアンデッドは2d6の光輝ダメージを受ける。"
+  },
+  "Hourglass": {
+    "name": "砂時計",
+    "description": "1時間を計る。"
+  },
+  "Hunting Trap": {
+    "name": "ハンティングトラップ",
+    "description": "仕掛けられている場合、罠を踏んだ大型以下のクリーチャーは難易度13の【敏捷力】セーヴを行わなければならず、失敗すると1d4の刺突ダメージを受けて移動を止める。"
+  },
+  "Alms Box": {
+    "name": "施し箱",
+    "description": "施しを集めるための小さな箱。"
+  },
+  "Incense (block)": {
+    "name": "お香（ブロック）",
+    "description": "香りのよいお香のブロック。"
+  },
+  "Ink (1 ounce bottle)": {
+    "name": "インク (1オンスボトル)",
+    "description": "筆記用インク。"
+  },
+  "Ink Pen": {
+    "name": "インクペン",
+    "description": "書くための羽ペンまたはリードペン。"
+  },
+  "Jug or Pitcher": {
+    "name": "ジャグまたはピッチャー",
+    "description": "液体{{volume:1gal}}を収容できる。"
+  },
+  "Ladder (10-foot)": {
+    "name": "はしご (10フィート)",
+    "description": "高さ{{distance:10ft}}の木製はしご。"
+  },
+  "Lamp": {
+    "name": "ランプ",
+    "description": "油を燃やす（{{volume:1pint}}=6時間）。半径{{distance:15ft}}を明るい光で、さらに{{distance:30ft}}を薄暗い光で照らす。"
+  },
+  "Lantern, bullseye": {
+    "name": "ランタン、ブルズアイ",
+    "description": "オイルを燃焼します ({{volume:1pint}} = 6 時間)。 {{distance:60ft}}の明るい光のコーンと、さらに {{distance:60ft}}の薄暗い光。"
+  },
+  "Lantern, hooded": {
+    "name": "ランタン、フード付き",
+    "description": "油を燃やす（{{volume:1pint}}=6時間）。半径{{distance:30ft}}の明るい光、さらに{{distance:30ft}}の薄暗い光。覆いをかけると、{{distance:5ft}}の薄暗い光に減らせる。"
+  },
+  "Lock": {
+    "name": "ロック",
+    "description": "鍵付きの小さな南京錠。難易度 15 鍵を使わずに開ける盗賊の道具を使った器用さのチェック。"
+  },
+  "Magnifying Glass": {
+    "name": "虫眼鏡",
+    "description": "日光があれば火を起こすのに使える。細部を調べるための【判断力】〈知覚〉判定に有利を与える。"
+  },
+  "Manacles": {
+    "name": "手錠",
+    "description": "小型または中型のクリーチャーを拘束できる。脱出には難易度20の【敏捷力】判定が必要である。破壊には難易度20の【筋力】判定が必要である。各組に鍵が1本付属する。"
+  },
+  "Mess Kit": {
+    "name": "食器セット",
+    "description": "カップと簡単な食器が入ったブリキの箱。"
+  },
+  "Mirror, steel": {
+    "name": "ミラー、スチール",
+    "description": "小さな手鏡。"
+  },
+  "Oil (flask)": {
+    "name": "油（フラスコ）",
+    "description": "ランプの燃料（1フラスコあたり6時間）。火をつけて浴びせることもできる。目標は次に命中を受けたときに5の火ダメージを受け、火がついている場合は2d6の火ダメージを受ける。"
+  },
+  "Paper (one sheet)": {
+    "name": "用紙（1枚）",
+    "description": "筆記用紙。"
+  },
+  "Parchment (one sheet)": {
+    "name": "羊皮紙（1枚）",
+    "description": "動物の皮の筆記面。"
+  },
+  "Perfume (vial)": {
+    "name": "香水（小瓶）",
+    "description": "香水の入った小さな小瓶。"
+  },
+  "Pick, miner's": {
+    "name": "選んでください、鉱山労働者",
+    "description": "採掘用の重いピック。"
+  },
+  "Piton": {
+    "name": "ピトン",
+    "description": "クライミングとアンカー用の鉄製スパイク。"
+  },
+  "Poison, basic (vial)": {
+    "name": "毒、基本（バイアル）",
+    "description": "斬撃武器または刺突武器に塗布する。命中を受けたクリーチャーは難易度10の【耐久力】セーヴに成功しなければ1d4の毒ダメージを受ける。1分後、毒は効力を失う。"
+  },
+  "Pole (10-foot)": {
+    "name": "ポール（10フィート）",
+    "description": "{{distance:10ft}}の木製ポール。"
+  },
+  "Pot, iron": {
+    "name": "鍋、鉄",
+    "description": "大きな鉄製の調理鍋。"
+  },
+  "Pouch": {
+    "name": "ポーチ",
+    "description": "スリングの弾丸を最大20発または吹き矢の針を最大50本、あるいは6ポンド/{{volume:0.2cuft}}の装備を収容できる。"
+  },
+  "Quiver": {
+    "name": "矢筒",
+    "description": "最大20本の矢を収納可能。"
+  },
+  "Ram, portable": {
+    "name": "ラム、ポータブル",
+    "description": "扉を破壊するための【筋力】判定に+4のボーナスを与える。2人で使用でき、1人が有利を与える。"
+  },
+  "Rations (1 day)": {
+    "name": "配給量（1日分）",
+    "description": "ジャーキー、ドライフルーツ、乾パン、ナッツなど、長期旅行に適した乾燥食品。"
+  },
+  "Rope, hempen (50 feet)": {
+    "name": "ロープ、麻（50フィート）",
+    "description": "ヒット・ポイントは2で、難易度17の【筋力】判定で引きちぎることができる。"
+  },
+  "Rope, silk (50 feet)": {
+    "name": "ロープ、シルク (50 フィート)",
+    "description": "ヒット・ポイントは2で、難易度17の【筋力】判定で引きちぎることができる。"
+  },
+  "Sack": {
+    "name": "袋",
+    "description": "{{volume:1cuft}}/30ポンドまで収容できる。"
+  },
+  "Sand (small bag)": {
+    "name": "砂（小袋）",
+    "description": "インクを乾燥させるのに便利な砂の入った小さな袋。"
+  },
+  "Scale, merchant's": {
+    "name": "スケール、商人の",
+    "description": "コインや宝石の重さを計るための皿が付いた小さな天秤。"
+  },
+  "Sealing Wax": {
+    "name": "シーリングワックス",
+    "description": "手紙や書類に封をするためのワックス。"
+  },
+  "Shovel": {
+    "name": "シャベル",
+    "description": "掘削シャベル。"
+  },
+  "Signal Whistle": {
+    "name": "信号ホイッスル",
+    "description": "最大{{distance:600ft}}離れた場所でも聞こえる小さな金属製のホイッスル。"
+  },
+  "Signet Ring": {
+    "name": "シグネットリング",
+    "description": "書類の認証に使う個人用の印章指輪。"
+  },
+  "Soap": {
+    "name": "石鹸",
+    "description": "固形石鹸。"
+  },
+  "Spellbook": {
+    "name": "魔法の書",
+    "description": "ウィザードに必須。呪文を記録するための100ページを含み、購入時は白紙である。"
+  },
+  "Spikes, iron (10)": {
+    "name": "スパイク、アイアン (10)",
+    "description": "ハンマー付きの鉄のスパイクが 10 個。"
+  },
+  "Spyglass": {
+    "name": "小型望遠鏡",
+    "description": "小型望遠鏡を通して見た物体は2倍の大きさに拡大される。"
+  },
+  "String (10 feet)": {
+    "name": "ストリング (10 フィート)",
+    "description": "長さ{{distance:10ft}}の紐。"
+  },
+  "Tent, two-person": {
+    "name": "テント、2人用",
+    "description": "シンプルで持ち運びに便利なキャンバスシェルター。"
+  },
+  "Tinderbox": {
+    "name": "火口箱",
+    "description": "火打ち石、火打ち金、火口が入っている。トーチや火をつけるには1アクション（火口が湿っている場合は1分）かかる。"
+  },
+  "Torch": {
+    "name": "トーチ",
+    "description": "1時間燃える。半径{{distance:20ft}}を明るい光で照らし、さらに{{distance:20ft}}を薄暗い光で照らす。即席武器として使用でき、1d4の火ダメージを与える。"
+  },
+  "Vial": {
+    "name": "バイアル",
+    "description": "液体を4オンスまで入れられる。"
+  },
+  "Vestments": {
+    "name": "法衣",
+    "description": "儀式用の宗教衣装。"
+  },
+  "Waterskin": {
+    "name": "ウォータースキン",
+    "description": "液体を{{volume:4pint}}まで入れられる。満杯時の重さは5ポンドである。"
+  },
+  "Whetstone": {
+    "name": "砥石",
+    "description": "刃物を研ぐのに使う。"
+  },
+  "Crystal": {
+    "name": "クリスタル",
+    "description": "ソーサラー、ウォーロック、ウィザード呪文に使う秘術焦点具。通常の物質要素の代わりになるが、価格が指定された要素や呪文に消費される要素の代わりにはならない。"
+  },
+  "Orb": {
+    "name": "オーブ",
+    "description": "ソーサラー、ウォーロック、ウィザード呪文に使う秘術焦点具。通常の物質要素の代わりになるが、価格が指定された要素や呪文に消費される要素の代わりにはならない。"
+  },
+  "Rod": {
+    "name": "ロッド",
+    "description": "ソーサラー、ウォーロック、ウィザード呪文に使う秘術焦点具。通常の物質要素の代わりになるが、価格が指定された要素や呪文に消費される要素の代わりにはならない。"
+  },
+  "Staff": {
+    "name": "スタッフ",
+    "description": "ソーサラー、ウォーロック、ウィザード呪文に使う秘術焦点具。通常の物質要素の代わりになるが、価格が指定された要素や呪文に消費される要素の代わりにはならない。"
+  },
+  "Wand": {
+    "name": "ワンド",
+    "description": "ソーサラー、ウォーロック、ウィザード呪文に使う秘術焦点具。通常の物質要素の代わりになるが、価格が指定された要素や呪文に消費される要素の代わりにはならない。"
+  },
+  "Camel": {
+    "name": "ラクダ",
+    "description": "移動速度{{distance:50ft}}、運搬能力480ポンドの乗騎。乗騎自身の体重は所持品の運搬重量には含めない。車を引く一団は、通常の運搬能力の合計の5倍まで引ける。車両の重量もこの上限に含める。"
+  },
+  "Donkey": {
+    "name": "ロバ",
+    "description": "移動速度{{distance:40ft}}、運搬能力420ポンドの乗騎。乗騎自身の体重は所持品の運搬重量には含めない。車を引く一団は、通常の運搬能力の合計の5倍まで引ける。車両の重量もこの上限に含める。"
+  },
+  "Mule": {
+    "name": "ラバ",
+    "description": "移動速度{{distance:40ft}}、運搬能力420ポンドの乗騎。乗騎自身の体重は所持品の運搬重量には含めない。車を引く一団は、通常の運搬能力の合計の5倍まで引ける。車両の重量もこの上限に含める。"
+  },
+  "Elephant": {
+    "name": "ゾウ",
+    "description": "移動速度{{distance:40ft}}、運搬能力1320ポンドの乗騎。乗騎自身の体重は所持品の運搬重量には含めない。車を引く一団は、通常の運搬能力の合計の5倍まで引ける。車両の重量もこの上限に含める。"
+  },
+  "Draft Horse": {
+    "name": "荷馬",
+    "description": "移動速度{{distance:40ft}}、運搬能力540ポンドの乗騎。乗騎自身の体重は所持品の運搬重量には含めない。車を引く一団は、通常の運搬能力の合計の5倍まで引ける。車両の重量もこの上限に含める。"
+  },
+  "Riding Horse": {
+    "name": "乗用馬",
+    "description": "移動速度{{distance:60ft}}、運搬能力480ポンドの乗騎。乗騎自身の体重は所持品の運搬重量には含めない。車を引く一団は、通常の運搬能力の合計の5倍まで引ける。車両の重量もこの上限に含める。"
+  },
+  "Mastiff": {
+    "name": "マスティフ",
+    "description": "移動速度{{distance:40ft}}、運搬能力195ポンドの乗騎。乗騎自身の体重は所持品の運搬重量には含めない。車を引く一団は、通常の運搬能力の合計の5倍まで引ける。車両の重量もこの上限に含める。"
+  },
+  "Pony": {
+    "name": "ポニー",
+    "description": "移動速度{{distance:40ft}}、運搬能力225ポンドの乗騎。乗騎自身の体重は所持品の運搬重量には含めない。車を引く一団は、通常の運搬能力の合計の5倍まで引ける。車両の重量もこの上限に含める。"
+  },
+  "Warhorse": {
+    "name": "軍馬",
+    "description": "移動速度{{distance:60ft}}、運搬能力540ポンドの乗騎。乗騎自身の体重は所持品の運搬重量には含めない。車を引く一団は、通常の運搬能力の合計の5倍まで引ける。車両の重量もこの上限に含める。"
+  },
+  "Bit and Bridle": {
+    "name": "はみと手綱",
+    "description": "乗騎との旅に使う馬具、物資、輸送用具。"
+  },
+  "Carriage": {
+    "name": "馬車",
+    "description": "乗騎との旅に使う馬具、物資、輸送用具。"
+  },
+  "Cart": {
+    "name": "荷車",
+    "description": "乗騎との旅に使う馬具、物資、輸送用具。"
+  },
+  "Chariot": {
+    "name": "戦車",
+    "description": "乗騎との旅に使う馬具、物資、輸送用具。"
+  },
+  "Feed (per day)": {
+    "name": "飼料（1日分）",
+    "description": "乗騎との旅に使う馬具、物資、輸送用具。"
+  },
+  "Saddlebags": {
+    "name": "鞍袋",
+    "description": "乗騎が運ぶ容器。"
+  },
+  "Sled": {
+    "name": "そり",
+    "description": "乗騎との旅に使う馬具、物資、輸送用具。"
+  },
+  "Stabling (per day)": {
+    "name": "厩舎（1日分）",
+    "description": "乗騎との旅に使う馬具、物資、輸送用具。"
+  },
+  "Wagon": {
+    "name": "四輪荷車",
+    "description": "乗騎との旅に使う馬具、物資、輸送用具。"
+  },
+  "Exotic Saddle": {
+    "name": "特殊な鞍",
+    "description": "水棲または飛行する乗騎に乗るために必要。"
+  },
+  "Military Saddle": {
+    "name": "軍用鞍",
+    "description": "戦闘で活動中の乗騎に乗り続けるための判定に有利を与える。"
+  },
+  "Pack Saddle": {
+    "name": "荷鞍",
+    "description": "乗騎との旅に使う馬具、物資、輸送用具。"
+  },
+  "Riding Saddle": {
+    "name": "乗用鞍",
+    "description": "乗騎との旅に使う馬具、物資、輸送用具。"
+  },
+  "Galley": {
+    "name": "ガレー船",
+    "description": "水上の乗り物。通常の速度は時速{{distance:4mi}}。手漕ぎボートとキールボートは川を下る際に流速を加えられるが、強い流れに逆らって漕ぐことはできない。100ポンドの手漕ぎボートを除き、船体重量は指定されていない。"
+  },
+  "Keelboat": {
+    "name": "キールボート",
+    "description": "水上の乗り物。通常の速度は時速{{distance:1mi}}。手漕ぎボートとキールボートは川を下る際に流速を加えられるが、強い流れに逆らって漕ぐことはできない。100ポンドの手漕ぎボートを除き、船体重量は指定されていない。"
+  },
+  "Longship": {
+    "name": "ロングシップ",
+    "description": "水上の乗り物。通常の速度は時速{{distance:3mi}}。手漕ぎボートとキールボートは川を下る際に流速を加えられるが、強い流れに逆らって漕ぐことはできない。100ポンドの手漕ぎボートを除き、船体重量は指定されていない。"
+  },
+  "Rowboat": {
+    "name": "手漕ぎボート",
+    "description": "水上の乗り物。通常の速度は時速{{distance:1.5mi}}。手漕ぎボートとキールボートは川を下る際に流速を加えられるが、強い流れに逆らって漕ぐことはできない。100ポンドの手漕ぎボートを除き、船体重量は指定されていない。"
+  },
+  "Sailing Ship": {
+    "name": "帆船",
+    "description": "水上の乗り物。通常の速度は時速{{distance:2mi}}。手漕ぎボートとキールボートは川を下る際に流速を加えられるが、強い流れに逆らって漕ぐことはできない。100ポンドの手漕ぎボートを除き、船体重量は指定されていない。"
+  },
+  "Warship": {
+    "name": "軍艦",
+    "description": "水上の乗り物。通常の速度は時速{{distance:2.5mi}}。手漕ぎボートとキールボートは川を下る際に流速を加えられるが、強い流れに逆らって漕ぐことはできない。100ポンドの手漕ぎボートを除き、船体重量は指定されていない。"
+  },
+  "Barding": {
+    "name": "乗騎用鎧",
+    "description": "動物用の鎧。対応する人型生物用の鎧の4倍の価格、2倍の重量になる。表示される重量0は仮の値であり、実際の重量は選んだ鎧から求める。"
+  }
+}

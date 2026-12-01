@@ -1,0 +1,119 @@
+{
+  "Alchemist's supplies": {
+    "name": "Strumenti da alchimista"
+  },
+  "Brewer's supplies": {
+    "name": "Forniture del birraio"
+  },
+  "Calligrapher's supplies": {
+    "name": "Forniture per calligrafo"
+  },
+  "Carpenter's tools": {
+    "name": "Strumenti da falegname"
+  },
+  "Cartographer's tools": {
+    "name": "Strumenti da cartografo"
+  },
+  "Cobbler's tools": {
+    "name": "Strumenti da calzolaio"
+  },
+  "Cook's utensils": {
+    "name": "Utensili da cuoco"
+  },
+  "Glassblower's tools": {
+    "name": "Strumenti da soffiatore"
+  },
+  "Jeweler's tools": {
+    "name": "Strumenti da gioielliere"
+  },
+  "Leatherworker's tools": {
+    "name": "Strumenti da conciatore"
+  },
+  "Mason's tools": {
+    "name": "Strumenti da muratore"
+  },
+  "Painter's supplies": {
+    "name": "Forniture da pittore"
+  },
+  "Potter's tools": {
+    "name": "Strumenti da vasaio"
+  },
+  "Smith's tools": {
+    "name": "Strumenti da fabbro"
+  },
+  "Tinker's tools": {
+    "name": "Strumenti da stagnino"
+  },
+  "Weaver's tools": {
+    "name": "Strumenti da tessitore"
+  },
+  "Woodcarver's tools": {
+    "name": "Strumenti da intagliatore"
+  },
+  "Dice set": {
+    "name": "Dadi"
+  },
+  "Dragonchess set": {
+    "name": "Scacchi dei draghi"
+  },
+  "Playing card set": {
+    "name": "Mazzo di carte"
+  },
+  "Three-Dragon Ante set": {
+    "name": "Set di Ante dei Tre Draghi"
+  },
+  "Bagpipes": {
+    "name": "Cornamusa"
+  },
+  "Drum": {
+    "name": "Tamburo"
+  },
+  "Dulcimer": {
+    "name": "Dulcimer"
+  },
+  "Flute": {
+    "name": "Flauto"
+  },
+  "Lute": {
+    "name": "Liuto"
+  },
+  "Lyre": {
+    "name": "Lira"
+  },
+  "Horn": {
+    "name": "Corno"
+  },
+  "Pan flute": {
+    "name": "Flauto di Pan"
+  },
+  "Shawm": {
+    "name": "Ciaramella"
+  },
+  "Viol": {
+    "name": "Viola"
+  },
+  "Disguise kit": {
+    "name": "Kit di travestimento"
+  },
+  "Forgery kit": {
+    "name": "Arnesi da falsario"
+  },
+  "Thieves' tools": {
+    "name": "Arnesi da scasso"
+  },
+  "Herbalism kit": {
+    "name": "Borsa da erborista"
+  },
+  "Navigator's tools": {
+    "name": "Strumenti da navigatore"
+  },
+  "Poisoner's kit": {
+    "name": "Kit dell'avvelenatore"
+  },
+  "Vehicles (land)": {
+    "name": "Veicoli (terrestri)"
+  },
+  "Vehicles (water)": {
+    "name": "Veicoli (acquatici)"
+  }
+}

@@ -1,0 +1,162 @@
+{
+  "Darkvision": {
+    "name": "Dunkelsicht",
+    "description": "Da du an das Leben unter der Erde gewöhnt bist, siehst du auch bei Dunkelheit und dämmrigem Licht hervorragend. Du kannst bei dämmrigem Licht im Umkreis von {{distance:60ft|dat}} um dich herum sehen, als wäre es helles Licht, und bei Dunkelheit, als wäre es dämmriges Licht. In der Dunkelheit kannst du keine Farben erkennen, nur Grautöne."
+  },
+  "Superior Darkvision": {
+    "name": "Überlegene Dunkelsicht",
+    "description": "Deine Dunkelsicht hat einen Radius von {{distance:120ft|dat}}."
+  },
+  "Dwarven Resilience": {
+    "name": "Zwergische Widerstandskraft",
+    "description": "Du hast einen Vorteil bei Rettungswürfen gegen Gift und eine Resistenz gegen Giftschaden."
+  },
+  "Dwarven Combat Training": {
+    "name": "Zwergen-Kampftraining",
+    "description": "Du bist im Umgang mit Streitäxten, Handäxten, leichten Hämmern und Kriegshämmern geübt."
+  },
+  "Stonecunning": {
+    "name": "Steingespür",
+    "description": "Immer wenn du einen Intelligenzwurf (Geschichte) im Zusammenhang mit der Herkunft von Steinmetzarbeiten ausführst, giltst du als in der Fertigkeit Geschichte geübt und addierst das Doppelte deines Übungsbonus zum Wurf."
+  },
+  "Tool Proficiency": {
+    "name": "Werkzeugübung",
+    "description": "Du erhältst Übung im Umgang mit Handwerkszeug deiner Wahl: Schmiedewerkzeug, Brauerbedarf oder Maurerwerkzeuge."
+  },
+  "Skill Proficiency": {
+    "name": "Fertigkeitsübung",
+    "description": "Du erhältst Übung in einer Fertigkeit deiner Wahl."
+  },
+  "Bonus Feat": {
+    "name": "Bonustalent",
+    "description": "Du erhältst ein Talent deiner Wahl."
+  },
+  "Dwarven Toughness": {
+    "name": "Zwergische Zähigkeit",
+    "description": "Dein Trefferpunktmaximum erhöht sich um 1 und jedes Mal, wenn du eine Stufe aufsteigst, um 1."
+  },
+  "Dwarven Armor Training": {
+    "name": "Zwergenrüstungstraining",
+    "description": "Du bist im Umgang mit leichten und mittelschweren Rüstungen geübt."
+  },
+  "Keen Senses": {
+    "name": "Scharfe Sinne",
+    "description": "Du bist in der Fertigkeit Wahrnehmung geübt."
+  },
+  "Fey Ancestry": {
+    "name": "Feenabstammung",
+    "description": "Du hast bei Rettungswürfen einen Vorteil gegenüber Verzauberungen und Magie kann dich nicht einschläfern."
+  },
+  "Trance": {
+    "name": "Trance",
+    "description": "Elfen müssen nicht schlafen. Stattdessen meditieren sie 4 Stunden am Tag tief und bleiben dabei halb bei Bewusstsein. Beim Meditieren kannst du gewissermaßen träumen; solche Träume sind eigentlich geistige Übungen, die durch jahrelange Praxis reflexartig geworden sind. Wenn du dich auf diese Weise ausruhst, erhältst du denselben Nutzen wie ein Mensch durch 8 Stunden Schlaf."
+  },
+  "Elf Weapon Training": {
+    "name": "Waffentraining der Elfen",
+    "description": "Du bist im Umgang mit Langschwertern, Kurzschwertern, Kurzbögen und Langbögen geübt."
+  },
+  "Cantrip": {
+    "name": "Zaubertrick",
+    "description": "Du kennst einen Zaubertrick deiner Wahl aus der Zauberliste des Magiers. Intelligenz ist dein Zauberattribut dafür."
+  },
+  "Extra Language": {
+    "name": "Zusätzliche Sprache",
+    "description": "Du kannst eine zusätzliche Sprache deiner Wahl sprechen, lesen und schreiben."
+  },
+  "Fleet of Foot": {
+    "name": "Schnellfüßig",
+    "description": "Deine Grundbewegungsrate zu Fuß steigt auf {{distance:35ft}}."
+  },
+  "Mask of the Wild": {
+    "name": "Maske der Wildnis",
+    "description": "Du kannst versuchen, dich zu verstecken, selbst wenn du nur durch Laub, starken Regen, fallenden Schnee, Nebel und andere Naturphänomene leicht verschleiert bist."
+  },
+  "Sunlight Sensitivity": {
+    "name": "Sonnenlichtempfindlichkeit",
+    "description": "Du hast Nachteil bei Angriffswürfen und bei Weisheitswürfen (Wahrnehmung), die auf Sicht beruhen, wenn du, das Ziel deines Angriffs oder das, was du wahrzunehmen versuchst, im direkten Sonnenlicht bist."
+  },
+  "Drow Magic": {
+    "name": "Drow-Magie",
+    "description": "Du kennst den Zaubertrick Tanzende Lichter. Wenn du die 3. Stufe erreichst, kannst du einmal pro Tag den Zauber Feenfeuer wirken. Wenn du die 5. Stufe erreichst, kannst du außerdem einmal pro Tag den Zauber Dunkelheit wirken. Charisma ist dein Zauberattribut für diese Zauber."
+  },
+  "Drow Weapon Training": {
+    "name": "Drow-Waffentraining",
+    "description": "Du bist im Umgang mit Rapieren, Kurzschwertern und Handarmbrüsten geübt."
+  },
+  "Lucky": {
+    "name": "Glücklich",
+    "description": "Wenn du für einen Angriffswurf, Attributswurf oder Rettungswurf eine 1 auf dem W20 würfelst, kannst du den Würfel erneut werfen und musst das neue Ergebnis verwenden."
+  },
+  "Brave": {
+    "name": "Mutig",
+    "description": "Du hast einen Vorteil bei Rettungswürfen gegenüber Angstgefühlen."
+  },
+  "Halfling Nimbleness": {
+    "name": "Halblingsgewandtheit",
+    "description": "Du kannst dich durch den Raum jeder Kreatur bewegen, die größer ist als du."
+  },
+  "Naturally Stealthy": {
+    "name": "Von Natur aus verstohlen",
+    "description": "Du kannst versuchen, dich zu verstecken, selbst wenn du nur von einer Kreatur verdeckt wirst, die mindestens eine Größenkategorie größer ist als du."
+  },
+  "Stout Resilience": {
+    "name": "Stämmige Widerstandskraft",
+    "description": "Du hast einen Vorteil bei Rettungswürfen gegen Gift und eine Resistenz gegen Giftschaden."
+  },
+  "Draconic Ancestry": {
+    "name": "Drakonische Abstammung",
+    "description": "Du hast ein drakonisches Erbe von einem bestimmten Drachentyp. Wähle einen Drachentyp aus der Tabelle „Drakonische Abstammung“. Deine Odemwaffe und deine Schadensresistenz werden durch den gewählten Drachentyp bestimmt."
+  },
+  "Breath Weapon": {
+    "name": "Odemwaffe",
+    "description": "Du kannst deine Aktion nutzen, um zerstörerische Energie auszuatmen. Größe, Form und Schadensart werden durch deine drakonische Abstammung bestimmt. Wenn du deine Odemwaffe einsetzt, muss jede Kreatur im Bereich des Odems einen Rettungswurf ausführen (SG = 8 + dein Konstitutionsmodifikator + dein Übungsbonus). Bei einem misslungenen Rettungswurf erleidet die Kreatur 2W6 Schaden, bei einem erfolgreichen die Hälfte. Du kannst deine Odemwaffe einmal pro kurzer oder langer Rast einsetzen."
+  },
+  "Damage Resistance": {
+    "name": "Schadensresistenz",
+    "description": "Du hast Resistenz gegen die Schadensart, die mit deiner drakonischen Abstammung verbunden ist."
+  },
+  "Gnome Cunning": {
+    "name": "Gnomenlist",
+    "description": "Du hast einen Vorteil bei allen Intelligenz-, Weisheits- und Charisma-Rettungswürfen gegen Magie."
+  },
+  "Natural Illusionist": {
+    "name": "Natürlicher Illusionist",
+    "description": "Du kennst den Zaubertrick Kleine Illusion. Intelligenz ist dein Zauberattribut dafür."
+  },
+  "Speak with Small Beasts": {
+    "name": "Mit kleinen Tieren sprechen",
+    "description": "Durch Geräusche und Gesten kannst du kleinen oder noch kleineren Tieren einfache Ideen mitteilen. Waldgnome lieben Tiere und halten oft Eichhörnchen, Dachse, Kaninchen, Maulwürfe, Spechte und andere Kreaturen als geliebte Haustiere."
+  },
+  "Artificer's Lore": {
+    "name": "Tüftlerwissen",
+    "description": "Immer wenn du einen Intelligenzwurf (Geschichte) im Zusammenhang mit magischen Gegenständen, alchemistischen Objekten oder technischen Geräten ausführst, kannst du das Doppelte deines Übungsbonus addieren statt des Übungsbonus, den du normalerweise anwenden würdest."
+  },
+  "Tinker": {
+    "name": "Tüftler",
+    "description": "Du bist im Umgang mit Handwerkszeug (Tüftlerwerkzeug) geübt. Mit diesem Werkzeug kannst du 1 Stunde und Materialien im Wert von 10 GM aufwenden, um ein winziges Uhrwerk zu bauen (RK 5, 1 TP). Das Gerät funktioniert nach 24 Stunden nicht mehr, es sei denn, du verbringst 1 Stunde damit, es zu reparieren. Du kannst bis zu drei solcher Geräte gleichzeitig aktiv haben."
+  },
+  "Skill Versatility": {
+    "name": "Fertigkeitsvielfalt",
+    "description": "Du erhältst Übung in zwei Fertigkeiten deiner Wahl."
+  },
+  "Menacing": {
+    "name": "Bedrohlich",
+    "description": "Du erhältst Übung in der Fertigkeit Einschüchterung."
+  },
+  "Relentless Endurance": {
+    "name": "Unerbittliche Ausdauer",
+    "description": "Wenn deine Trefferpunkte auf 0 sinken, du aber nicht sofort getötet wirst, kannst du stattdessen auf 1 Trefferpunkt fallen. Du kannst dieses Merkmal erst wieder einsetzen, wenn du eine lange Rast beendet hast."
+  },
+  "Savage Attacks": {
+    "name": "Wilde Angriffe",
+    "description": "Wenn du mit einem Nahkampf-Waffenangriff einen kritischen Treffer erzielst, kannst du einen der Schadenswürfel der Waffe ein weiteres Mal werfen und ihn zum zusätzlichen Schaden des kritischen Treffers addieren."
+  },
+  "Hellish Resistance": {
+    "name": "Höllische Resistenz",
+    "description": "Du hast Resistenz gegen Feuerschaden."
+  },
+  "Infernal Legacy": {
+    "name": "Höllisches Erbe",
+    "description": "Du kennst den Zaubertrick Thaumaturgie. Wenn du die 3. Stufe erreichst, kannst du mit diesem Merkmal einmal den Zauber Höllischer Tadel als Zauber des 2. Grades wirken und erhältst die Fähigkeit dazu zurück, wenn du eine lange Rast beendest. Wenn du die 5. Stufe erreichst, kannst du mit diesem Merkmal einmal den Zauber Dunkelheit wirken und erhältst die Fähigkeit dazu zurück, wenn du eine lange Rast beendest. Charisma ist dein Zauberattribut für diese Zauber."
+  }
+}

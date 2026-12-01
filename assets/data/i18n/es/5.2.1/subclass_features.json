@@ -1,0 +1,1086 @@
+{
+  "Barbarian": {
+    "Path of the Berserker": {
+      "Frenzy": {
+        "name": "Frenesí",
+        "description": "Mientras estás en Furia, si usas Ataque Temerario, el primer objetivo al que impactes en tu turno con un ataque basado en Fuerza recibe daño adicional igual a tantos d6 como tu bonificador al daño de Furia. El tipo de daño es el del ataque."
+      },
+      "Mindless Rage": {
+        "name": "Furia Descerebrada",
+        "description": "Mientras estás en Furia, eres inmune a los estados Hechizado y Asustado. Entrar en Furia termina cualquiera de ellos en ti."
+      },
+      "Retaliation": {
+        "name": "Represalia",
+        "description": "Cuando una criatura a {{distance:5ft}} o menos te inflija daño, puedes usar tu Reacción para atacarla cuerpo a cuerpo con un arma o un Golpe sin Armas."
+      },
+      "Intimidating Presence": {
+        "name": "Presencia Intimidante",
+        "description": "Como Acción Adicional, criaturas elegidas por ti en una Emanación de {{distance:30ft}} realizan una salvación de Sabiduría (CD 8 + modificador de Fuerza + Bonificador por Competencia) o quedan Asustadas durante 1 minuto; repiten la salvación al final de cada turno. Una vez por Descanso Largo, o gasta un uso de Furia para recuperar este rasgo."
+      }
+    },
+    "Path of the Wild Heart": {
+      "Animal Speaker": {
+        "name": "Voz de los Animales",
+        "description": "Lanza Sentidos de la bestia y Hablar con los animales como rituales, usando Sabiduría."
+      },
+      "Rage of the Wilds": {
+        "name": "Furia Salvaje",
+        "description": "Elige Oso, Águila o Lobo cada vez que entres en Furia para obtener resistencia, movilidad o beneficios para los ataques de tus aliados."
+      },
+      "Aspect of the Wilds": {
+        "name": "Aspecto Salvaje",
+        "description": "Elige Búho, Pantera o Salmón tras un Descanso Largo para mejorar tu percepción, escalada o natación."
+      },
+      "Nature Speaker": {
+        "name": "Voz de la Naturaleza",
+        "description": "Lanza Comunión con la naturaleza como ritual, usando Sabiduría."
+      },
+      "Power of the Wilds": {
+        "name": "Poder Salvaje",
+        "description": "Elige Halcón, León o Carnero al entrar en Furia para volar, proteger o derribar enemigos."
+      }
+    },
+    "Path of the World Tree": {
+      "Vitality of the Tree": {
+        "name": "Vitalidad del Árbol",
+        "description": "Entrar en Furia concede Puntos de Golpe Temporales; durante la Furia, comparte vitalidad temporal con aliados cercanos."
+      },
+      "Branches of the Tree": {
+        "name": "Ramas del Árbol",
+        "description": "Mientras estés en Furia, usa una Reacción para teletransportar a una criatura cercana a tu lado y, posiblemente, detener su movimiento."
+      },
+      "Battering Roots": {
+        "name": "Raíces Demoledoras",
+        "description": "Las armas Cuerpo a Cuerpo Pesadas o Versátiles ganan alcance y pueden añadir las maestrías Empujar o Derribar."
+      },
+      "Travel Along the Tree": {
+        "name": "Viaje por el Árbol",
+        "description": "Teletranspórtate durante la Furia, con un viaje más largo que puede llevar a compañeros cercanos que estén dispuestos."
+      }
+    },
+    "Path of the Zealot": {
+      "Divine Fury": {
+        "name": "Furia Divina",
+        "description": "Mientras estés en Furia, tu primer impacto con un arma o Golpe sin Armas de cada turno causa daño Radiante o Necrótico adicional."
+      },
+      "Warrior of the Gods": {
+        "name": "Guerrero de los Dioses",
+        "description": "Gasta dados de curación con una Acción Adicional para recuperar Puntos de Golpe; recupera la reserva tras un Descanso Largo."
+      },
+      "Fanatical Focus": {
+        "name": "Concentración Fanática",
+        "description": "Una vez por Furia, repite una tirada de salvación fallida y añade tu bonificador de Daño de Furia."
+      },
+      "Zealous Presence": {
+        "name": "Presencia Fanática",
+        "description": "Una Acción Adicional concede a los aliados cercanos Ventaja en ataques y tiradas de salvación hasta tu siguiente turno."
+      },
+      "Rage of the Gods": {
+        "name": "Furia de los Dioses",
+        "description": "Potencia una Furia con vuelo y resistencias; gasta Furia para evitar que un aliado caiga."
+      }
+    }
+  },
+  "Bard": {
+    "College of Lore": {
+      "Bonus Proficiencies": {
+        "name": "Competencias Adicionales",
+        "description": "Obtén competencia en tres habilidades a tu elección."
+      },
+      "Cutting Words": {
+        "name": "Palabras Cortantes",
+        "description": "Cuando una criatura que puedas ver a {{distance:60ft}} o menos tire daño o supere una prueba de característica o tirada de ataque, usa tu Reacción y una Inspiración de Bardo. Resta una tirada de tu dado de Inspiración de Bardo al resultado, pudiendo convertir un éxito en fallo."
+      },
+      "Magical Discoveries": {
+        "name": "Descubrimientos Mágicos",
+        "description": "Elige dos trucos o conjuros de las listas de Clérigo, Druida o Mago, de niveles que puedas lanzar. Siempre están preparados. Cada vez que obtengas un nivel de Bardo, puedes sustituir uno por otro conjuro válido."
+      },
+      "Peerless Skill": {
+        "name": "Habilidad Insuperable",
+        "description": "Cuando falles una prueba de característica o tirada de ataque, gasta Inspiración de Bardo y añade su dado al d20; podrías tener éxito. Si aún fallas, no gastas ese uso de Inspiración de Bardo."
+      }
+    },
+    "College of Dance": {
+      "Dazzling Footwork": {
+        "name": "Pasos Deslumbrantes",
+        "description": "Obtén defensa sin armadura, beneficios de competencia relacionados con la danza y Golpes sin Armas potenciados por la Inspiración bárdica."
+      },
+      "Inspiring Movement": {
+        "name": "Movimiento Inspirador",
+        "description": "Gasta Inspiración bárdica con una Reacción para moverte junto con un aliado sin provocar Ataques de Oportunidad."
+      },
+      "Tandem Footwork": {
+        "name": "Pasos Coordinados",
+        "description": "Gasta Inspiración bárdica al tirar Iniciativa para mejorar la Iniciativa de los aliados cercanos."
+      },
+      "Leading Evasion": {
+        "name": "Evasión Compartida",
+        "description": "Las tiradas de salvación de Destreza exitosas evitan el daño; los compañeros cercanos pueden compartir esta protección."
+      }
+    },
+    "College of Glamour": {
+      "Beguiling Magic": {
+        "name": "Magia Cautivadora",
+        "description": "Los encantamientos y las ilusiones pueden Hechizar o Asustar a un testigo; aprendes Hechizar persona y Imagen múltiple."
+      },
+      "Mantle of Inspiration": {
+        "name": "Manto de Inspiración",
+        "description": "Gasta Inspiración bárdica para conceder Puntos de Golpe Temporales y permitir que los aliados se reposicionen."
+      },
+      "Mantle of Majesty": {
+        "name": "Manto de Majestad",
+        "description": "Lanza Orden imperiosa mediante un manto mágico; un espacio de nivel 3 o superior puede recuperar su uso."
+      },
+      "Unbreakable Majesty": {
+        "name": "Majestad Inquebrantable",
+        "description": "Manifiesta una majestad feérica que puede hacer que fallen los ataques contra ti."
+      }
+    },
+    "College of Valor": {
+      "Combat Inspiration": {
+        "name": "Inspiración en Combate",
+        "description": "Tu Inspiración bárdica puede mejorar el daño de las armas o la Clase de Armadura."
+      },
+      "Martial Training": {
+        "name": "Entrenamiento Marcial",
+        "description": "Obtén competencia con armas Marciales y entrenamiento con armaduras Medias y Escudos; las armas pueden servir como canalizadores mágicos."
+      },
+      "Extra Attack": {
+        "name": "Ataque Adicional",
+        "description": "Ataca dos veces; puedes sustituir un ataque por un truco cuyo tiempo de lanzamiento sea una acción."
+      },
+      "Battle Magic": {
+        "name": "Magia de Batalla",
+        "description": "Tras lanzar un conjuro cuyo tiempo de lanzamiento sea una acción, realiza un ataque con arma usando una Acción Adicional."
+      }
+    }
+  },
+  "Cleric": {
+    "Life Domain": {
+      "Disciple of Life": {
+        "name": "Discípulo de la Vida",
+        "description": "Cuando un conjuro que lanzas con un espacio restaura Puntos de Golpe, el objetivo recupera 2 + nivel del espacio Puntos de Golpe adicionales en el turno del lanzamiento."
+      },
+      "Life Domain Spells": {
+        "name": "Conjuros del Dominio de la Vida",
+        "description": "Siempre preparados: nivel 3 Auxilio, Bendición, Curar Heridas, Restablecimiento Menor; nivel 5 Palabra de Curación en Masa, Revivificar; nivel 7 Aura de Vida, Protección contra la Muerte; nivel 9 Restablecimiento Mayor, Curar Heridas en Masa."
+      },
+      "Preserve Life": {
+        "name": "Preservar la Vida",
+        "description": "Como acción Magia, gasta Canalizar Divinidad para restaurar un total de Puntos de Golpe igual a 5 veces tu nivel de Clérigo, repartido entre criaturas Malheridas a {{distance:30ft}} o menos (incluido tú). Así no puedes curar a ninguna por encima de la mitad de sus Puntos de Golpe máximos."
+      },
+      "Blessed Healer": {
+        "name": "Sanador Bendito",
+        "description": "Después de lanzar un conjuro con un espacio que restaure Puntos de Golpe a otra persona, recuperas 2 + nivel del espacio Puntos de Golpe."
+      },
+      "Supreme Healing": {
+        "name": "Curación Suprema",
+        "description": "Cuando un conjuro o Canalizar Divinidad tiraría dados para restaurar Puntos de Golpe, usa el resultado máximo de cada dado de curación."
+      }
+    },
+    "Light Domain": {
+      "Light Domain Spells": {
+        "name": "Conjuros del Dominio de la Luz",
+        "description": "Tus conjuros de dominio siempre están preparados."
+      },
+      "Warding Flare": {
+        "name": "Fulgor Protector",
+        "description": "Usa una Reacción para imponer Desventaja a un ataque contra una criatura cercana."
+      },
+      "Radiance of the Dawn": {
+        "name": "Resplandor del Alba",
+        "description": "Gasta Canalizar Divinidad para disipar la oscuridad mágica y causar daño Radiante a los enemigos cercanos."
+      },
+      "Improved Warding Flare": {
+        "name": "Fulgor Protector Mejorado",
+        "description": "Fulgor Protector también concede Puntos de Golpe Temporales y recupera sus usos en Descansos Cortos."
+      },
+      "Corona of Light": {
+        "name": "Corona de Luz",
+        "description": "Crea un aura radiante que debilita las tiradas de salvación contra tus efectos de Fuego, de daño Radiante y de Resplandor del Alba."
+      }
+    },
+    "Trickery Domain": {
+      "Trickery Domain Spells": {
+        "name": "Conjuros del Dominio del Engaño",
+        "description": "Tus conjuros de dominio siempre están preparados."
+      },
+      "Blessing of the Trickster": {
+        "name": "Bendición del Embaucador",
+        "description": "Concédete a ti o a otra criatura Ventaja en las pruebas de Sigilo hasta tu siguiente Descanso Largo."
+      },
+      "Invoke Duplicity": {
+        "name": "Invocar Duplicidad",
+        "description": "Gasta Canalizar Divinidad con una Acción Adicional para crear un duplicado sin Concentración."
+      },
+      "Trickster's Transposition": {
+        "name": "Transposición del Embaucador",
+        "description": "Intercambia tu posición con la de tu duplicado al crearlo o moverlo."
+      },
+      "Improved Duplicity": {
+        "name": "Duplicidad Mejorada",
+        "description": "El duplicado ayuda a los aliados a atacar a enemigos cercanos y puede restaurar Puntos de Golpe cuando desaparece."
+      }
+    },
+    "War Domain": {
+      "War Domain Spells": {
+        "name": "Conjuros del Dominio de la Guerra",
+        "description": "Tus conjuros de dominio siempre están preparados."
+      },
+      "War Priest": {
+        "name": "Sacerdote de Guerra",
+        "description": "Realiza un ataque con arma o un Golpe sin Armas con una Acción Adicional; recupera los usos en Descansos Cortos o Largos."
+      },
+      "Guided Strike": {
+        "name": "Impacto Guiado",
+        "description": "Gasta Canalizar Divinidad para añadir +10 a una tirada de ataque fallida."
+      },
+      "War God's Blessing": {
+        "name": "Bendición del Dios de la Guerra",
+        "description": "Gasta Canalizar Divinidad para lanzar Escudo de fe o Arma espiritual sin espacio de conjuro ni Concentración."
+      },
+      "Avatar of Battle": {
+        "name": "Avatar de la Batalla",
+        "description": "Obtén Resistencia al daño Contundente, Perforante y Cortante."
+      }
+    }
+  },
+  "Druid": {
+    "Circle of the Land": {
+      "Circle of the Land Spells": {
+        "name": "Conjuros del Círculo de la Tierra",
+        "description": "Después de cada Descanso Largo, elige tierra Árida, Polar, Templada o Tropical; sus conjuros de tu nivel o inferior están siempre preparados. Árida: nivel 3 Contorno Borroso, Manos Ardientes, Rayo de Fuego; 5 Bola de Fuego; 7 Marchitar; 9 Muro de Piedra. Polar: 3 Nube de Niebla, Inmovilizar Persona, Rayo de Escarcha; 5 Tormenta de Aguanieve; 7 Tormenta de Hielo; 9 Cono de Frío. Templada: 3 Paso Brumoso, Agarre Electrizante, Dormir; 5 Relámpago; 7 Libertad de Movimiento; 9 Paso Arbóreo. Tropical: 3 Salpicadura Ácida, Rayo de Debilidad, Telaraña; 5 Nube Apestosa; 7 Polimorfar; 9 Plaga de Insectos."
+      },
+      "Land's Aid": {
+        "name": "Ayuda de la Tierra",
+        "description": "Como acción Magia, gasta Forma Salvaje para crear una Esfera de {{distance:10ft}} de radio a {{distance:60ft}} o menos. Las criaturas elegidas allí realizan una salvación de Constitución y sufren 2d6 de daño Necrótico si fallan o la mitad si tienen éxito; una criatura allí recupera además 2d6 Puntos de Golpe. Ambos dados aumentan a 3d6 en el nivel 10 de Druida y a 4d6 en el 14."
+      },
+      "Natural Recovery": {
+        "name": "Recuperación Natural",
+        "description": "Una vez por Descanso Largo, lanza sin espacio un conjuro preparado del Círculo de nivel 1 o mayor. También una vez por Descanso Largo, al terminar un Descanso Corto, recupera espacios gastados cuyos niveles sumen hasta la mitad de tu nivel de Druida (redondeando hacia arriba); ninguno puede ser de nivel 6 o mayor."
+      },
+      "Nature's Ward": {
+        "name": "Protección de la Naturaleza",
+        "description": "Eres inmune al estado Envenenado y tienes Resistencia a un tipo de daño según tu tierra actual: Árida, Fuego; Polar, Frío; Templada, Rayo; Tropical, Veneno."
+      },
+      "Nature's Sanctuary": {
+        "name": "Santuario de la Naturaleza",
+        "description": "Como acción Magia, gasta Forma Salvaje para crear un Cubo de {{distance:15ft}} sobre el suelo a {{distance:120ft}} o menos durante 1 minuto; termina si quedas Incapacitado o mueres. Tú y los aliados dentro tenéis Cobertura Media; tus aliados también obtienen tu Resistencia de Protección de la Naturaleza. Como Acción Adicional, mueve el Cubo hasta {{distance:60ft}} a un punto del suelo a {{distance:120ft}} o menos."
+      }
+    },
+    "Circle of the Moon": {
+      "Circle Forms": {
+        "name": "Formas del Círculo",
+        "description": "Forma Salvaje permite un VD igual al nivel de Druida dividido entre tres, una Clase de Armadura mejorada y Puntos de Golpe Temporales iguales al triple de ese nivel."
+      },
+      "Circle of the Moon Spells": {
+        "name": "Conjuros del Círculo de la Luna",
+        "description": "Tus conjuros de círculo siempre están preparados y puedes lanzarlos en Forma Salvaje."
+      },
+      "Improved Circle Forms": {
+        "name": "Formas del Círculo Mejoradas",
+        "description": "Los ataques de Bestia pueden causar daño Radiante; puedes añadir tu modificador de Sabiduría a las tiradas de salvación de Constitución mientras estés transformado."
+      },
+      "Moonlight Step": {
+        "name": "Paso Lunar",
+        "description": "Teletranspórtate con una Acción Adicional y obtén Ventaja en tu siguiente ataque de este turno."
+      },
+      "Lunar Form": {
+        "name": "Forma Lunar",
+        "description": "Los ataques de Bestia causan daño Radiante adicional una vez por turno; Paso Lunar puede llevar a un compañero dispuesto."
+      }
+    },
+    "Circle of the Sea": {
+      "Circle of the Sea Spells": {
+        "name": "Conjuros del Círculo del Mar",
+        "description": "Tus conjuros de círculo siempre están preparados."
+      },
+      "Wrath of the Sea": {
+        "name": "Ira del Mar",
+        "description": "Gasta Forma Salvaje para crear un aura oceánica; una Acción Adicional puede dañar y empujar a una criatura cercana."
+      },
+      "Aquatic Affinity": {
+        "name": "Afinidad Acuática",
+        "description": "Obtén Velocidad de Nado y amplía el alcance de Ira del Mar."
+      },
+      "Stormborn": {
+        "name": "Nacido de la Tormenta",
+        "description": "Ira del Mar concede vuelo y Resistencia al daño de Frío, Relámpago y Trueno."
+      },
+      "Oceanic Gift": {
+        "name": "Don Oceánico",
+        "description": "Comparte Ira del Mar con una criatura dispuesta; gasta un uso adicional de Forma Salvaje para proteger a ambos."
+      }
+    },
+    "Circle of the Stars": {
+      "Star Map": {
+        "name": "Mapa Estelar",
+        "description": "Obtén un mapa estelar como canalizador, Orientación y Saeta guía, con un número limitado de lanzamientos gratuitos."
+      },
+      "Starry Form": {
+        "name": "Forma Estelar",
+        "description": "Gasta Forma Salvaje para adoptar la constelación del Arquero, Cáliz o Dragón, que mejora los ataques, la curación o la concentración."
+      },
+      "Cosmic Omen": {
+        "name": "Presagio Cósmico",
+        "description": "Tras un Descanso Largo, un presagio te permite usar Reacciones para mejorar las tiradas de los aliados o perjudicar las de los enemigos."
+      },
+      "Twinkling Constellations": {
+        "name": "Constelaciones Centelleantes",
+        "description": "Mejora los beneficios de tu constelación y cambia de constelación al inicio de cada turno."
+      },
+      "Full of Stars": {
+        "name": "Cuerpo Estelar",
+        "description": "Forma Estelar concede Resistencia al daño Contundente, Perforante y Cortante."
+      }
+    }
+  },
+  "Fighter": {
+    "Champion": {
+      "Improved Critical": {
+        "name": "Crítico Mejorado",
+        "description": "Tus tiradas de ataque con armas y Golpes sin Armas son impactos críticos si el d20 muestra 19 o 20."
+      },
+      "Remarkable Athlete": {
+        "name": "Atleta Extraordinario",
+        "description": "Tienes Ventaja en tiradas de Iniciativa y pruebas de Fuerza (Atletismo). Tras lograr un impacto crítico, puedes moverte hasta la mitad de tu Velocidad sin provocar ataques de oportunidad."
+      },
+      "Additional Fighting Style": {
+        "name": "Estilo de Combate Adicional",
+        "description": "Obtén otro talento de Estilo de Combate a tu elección."
+      },
+      "Heroic Warrior": {
+        "name": "Guerrero Heroico",
+        "description": "Durante el combate, si comienzas tu turno sin Inspiración Heroica, puedes dártela a ti mismo."
+      },
+      "Superior Critical": {
+        "name": "Crítico Superior",
+        "description": "Tus tiradas de ataque con armas y Golpes sin Armas son impactos críticos si el d20 muestra de 18 a 20."
+      },
+      "Survivor": {
+        "name": "Superviviente",
+        "description": "Tienes Ventaja en las salvaciones contra muerte; una tirada de 18 a 20 cuenta como un 20. Al comienzo de tu turno, si estás Malherido y tienes al menos 1 Punto de Golpe, recuperas 5 + modificador de Constitución Puntos de Golpe."
+      }
+    },
+    "Battle Master": {
+      "Combat Superiority": {
+        "name": "Superioridad en Combate",
+        "description": "Aprende maniobras alimentadas por Dados de Superioridad, que recuperas tras un Descanso Corto o Largo."
+      },
+      "Student of War": {
+        "name": "Estudiante de la Guerra",
+        "description": "Obtén competencia en una habilidad y con una Herramienta de Artesano."
+      },
+      "Know Your Enemy": {
+        "name": "Conoce a tu Enemigo",
+        "description": "Una Acción Adicional revela las Inmunidades, Resistencias y Vulnerabilidades al daño de una criatura."
+      },
+      "Improved Combat Superiority": {
+        "name": "Superioridad en Combate Mejorada",
+        "description": "Tus Dados de Superioridad pasan a ser d10."
+      },
+      "Relentless": {
+        "name": "Implacable",
+        "description": "Una vez por turno, usa un d8 para una maniobra en vez de gastar un Dado de Superioridad."
+      },
+      "Ultimate Combat Superiority": {
+        "name": "Superioridad en Combate Suprema",
+        "description": "Tus Dados de Superioridad pasan a ser d12."
+      }
+    },
+    "Eldritch Knight": {
+      "Spellcasting": {
+        "name": "Lanzamiento de Conjuros",
+        "description": "Prepara conjuros de Mago usando Inteligencia y la tabla de lanzamiento de conjuros de la subclase, sin restricciones de escuela."
+      },
+      "War Bond": {
+        "name": "Vínculo de Guerra",
+        "description": "Crea vínculos con armas para resistir los desarmes e invocar un arma vinculada."
+      },
+      "War Magic": {
+        "name": "Magia de Guerra",
+        "description": "Sustituye un ataque de la acción Atacar por un truco de Mago cuyo tiempo de lanzamiento sea una acción."
+      },
+      "Eldritch Strike": {
+        "name": "Golpe Arcano",
+        "description": "Un impacto con arma dificulta la siguiente tirada de salvación del objetivo contra tu magia."
+      },
+      "Arcane Charge": {
+        "name": "Carga Arcana",
+        "description": "Teletranspórtate al usar Oleada de acción."
+      },
+      "Improved War Magic": {
+        "name": "Magia de Guerra Mejorada",
+        "description": "Sustituye dos ataques por un conjuro de Mago de nivel 1 o 2 cuyo tiempo de lanzamiento sea una acción."
+      }
+    },
+    "Psi Warrior": {
+      "Psionic Power": {
+        "name": "Poder Psiónico",
+        "description": "Gasta Dados de Energía Psiónica en Campo Protector, Golpe Psiónico y Movimiento Telequinético."
+      },
+      "Telekinetic Adept": {
+        "name": "Adepto Telequinético",
+        "description": "Obtén Salto Psiónico y la capacidad de mover o derribar objetivos con Golpe Psiónico."
+      },
+      "Guarded Mind": {
+        "name": "Mente Protegida",
+        "description": "Obtén Resistencia al daño Psíquico y gasta energía psiónica para terminar las condiciones de Hechizado o Asustado."
+      },
+      "Bulwark of Force": {
+        "name": "Baluarte de Fuerza",
+        "description": "Protege a las criaturas cercanas con Cobertura Media."
+      },
+      "Telekinetic Master": {
+        "name": "Maestro Telequinético",
+        "description": "Lanza Telequinesis usando Inteligencia y combina su control con ataques con arma."
+      }
+    }
+  },
+  "Monk": {
+    "Warrior of the Open Hand": {
+      "Open Hand Technique": {
+        "name": "Técnica de la Mano Abierta",
+        "description": "Cuando impacte un ataque de Ráfaga de Golpes, elige: impedir ataques de oportunidad del objetivo hasta su siguiente turno; empujarlo hasta {{distance:15ft}} si falla una salvación de Fuerza; o Derribarlo si falla una salvación de Destreza."
+      },
+      "Wholeness of Body": {
+        "name": "Plenitud Corporal",
+        "description": "Como Acción Adicional, recupera Puntos de Golpe iguales a una tirada de dado de Artes Marciales + modificador de Sabiduría (mínimo 1). Usos iguales a tu modificador de Sabiduría (mínimo una vez) por Descanso Largo."
+      },
+      "Fleet Step": {
+        "name": "Paso Veloz",
+        "description": "Cuando realizas una Acción Adicional que no sea Paso del Viento, también puedes usar Paso del Viento inmediatamente después."
+      },
+      "Quivering Palm": {
+        "name": "Palma Temblorosa",
+        "description": "Al impactar un Golpe sin Armas, gasta 4 Puntos de Concentración para implantar vibraciones que duran tantos días como tu nivel de Monje. Usa una acción, o renuncia a un ataque de la acción Atacar, para terminarlas en el mismo plano; el objetivo hace una salvación de Constitución y sufre 10d12 de daño de Fuerza si falla o la mitad si tiene éxito. Solo puede haber un objetivo afectado a la vez."
+      }
+    },
+    "Warrior of Mercy": {
+      "Hand of Harm": {
+        "name": "Mano del Daño",
+        "description": "Gasta Puntos de enfoque para añadir daño Necrótico a un Golpe sin Armas una vez por turno."
+      },
+      "Hand of Healing": {
+        "name": "Mano de la Curación",
+        "description": "Gasta Puntos de enfoque para curar a una criatura que toques o sustituye un golpe de Ráfaga de Golpes por curación."
+      },
+      "Implements of Mercy": {
+        "name": "Instrumentos de la Misericordia",
+        "description": "Obtén competencia en Perspicacia, Medicina y con el Útil de Herborista."
+      },
+      "Physician's Touch": {
+        "name": "Toque del Médico",
+        "description": "Mano de la Curación elimina condiciones perjudiciales; Mano del Daño puede infligir la condición de Envenenado."
+      },
+      "Flurry of Healing and Harm": {
+        "name": "Ráfaga de Curación y Daño",
+        "description": "Ráfaga de Golpes puede proporcionar curación y daño adicionales sin los costes habituales en Puntos de enfoque de esas capacidades."
+      },
+      "Hand of Ultimate Mercy": {
+        "name": "Mano de la Misericordia Suprema",
+        "description": "Gasta 5 Puntos de enfoque para revivir a una criatura que lleve muerta menos de 24 horas; una vez por Descanso Largo."
+      }
+    },
+    "Warrior of Shadow": {
+      "Shadow Arts": {
+        "name": "Artes Sombrías",
+        "description": "Aprende Ilusión menor, obtén Visión en la Oscuridad y gasta Foco para lanzar y reposicionar Oscuridad, a través de la cual puedes ver."
+      },
+      "Shadow Step": {
+        "name": "Paso Sombrío",
+        "description": "Teletranspórtate entre zonas de Luz Tenue u Oscuridad y obtén Ventaja en tu siguiente ataque cuerpo a cuerpo."
+      },
+      "Improved Shadow Step": {
+        "name": "Paso Sombrío Mejorado",
+        "description": "Gasta Puntos de enfoque para ignorar la restricción de iluminación de Paso Sombrío y realizar un Golpe sin Armas tras teletransportarte."
+      },
+      "Cloak of Shadows": {
+        "name": "Manto de Sombras",
+        "description": "Gasta Puntos de enfoque para obtener invisibilidad, moverte a través de criaturas y usar Ráfaga de Golpes gratis mientras persistan las sombras."
+      }
+    },
+    "Warrior of the Elements": {
+      "Elemental Attunement": {
+        "name": "Sintonía Elemental",
+        "description": "Gasta Puntos de enfoque para ampliar el alcance de los Golpes sin Armas, cambiar su daño elemental y empujar o atraer objetivos."
+      },
+      "Manipulate Elements": {
+        "name": "Manipular Elementos",
+        "description": "Aprende Elementalismo, usando Sabiduría."
+      },
+      "Elemental Burst": {
+        "name": "Estallido Elemental",
+        "description": "Gasta Puntos de enfoque para dañar a criaturas en una Esfera elemental."
+      },
+      "Stride of the Elements": {
+        "name": "Paso de los Elementos",
+        "description": "Sintonía Elemental concede Velocidades de Vuelo y Nado."
+      },
+      "Elemental Epitome": {
+        "name": "Apogeo Elemental",
+        "description": "La sintonía concede Resistencia elemental, daño aumentado y movimiento que causa daño."
+      }
+    }
+  },
+  "Paladin": {
+    "Oath of Devotion": {
+      "Oath of Devotion Spells": {
+        "name": "Conjuros del Juramento de Devoción",
+        "description": "Siempre preparados: nivel 3 Protección contra el Bien y el Mal, Escudo de Fe; nivel 5 Auxilio, Zona de la Verdad; nivel 9 Faro de Esperanza, Disipar Magia; nivel 13 Libertad de Movimiento, Guardián de la Fe; nivel 17 Comunión, Golpe de Llama."
+      },
+      "Sacred Weapon": {
+        "name": "Arma Sagrada",
+        "description": "Al realizar la acción Atacar, gasta Canalizar Divinidad para potenciar un arma cuerpo a cuerpo que sostengas durante 10 minutos. Añade tu modificador de Carisma (mínimo +1) a sus tiradas de ataque; cada impacto puede causar su daño habitual o Radiante. Emite Luz Brillante {{distance:20ft}} y Luz Tenue otros {{distance:20ft}}; termina si dejas de llevarla."
+      },
+      "Aura of Devotion": {
+        "name": "Aura de Devoción",
+        "description": "Tú y tus aliados en tu Aura de Protección sois inmunes al estado Hechizado; este no afecta a un aliado ya Hechizado mientras esté en el aura."
+      },
+      "Smite of Protection": {
+        "name": "Castigo Protector",
+        "description": "Siempre que lances Castigo Divino, tú y los aliados en tu Aura de Protección obtenéis Cobertura Media hasta el inicio de tu siguiente turno."
+      },
+      "Holy Nimbus": {
+        "name": "Halo Sagrado",
+        "description": "Como Acción Adicional, potencia tu Aura de Protección durante 10 minutos. Tienes Ventaja en salvaciones impuestas por Infernales o No Muertos; enemigos que comiencen turno en el aura reciben daño Radiante igual a modificador de Carisma + Bonificador por Competencia; su Luz Brillante es luz solar. Una vez por Descanso Largo, o gasta un espacio de nivel 5 para recuperar el uso."
+      }
+    },
+    "Oath of Glory": {
+      "Oath of Glory Spells": {
+        "name": "Conjuros del Juramento de la Gloria",
+        "description": "Tus conjuros de juramento siempre están preparados."
+      },
+      "Inspiring Smite": {
+        "name": "Castigo Inspirador",
+        "description": "Tras Castigo divino, gasta Canalizar Divinidad para repartir Puntos de Golpe Temporales."
+      },
+      "Peerless Athlete": {
+        "name": "Atleta sin Igual",
+        "description": "Gasta Canalizar Divinidad para mejorar las pruebas atléticas, la capacidad de carga y los saltos durante una hora."
+      },
+      "Aura of Alacrity": {
+        "name": "Aura de Presteza",
+        "description": "Aumenta tu Velocidad y la de los aliados que estén en tu Aura de Protección."
+      },
+      "Glorious Defense": {
+        "name": "Defensa Gloriosa",
+        "description": "Usa una Reacción para proteger a un aliado cercano y, posiblemente, contraatacar."
+      },
+      "Living Legend": {
+        "name": "Leyenda Viviente",
+        "description": "Adopta una forma legendaria que mejora tus pruebas de Carisma, ataques y tiradas de salvación."
+      }
+    },
+    "Oath of the Ancients": {
+      "Oath of the Ancients Spells": {
+        "name": "Conjuros del Juramento de los Antiguos",
+        "description": "Tus conjuros de juramento siempre están preparados."
+      },
+      "Nature's Wrath": {
+        "name": "Ira de la Naturaleza",
+        "description": "Gasta Canalizar Divinidad para Apresar a los enemigos cercanos con enredaderas espectrales."
+      },
+      "Aura of Warding": {
+        "name": "Aura de Custodia",
+        "description": "Tu Aura de Protección concede Resistencia al daño Necrótico, Psíquico y Radiante."
+      },
+      "Undying Sentinel": {
+        "name": "Centinela Imperecedero",
+        "description": "Sobrevive al llegar a cero Puntos de Golpe con una curación considerable; resiste el envejecimiento."
+      },
+      "Elder Champion": {
+        "name": "Campeón Ancestral",
+        "description": "Adopta una forma primigenia con regeneración, lanzamiento de conjuros más rápido y magia más poderosa."
+      }
+    },
+    "Oath of Vengeance": {
+      "Oath of Vengeance Spells": {
+        "name": "Conjuros del Juramento de Venganza",
+        "description": "Tus conjuros de juramento siempre están preparados."
+      },
+      "Vow of Enmity": {
+        "name": "Voto de Enemistad",
+        "description": "Gasta Canalizar Divinidad durante un ataque para obtener Ventaja contra un enemigo; transfiere el voto tras derrotarlo."
+      },
+      "Relentless Avenger": {
+        "name": "Vengador Implacable",
+        "description": "Los impactos de Ataques de Oportunidad detienen al objetivo y te permiten moverte sin provocarlos."
+      },
+      "Soul of Vengeance": {
+        "name": "Alma de Venganza",
+        "description": "Usa una Reacción para responder a un ataque del enemigo de tu voto con un ataque cuerpo a cuerpo."
+      },
+      "Avenging Angel": {
+        "name": "Ángel Vengador",
+        "description": "Obtén vuelo y un aura aterradora; un espacio de conjuro de nivel 5 recupera esta transformación."
+      }
+    }
+  },
+  "Ranger": {
+    "Hunter": {
+      "Hunter's Lore": {
+        "name": "Conocimientos del Cazador",
+        "description": "Mientras una criatura esté marcada por tu Marca del Cazador, conoces sus Inmunidades, Resistencias o Vulnerabilidades al daño, si las tiene, y cuáles son."
+      },
+      "Hunter's Prey": {
+        "name": "Presa del Cazador",
+        "description": "Elige una opción; puedes cambiarla tras un Descanso Corto o Largo. Matador de Colosos: una vez por turno, un impacto con arma contra una criatura que haya perdido Puntos de Golpe inflige +1d8 de daño. Rompehordas: una vez en tu turno al atacar con arma, ataca a otra criatura a {{distance:5ft}} o menos del objetivo original, a tu alcance, a la que aún no hayas atacado ese turno."
+      },
+      "Defensive Tactics": {
+        "name": "Tácticas Defensivas",
+        "description": "Elige una opción; puedes cambiarla tras un Descanso Corto o Largo. Escapar de la Horda: los ataques de oportunidad contra ti tienen Desventaja. Defensa contra Ataques Múltiples: después de que una criatura te impacte, sus demás tiradas de ataque contra ti ese turno tienen Desventaja."
+      },
+      "Superior Hunter's Prey": {
+        "name": "Presa Superior del Cazador",
+        "description": "Una vez por turno, al dañar a una criatura marcada por Marca del Cazador, inflige el daño adicional del conjuro a otra criatura que puedas ver a {{distance:30ft}} o menos de la marcada."
+      },
+      "Superior Hunter's Defense": {
+        "name": "Defensa Superior del Cazador",
+        "description": "Al recibir daño, usa tu Reacción para obtener Resistencia a ese daño y a otros daños del mismo tipo hasta el fin del turno actual."
+      }
+    },
+    "Beast Master": {
+      "Primal Companion": {
+        "name": "Compañero Primigenio",
+        "description": "Invoca una Bestia de la Tierra, del Mar o del Cielo; dale órdenes con una Acción Adicional o un ataque."
+      },
+      "Exceptional Training": {
+        "name": "Entrenamiento Excepcional",
+        "description": "Tu compañero puede realizar acciones adicionales de movilidad y causar daño de Fuerza."
+      },
+      "Bestial Fury": {
+        "name": "Furia Bestial",
+        "description": "El compañero ataca dos veces y se beneficia del daño de tu Marca del cazador."
+      },
+      "Share Spells": {
+        "name": "Compartir Conjuros",
+        "description": "Los conjuros que lances sobre ti mismo también pueden afectar a tu compañero cercano."
+      }
+    },
+    "Fey Wanderer": {
+      "Dreadful Strikes": {
+        "name": "Golpes Terribles",
+        "description": "Los impactos con arma causan daño Psíquico adicional, una vez por objetivo en cada turno."
+      },
+      "Fey Wanderer Spells": {
+        "name": "Conjuros del Errante Feérico",
+        "description": "Tus conjuros feéricos siempre están preparados."
+      },
+      "Otherworldly Glamour": {
+        "name": "Glamur Sobrenatural",
+        "description": "Añade tu modificador de Sabiduría (mínimo +1) a las pruebas de Carisma y obtén competencia en una habilidad social."
+      },
+      "Beguiling Twist": {
+        "name": "Giro Cautivador",
+        "description": "Resiste el encantamiento y el miedo; redirige esos efectos cuando las criaturas cercanas los resistan."
+      },
+      "Fey Reinforcements": {
+        "name": "Refuerzos Feéricos",
+        "description": "Aprende Invocar Feérico, con un lanzamiento gratuito y la opción de eliminar su Concentración."
+      },
+      "Misty Wanderer": {
+        "name": "Errante Brumoso",
+        "description": "Lanza Paso brumoso gratis un número limitado de veces y lleva a un compañero cercano."
+      }
+    },
+    "Gloom Stalker": {
+      "Dread Ambusher": {
+        "name": "Emboscador Terrible",
+        "description": "Mejora la Iniciativa y tu movimiento inicial; Golpe Terrible causa daño Psíquico adicional un número limitado de veces."
+      },
+      "Gloom Stalker Spells": {
+        "name": "Conjuros del Acechador de las Sombras",
+        "description": "Tus conjuros sombríos siempre están preparados."
+      },
+      "Umbral Sight": {
+        "name": "Visión Umbría",
+        "description": "Obtén Visión en la Oscuridad y ocúltate de las criaturas que dependan de ella para verte en la oscuridad."
+      },
+      "Iron Mind": {
+        "name": "Mente de Hierro",
+        "description": "Obtén competencia en tiradas de salvación de Sabiduría, o en otra salvación válida si ya tienes esa competencia."
+      },
+      "Stalker's Flurry": {
+        "name": "Ráfaga del Acechador",
+        "description": "Golpe Terrible puede desencadenar un ataque adicional o asustar a los enemigos cercanos."
+      },
+      "Shadowy Dodge": {
+        "name": "Esquiva Sombría",
+        "description": "Usa una Reacción para dificultar un ataque contra ti y teletransportarte."
+      }
+    }
+  },
+  "Rogue": {
+    "Thief": {
+      "Fast Hands": {
+        "name": "Manos Rápidas",
+        "description": "Como Acción Adicional, haz una prueba de Destreza (Juego de Manos) para abrir cerraduras o desarmar trampas con Herramientas de Ladrón, o robar un bolsillo; realiza la acción Utilizar; o realiza la acción Magia para usar un objeto mágico que la requiera."
+      },
+      "Second-Story Work": {
+        "name": "Trabajo en las Alturas",
+        "description": "Tu Velocidad Trepando es igual a tu Velocidad y puedes usar Destreza en vez de Fuerza para determinar la distancia de salto."
+      },
+      "Supreme Sneak": {
+        "name": "Sigilo Supremo",
+        "description": "Obtén Ataque Sigiloso como opción de Golpe Astuto (coste 1d6). Al atacar siendo Invisible por Esconderte, conservas esa condición si acabas el turno tras Cobertura de Tres Cuartos o Total."
+      },
+      "Use Magic Device": {
+        "name": "Usar Objetos Mágicos",
+        "description": "Puedes sintonizarte con cuatro objetos mágicos. Al gastar cargas de un objeto, tira 1d6; con un 6 no se gastan. Puedes usar cualquier Pergamino de Conjuro con Inteligencia como característica mágica; para un conjuro superior a nivel 1, antes supera Inteligencia (Arcanos) (CD 10 + nivel del conjuro) o el pergamino se desintegra."
+      },
+      "Thief's Reflexes": {
+        "name": "Reflejos de Ladrón",
+        "description": "Realiza dos turnos en la primera ronda del combate: uno en tu Iniciativa normal y otro en tu Iniciativa menos 10."
+      }
+    },
+    "Arcane Trickster": {
+      "Spellcasting": {
+        "name": "Lanzamiento de Conjuros",
+        "description": "Prepara conjuros de Mago usando Inteligencia; aprende Mano de mago y otros trucos."
+      },
+      "Mage Hand Legerdemain": {
+        "name": "Prestidigitación con Mano de Mago",
+        "description": "Tu Mano de mago invisible puede realizar tareas delicadas y controlarse con Acción Astuta."
+      },
+      "Magical Ambush": {
+        "name": "Emboscada Mágica",
+        "description": "Lanzar un conjuro mientras estás escondido puede imponer Desventaja a las tiradas de salvación de los enemigos contra él."
+      },
+      "Versatile Trickster": {
+        "name": "Embaucador Versátil",
+        "description": "La opción Derribar de Golpe Astuto puede afectar a otra criatura cercana a Mano de mago."
+      },
+      "Spell Thief": {
+        "name": "Ladrón de Conjuros",
+        "description": "Usa una Reacción para robar un conjuro enemigo válido tras resistirlo."
+      }
+    },
+    "Assassin": {
+      "Assassinate": {
+        "name": "Asesinar",
+        "description": "Obtén Ventaja en Iniciativa, beneficios de ataque en la primera ronda y daño adicional de Ataque Furtivo igual al nivel de Pícaro."
+      },
+      "Assassin's Tools": {
+        "name": "Herramientas del Asesino",
+        "description": "Obtén competencia con el Útil de Disfraz y el Útil de Envenenador."
+      },
+      "Infiltration Expertise": {
+        "name": "Experto en Infiltración",
+        "description": "Mejora tu capacidad de suplantar a otras personas y conserva tu movimiento tras usar Puntería firme."
+      },
+      "Envenom Weapons": {
+        "name": "Envenenar Armas",
+        "description": "La opción Veneno de Golpe Astuto causa daño de Veneno adicional e ignora la Resistencia al Veneno."
+      },
+      "Death Strike": {
+        "name": "Golpe Mortal",
+        "description": "Los Ataques Furtivos de la primera ronda pueden causar el doble de daño si el objetivo falla una tirada de salvación de Constitución."
+      }
+    },
+    "Soulknife": {
+      "Psionic Power": {
+        "name": "Poder Psiónico",
+        "description": "Usa Dados de Energía Psiónica para mejorar pruebas fallidas en las que tengas competencia y establecer comunicación telepática."
+      },
+      "Psychic Blades": {
+        "name": "Hojas Psíquicas",
+        "description": "Crea hojas Psíquicas con la maestría Acosar; úsalas para atacar, incluidos los Ataques de Oportunidad."
+      },
+      "Soul Blades": {
+        "name": "Hojas del Alma",
+        "description": "Usa energía psiónica para guiar ataques fallidos con tus hojas o teletransportarte."
+      },
+      "Psychic Veil": {
+        "name": "Velo Psíquico",
+        "description": "Vuélvete Invisible; el efecto termina cuando dañes a una criatura o fuerces una tirada de salvación."
+      },
+      "Rend Mind": {
+        "name": "Desgarrar la Mente",
+        "description": "Un Ataque Furtivo con una Hoja Psíquica puede Aturdir a un objetivo."
+      }
+    }
+  },
+  "Sorcerer": {
+    "Draconic Sorcery": {
+      "Draconic Resilience": {
+        "name": "Resistencia Dracónica",
+        "description": "Tu máximo de Puntos de Golpe aumenta en 3 al nivel 3 de Hechicero y en 1 en cada nivel posterior de Hechicero. Sin armadura, tu Clase de Armadura base es 10 + modificador de Destreza + modificador de Carisma."
+      },
+      "Draconic Spells": {
+        "name": "Conjuros Dracónicos",
+        "description": "Siempre preparados: nivel 3 Alterar el Propio Aspecto, Orbe Cromático, Orden Imperiosa, Aliento de Dragón; nivel 5 Miedo, Volar; nivel 7 Ojo Arcano, Hechizar Monstruo; nivel 9 Saber Legendario, Invocar Dragón."
+      },
+      "Elemental Affinity": {
+        "name": "Afinidad Elemental",
+        "description": "Elige Ácido, Frío, Fuego, Rayo o Veneno. Tienes Resistencia a ese daño y puedes añadir tu modificador de Carisma a una tirada de daño de un conjuro que inflija ese tipo."
+      },
+      "Dragon Wings": {
+        "name": "Alas de Dragón",
+        "description": "Como Acción Adicional, obtén alas y Velocidad Volando de {{distance:60ft}} durante 1 hora o hasta que las disipes. Una vez por Descanso Largo, o gasta 3 Puntos de Hechicería para recuperar el uso."
+      },
+      "Dragon Companion": {
+        "name": "Compañero Dragón",
+        "description": "Lanza Invocar Dragón sin su componente Material y una vez sin espacio por Descanso Largo. Al lanzarlo, puedes eliminar el requisito de Concentración; ese lanzamiento dura 1 minuto."
+      }
+    },
+    "Aberrant Sorcery": {
+      "Psionic Spells": {
+        "name": "Conjuros Psiónicos",
+        "description": "Tus conjuros psiónicos siempre están preparados."
+      },
+      "Telepathic Speech": {
+        "name": "Habla Telepática",
+        "description": "Crea una conexión telepática temporal y bidireccional con otra criatura."
+      },
+      "Psionic Sorcery": {
+        "name": "Hechicería Psiónica",
+        "description": "Lanza conjuros psiónicos con Puntos de Hechicería en lugar de espacios y prescinde de la mayoría de los componentes."
+      },
+      "Psychic Defenses": {
+        "name": "Defensas Psíquicas",
+        "description": "Obtén Resistencia al daño Psíquico y Ventaja contra las condiciones de Hechizado y Asustado."
+      },
+      "Revelation in Flesh": {
+        "name": "Revelación de la Carne",
+        "description": "Gasta Puntos de Hechicería para obtener sentidos sobrenaturales, vuelo, natación o un cuerpo amorfo."
+      },
+      "Warping Implosion": {
+        "name": "Implosión Deformante",
+        "description": "Teletranspórtate y arrastra a las criaturas cercanas hacia tu posición anterior, causando daño de Fuerza."
+      }
+    },
+    "Clockwork Sorcery": {
+      "Clockwork Spells": {
+        "name": "Conjuros Mecánicos",
+        "description": "Tus conjuros mecánicos siempre están preparados."
+      },
+      "Restore Balance": {
+        "name": "Restaurar el Equilibrio",
+        "description": "Usa una Reacción para anular la Ventaja o Desventaja en una tirada de d20 de una criatura cercana."
+      },
+      "Bastion of Law": {
+        "name": "Bastión de la Ley",
+        "description": "Gasta Puntos de Hechicería para conceder dados protectores que reducen el daño."
+      },
+      "Trance of Order": {
+        "name": "Trance del Orden",
+        "description": "Entra en un estado que neutraliza la Ventaja enemiga y trata tus tiradas bajas de d20 como 10."
+      },
+      "Clockwork Cavalcade": {
+        "name": "Cortejo Mecánico",
+        "description": "Invoca espíritus que curan, reparan objetos y terminan conjuros válidos."
+      }
+    },
+    "Wild Magic Sorcery": {
+      "Wild Magic Surge": {
+        "name": "Oleada de Magia Salvaje",
+        "description": "Tus conjuros pueden provocar una tirada en la tabla de Oleada de Magia Salvaje."
+      },
+      "Tides of Chaos": {
+        "name": "Mareas del Caos",
+        "description": "Obtén Ventaja en una Prueba de d20; un conjuro posterior provoca una oleada y recupera este beneficio."
+      },
+      "Bend Luck": {
+        "name": "Alterar la Suerte",
+        "description": "Gasta 1 Punto de Hechicería con una Reacción para sumar o restar 1d4 a una tirada de d20 de otra criatura."
+      },
+      "Controlled Chaos": {
+        "name": "Caos Controlado",
+        "description": "Tira dos veces para una Oleada de Magia Salvaje y elige el resultado."
+      },
+      "Tamed Surge": {
+        "name": "Oleada Domada",
+        "description": "Una vez por Descanso Largo, elige un resultado válido de Oleada de Magia Salvaje en vez de tirar."
+      }
+    }
+  },
+  "Warlock": {
+    "Fiend Patron": {
+      "Dark One's Blessing": {
+        "name": "Bendición del Oscuro",
+        "description": "Al reducir a un enemigo a 0 Puntos de Golpe, obtienes Puntos de Golpe Temporales iguales a tu modificador de Carisma + nivel de Brujo (mínimo 1). También los obtienes si otra persona reduce a 0 Puntos de Golpe a un enemigo a {{distance:10ft}} o menos de ti."
+      },
+      "Fiend Spells": {
+        "name": "Conjuros del Infernal",
+        "description": "Siempre preparados: nivel 3 Manos Ardientes, Orden Imperiosa, Rayo Abrasador, Sugestión; nivel 5 Bola de Fuego, Nube Apestosa; nivel 7 Escudo de Fuego, Muro de Fuego; nivel 9 Geas, Plaga de Insectos."
+      },
+      "Dark One's Own Luck": {
+        "name": "Suerte del Oscuro",
+        "description": "Tras ver una prueba de característica o salvación, pero antes de sus efectos, añade 1d10 a la tirada. Usos iguales a tu modificador de Carisma (mínimo uno) por Descanso Largo, máximo una vez por tirada."
+      },
+      "Fiendish Resilience": {
+        "name": "Resistencia Infernal",
+        "description": "Tras un Descanso Corto o Largo, elige cualquier tipo de daño salvo Fuerza. Tienes Resistencia a él hasta que elijas otro tipo con este rasgo."
+      },
+      "Hurl Through Hell": {
+        "name": "Arrojar al Infierno",
+        "description": "Una vez por turno después de impactar a una criatura con una tirada de ataque, esta hace una salvación de Carisma contra tu CD de salvación de conjuros. Si falla, desaparece, queda Incapacitada hasta el final de tu siguiente turno y vuelve a su espacio anterior o al libre más cercano; si no es Infernal, sufre 8d10 de daño Psíquico. Una vez por Descanso Largo, o gasta un espacio de Magia del Pacto para recuperar el uso."
+      }
+    },
+    "Archfey Patron": {
+      "Archfey Spells": {
+        "name": "Conjuros de la Archihada",
+        "description": "Tus conjuros de patrón siempre están preparados."
+      },
+      "Steps of the Fey": {
+        "name": "Pasos Feéricos",
+        "description": "Obtén lanzamientos gratuitos de Paso brumoso y efectos adicionales al teletransportarte."
+      },
+      "Misty Escape": {
+        "name": "Escape Brumoso",
+        "description": "Lanza Paso brumoso como Reacción al recibir daño, con efectos adicionales de teletransporte."
+      },
+      "Beguiling Defenses": {
+        "name": "Defensas Cautivadoras",
+        "description": "Vuélvete inmune a la condición de Hechizado; reduce el daño recibido y, posiblemente, redirígelo."
+      },
+      "Bewitching Magic": {
+        "name": "Magia Hechizante",
+        "description": "Lanzar un conjuro de Encantamiento o Ilusión cuyo tiempo de lanzamiento sea una acción puede incluir un Paso brumoso gratuito."
+      }
+    },
+    "Celestial Patron": {
+      "Celestial Spells": {
+        "name": "Conjuros Celestiales",
+        "description": "Tus conjuros de patrón y trucos adicionales siempre están preparados."
+      },
+      "Healing Light": {
+        "name": "Luz Curativa",
+        "description": "Gasta dados de una reserva de d6 con una Acción Adicional para curar a una criatura cercana."
+      },
+      "Radiant Soul": {
+        "name": "Alma Radiante",
+        "description": "Obtén Resistencia al daño Radiante. Una vez por turno, cuando un conjuro tuyo cause daño de Fuego o Radiante, puedes añadir tu modificador de Carisma al daño contra un único objetivo."
+      },
+      "Celestial Resilience": {
+        "name": "Resistencia Celestial",
+        "description": "Astucia Mágica y los descansos os conceden Puntos de Golpe Temporales a ti y a tus compañeros."
+      },
+      "Searing Vengeance": {
+        "name": "Venganza Abrasadora",
+        "description": "Cuando tú o un aliado estéis a punto de realizar una tirada de salvación contra muerte, salva a esa criatura con curación y una explosión radiante."
+      }
+    },
+    "Great Old One Patron": {
+      "Great Old One Spells": {
+        "name": "Conjuros del Primigenio",
+        "description": "Tus conjuros de patrón siempre están preparados."
+      },
+      "Awakened Mind": {
+        "name": "Mente Despierta",
+        "description": "Crea una conexión telepática bidireccional."
+      },
+      "Psychic Spells": {
+        "name": "Conjuros Psíquicos",
+        "description": "Cambia el daño de los conjuros a Psíquico y lanza conjuros de Brujo de Encantamiento o Ilusión sin componentes Verbales ni Somáticos."
+      },
+      "Clairvoyant Combatant": {
+        "name": "Combatiente Clarividente",
+        "description": "Usa Mente Despierta para prever los ataques de una criatura y mejorar tus propios ataques contra ella."
+      },
+      "Eldritch Hex": {
+        "name": "Maleficio Arcano",
+        "description": "Maleficio también dificulta las tiradas de salvación de la característica elegida."
+      },
+      "Thought Shield": {
+        "name": "Escudo de Pensamientos",
+        "description": "Obtén Resistencia al daño Psíquico, protege tus pensamientos y refleja daño Psíquico."
+      },
+      "Create Thrall": {
+        "name": "Crear Siervo",
+        "description": "Potencia Invocar Aberración con requisitos de Concentración reducidos, vitalidad temporal y sinergia con Maleficio."
+      }
+    }
+  },
+  "Wizard": {
+    "Evoker": {
+      "Evocation Savant": {
+        "name": "Erudito en Evocación",
+        "description": "Añade gratis a tu libro de conjuros dos conjuros de Evocación de Mago de nivel 1 o 2. Cada vez que accedas a un nuevo nivel de espacio en esta clase, añade gratis un conjuro de Evocación de Mago de un nivel que puedas lanzar."
+      },
+      "Potent Cantrip": {
+        "name": "Truco Potente",
+        "description": "Cuando tu truco dañino falle su tirada de ataque o el objetivo supere su salvación, aún sufre la mitad del daño del truco, pero ninguno de sus otros efectos."
+      },
+      "Sculpt Spells": {
+        "name": "Esculpir Conjuros",
+        "description": "Al lanzar un conjuro de Evocación que afecte a criaturas que puedas ver, elige hasta 1 + nivel del conjuro de ellas. Superan automáticamente sus salvaciones y no sufren daño si superar la salvación normalmente lo reduciría a la mitad."
+      },
+      "Empowered Evocation": {
+        "name": "Evocación Potenciada",
+        "description": "Añade tu modificador de Inteligencia a una tirada de daño de un conjuro de Evocación de Mago que lances."
+      },
+      "Overchannel": {
+        "name": "Canalizar Poder",
+        "description": "Al lanzar un conjuro dañino de Mago usando un espacio de nivel 1 a 5, maximiza su daño en el turno de lanzamiento. El primer uso tras un Descanso Largo es seguro; los siguientes te infligen 2d12 de daño Necrótico por nivel de espacio, aumentando 1d12 por nivel de espacio por cada uso adicional antes del siguiente Descanso Largo. Este daño ignora Resistencia e Inmunidad."
+      }
+    },
+    "Abjurer": {
+      "Abjuration Savant": {
+        "name": "Experto en Abjuración",
+        "description": "Añade conjuros de Abjuración gratis a tu libro de conjuros ahora y al desbloquear nuevos niveles de conjuro."
+      },
+      "Arcane Ward": {
+        "name": "Protección Arcana",
+        "description": "Los conjuros de Abjuración crean una protección; los espacios de conjuro pueden restaurarla directamente."
+      },
+      "Projected Ward": {
+        "name": "Protección Proyectada",
+        "description": "Usa una Reacción para que tu protección absorba el daño que reciba una criatura cercana."
+      },
+      "Spell Breaker": {
+        "name": "Rompeconjuros",
+        "description": "Contrahechizo y Disipar magia siempre están preparados; los lanzamientos fallidos conservan los espacios y Disipar magia puede usar una Acción Adicional."
+      },
+      "Spell Resistance": {
+        "name": "Resistencia a Conjuros",
+        "description": "Obtén Ventaja en las tiradas de salvación contra conjuros y Resistencia al daño de conjuros."
+      }
+    },
+    "Diviner": {
+      "Divination Savant": {
+        "name": "Experto en Adivinación",
+        "description": "Añade conjuros de Adivinación gratis a tu libro de conjuros ahora y al desbloquear nuevos niveles de conjuro."
+      },
+      "Portent": {
+        "name": "Presagio",
+        "description": "Registra dos tiradas de d20 tras un Descanso Largo y úsalas para sustituir Pruebas de d20 válidas."
+      },
+      "Expert Divination": {
+        "name": "Adivinación Experta",
+        "description": "Lanzar un conjuro de Adivinación con un espacio recupera un espacio de conjuro de nivel inferior."
+      },
+      "The Third Eye": {
+        "name": "Tercer Ojo",
+        "description": "Una Acción Adicional concede una opción de visión sobrenatural, como Visión en la Oscuridad mejorada o Ver lo invisible."
+      },
+      "Greater Portent": {
+        "name": "Presagio Mayor",
+        "description": "Registra tres tiradas de Presagio en vez de dos."
+      }
+    },
+    "Illusionist": {
+      "Illusion Savant": {
+        "name": "Experto en Ilusión",
+        "description": "Añade conjuros de Ilusión gratis a tu libro de conjuros ahora y al desbloquear nuevos niveles de conjuro."
+      },
+      "Improved Illusions": {
+        "name": "Ilusiones Mejoradas",
+        "description": "Mejora Ilusión menor, prescinde de los componentes Verbales de Ilusión y mejora el alcance de los conjuros válidos."
+      },
+      "Phantasmal Creatures": {
+        "name": "Criaturas Fantasmales",
+        "description": "Aprende Invocar Bestia y Invocar Feérico, incluidos lanzamientos gratuitos basados en ilusiones, con criaturas modificadas."
+      },
+      "Illusory Self": {
+        "name": "Yo Ilusorio",
+        "description": "Usa una Reacción para hacer que falle el impacto que la desencadenó; un espacio de nivel 2 o superior recupera este rasgo."
+      },
+      "Illusory Reality": {
+        "name": "Realidad Ilusoria",
+        "description": "Haz real temporalmente un objeto no mágico de una ilusión, sin causar daño directo."
+      }
+    }
+  }
+}

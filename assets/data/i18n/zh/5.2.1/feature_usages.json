@@ -1,0 +1,343 @@
+{
+  "resources": {
+    "2024_rage": {
+      "name": "狂暴"
+    },
+    "2024_persistent_rage_recovery": {
+      "name": "持续狂暴恢复"
+    },
+    "2024_bardic_inspiration": {
+      "name": "吟游激励"
+    },
+    "2024_cleric_channel_divinity": {
+      "name": "引导神力"
+    },
+    "2024_divine_intervention": {
+      "name": "神圣干预"
+    },
+    "2024_wild_shape": {
+      "name": "荒野形态"
+    },
+    "2024_wild_resurgence": {
+      "name": "野性复苏法术位"
+    },
+    "2024_archdruid": {
+      "name": "大德鲁伊法术位"
+    },
+    "2024_second_wind": {
+      "name": "回气"
+    },
+    "2024_action_surge": {
+      "name": "动作如潮"
+    },
+    "2024_indomitable": {
+      "name": "不屈"
+    },
+    "2024_focus_points": {
+      "name": "专注点"
+    },
+    "2024_uncanny_metabolism": {
+      "name": "超常代谢"
+    },
+    "2024_lay_on_hands": {
+      "name": "圣疗"
+    },
+    "2024_paladin_channel_divinity": {
+      "name": "引导神力"
+    },
+    "2024_paladins_smite": {
+      "name": "至圣斩（免费施法）"
+    },
+    "2024_faithful_steed": {
+      "name": "寻找坐骑（免费施法）"
+    },
+    "2024_hunters_mark": {
+      "name": "猎人印记（免费施法次数）"
+    },
+    "2024_tireless": {
+      "name": "不知疲倦"
+    },
+    "2024_natures_veil": {
+      "name": "自然帷幕"
+    },
+    "2024_stroke_of_luck": {
+      "name": "幸运一击"
+    },
+    "2024_innate_sorcery": {
+      "name": "天赋巫术"
+    },
+    "2024_sorcery_points": {
+      "name": "术法点"
+    },
+    "2024_sorcerous_restoration": {
+      "name": "巫术恢复"
+    },
+    "2024_magical_cunning": {
+      "name": "魔法巧思"
+    },
+    "2024_contact_patron": {
+      "name": "联络宗主（免费施法）"
+    },
+    "2024_mystic_arcanum_6": {
+      "name": "玄奥秘法（6级）"
+    },
+    "2024_mystic_arcanum_7": {
+      "name": "玄奥秘法（7级）"
+    },
+    "2024_mystic_arcanum_8": {
+      "name": "玄奥秘法（8级）"
+    },
+    "2024_mystic_arcanum_9": {
+      "name": "玄奥秘法（9级）"
+    },
+    "2024_gift_of_the_depths": {
+      "name": "水下呼吸（免费施法）"
+    },
+    "2024_gift_of_the_protectors": {
+      "name": "守护者之礼"
+    },
+    "2024_arcane_recovery": {
+      "name": "奥术恢复"
+    },
+    "2024_signature_spell_1": {
+      "name": "招牌法术1（免费施法）"
+    },
+    "2024_signature_spell_2": {
+      "name": "招牌法术2（免费施法）"
+    },
+    "2024_natural_recovery_cast": {
+      "name": "德鲁伊结社法术（免费施法）"
+    },
+    "2024_natural_recovery_slots": {
+      "name": "自然恢复（法术位）"
+    },
+    "2024_wholeness_of_body": {
+      "name": "身心完满"
+    },
+    "2024_intimidating_presence": {
+      "name": "威吓气场（免费使用）"
+    },
+    "2024_holy_nimbus": {
+      "name": "神圣光环（免费使用）"
+    },
+    "2024_dragon_wings": {
+      "name": "龙翼（免费使用）"
+    },
+    "2024_dragon_companion": {
+      "name": "龙之伙伴（免费施法）"
+    },
+    "2024_dark_ones_own_luck": {
+      "name": "黑暗者的幸运"
+    },
+    "2024_hurl_through_hell": {
+      "name": "掷入地狱（免费使用）"
+    },
+    "2024_safe_overchannel": {
+      "name": "超限引导（安全使用）"
+    },
+    "2024_magic_initiate_spell": {
+      "name": "魔法学徒法术（免费施法）"
+    },
+    "2024_dragonborn_breath_weapon": {
+      "name": "吐息武器"
+    },
+    "2024_draconic_flight": {
+      "name": "龙裔飞行"
+    },
+    "2024_stonecunning": {
+      "name": "石之巧识"
+    },
+    "2024_forest_gnome_speak_with_animals": {
+      "name": "动物交谈"
+    },
+    "2024_giant_ancestry": {
+      "name": "巨人血统"
+    },
+    "2024_large_form": {
+      "name": "巨大形态"
+    },
+    "2024_adrenaline_rush": {
+      "name": "肾上腺素冲刺"
+    },
+    "2024_relentless_endurance": {
+      "name": "坚韧不屈"
+    },
+    "2024_boon_of_fate": {
+      "name": "命运赐福"
+    },
+    "2024_elven_lineage_3": {
+      "name": "精灵血统（角色3级获得的法术）"
+    },
+    "2024_elven_lineage_5": {
+      "name": "精灵血统（角色5级获得的法术）"
+    },
+    "2024_fiendish_legacy_3": {
+      "name": "邪魔遗产（角色3级获得的法术）"
+    },
+    "2024_fiendish_legacy_5": {
+      "name": "邪魔遗产（角色5级获得的法术）"
+    },
+    "2024_lucky": {
+      "name": "幸运点"
+    },
+    "2024_healing_hands": {
+      "name": "治愈之手"
+    },
+    "2024_celestial_revelation": {
+      "name": "天界启示"
+    },
+    "2024_beguiling_magic": {
+      "name": "蛊惑魔法"
+    },
+    "2024_mantle_of_majesty": {
+      "name": "威严披风"
+    },
+    "2024_unbreakable_majesty": {
+      "name": "不屈威严"
+    },
+    "2024_warding_flare": {
+      "name": "守护闪光"
+    },
+    "2024_war_priest": {
+      "name": "战争祭司"
+    },
+    "2024_moonlight_step": {
+      "name": "月光步"
+    },
+    "2024_star_map": {
+      "name": "星图"
+    },
+    "2024_cosmic_omen": {
+      "name": "宇宙征兆"
+    },
+    "2024_superiority_dice": {
+      "name": "卓越战技"
+    },
+    "2024_know_your_enemy": {
+      "name": "知己知彼"
+    },
+    "2024_psi_warrior_psionic_dice": {
+      "name": "灵能力量"
+    },
+    "2024_soulknife_psionic_dice": {
+      "name": "灵能力量"
+    },
+    "2024_psi_powered_leap": {
+      "name": "念力行家"
+    },
+    "2024_bulwark_of_force": {
+      "name": "力场壁垒"
+    },
+    "2024_telekinetic_master": {
+      "name": "念力大师"
+    },
+    "2024_flurry_of_healing_and_harm": {
+      "name": "治疗与伤害连击"
+    },
+    "2024_hand_of_ultimate_mercy": {
+      "name": "至高慈悲之手"
+    },
+    "2024_living_legend": {
+      "name": "活传奇"
+    },
+    "2024_elder_champion": {
+      "name": "远古勇士"
+    },
+    "2024_avenging_angel": {
+      "name": "复仇天使"
+    },
+    "2024_glorious_defense": {
+      "name": "荣耀防御"
+    },
+    "2024_fey_reinforcements": {
+      "name": "妖精援军"
+    },
+    "2024_misty_wanderer": {
+      "name": "迷踪漫游"
+    },
+    "2024_dreadful_strikes": {
+      "name": "恐怖伏击者"
+    },
+    "2024_spell_thief": {
+      "name": "法术窃贼"
+    },
+    "2024_psychic_veil": {
+      "name": "心灵帷幕"
+    },
+    "2024_rend_mind": {
+      "name": "撕裂心灵"
+    },
+    "2024_restore_balance": {
+      "name": "恢复平衡"
+    },
+    "2024_trance_of_order": {
+      "name": "秩序冥神"
+    },
+    "2024_clockwork_cavalcade": {
+      "name": "机关巡游"
+    },
+    "2024_warping_implosion": {
+      "name": "扭曲内爆"
+    },
+    "2024_tides_of_chaos": {
+      "name": "混沌潮汐"
+    },
+    "2024_tamed_surge": {
+      "name": "驯服浪涌"
+    },
+    "2024_steps_of_the_fey": {
+      "name": "妖精步伐"
+    },
+    "2024_beguiling_defenses": {
+      "name": "蛊惑防御"
+    },
+    "2024_healing_light": {
+      "name": "治愈之光"
+    },
+    "2024_searing_vengeance": {
+      "name": "炽烈复仇"
+    },
+    "2024_clairvoyant_combatant": {
+      "name": "先知战斗者"
+    },
+    "2024_portent": {
+      "name": "预兆"
+    },
+    "2024_illusory_self": {
+      "name": "幻影分身"
+    },
+    "2024_phantasmal_beast": {
+      "name": "召唤野兽精魂（免费施法）"
+    },
+    "2024_phantasmal_fey": {
+      "name": "召唤妖精精魂（免费施法）"
+    },
+    "2024_warrior_of_the_gods": {
+      "name": "诸神战士"
+    },
+    "2024_zealous_presence": {
+      "name": "狂热气势"
+    },
+    "2024_rage_of_the_gods": {
+      "name": "诸神狂暴"
+    },
+    "2024_corona_of_light": {
+      "name": "光耀冠冕"
+    },
+    "2024_telekinetic_movement": {
+      "name": "念力移动（免费使用）"
+    },
+    "2024_mage_slayer": {
+      "name": "心智防护"
+    },
+    "2024_ritual_caster": {
+      "name": "快速仪式"
+    },
+    "2024_telepathic": {
+      "name": "侦测思想 (心灵感应)"
+    },
+    "2024_boon_of_recovery": {
+      "name": "恢复活力"
+    }
+  }
+}

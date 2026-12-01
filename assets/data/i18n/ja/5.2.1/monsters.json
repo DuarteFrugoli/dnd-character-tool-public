@@ -1,0 +1,987 @@
+{
+  "Ape": {
+    "name": "類人猿",
+    "actions": {
+      "fist": {
+        "name": "拳",
+        "description": "近接攻撃ロール：+5、間合い{{distance:5ft}}。ヒット：5（1d4 + 3）の殴打ダメージ。"
+      },
+      "rock": {
+        "name": "投石",
+        "description": "遠隔攻撃ロール：+5、射程{{distance:25/50ft}}。ヒット：10（2d6 + 3）の殴打ダメージ。"
+      },
+      "multiattack": {
+        "name": "複数回攻撃",
+        "description": "類人猿は拳で2回攻撃を行う。"
+      }
+    }
+  },
+  "Baboon": {
+    "name": "ヒヒ",
+    "actions": {
+      "bite": {
+        "name": "噛みつき",
+        "description": "近接攻撃ロール：+1、間合い{{distance:5ft}}。ヒット：1（1d4 - 1）の刺突ダメージ。"
+      }
+    },
+    "traits": {
+      "pack_tactics": {
+        "name": "集団戦術",
+        "description": "ヒヒは、あるクリーチャーから{{distance:5ft}}以内に自分の味方が少なくとも1体いて、その味方が無力状態でないなら、そのクリーチャーに対する攻撃ロールに有利を得る。"
+      }
+    }
+  },
+  "Badger": {
+    "name": "アナグマ",
+    "actions": {
+      "bite": {
+        "name": "噛みつき",
+        "description": "近接攻撃ロール：+2、間合い{{distance:5ft}}。ヒット：1の刺突ダメージ。"
+      }
+    }
+  },
+  "Bat": {
+    "name": "コウモリ",
+    "actions": {
+      "bite": {
+        "name": "噛みつき",
+        "description": "近接攻撃ロール：+4、間合い{{distance:5ft}}。ヒット：1の刺突ダメージ。"
+      }
+    }
+  },
+  "Black Bear": {
+    "name": "クロクマ",
+    "actions": {
+      "rend": {
+        "name": "引き裂き",
+        "description": "近接攻撃ロール：+4、間合い{{distance:5ft}}。ヒット：5（1d6 + 2）の斬撃ダメージ。"
+      },
+      "multiattack": {
+        "name": "複数回攻撃",
+        "description": "クマは引き裂きで2回攻撃を行う。"
+      }
+    }
+  },
+  "Blood Hawk": {
+    "name": "ブラッド・ホーク",
+    "actions": {
+      "beak": {
+        "name": "くちばし",
+        "description": "近接攻撃ロール：+4、間合い{{distance:5ft}}。ヒット：4（1d4 + 2）の刺突ダメージ。目標が重傷なら、代わりに6（1d8 + 2）の刺突ダメージ。"
+      }
+    },
+    "traits": {
+      "pack_tactics": {
+        "name": "集団戦術",
+        "description": "タカは、あるクリーチャーから{{distance:5ft}}以内に自分の味方が少なくとも1体いて、その味方が無力状態でないなら、そのクリーチャーに対する攻撃ロールに有利を得る。"
+      }
+    }
+  },
+  "Boar": {
+    "name": "イノシシ",
+    "actions": {
+      "gore": {
+        "name": "突き刺し",
+        "description": "近接攻撃ロール：+3、間合い{{distance:5ft}}。ヒット：4（1d6 + 1）の刺突ダメージ。目標が中型以下のクリーチャーで、イノシシがこのヒットの直前に目標に向かって{{distance:20+ft}}以上直進していた場合、目標は追加で3（1d6）の刺突ダメージを受け、伏せ状態になる。"
+      }
+    },
+    "traits": {
+      "bloodied_fury": {
+        "name": "手負いの猛り",
+        "description": "重傷である間、イノシシは攻撃ロールに有利を得る。"
+      }
+    }
+  },
+  "Brown Bear": {
+    "name": "ヒグマ",
+    "actions": {
+      "bite": {
+        "name": "噛みつき",
+        "description": "近接攻撃ロール：+5、間合い{{distance:5ft}}。ヒット：7（1d8 + 3）の刺突ダメージ。"
+      },
+      "claw": {
+        "name": "爪",
+        "description": "近接攻撃ロール：+5、間合い{{distance:5ft}}。ヒット：5（1d4 + 3）の斬撃ダメージ。目標が大型以下のクリーチャーなら、伏せ状態になる。"
+      },
+      "multiattack": {
+        "name": "複数回攻撃",
+        "description": "クマは噛みつきで1回、爪で1回攻撃を行う。"
+      }
+    }
+  },
+  "Camel": {
+    "name": "ラクダ",
+    "actions": {
+      "bite": {
+        "name": "噛みつき",
+        "description": "近接攻撃ロール：+4、間合い{{distance:5ft}}。ヒット：4（1d4 + 2）の殴打ダメージ。"
+      }
+    }
+  },
+  "Cat": {
+    "name": "ネコ",
+    "actions": {
+      "scratch": {
+        "name": "ひっかき",
+        "description": "近接攻撃ロール：+4、間合い{{distance:5ft}}。ヒット：1の斬撃ダメージ。"
+      }
+    },
+    "traits": {
+      "jumper": {
+        "name": "跳躍上手",
+        "description": "ネコの跳躍距離は【筋力】ではなく【敏捷力】を用いて決定する。"
+      }
+    }
+  },
+  "Constrictor Snake": {
+    "name": "締めつけヘビ",
+    "actions": {
+      "bite": {
+        "name": "噛みつき",
+        "description": "近接攻撃ロール：+4、間合い{{distance:5ft}}。ヒット：6（1d8 + 2）の刺突ダメージ。"
+      },
+      "constrict": {
+        "name": "締めつけ",
+        "description": "【筋力】セーヴィング・スロー：難易度12、ヘビが見ることのできる{{distance:5ft}}以内の中型以下のクリーチャー1体。失敗：7（3d4）の殴打ダメージを受け、目標はつかまれた状態になる（脱出難易度12）。"
+      }
+    }
+  },
+  "Crab": {
+    "name": "カニ",
+    "actions": {
+      "claw": {
+        "name": "爪",
+        "description": "近接攻撃ロール：+2、間合い{{distance:5ft}}。ヒット：1の殴打ダメージ。"
+      }
+    },
+    "traits": {
+      "amphibious": {
+        "name": "水陸両生",
+        "description": "カニは空気中でも水中でも呼吸できる。"
+      }
+    }
+  },
+  "Crocodile": {
+    "name": "ワニ",
+    "actions": {
+      "bite": {
+        "name": "噛みつき",
+        "description": "近接攻撃ロール：+4、間合い{{distance:5ft}}。ヒット：6（1d8 + 2）の刺突ダメージ。目標が中型以下のクリーチャーなら、つかまれた状態になる（脱出難易度12）。つかまれている間、目標は拘束状態でもある。"
+      }
+    },
+    "traits": {
+      "hold_breath": {
+        "name": "息止め",
+        "description": "ワニは1時間息を止めていられる。"
+      }
+    }
+  },
+  "Deer": {
+    "name": "シカ",
+    "actions": {
+      "ram": {
+        "name": "体当たり",
+        "description": "近接攻撃ロール：+2、間合い{{distance:5ft}}。ヒット：2（1d4）の殴打ダメージ。"
+      }
+    },
+    "traits": {
+      "agile": {
+        "name": "身軽",
+        "description": "シカは敵の間合いから出る移動をしても機会攻撃を誘発しない。"
+      }
+    }
+  },
+  "Dire Wolf": {
+    "name": "ダイア・ウルフ",
+    "actions": {
+      "bite": {
+        "name": "噛みつき",
+        "description": "近接攻撃ロール：+5、間合い{{distance:5ft}}。ヒット：8（1d10 + 3）の刺突ダメージ。目標が大型以下のクリーチャーなら、伏せ状態になる。"
+      }
+    },
+    "traits": {
+      "pack_tactics": {
+        "name": "集団戦術",
+        "description": "オオカミは、あるクリーチャーから{{distance:5ft}}以内に自分の味方が少なくとも1体いて、その味方が無力状態でないなら、そのクリーチャーに対する攻撃ロールに有利を得る。"
+      }
+    }
+  },
+  "Draft Horse": {
+    "name": "荷馬",
+    "actions": {
+      "hooves": {
+        "name": "蹄",
+        "description": "近接攻撃ロール：+6、間合い{{distance:5ft}}。ヒット：6（1d4 + 4）の殴打ダメージ。"
+      }
+    }
+  },
+  "Eagle": {
+    "name": "ワシ",
+    "actions": {
+      "talons": {
+        "name": "猛禽の爪",
+        "description": "近接攻撃ロール：+4、間合い{{distance:5ft}}。ヒット：4（1d4 + 2）の斬撃ダメージ。"
+      }
+    }
+  },
+  "Elk": {
+    "name": "ヘラジカ",
+    "actions": {
+      "ram": {
+        "name": "体当たり",
+        "description": "近接攻撃ロール：+5、間合い{{distance:5ft}}。ヒット：6（1d6 + 3）の殴打ダメージ。目標が大型以下のクリーチャーで、ヘラジカがこのヒットの直前に目標に向かって{{distance:20+ft}}以上直進していた場合、目標は追加で3（1d6）の殴打ダメージを受け、伏せ状態になる。"
+      }
+    }
+  },
+  "Frog": {
+    "name": "カエル",
+    "actions": {
+      "bite": {
+        "name": "噛みつき",
+        "description": "近接攻撃ロール：+3、間合い{{distance:5ft}}。ヒット：1の刺突ダメージ。"
+      }
+    },
+    "traits": {
+      "amphibious": {
+        "name": "水陸両生",
+        "description": "カエルは空気中でも水中でも呼吸できる。"
+      },
+      "standing_leap": {
+        "name": "立ち跳び",
+        "description": "カエルは助走の有無にかかわらず、最大{{distance:10ft}}の幅跳びと最大{{distance:5ft}}の高跳びができる。"
+      }
+    }
+  },
+  "Giant Badger": {
+    "name": "巨大アナグマ",
+    "actions": {
+      "bite": {
+        "name": "噛みつき",
+        "description": "近接攻撃ロール：+3、間合い{{distance:5ft}}。ヒット：6（2d4 + 1）の刺突ダメージ。"
+      }
+    }
+  },
+  "Giant Bat": {
+    "name": "巨大コウモリ",
+    "actions": {
+      "bite": {
+        "name": "噛みつき",
+        "description": "近接攻撃ロール：+5、間合い{{distance:5ft}}。ヒット：6（1d6 + 3）の刺突ダメージ。"
+      }
+    }
+  },
+  "Giant Centipede": {
+    "name": "巨大ムカデ",
+    "actions": {
+      "bite": {
+        "name": "噛みつき",
+        "description": "近接攻撃ロール：+4、間合い{{distance:5ft}}。ヒット：4（1d4 + 2）の刺突ダメージ。さらに目標はムカデの次のターンの開始時まで毒状態になる。"
+      }
+    }
+  },
+  "Giant Crab": {
+    "name": "巨大ガニ",
+    "actions": {
+      "claw": {
+        "name": "爪",
+        "description": "近接攻撃ロール：+3、間合い{{distance:5ft}}。ヒット：4（1d6 + 1）の殴打ダメージ。目標が中型以下のクリーチャーなら、2本の爪のうち1本によってつかまれた状態になる（脱出難易度11）。"
+      }
+    },
+    "traits": {
+      "amphibious": {
+        "name": "水陸両生",
+        "description": "カニは空気中でも水中でも呼吸できる。"
+      }
+    }
+  },
+  "Giant Fire Beetle": {
+    "name": "巨大ファイアー・ビートル",
+    "actions": {
+      "bite": {
+        "name": "噛みつき",
+        "description": "近接攻撃ロール：+1、間合い{{distance:5ft}}。ヒット：1の火ダメージ。"
+      }
+    },
+    "traits": {
+      "illumination": {
+        "name": "発光",
+        "description": "ビートルは半径{{distance:10ft}}に明るい光を放ち、さらにその外側{{distance:10ft}}に薄暗い光を放つ。"
+      }
+    }
+  },
+  "Giant Frog": {
+    "name": "巨大ガエル",
+    "actions": {
+      "bite": {
+        "name": "噛みつき",
+        "description": "近接攻撃ロール：+3、間合い{{distance:5ft}}。ヒット：5（1d6 + 2）の刺突ダメージ。目標が中型以下のクリーチャーなら、つかまれた状態になる（脱出難易度11）。"
+      },
+      "swallow": {
+        "name": "丸呑み",
+        "description": "カエルは自分がつかんでいる小型以下の目標1体を丸呑みにする。丸呑みにされている間、目標はつかまれた状態ではなくなるが、盲目状態かつ拘束状態であり、カエルの外部からの攻撃やその他の効果に対して完全遮蔽を得ている。目標を丸呑みにしている間、カエルは噛みつきを使用できない。カエルが死亡した場合、丸呑みにされていた目標は拘束状態ではなくなり、{{distance:5ft}}の移動を消費して死骸から脱出でき、伏せ状態で外に出る。カエルの次のターンの終了時に、丸呑みにされた目標は5（2d4）の酸ダメージを受ける。そのダメージで目標が死亡しなかった場合、カエルは目標を吐き出し、目標は伏せ状態で外に出る。"
+      }
+    },
+    "traits": {
+      "amphibious": {
+        "name": "水陸両生",
+        "description": "カエルは空気中でも水中でも呼吸できる。"
+      },
+      "standing_leap": {
+        "name": "立ち跳び",
+        "description": "カエルは助走の有無にかかわらず、最大{{distance:20ft}}の幅跳びと最大{{distance:10ft}}の高跳びができる。"
+      }
+    }
+  },
+  "Giant Goat": {
+    "name": "巨大ヤギ",
+    "actions": {
+      "ram": {
+        "name": "体当たり",
+        "description": "近接攻撃ロール：+5、間合い{{distance:5ft}}。ヒット：6（1d6 + 3）の殴打ダメージ。目標が大型以下のクリーチャーで、ヤギがこのヒットの直前に目標に向かって{{distance:20+ft}}以上直進していた場合、目標は追加で5（2d4）の殴打ダメージを受け、伏せ状態になる。"
+      }
+    }
+  },
+  "Giant Hyena": {
+    "name": "巨大ハイエナ",
+    "actions": {
+      "bite": {
+        "name": "噛みつき",
+        "description": "近接攻撃ロール：+5、間合い{{distance:5ft}}。ヒット：10（2d6 + 3）の刺突ダメージ。"
+      }
+    },
+    "bonusActions": {
+      "rampage": {
+        "name": "暴れ回り",
+        "description": "すでに重傷であったクリーチャーにダメージを与えた直後、ハイエナは移動速度の半分まで移動でき、噛みつき攻撃を1回行う。"
+      }
+    }
+  },
+  "Giant Lizard": {
+    "name": "巨大トカゲ",
+    "actions": {
+      "bite": {
+        "name": "噛みつき",
+        "description": "近接攻撃ロール：+4、間合い{{distance:5ft}}。ヒット：6（1d8 + 2）の刺突ダメージ。"
+      }
+    },
+    "traits": {
+      "spider_climb": {
+        "name": "蜘蛛の登攀",
+        "description": "トカゲは能力値判定を行うことなく、天井伝いも含めて、登りにくい面を登ることができる。"
+      }
+    }
+  },
+  "Giant Octopus": {
+    "name": "巨大ダコ",
+    "actions": {
+      "tentacles": {
+        "name": "触手",
+        "description": "近接攻撃ロール：+5、間合い{{distance:10ft}}。ヒット：10（2d6 + 3）の殴打ダメージ。目標が中型以下のクリーチャーなら、8本すべての触手によってつかまれた状態になる（脱出難易度13）。つかまれている間、目標は拘束状態でもある。"
+      }
+    },
+    "traits": {
+      "water_breathing": {
+        "name": "水中呼吸",
+        "description": "タコは水中でしか呼吸できない。水の外では1時間息を止めていられる。"
+      }
+    },
+    "reactions": {
+      "ink_cloud": {
+        "name": "墨の雲",
+        "description": "トリガー：タコが水中にいる間にダメージを受ける。反応：タコは自身を中心とする一辺{{distance:10ft}}の立方体を満たす墨を放ち、自分の水泳移動速度まで移動する。その立方体は1分間、または強い水流や同様の効果によって墨が散らされるまで、重度の隠蔽となる。"
+      }
+    }
+  },
+  "Giant Rat": {
+    "name": "巨大ネズミ",
+    "actions": {
+      "bite": {
+        "name": "噛みつき",
+        "description": "近接攻撃ロール：+5、間合い{{distance:5ft}}。ヒット：5（1d4 + 3）の刺突ダメージ。"
+      }
+    },
+    "traits": {
+      "pack_tactics": {
+        "name": "集団戦術",
+        "description": "ネズミは、あるクリーチャーから{{distance:5ft}}以内に自分の味方が少なくとも1体いて、その味方が無力状態でないなら、そのクリーチャーに対する攻撃ロールに有利を得る。"
+      }
+    }
+  },
+  "Giant Seahorse": {
+    "name": "巨大タツノオトシゴ",
+    "actions": {
+      "ram": {
+        "name": "体当たり",
+        "description": "近接攻撃ロール：+4、間合い{{distance:5ft}}。ヒット：9（2d6 + 2）の殴打ダメージ。タツノオトシゴがこのヒットの直前に目標に向かって{{distance:20+ft}}以上直進していた場合は、代わりに11（2d8 + 2）の殴打ダメージ。"
+      }
+    },
+    "traits": {
+      "water_breathing": {
+        "name": "水中呼吸",
+        "description": "タツノオトシゴは水中でしか呼吸できない。"
+      }
+    },
+    "bonusActions": {
+      "bubble_dash": {
+        "name": "泡の突進",
+        "description": "水中にいる間、タツノオトシゴは機会攻撃を誘発することなく、水泳移動速度の半分まで移動する。"
+      }
+    }
+  },
+  "Giant Spider": {
+    "name": "巨大グモ",
+    "actions": {
+      "bite": {
+        "name": "噛みつき",
+        "description": "近接攻撃ロール：+5、間合い{{distance:5ft}}。ヒット：7（1d8 + 3）の刺突ダメージに加えて7（2d6）の毒ダメージ。"
+      },
+      "web": {
+        "name": "蜘蛛の糸",
+        "description": "【敏捷力】セーヴィング・スロー：難易度13、クモが見ることのできる{{distance:60ft}}以内のクリーチャー1体。失敗：目標は蜘蛛の糸が破壊されるまで拘束状態になる（糸はAC10、HP5、火ダメージに対する脆弱性、毒・精神ダメージに対する完全耐性を持つ）。"
+      }
+    },
+    "traits": {
+      "spider_climb": {
+        "name": "蜘蛛の登攀",
+        "description": "クモは能力値判定を行うことなく、天井伝いも含めて、登りにくい面を登ることができる。"
+      },
+      "web_walker": {
+        "name": "巣渡り",
+        "description": "クモは蜘蛛の巣による移動の制限を無視し、同じ巣に触れている他のあらゆるクリーチャーの位置を知る。"
+      }
+    }
+  },
+  "Giant Toad": {
+    "name": "巨大ヒキガエル",
+    "actions": {
+      "bite": {
+        "name": "噛みつき",
+        "description": "近接攻撃ロール：+4、間合い{{distance:5ft}}。ヒット：5（1d6 + 2）の刺突ダメージに加えて5（2d4）の毒ダメージ。目標が中型以下のクリーチャーなら、つかまれた状態になる（脱出難易度12）。"
+      },
+      "swallow": {
+        "name": "丸呑み",
+        "description": "ヒキガエルは自分がつかんでいる中型以下の目標1体を丸呑みにする。丸呑みにされている間、目標はつかまれた状態ではなくなるが、盲目状態かつ拘束状態であり、ヒキガエルの外部からの攻撃やその他の効果に対して完全遮蔽を得ている。さらに、目標はヒキガエルの各ターンの終了時に10（3d6）の酸ダメージを受ける。ヒキガエルが一度に丸呑みにしておける目標は1体だけであり、目標を丸呑みにしている間は噛みつきを使用できない。ヒキガエルが死亡した場合、丸呑みにされていたクリーチャーは拘束状態ではなくなり、{{distance:5ft}}の移動を消費して死骸から脱出でき、伏せ状態で外に出る。"
+      }
+    },
+    "traits": {
+      "amphibious": {
+        "name": "水陸両生",
+        "description": "ヒキガエルは空気中でも水中でも呼吸できる。"
+      },
+      "standing_leap": {
+        "name": "立ち跳び",
+        "description": "ヒキガエルは助走の有無にかかわらず、最大{{distance:20ft}}の幅跳びと最大{{distance:10ft}}の高跳びができる。"
+      }
+    }
+  },
+  "Giant Venomous Snake": {
+    "name": "巨大毒ヘビ",
+    "actions": {
+      "bite": {
+        "name": "噛みつき",
+        "description": "近接攻撃ロール：+6、間合い{{distance:10ft}}。ヒット：6（1d4 + 4）の刺突ダメージに加えて4（1d8）の毒ダメージ。"
+      }
+    }
+  },
+  "Giant Wasp": {
+    "name": "巨大スズメバチ",
+    "actions": {
+      "sting": {
+        "name": "針",
+        "description": "近接攻撃ロール：+4、間合い{{distance:5ft}}。ヒット：5（1d6 + 2）の刺突ダメージに加えて5（2d4）の毒ダメージ。"
+      }
+    },
+    "traits": {
+      "flyby": {
+        "name": "飛び抜け",
+        "description": "スズメバチは敵の間合いから飛んで出るとき、機会攻撃を誘発しない。"
+      }
+    }
+  },
+  "Giant Weasel": {
+    "name": "巨大イタチ",
+    "actions": {
+      "bite": {
+        "name": "噛みつき",
+        "description": "近接攻撃ロール：+5、間合い{{distance:5ft}}。ヒット：5（1d4 + 3）の刺突ダメージ。"
+      }
+    }
+  },
+  "Giant Wolf Spider": {
+    "name": "巨大コモリグモ",
+    "actions": {
+      "bite": {
+        "name": "噛みつき",
+        "description": "近接攻撃ロール：+5、間合い{{distance:5ft}}。ヒット：5（1d4 + 3）の刺突ダメージに加えて5（2d4）の毒ダメージ。"
+      }
+    },
+    "traits": {
+      "spider_climb": {
+        "name": "蜘蛛の登攀",
+        "description": "クモは能力値判定を行うことなく、天井伝いも含めて、登りにくい面を登ることができる。"
+      }
+    }
+  },
+  "Goat": {
+    "name": "ヤギ",
+    "actions": {
+      "ram": {
+        "name": "体当たり",
+        "description": "近接攻撃ロール：+2、間合い{{distance:5ft}}。ヒット：1の殴打ダメージ。ヤギがこのヒットの直前に目標に向かって{{distance:20+ft}}以上直進していた場合は、代わりに2（1d4）の殴打ダメージ。"
+      }
+    }
+  },
+  "Hawk": {
+    "name": "タカ",
+    "actions": {
+      "talons": {
+        "name": "猛禽の爪",
+        "description": "近接攻撃ロール：+5、間合い{{distance:5ft}}。ヒット：1の斬撃ダメージ。"
+      }
+    }
+  },
+  "Hyena": {
+    "name": "ハイエナ",
+    "actions": {
+      "bite": {
+        "name": "噛みつき",
+        "description": "近接攻撃ロール：+2、間合い{{distance:5ft}}。ヒット：3（1d6）の刺突ダメージ。"
+      }
+    },
+    "traits": {
+      "pack_tactics": {
+        "name": "集団戦術",
+        "description": "ハイエナは、あるクリーチャーから{{distance:5ft}}以内に自分の味方が少なくとも1体いて、その味方が無力状態でないなら、そのクリーチャーに対する攻撃ロールに有利を得る。"
+      }
+    }
+  },
+  "Jackal": {
+    "name": "ジャッカル",
+    "actions": {
+      "bite": {
+        "name": "噛みつき",
+        "description": "近接攻撃ロール：+1、間合い{{distance:5ft}}。ヒット：1（1d4 - 1）の刺突ダメージ。"
+      }
+    }
+  },
+  "Lion": {
+    "name": "ライオン",
+    "actions": {
+      "rend": {
+        "name": "引き裂き",
+        "description": "近接攻撃ロール：+5、間合い{{distance:5ft}}。ヒット：7（1d8 + 3）の斬撃ダメージ。"
+      },
+      "multiattack": {
+        "name": "複数回攻撃",
+        "description": "ライオンは引き裂きで2回攻撃を行う。そのうち1回の攻撃を咆哮の使用に置き換えることができる。"
+      },
+      "roar": {
+        "name": "咆哮",
+        "description": "【判断力】セーヴィング・スロー：難易度11、{{distance:15ft}}以内のクリーチャー1体。失敗：目標はライオンの次のターンの開始時まで恐怖状態になる。"
+      }
+    },
+    "traits": {
+      "pack_tactics": {
+        "name": "集団戦術",
+        "description": "ライオンは、あるクリーチャーから{{distance:5ft}}以内に自分の味方が少なくとも1体いて、その味方が無力状態でないなら、そのクリーチャーに対する攻撃ロールに有利を得る。"
+      },
+      "running_leap": {
+        "name": "助走跳躍",
+        "description": "{{distance:10ft}}の助走をつければ、ライオンは最大{{distance:25ft}}の幅跳びができる。"
+      }
+    }
+  },
+  "Lizard": {
+    "name": "トカゲ",
+    "actions": {
+      "bite": {
+        "name": "噛みつき",
+        "description": "近接攻撃ロール：+2、間合い{{distance:5ft}}。ヒット：1の刺突ダメージ。"
+      }
+    },
+    "traits": {
+      "spider_climb": {
+        "name": "蜘蛛の登攀",
+        "description": "トカゲは能力値判定を行うことなく、天井伝いも含めて、登りにくい面を登ることができる。"
+      }
+    }
+  },
+  "Mastiff": {
+    "name": "マスティフ",
+    "actions": {
+      "bite": {
+        "name": "噛みつき",
+        "description": "近接攻撃ロール：+3、間合い{{distance:5ft}}。ヒット：4（1d6 + 1）の刺突ダメージ。目標が中型以下のクリーチャーなら、伏せ状態になる。"
+      }
+    }
+  },
+  "Mule": {
+    "name": "ラバ",
+    "actions": {
+      "hooves": {
+        "name": "蹄",
+        "description": "近接攻撃ロール：+4、間合い{{distance:5ft}}。ヒット：4（1d4 + 2）の殴打ダメージ。"
+      }
+    },
+    "traits": {
+      "beast_of_burden": {
+        "name": "荷役獣",
+        "description": "ラバは運搬能力を決定する際、サイズが1段階大きいものとして扱う。"
+      }
+    }
+  },
+  "Octopus": {
+    "name": "タコ",
+    "actions": {
+      "tentacles": {
+        "name": "触手",
+        "description": "近接攻撃ロール：+4、間合い{{distance:5ft}}。ヒット：1の殴打ダメージ。"
+      }
+    },
+    "traits": {
+      "compression": {
+        "name": "軟体",
+        "description": "タコは追加の移動を消費することなく、幅{{distance:1in}}ほどの狭い空間を通り抜けることができる。"
+      },
+      "water_breathing": {
+        "name": "水中呼吸",
+        "description": "タコは水中でしか呼吸できない。"
+      }
+    },
+    "reactions": {
+      "ink_cloud": {
+        "name": "墨の雲",
+        "description": "トリガー：水中にいるタコから{{distance:5ft}}以内で、クリーチャーが自分のターンを終える。反応：タコは自身を中心とする一辺{{distance:5ft}}の立方体を満たす墨を放ち、自分の水泳移動速度まで移動する。その立方体は1分間、または強い水流や同様の効果によって墨が散らされるまで、重度の隠蔽となる。"
+      }
+    }
+  },
+  "Owl": {
+    "name": "フクロウ",
+    "actions": {
+      "talons": {
+        "name": "猛禽の爪",
+        "description": "近接攻撃ロール：+3、間合い{{distance:5ft}}。ヒット：1の斬撃ダメージ。"
+      }
+    },
+    "traits": {
+      "flyby": {
+        "name": "飛び抜け",
+        "description": "フクロウは敵の間合いから飛んで出るとき、機会攻撃を誘発しない。"
+      }
+    }
+  },
+  "Panther": {
+    "name": "ヒョウ",
+    "actions": {
+      "rend": {
+        "name": "引き裂き",
+        "description": "近接攻撃ロール：+5、間合い{{distance:5ft}}。ヒット：6（1d6 + 3）の斬撃ダメージ。"
+      }
+    },
+    "bonusActions": {
+      "nimble_escape": {
+        "name": "素早い逃走",
+        "description": "ヒョウは離脱アクションまたは隠れ身アクションを行う。"
+      }
+    }
+  },
+  "Piranha": {
+    "name": "ピラニア",
+    "actions": {
+      "bite": {
+        "name": "噛みつき",
+        "description": "近接攻撃ロール：+5（目標のヒット・ポイントが最大値に満たないなら有利）、間合い{{distance:5ft}}。ヒット：1の刺突ダメージ。"
+      }
+    },
+    "traits": {
+      "water_breathing": {
+        "name": "水中呼吸",
+        "description": "ピラニアは水中でしか呼吸できない。"
+      }
+    }
+  },
+  "Pony": {
+    "name": "ポニー",
+    "actions": {
+      "hooves": {
+        "name": "蹄",
+        "description": "近接攻撃ロール：+4、間合い{{distance:5ft}}。ヒット：4（1d4 + 2）の殴打ダメージ。"
+      }
+    }
+  },
+  "Pteranodon": {
+    "name": "プテラノドン",
+    "actions": {
+      "bite": {
+        "name": "噛みつき",
+        "description": "近接攻撃ロール：+4、間合い{{distance:5ft}}。ヒット：6（1d8 + 2）の刺突ダメージ。"
+      }
+    },
+    "traits": {
+      "flyby": {
+        "name": "飛び抜け",
+        "description": "プテラノドンは敵の間合いから飛んで出るとき、機会攻撃を誘発しない。"
+      }
+    }
+  },
+  "Rat": {
+    "name": "ネズミ",
+    "actions": {
+      "bite": {
+        "name": "噛みつき",
+        "description": "近接攻撃ロール：+2、間合い{{distance:5ft}}。ヒット：1の刺突ダメージ。"
+      }
+    },
+    "traits": {
+      "agile": {
+        "name": "身軽",
+        "description": "ネズミは敵の間合いから出る移動をしても機会攻撃を誘発しない。"
+      }
+    }
+  },
+  "Raven": {
+    "name": "ワタリガラス",
+    "actions": {
+      "beak": {
+        "name": "くちばし",
+        "description": "近接攻撃ロール：+4、間合い{{distance:5ft}}。ヒット：1の刺突ダメージ。"
+      }
+    },
+    "traits": {
+      "mimicry": {
+        "name": "物真似",
+        "description": "ワタリガラスは、ささやき声や鳴き声など、聞いたことのある単純な音を真似ることができる。聞いた者は、難易度10の【判断力】〈看破〉判定に成功すれば、それが物真似であると見抜ける。"
+      }
+    }
+  },
+  "Reef Shark": {
+    "name": "リーフ・シャーク",
+    "actions": {
+      "bite": {
+        "name": "噛みつき",
+        "description": "近接攻撃ロール：+4、間合い{{distance:5ft}}。ヒット：7（2d4 + 2）の刺突ダメージ。"
+      }
+    },
+    "traits": {
+      "pack_tactics": {
+        "name": "集団戦術",
+        "description": "サメは、あるクリーチャーから{{distance:5ft}}以内に自分の味方が少なくとも1体いて、その味方が無力状態でないなら、そのクリーチャーに対する攻撃ロールに有利を得る。"
+      },
+      "water_breathing": {
+        "name": "水中呼吸",
+        "description": "サメは水中でしか呼吸できない。"
+      }
+    }
+  },
+  "Riding Horse": {
+    "name": "乗用馬",
+    "actions": {
+      "hooves": {
+        "name": "蹄",
+        "description": "近接攻撃ロール：+5、間合い{{distance:5ft}}。ヒット：7（1d8 + 3）の殴打ダメージ。"
+      }
+    }
+  },
+  "Scorpion": {
+    "name": "サソリ",
+    "actions": {
+      "sting": {
+        "name": "針",
+        "description": "近接攻撃ロール：+2、間合い{{distance:5ft}}。ヒット：1の刺突ダメージに加えて3（1d6）の毒ダメージ。"
+      }
+    }
+  },
+  "Seahorse": {
+    "name": "タツノオトシゴ",
+    "traits": {
+      "water_breathing": {
+        "name": "水中呼吸",
+        "description": "タツノオトシゴは水中でしか呼吸できない。"
+      }
+    },
+    "actions": {
+      "bubble_dash": {
+        "name": "泡の突進",
+        "description": "水中にいる間、タツノオトシゴは機会攻撃を誘発することなく、水泳移動速度まで移動する。"
+      }
+    }
+  },
+  "Spider": {
+    "name": "クモ",
+    "actions": {
+      "bite": {
+        "name": "噛みつき",
+        "description": "近接攻撃ロール：+4、間合い{{distance:5ft}}。ヒット：1の刺突ダメージに加えて2（1d4）の毒ダメージ。"
+      }
+    },
+    "traits": {
+      "spider_climb": {
+        "name": "蜘蛛の登攀",
+        "description": "クモは能力値判定を行うことなく、天井伝いも含めて、登りにくい面を登ることができる。"
+      },
+      "web_walker": {
+        "name": "巣渡り",
+        "description": "クモは蜘蛛の巣による移動の制限を無視し、同じ巣に触れている他のあらゆるクリーチャーの位置を知る。"
+      }
+    }
+  },
+  "Swarm of Bats": {
+    "name": "コウモリの群れ",
+    "actions": {
+      "bites": {
+        "name": "群れの噛みつき",
+        "description": "近接攻撃ロール：+4、間合い{{distance:5ft}}。ヒット：5（2d4）の刺突ダメージ。群れが重傷なら、代わりに2（1d4）の刺突ダメージ。"
+      }
+    },
+    "traits": {
+      "swarm": {
+        "name": "群れ",
+        "description": "群れは他のクリーチャーと同じ空間を占めることができ、その逆も可能である。また、群れは超小型のコウモリが通り抜けられる大きさの開口部であればどこでも通り抜けられる。群れはヒット・ポイントを回復できず、一時的ヒット・ポイントも得られない。"
+      }
+    }
+  },
+  "Swarm of Insects": {
+    "name": "虫の群れ",
+    "actions": {
+      "bites": {
+        "name": "群れの噛みつき",
+        "description": "近接攻撃ロール：+3、間合い{{distance:5ft}}。ヒット：6（2d4 + 1）の毒ダメージ。群れが重傷なら、代わりに3（1d4 + 1）の毒ダメージ。"
+      }
+    },
+    "traits": {
+      "spider_climb": {
+        "name": "蜘蛛の登攀",
+        "description": "群れが登攀移動速度を持つなら、群れは能力値判定を行うことなく、天井伝いも含めて、登りにくい面を登ることができる。"
+      },
+      "swarm": {
+        "name": "群れ",
+        "description": "群れは他のクリーチャーと同じ空間を占めることができ、その逆も可能である。また、群れは超小型の虫が通り抜けられる大きさの開口部であればどこでも通り抜けられる。群れはヒット・ポイントを回復できず、一時的ヒット・ポイントも得られない。"
+      }
+    }
+  },
+  "Swarm of Piranhas": {
+    "name": "ピラニアの群れ",
+    "actions": {
+      "bites": {
+        "name": "群れの噛みつき",
+        "description": "近接攻撃ロール：+5（目標のヒット・ポイントが最大値に満たないなら有利）、間合い{{distance:5ft}}。ヒット：8（2d4 + 3）の刺突ダメージ。群れが重傷なら、代わりに5（1d4 + 3）の刺突ダメージ。"
+      }
+    },
+    "traits": {
+      "swarm": {
+        "name": "群れ",
+        "description": "群れは他のクリーチャーと同じ空間を占めることができ、その逆も可能である。また、群れは超小型のピラニアが通り抜けられる大きさの開口部であればどこでも通り抜けられる。群れはヒット・ポイントを回復できず、一時的ヒット・ポイントも得られない。"
+      },
+      "water_breathing": {
+        "name": "水中呼吸",
+        "description": "群れは水中でしか呼吸できない。"
+      }
+    }
+  },
+  "Swarm of Rats": {
+    "name": "ネズミの群れ",
+    "actions": {
+      "bites": {
+        "name": "群れの噛みつき",
+        "description": "近接攻撃ロール：+2、間合い{{distance:5ft}}。ヒット：5（2d4）の刺突ダメージ。群れが重傷なら、代わりに2（1d4）の刺突ダメージ。"
+      }
+    },
+    "traits": {
+      "swarm": {
+        "name": "群れ",
+        "description": "群れは他のクリーチャーと同じ空間を占めることができ、その逆も可能である。また、群れは超小型のネズミが通り抜けられる大きさの開口部であればどこでも通り抜けられる。群れはヒット・ポイントを回復できず、一時的ヒット・ポイントも得られない。"
+      }
+    }
+  },
+  "Swarm of Ravens": {
+    "name": "ワタリガラスの群れ",
+    "actions": {
+      "beaks": {
+        "name": "つつき",
+        "description": "近接攻撃ロール：+4、間合い{{distance:5ft}}。ヒット：5（1d6 + 2）の刺突ダメージ。群れが重傷なら、代わりに2（1d4）の刺突ダメージ。"
+      },
+      "cacophony": {
+        "name": "けたたましい鳴き声",
+        "description": "【判断力】セーヴィング・スロー：難易度10、群れの空間内にいるクリーチャー1体。失敗：目標は群れの次のターンの開始時まで聴覚喪失状態になる。聴覚喪失状態である間、目標は能力値判定と攻撃ロールにも不利を受ける。"
+      }
+    },
+    "traits": {
+      "swarm": {
+        "name": "群れ",
+        "description": "群れは他のクリーチャーと同じ空間を占めることができ、その逆も可能である。また、群れは超小型のワタリガラスが通り抜けられる大きさの開口部であればどこでも通り抜けられる。群れはヒット・ポイントを回復できず、一時的ヒット・ポイントも得られない。"
+      }
+    }
+  },
+  "Tiger": {
+    "name": "トラ",
+    "actions": {
+      "rend": {
+        "name": "引き裂き",
+        "description": "近接攻撃ロール：+5、間合い{{distance:5ft}}。ヒット：10（2d6 + 3）の斬撃ダメージ。目標が大型以下のクリーチャーなら、伏せ状態になる。"
+      }
+    },
+    "bonusActions": {
+      "nimble_escape": {
+        "name": "素早い逃走",
+        "description": "トラは離脱アクションまたは隠れ身アクションを行う。"
+      }
+    }
+  },
+  "Venomous Snake": {
+    "name": "毒ヘビ",
+    "actions": {
+      "bite": {
+        "name": "噛みつき",
+        "description": "近接攻撃ロール：+4、間合い{{distance:5ft}}。ヒット：4（1d4 + 2）の刺突ダメージに加えて3（1d6）の毒ダメージ。"
+      }
+    }
+  },
+  "Vulture": {
+    "name": "ハゲワシ",
+    "actions": {
+      "beak": {
+        "name": "くちばし",
+        "description": "近接攻撃ロール：+2、間合い{{distance:5ft}}。ヒット：2（1d4）の刺突ダメージ。"
+      }
+    },
+    "traits": {
+      "pack_tactics": {
+        "name": "集団戦術",
+        "description": "ハゲワシは、あるクリーチャーから{{distance:5ft}}以内に自分の味方が少なくとも1体いて、その味方が無力状態でないなら、そのクリーチャーに対する攻撃ロールに有利を得る。"
+      }
+    }
+  },
+  "Warhorse": {
+    "name": "軍馬",
+    "actions": {
+      "hooves": {
+        "name": "蹄",
+        "description": "近接攻撃ロール：+6、間合い{{distance:5ft}}。ヒット：9（2d4 + 4）の殴打ダメージ。目標が大型以下のクリーチャーで、馬がこのヒットの直前に目標に向かって{{distance:20+ft}}以上直進していた場合、目標は追加で5（2d4）の殴打ダメージを受け、伏せ状態になる。"
+      }
+    }
+  },
+  "Weasel": {
+    "name": "イタチ",
+    "actions": {
+      "bite": {
+        "name": "噛みつき",
+        "description": "近接攻撃ロール：+5、間合い{{distance:5ft}}。ヒット：1の刺突ダメージ。"
+      }
+    }
+  },
+  "Wolf": {
+    "name": "オオカミ",
+    "actions": {
+      "bite": {
+        "name": "噛みつき",
+        "description": "近接攻撃ロール：+4、間合い{{distance:5ft}}。ヒット：5（1d6 + 2）の刺突ダメージ。目標が中型以下のクリーチャーなら、伏せ状態になる。"
+      }
+    },
+    "traits": {
+      "pack_tactics": {
+        "name": "集団戦術",
+        "description": "オオカミは、あるクリーチャーから{{distance:5ft}}以内に自分の味方が少なくとも1体いて、その味方が無力状態でないなら、そのクリーチャーに対する攻撃ロールに有利を得る。"
+      }
+    }
+  }
+}

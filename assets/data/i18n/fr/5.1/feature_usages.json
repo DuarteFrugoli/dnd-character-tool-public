@@ -1,0 +1,139 @@
+{
+  "resources": {
+    "rage": {
+      "name": "Rage"
+    },
+    "bardic_inspiration": {
+      "name": "Inspiration bardique"
+    },
+    "cleric_channel_divinity": {
+      "name": "Canalisation divine"
+    },
+    "divine_intervention": {
+      "name": "Intervention divine"
+    },
+    "wild_shape": {
+      "name": "Forme sauvage"
+    },
+    "second_wind": {
+      "name": "Second souffle"
+    },
+    "action_surge": {
+      "name": "Sursaut d’action"
+    },
+    "indomitable": {
+      "name": "Indomptable"
+    },
+    "ki": {
+      "name": "Ki"
+    },
+    "divine_sense": {
+      "name": "Sens divin"
+    },
+    "lay_on_hands": {
+      "name": "Imposition des mains"
+    },
+    "paladin_channel_divinity": {
+      "name": "Canalisation divine"
+    },
+    "cleansing_touch": {
+      "name": "Toucher purificateur"
+    },
+    "stroke_of_luck": {
+      "name": "Coup de chance"
+    },
+    "sorcery_points": {
+      "name": "Points de sorcellerie"
+    },
+    "mystic_arcanum": {
+      "name": "Arcane mystique"
+    },
+    "eldritch_master": {
+      "name": "Maître occulte"
+    },
+    "arcane_recovery": {
+      "name": "Récupération arcanique"
+    },
+    "signature_spells": {
+      "name": "Sorts de prédilection"
+    },
+    "warding_flare": {
+      "name": "Lueur protectrice"
+    },
+    "wrath_of_the_storm": {
+      "name": "Colère de la tempête"
+    },
+    "war_priest": {
+      "name": "Prêtre de guerre"
+    },
+    "natural_recovery": {
+      "name": "Récupération naturelle"
+    },
+    "superiority_dice": {
+      "name": "Dés de supériorité"
+    },
+    "wholeness_of_body": {
+      "name": "Intégrité corporelle"
+    },
+    "holy_nimbus": {
+      "name": "Nimbe sacré"
+    },
+    "undying_sentinel": {
+      "name": "Sentinelle immortelle"
+    },
+    "elder_champion": {
+      "name": "Champion ancien"
+    },
+    "tides_of_chaos": {
+      "name": "Marées du chaos"
+    },
+    "fey_presence": {
+      "name": "Présence féerique"
+    },
+    "misty_escape": {
+      "name": "Évasion brumeuse"
+    },
+    "dark_delirium": {
+      "name": "Délire sombre"
+    },
+    "dark_ones_own_luck": {
+      "name": "Chance du Ténébreux"
+    },
+    "hurl_through_hell": {
+      "name": "Projeter en enfer"
+    },
+    "entropic_ward": {
+      "name": "Protection entropique"
+    },
+    "benign_transposition": {
+      "name": "Transposition bénigne"
+    },
+    "portent": {
+      "name": "Présage"
+    },
+    "instinctive_charm": {
+      "name": "Charme instinctif"
+    },
+    "illusory_self": {
+      "name": "Moi illusoire"
+    },
+    "shapechanger": {
+      "name": "Changeforme"
+    },
+    "lucky_points": {
+      "name": "Points de chance"
+    },
+    "martial_adept_superiority_die": {
+      "name": "Dé de supériorité"
+    },
+    "magic_initiate_spell": {
+      "name": "Sort d’Initié à la magie"
+    },
+    "breath_weapon": {
+      "name": "Souffle draconique"
+    },
+    "relentless_endurance": {
+      "name": "Endurance implacable"
+    }
+  }
+}

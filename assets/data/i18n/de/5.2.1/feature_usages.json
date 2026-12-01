@@ -1,0 +1,343 @@
+{
+  "resources": {
+    "2024_rage": {
+      "name": "Kampfrausch"
+    },
+    "2024_persistent_rage_recovery": {
+      "name": "Erholung des anhaltenden Kampfrauschs"
+    },
+    "2024_bardic_inspiration": {
+      "name": "Bardische Inspiration"
+    },
+    "2024_cleric_channel_divinity": {
+      "name": "Göttliche Macht fokussieren"
+    },
+    "2024_divine_intervention": {
+      "name": "Göttliches Eingreifen"
+    },
+    "2024_wild_shape": {
+      "name": "Tiergestalt"
+    },
+    "2024_wild_resurgence": {
+      "name": "Zauberplatz durch Wilde Erneuerung"
+    },
+    "2024_archdruid": {
+      "name": "Zauberplatz des Erzdruiden"
+    },
+    "2024_second_wind": {
+      "name": "Zweiter Atem"
+    },
+    "2024_action_surge": {
+      "name": "Tatendrang"
+    },
+    "2024_indomitable": {
+      "name": "Unbeugsam"
+    },
+    "2024_focus_points": {
+      "name": "Fokuspunkte"
+    },
+    "2024_uncanny_metabolism": {
+      "name": "Unheimlicher Stoffwechsel"
+    },
+    "2024_lay_on_hands": {
+      "name": "Handauflegen"
+    },
+    "2024_paladin_channel_divinity": {
+      "name": "Göttliche Macht fokussieren"
+    },
+    "2024_paladins_smite": {
+      "name": "Göttlicher Schlag (kostenloses Wirken)"
+    },
+    "2024_faithful_steed": {
+      "name": "Reittier finden (kostenloses Wirken)"
+    },
+    "2024_hunters_mark": {
+      "name": "Mal des Jägers (kostenloses Wirken)"
+    },
+    "2024_tireless": {
+      "name": "Unermüdlich"
+    },
+    "2024_natures_veil": {
+      "name": "Schleier der Natur"
+    },
+    "2024_stroke_of_luck": {
+      "name": "Glücksgriff"
+    },
+    "2024_innate_sorcery": {
+      "name": "Angeborene Zauberei"
+    },
+    "2024_sorcery_points": {
+      "name": "Zaubereipunkte"
+    },
+    "2024_sorcerous_restoration": {
+      "name": "Zauberische Erholung"
+    },
+    "2024_magical_cunning": {
+      "name": "Magische Gewandtheit"
+    },
+    "2024_contact_patron": {
+      "name": "Kontakt zum Patron (kostenloses Wirken)"
+    },
+    "2024_mystic_arcanum_6": {
+      "name": "Mystisches Arkanum (Stufe 6)"
+    },
+    "2024_mystic_arcanum_7": {
+      "name": "Mystisches Arkanum (Stufe 7)"
+    },
+    "2024_mystic_arcanum_8": {
+      "name": "Mystisches Arkanum (Stufe 8)"
+    },
+    "2024_mystic_arcanum_9": {
+      "name": "Mystisches Arkanum (Stufe 9)"
+    },
+    "2024_gift_of_the_depths": {
+      "name": "Wasseratmung (kostenloses Wirken)"
+    },
+    "2024_gift_of_the_protectors": {
+      "name": "Gabe der Beschützer"
+    },
+    "2024_arcane_recovery": {
+      "name": "Arkane Erholung"
+    },
+    "2024_signature_spell_1": {
+      "name": "Signaturzauber 1 (kostenloses Wirken)"
+    },
+    "2024_signature_spell_2": {
+      "name": "Signaturzauber 2 (kostenloses Wirken)"
+    },
+    "2024_natural_recovery_cast": {
+      "name": "Zirkelzauber (kostenloses Wirken)"
+    },
+    "2024_natural_recovery_slots": {
+      "name": "Natürliche Erholung (Zauberplätze)"
+    },
+    "2024_wholeness_of_body": {
+      "name": "Unversehrtheit des Körpers"
+    },
+    "2024_intimidating_presence": {
+      "name": "Einschüchternde Präsenz (kostenlose Anwendung)"
+    },
+    "2024_holy_nimbus": {
+      "name": "Heiliger Nimbus (kostenlose Anwendung)"
+    },
+    "2024_dragon_wings": {
+      "name": "Drachenflügel (kostenlose Anwendung)"
+    },
+    "2024_dragon_companion": {
+      "name": "Drachengefährte (kostenloses Wirken)"
+    },
+    "2024_dark_ones_own_luck": {
+      "name": "Glück des Dunklen"
+    },
+    "2024_hurl_through_hell": {
+      "name": "Durch die Hölle schleudern (kostenlose Anwendung)"
+    },
+    "2024_safe_overchannel": {
+      "name": "Überkanalisieren (sichere Anwendung)"
+    },
+    "2024_magic_initiate_spell": {
+      "name": "Zauber des Magieinitiierten (kostenloses Wirken)"
+    },
+    "2024_dragonborn_breath_weapon": {
+      "name": "Odemwaffe"
+    },
+    "2024_draconic_flight": {
+      "name": "Drakonischer Flug"
+    },
+    "2024_stonecunning": {
+      "name": "Steinkunde"
+    },
+    "2024_forest_gnome_speak_with_animals": {
+      "name": "Mit Tieren sprechen"
+    },
+    "2024_giant_ancestry": {
+      "name": "Riesenerbe"
+    },
+    "2024_large_form": {
+      "name": "Große Gestalt"
+    },
+    "2024_adrenaline_rush": {
+      "name": "Adrenalinschub"
+    },
+    "2024_relentless_endurance": {
+      "name": "Unerbittliche Ausdauer"
+    },
+    "2024_boon_of_fate": {
+      "name": "Gabe des Schicksals"
+    },
+    "2024_elven_lineage_3": {
+      "name": "Elfische Abstammung (Zauber ab Charakterstufe 3)"
+    },
+    "2024_elven_lineage_5": {
+      "name": "Elfische Abstammung (Zauber ab Charakterstufe 5)"
+    },
+    "2024_fiendish_legacy_3": {
+      "name": "Teuflisches Erbe (Zauber ab Charakterstufe 3)"
+    },
+    "2024_fiendish_legacy_5": {
+      "name": "Teuflisches Erbe (Zauber ab Charakterstufe 5)"
+    },
+    "2024_lucky": {
+      "name": "Glückspunkte"
+    },
+    "2024_healing_hands": {
+      "name": "Heilende Hände"
+    },
+    "2024_celestial_revelation": {
+      "name": "Himmlische Offenbarung"
+    },
+    "2024_beguiling_magic": {
+      "name": "Betörende Magie"
+    },
+    "2024_mantle_of_majesty": {
+      "name": "Mantel der Majestät"
+    },
+    "2024_unbreakable_majesty": {
+      "name": "Unerschütterliche Majestät"
+    },
+    "2024_warding_flare": {
+      "name": "Schützendes Flackern"
+    },
+    "2024_war_priest": {
+      "name": "Kriegspriester"
+    },
+    "2024_moonlight_step": {
+      "name": "Mondlichtschritt"
+    },
+    "2024_star_map": {
+      "name": "Sternenkarte"
+    },
+    "2024_cosmic_omen": {
+      "name": "Kosmisches Omen"
+    },
+    "2024_superiority_dice": {
+      "name": "Kampfüberlegenheit"
+    },
+    "2024_know_your_enemy": {
+      "name": "Kenne deinen Feind"
+    },
+    "2024_psi_warrior_psionic_dice": {
+      "name": "Psionische Macht"
+    },
+    "2024_soulknife_psionic_dice": {
+      "name": "Psionische Macht"
+    },
+    "2024_psi_powered_leap": {
+      "name": "Telekinetischer Adept"
+    },
+    "2024_bulwark_of_force": {
+      "name": "Bollwerk der Energie"
+    },
+    "2024_telekinetic_master": {
+      "name": "Meister der Telekinese"
+    },
+    "2024_flurry_of_healing_and_harm": {
+      "name": "Hagel aus Heilung und Leid"
+    },
+    "2024_hand_of_ultimate_mercy": {
+      "name": "Hand der höchsten Gnade"
+    },
+    "2024_living_legend": {
+      "name": "Lebende Legende"
+    },
+    "2024_elder_champion": {
+      "name": "Uralter Streiter"
+    },
+    "2024_avenging_angel": {
+      "name": "Rächender Engel"
+    },
+    "2024_glorious_defense": {
+      "name": "Ruhmreiche Verteidigung"
+    },
+    "2024_fey_reinforcements": {
+      "name": "Feenverstärkung"
+    },
+    "2024_misty_wanderer": {
+      "name": "Nebelwanderer"
+    },
+    "2024_dreadful_strikes": {
+      "name": "Furchtbarer Hinterhalt"
+    },
+    "2024_spell_thief": {
+      "name": "Zauberdieb"
+    },
+    "2024_psychic_veil": {
+      "name": "Psychischer Schleier"
+    },
+    "2024_rend_mind": {
+      "name": "Geist zerreißen"
+    },
+    "2024_restore_balance": {
+      "name": "Gleichgewicht wiederherstellen"
+    },
+    "2024_trance_of_order": {
+      "name": "Trance der Ordnung"
+    },
+    "2024_clockwork_cavalcade": {
+      "name": "Uhrwerkgefolge"
+    },
+    "2024_warping_implosion": {
+      "name": "Verzerrende Implosion"
+    },
+    "2024_tides_of_chaos": {
+      "name": "Gezeiten des Chaos"
+    },
+    "2024_tamed_surge": {
+      "name": "Gezähmte Woge"
+    },
+    "2024_steps_of_the_fey": {
+      "name": "Feenschritte"
+    },
+    "2024_beguiling_defenses": {
+      "name": "Betörende Verteidigung"
+    },
+    "2024_healing_light": {
+      "name": "Heilendes Licht"
+    },
+    "2024_searing_vengeance": {
+      "name": "Sengende Rache"
+    },
+    "2024_clairvoyant_combatant": {
+      "name": "Hellsehender Kämpfer"
+    },
+    "2024_portent": {
+      "name": "Vorzeichen"
+    },
+    "2024_illusory_self": {
+      "name": "Illusionäres Selbst"
+    },
+    "2024_phantasmal_beast": {
+      "name": "Tier herbeirufen (Kostenlose Anwendung)"
+    },
+    "2024_phantasmal_fey": {
+      "name": "Fee herbeirufen (Kostenlose Anwendung)"
+    },
+    "2024_warrior_of_the_gods": {
+      "name": "Krieger der Götter"
+    },
+    "2024_zealous_presence": {
+      "name": "Eifernde Präsenz"
+    },
+    "2024_rage_of_the_gods": {
+      "name": "Kampfrausch der Götter"
+    },
+    "2024_corona_of_light": {
+      "name": "Lichtkranz"
+    },
+    "2024_telekinetic_movement": {
+      "name": "Telekinetische Bewegung (Kostenlose Nutzung)"
+    },
+    "2024_mage_slayer": {
+      "name": "Geschützter Geist"
+    },
+    "2024_ritual_caster": {
+      "name": "Schnelles Ritual"
+    },
+    "2024_telepathic": {
+      "name": "Gedanken wahrnehmen (Telepathisch)"
+    },
+    "2024_boon_of_recovery": {
+      "name": "Lebenskraft zurückgewinnen"
+    }
+  }
+}

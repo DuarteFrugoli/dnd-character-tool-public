@@ -1,0 +1,139 @@
+{
+  "resources": {
+    "rage": {
+      "name": "Ira"
+    },
+    "bardic_inspiration": {
+      "name": "Ispirazione bardica"
+    },
+    "cleric_channel_divinity": {
+      "name": "Incanalare Divinità"
+    },
+    "divine_intervention": {
+      "name": "Intervento divino"
+    },
+    "wild_shape": {
+      "name": "Forma selvatica"
+    },
+    "second_wind": {
+      "name": "Recuperare energie"
+    },
+    "action_surge": {
+      "name": "Azione impetuosa"
+    },
+    "indomitable": {
+      "name": "Indomabile"
+    },
+    "ki": {
+      "name": "Ki"
+    },
+    "divine_sense": {
+      "name": "Percezione del divino"
+    },
+    "lay_on_hands": {
+      "name": "Imposizione delle mani"
+    },
+    "paladin_channel_divinity": {
+      "name": "Incanalare Divinità"
+    },
+    "cleansing_touch": {
+      "name": "Tocco purificatore"
+    },
+    "stroke_of_luck": {
+      "name": "Colpo di fortuna"
+    },
+    "sorcery_points": {
+      "name": "Punti stregoneria"
+    },
+    "mystic_arcanum": {
+      "name": "Arcanum mistico"
+    },
+    "eldritch_master": {
+      "name": "Maestro dell'Occulto"
+    },
+    "arcane_recovery": {
+      "name": "Recupero arcano"
+    },
+    "signature_spells": {
+      "name": "Incantesimi distintivi"
+    },
+    "warding_flare": {
+      "name": "Lampo di interdizione"
+    },
+    "wrath_of_the_storm": {
+      "name": "Collera della tempesta"
+    },
+    "war_priest": {
+      "name": "Sacerdote di guerra"
+    },
+    "natural_recovery": {
+      "name": "Recupero naturale"
+    },
+    "superiority_dice": {
+      "name": "Dadi di superiorità"
+    },
+    "wholeness_of_body": {
+      "name": "Integrità del corpo"
+    },
+    "holy_nimbus": {
+      "name": "Nimbo sacro"
+    },
+    "undying_sentinel": {
+      "name": "Sentinella imperitura"
+    },
+    "elder_champion": {
+      "name": "Campione degli Antichi"
+    },
+    "tides_of_chaos": {
+      "name": "Maree del caos"
+    },
+    "fey_presence": {
+      "name": "Presenza fatata"
+    },
+    "misty_escape": {
+      "name": "Fuga nebbiosa"
+    },
+    "dark_delirium": {
+      "name": "Delirio oscuro"
+    },
+    "dark_ones_own_luck": {
+      "name": "Fortuna dell'Oscuro"
+    },
+    "hurl_through_hell": {
+      "name": "Scagliare all'inferno"
+    },
+    "entropic_ward": {
+      "name": "Interdizione entropica"
+    },
+    "benign_transposition": {
+      "name": "Trasposizione benevola"
+    },
+    "portent": {
+      "name": "Portento"
+    },
+    "instinctive_charm": {
+      "name": "Fascino istintivo"
+    },
+    "illusory_self": {
+      "name": "Sé Illusorio"
+    },
+    "shapechanger": {
+      "name": "Mutaforma"
+    },
+    "lucky_points": {
+      "name": "Punti fortuna"
+    },
+    "martial_adept_superiority_die": {
+      "name": "Dado di superiorità"
+    },
+    "magic_initiate_spell": {
+      "name": "Incantesimo dell'Iniziato alla Magia"
+    },
+    "breath_weapon": {
+      "name": "Arma a soffio"
+    },
+    "relentless_endurance": {
+      "name": "Tenacia implacabile"
+    }
+  }
+}

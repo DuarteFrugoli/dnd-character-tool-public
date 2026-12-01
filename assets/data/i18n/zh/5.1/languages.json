@@ -1,0 +1,53 @@
+{
+  "Common": {
+    "name": "通用语"
+  },
+  "Dwarvish": {
+    "name": "矮人语"
+  },
+  "Elvish": {
+    "name": "精灵语"
+  },
+  "Halfling": {
+    "name": "半身人语"
+  },
+  "Draconic": {
+    "name": "龙语"
+  },
+  "Gnomish": {
+    "name": "侏儒语"
+  },
+  "Orc": {
+    "name": "兽人语"
+  },
+  "Infernal": {
+    "name": "炼狱语"
+  },
+  "Abyssal": {
+    "name": "深渊语"
+  },
+  "Celestial": {
+    "name": "天界语"
+  },
+  "Deep Speech": {
+    "name": "深语"
+  },
+  "Giant": {
+    "name": "巨人语"
+  },
+  "Gnoll": {
+    "name": "豺狼人"
+  },
+  "Goblin": {
+    "name": "哥布林"
+  },
+  "Primordial": {
+    "name": "原初语"
+  },
+  "Sylvan": {
+    "name": "林地语"
+  },
+  "Undercommon": {
+    "name": "地底通用语"
+  }
+}

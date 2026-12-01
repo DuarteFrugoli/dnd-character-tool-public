@@ -1,0 +1,145 @@
+{
+  "Dwarf": {
+    "name": "Zwerg",
+    "languages": [
+      "Gemeinsprache",
+      "Zwergisch"
+    ],
+    "subraces": [
+      {
+        "name": "Hügelzwerg"
+      },
+      {
+        "name": "Bergzwerg"
+      }
+    ]
+  },
+  "Elf": {
+    "name": "Elf",
+    "languages": [
+      "Gemeinsprache",
+      "Elbisch"
+    ],
+    "subraces": [
+      {
+        "name": "Hochelf"
+      },
+      {
+        "name": "Waldelf"
+      },
+      {
+        "name": "Dunkelelf (Drow)"
+      }
+    ]
+  },
+  "Halfling": {
+    "name": "Halbling",
+    "languages": [
+      "Gemeinsprache",
+      "Halblingisch"
+    ],
+    "subraces": [
+      {
+        "name": "Leichtfuß"
+      },
+      {
+        "name": "Stämmig"
+      }
+    ]
+  },
+  "Human": {
+    "name": "Mensch",
+    "languages": [
+      "Gemeinsprache",
+      "eine weitere Sprache deiner Wahl"
+    ],
+    "subraces": []
+  },
+  "Variant Human": {
+    "name": "Variantenmensch",
+    "languages": [
+      "Gemeinsprache",
+      "eine weitere Sprache deiner Wahl"
+    ],
+    "subraces": []
+  },
+  "Dragonborn": {
+    "name": "Drachengeborener",
+    "languages": [
+      "Gemeinsprache",
+      "Drakonisch"
+    ],
+    "subraces": [
+      {
+        "name": "Schwarz (Säure)"
+      },
+      {
+        "name": "Blau (Blitz)"
+      },
+      {
+        "name": "Messing (Feuer)"
+      },
+      {
+        "name": "Bronze (Blitz)"
+      },
+      {
+        "name": "Kupfer (Säure)"
+      },
+      {
+        "name": "Gold (Feuer)"
+      },
+      {
+        "name": "Grün (Gift)"
+      },
+      {
+        "name": "Rot (Feuer)"
+      },
+      {
+        "name": "Silber (Kälte)"
+      },
+      {
+        "name": "Weiß (Kälte)"
+      }
+    ]
+  },
+  "Gnome": {
+    "name": "Gnom",
+    "languages": [
+      "Gemeinsprache",
+      "Gnomisch"
+    ],
+    "subraces": [
+      {
+        "name": "Waldgnom"
+      },
+      {
+        "name": "Felsgnom"
+      }
+    ]
+  },
+  "Half-Elf": {
+    "name": "Halbelf",
+    "languages": [
+      "Gemeinsprache",
+      "Elbisch",
+      "eine weitere Sprache deiner Wahl"
+    ],
+    "subraces": []
+  },
+  "Half-Orc": {
+    "name": "Halb-Ork",
+    "languages": [
+      "Gemeinsprache",
+      "Orkisch"
+    ],
+    "subraces": []
+  },
+  "Tiefling": {
+    "name": "Tiefling",
+    "languages": [
+      "Gemeinsprache",
+      "Höllisch"
+    ],
+    "subraces": []
+  }
+}

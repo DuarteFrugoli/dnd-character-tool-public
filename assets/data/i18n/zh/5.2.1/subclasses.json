@@ -1,0 +1,218 @@
+{
+  "Barbarian": {
+    "Path of the Berserker": {
+      "name": "狂战士之道",
+      "description": "将狂怒化为不息的攻势。鲁莽攻击可以增加狂暴伤害；后续特性会强化你的意志，让你反击并使敌人心生恐惧。"
+    },
+    "Path of the Wild Heart": {
+      "name": "荒野之心道途",
+      "description": "通过狂暴引导动物精魂的力量。"
+    },
+    "Path of the World Tree": {
+      "name": "世界树道途",
+      "description": "保护同伴，沿超自然的树根传送。"
+    },
+    "Path of the Zealot": {
+      "name": "狂信者道途",
+      "description": "将神圣伤害与超自然的坚韧结合。"
+    }
+  },
+  "Bard": {
+    "College of Lore": {
+      "name": "逸闻学院",
+      "description": "汇集多种传统的知识。获得额外技能，以尖刻话语干扰敌人，并发现吟游诗人法术列表之外的法术。"
+    },
+    "College of Dance": {
+      "name": "舞蹈学院",
+      "description": "以舞步和徒手战斗鼓舞盟友。"
+    },
+    "College of Glamour": {
+      "name": "魅惑学院",
+      "description": "将妖精惑控融入鼓舞人心的表演。"
+    },
+    "College of Valor": {
+      "name": "英勇学院",
+      "description": "结合武器、护甲和施法能力。"
+    }
+  },
+  "Cleric": {
+    "Life Domain": {
+      "name": "生命领域",
+      "description": "引导神圣力量保护并恢复生命。此领域提供治疗法术、强化治疗效果，并帮助你保全身处险境的盟友。"
+    },
+    "Light Domain": {
+      "name": "光明领域",
+      "description": "以神圣光芒保护盟友、灼烧敌人。"
+    },
+    "Trickery Domain": {
+      "name": "诡计领域",
+      "description": "运用欺骗和神圣分身。"
+    },
+    "War Domain": {
+      "name": "战争领域",
+      "description": "将神力化为武力。"
+    }
+  },
+  "Druid": {
+    "Circle of the Land": {
+      "name": "大地结社",
+      "description": "从选定的地貌汲取魔法。长休后可更换你的土地，获得对应的结社法术；之后还会获得源于自然的防护与庇护。"
+    },
+    "Circle of the Moon": {
+      "name": "月亮结社",
+      "description": "专精于强大的野兽变身。"
+    },
+    "Circle of the Sea": {
+      "name": "海洋结社",
+      "description": "驾驭风暴与拍岸的海浪。"
+    },
+    "Circle of the Stars": {
+      "name": "星辰结社",
+      "description": "解读星座，化为星辰形态。"
+    }
+  },
+  "Fighter": {
+    "Champion": {
+      "name": "冠军勇士",
+      "description": "在战斗中追求体能的极致。扩大重击范围，并提升运动能力、战斗风格选项与坚韧程度。"
+    },
+    "Battle Master": {
+      "name": "战斗大师",
+      "description": "以战术招式掌控战局。"
+    },
+    "Eldritch Knight": {
+      "name": "奥法骑士",
+      "description": "结合战士的攻击与法师的魔法。"
+    },
+    "Psi Warrior": {
+      "name": "灵能武士",
+      "description": "以灵能力量强化战斗。"
+    }
+  },
+  "Monk": {
+    "Warrior of the Open Hand": {
+      "name": "散打宗武僧",
+      "description": "精通徒手战斗。你的连击能够干扰敌人；后续特性会改善恢复能力、机动性与精准打击。"
+    },
+    "Warrior of Mercy": {
+      "name": "慈悲宗武僧",
+      "description": "运用武艺治愈或施加痛苦。"
+    },
+    "Warrior of Shadow": {
+      "name": "暗影宗武僧",
+      "description": "掌控黑暗，在阴影间传送。"
+    },
+    "Warrior of the Elements": {
+      "name": "元素宗武僧",
+      "description": "将元素之力注入徒手战斗。"
+    }
+  },
+  "Paladin": {
+    "Oath of Devotion": {
+      "name": "奉献誓言",
+      "description": "维护正义并保护弱者。以引导神力强化武器，并获得誓言法术及防护灵光。"
+    },
+    "Oath of Glory": {
+      "name": "荣耀誓言",
+      "description": "以卓越体能激励英雄壮举。"
+    },
+    "Oath of the Ancients": {
+      "name": "古贤誓言",
+      "description": "以原初神圣魔法守护生命。"
+    },
+    "Oath of Vengeance": {
+      "name": "复仇誓言",
+      "description": "追猎并惩罚选定的敌人。"
+    }
+  },
+  "Ranger": {
+    "Hunter": {
+      "name": "猎人",
+      "description": "研究被标记的猎物并选择狩猎技巧。了解目标的防御，调整攻防方式，强化对被标记敌人的攻击。"
+    },
+    "Beast Master": {
+      "name": "兽王",
+      "description": "与原初野兽伙伴并肩作战。"
+    },
+    "Fey Wanderer": {
+      "name": "妖精漫游者",
+      "description": "将妖精魅力与心灵武器打击结合。"
+    },
+    "Gloom Stalker": {
+      "name": "幽暗追猎者",
+      "description": "伏击敌人并避开其视线。"
+    }
+  },
+  "Rogue": {
+    "Thief": {
+      "name": "窃贼",
+      "description": "擅长潜入、探索和运用宝物。更快地操作物品并提升机动性；之后还能更好地使用魔法物品。"
+    },
+    "Arcane Trickster": {
+      "name": "诡术师",
+      "description": "以法师魔法强化潜行和诡计。"
+    },
+    "Assassin": {
+      "name": "刺客",
+      "description": "擅长伏击、毒药与潜入。"
+    },
+    "Soulknife": {
+      "name": "魂刃",
+      "description": "显化心灵利刃与心灵感应能力。"
+    }
+  },
+  "Sorcerer": {
+    "Draconic Sorcery": {
+      "name": "龙族魔法",
+      "description": "展现与巨龙相连的魔法。获得龙族的坚韧与法术，之后发展更强的元素力量和龙族能力。"
+    },
+    "Aberrant Sorcery": {
+      "name": "畸变魔法",
+      "description": "显现心灵感应与异质心灵魔法。"
+    },
+    "Clockwork Sorcery": {
+      "name": "机关魔法",
+      "description": "以守护魔法恢复宇宙秩序。"
+    },
+    "Wild Magic Sorcery": {
+      "name": "狂野魔法",
+      "description": "引导不可预测的魔法，影响命运。"
+    }
+  },
+  "Warlock": {
+    "Fiend Patron": {
+      "name": "邪魔宗主",
+      "description": "从下层位面的强大邪魔处汲取力量。获得宗主法术、临时生命力、防护及其他炼狱馈赠。"
+    },
+    "Archfey Patron": {
+      "name": "至高妖精宗主",
+      "description": "以妖精魔法在战场上传送。"
+    },
+    "Celestial Patron": {
+      "name": "天界宗主",
+      "description": "借光耀之力治疗与守护。"
+    },
+    "Great Old One Patron": {
+      "name": "旧日支配者宗主",
+      "description": "袭击心灵，驾驭异怪之力。"
+    }
+  },
+  "Wizard": {
+    "Evoker": {
+      "name": "塑能师",
+      "description": "专精塑能魔法。让破坏性法术避开盟友，并提高塑能法术的伤害。"
+    },
+    "Abjurer": {
+      "name": "防护师",
+      "description": "以奥术护盾保护自己与盟友。"
+    },
+    "Diviner": {
+      "name": "预言师",
+      "description": "预见结果，揭示隐藏的真相。"
+    },
+    "Illusionist": {
+      "name": "幻术师",
+      "description": "创造逼真的幻术与幻象盟友。"
+    }
+  }
+}

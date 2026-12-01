@@ -1,0 +1,494 @@
+{
+  "Barbarian": {
+    "Rage": {
+      "name": "Kampfrausch",
+      "description": "Im Kampf kämpfst du mit ursprünglicher Wildheit. In deinem Zug kannst du als Bonusaktion in Kampfrausch verfallen. Während des Kampfrauschs hast du Vorteil bei Stärkeproben und Stärkerettungswürfen, erhältst einen Bonus auf Schadenswürfe von Nahkampfangriffen mit Stärke (+2 auf Barbarenstufen 1–8, +3 auf Stufen 9–15 und +4 auf Stufen 16–20) und bist gegen Wucht-, Stich- und Hiebschaden resistent. Dein Kampfrausch hält 1 Minute an. Er endet vorzeitig, wenn du bewusstlos wirst oder wenn dein Zug endet, ohne dass du seit deinem letzten Zug eine feindliche Kreatur angegriffen oder Schaden erlitten hast."
+    },
+    "Unarmored Defense": {
+      "name": "Rüstungslose Verteidigung",
+      "description": "Solange du keine Rüstung trägst, beträgt deine Rüstungsklasse 10 + dein Geschicklichkeitsmodifikator + dein Konstitutionsmodifikator. Du kannst einen Schild verwenden und profitierst trotzdem davon."
+    },
+    "Reckless Attack": {
+      "name": "Rücksichtsloser Angriff",
+      "description": "Wenn du in deinem Zug deinen ersten Angriff ausführst, kannst du dich entscheiden, rücksichtslos anzugreifen. Dadurch hast du in diesem Zug Vorteil bei Angriffswürfen mit Nahkampfwaffen, für die du Stärke verwendest, aber Angriffswürfe gegen dich haben bis zu deinem nächsten Zug Vorteil."
+    },
+    "Danger Sense": {
+      "name": "Gefahrengespür",
+      "description": "Du hast ein unheimliches Gespür dafür, wenn Dinge in der Nähe nicht so sind, wie sie sein sollten. Du hast Vorteil bei Geschicklichkeitsrettungswürfen gegen Effekte, die du sehen kannst, wie Fallen und Zauber. Um diesen Nutzen zu erhalten, darfst du nicht geblendet, taub oder handlungsunfähig sein."
+    },
+    "Primal Path": {
+      "name": "Urpfad",
+      "description": "Du wählst einen Pfad, der die Natur deines Kampfrauschs prägt."
+    },
+    "Ability Score Improvement": {
+      "name": "Attributswertverbesserung",
+      "description": "Erhöhe einen Attributswert um 2 oder zwei Attributswerte um jeweils 1. Kein Attributswert darf dadurch 20 überschreiten."
+    },
+    "Extra Attack": {
+      "name": "Zusätzlicher Angriff",
+      "description": "Du kannst zweimal statt einmal angreifen, wenn du in deinem Zug die Angriffsaktion ausführst."
+    },
+    "Fast Movement": {
+      "name": "Schnelle Bewegung",
+      "description": "Deine Geschwindigkeit erhöht sich um {{distance:10ft}}, solange du keine schwere Rüstung trägst."
+    },
+    "Feral Instinct": {
+      "name": "Wilder Instinkt",
+      "description": "Deine Instinkte sind so geschärft, dass du bei Initiativewürfen Vorteil hast. Wenn du zu Beginn eines Kampfes überrascht wirst und nicht kampfunfähig bist, kannst du in deinem ersten Zug normal handeln, sofern du vor jeder anderen Handlung in diesem Zug in Kampfrausch verfällst."
+    },
+    "Brutal Critical": {
+      "name": "Brutaler kritischer Treffer",
+      "description": "Du kannst einen zusätzlichen Waffenschadenswürfel werfen, wenn du den zusätzlichen Schaden eines kritischen Treffers mit einem Nahkampfangriff bestimmst. Dies erhöht sich auf der 13. Stufe auf zwei und auf der 17. Stufe auf drei zusätzliche Würfel."
+    },
+    "Relentless Rage": {
+      "name": "Unaufhaltsamer Kampfrausch",
+      "description": "Dein Kampfrausch lässt dich trotz schwerer Wunden weiterkämpfen. Wenn deine Trefferpunkte während des Kampfrauschs auf 0 sinken und du nicht sofort stirbst, kannst du einen Konstitutionsrettungswurf gegen SG 10 ablegen. Bei Erfolg sinken deine Trefferpunkte stattdessen auf 1. Jedes weitere Mal nach dem ersten erhöht sich der SG um 5. Nach einer kurzen oder langen Rast wird der SG wieder auf 10 zurückgesetzt."
+    },
+    "Persistent Rage": {
+      "name": "Anhaltender Kampfrausch",
+      "description": "Dein Kampfrausch ist so heftig, dass er nur dann vorzeitig endet, wenn du bewusstlos wirst oder dich entscheidest, ihn zu beenden."
+    },
+    "Indomitable Might": {
+      "name": "Unbezwingbare Stärke",
+      "description": "Wenn dein Gesamtergebnis bei einem Stärkewurf niedriger als dein Stärkewert ist, kannst du diesen Wert anstelle des Gesamtergebnisses verwenden."
+    },
+    "Primal Champion": {
+      "name": "Ursprünglicher Champion",
+      "description": "Du verkörperst die Kraft der Wildnis. Ihre Stärke- und Konstitutionswerte erhöhen sich um 4. Ihr Höchstwert für diese Punkte beträgt jetzt 24."
+    }
+  },
+  "Bard": {
+    "Spellcasting": {
+      "name": "Zauberwirken",
+      "description": "Du hast gelernt, das Gefüge der Realität im Einklang mit deinen Wünschen und deiner Musik zu entwirren und neu zu formen. Charisma ist dein Zauberattribut."
+    },
+    "Bardic Inspiration": {
+      "name": "Bardische Inspiration",
+      "description": "Sie können andere durch mitreißende Worte oder Musik inspirieren. Als Bonusaktion kannst du einer anderen Kreatur als dir selbst einen bardischen Inspirationswürfel geben. Der Würfel beträgt d6 auf den Stufen 1–4 des Barden, d8 auf den Stufen 5–9, d10 auf den Stufen 10–14 und d12 auf den Stufen 15–20. Einmal in den nächsten 10 Minuten kann die Kreatur diesen Würfel werfen und die Zahl zu einem Attributswurf, einem Angriffswurf oder einem Rettungswurf addieren, den sie ausführt."
+    },
+    "Jack of All Trades": {
+      "name": "Alleskönner",
+      "description": "Du kannst die Hälfte deines Übungsbonus, abgerundet, zu jedem Attributswurf addieren, den du ausführst und der deinen Übungsbonus noch nicht enthält."
+    },
+    "Song of Rest": {
+      "name": "Lied der Ruhe",
+      "description": "Du kannst mit beruhigender Musik oder Redekunst dazu beitragen, deinen verwundeten Verbündeten während einer kurzen Rast neue Kraft zu geben. Wenn du oder befreundete Kreaturen, die deine Darbietung hören können, am Ende der kurzen Rast durch das Ausgeben von einem oder mehreren Trefferwürfeln Trefferpunkte zurückerhalten, erhält jede dieser Kreaturen zusätzlich 1W6 Trefferpunkte zurück."
+    },
+    "Bard College": {
+      "name": "Bardenkolleg",
+      "description": "Du vertiefst dich in die fortgeschrittenen Techniken eines Bardenkollegs deiner Wahl."
+    },
+    "Expertise": {
+      "name": "Expertise",
+      "description": "Wähle zwei Fertigkeiten, in denen du geübt bist. Dein Übungsbonus wird bei jedem Attributswurf verdoppelt, den du ausführst und für den eine der gewählten Fertigkeiten gilt."
+    },
+    "Ability Score Improvement": {
+      "name": "Attributswertverbesserung",
+      "description": "Erhöhe einen Attributswert um 2 oder zwei Attributswerte um jeweils 1. Kein Attributswert darf dadurch 20 überschreiten."
+    },
+    "Font of Inspiration": {
+      "name": "Quelle der Inspiration",
+      "description": "Du erhältst alle verbrauchten Anwendungen deiner Bardischen Inspiration zurück, wenn du eine kurze oder lange Rast beendest."
+    },
+    "Countercharm": {
+      "name": "Gegenbezauberung",
+      "description": "Du erhältst die Fähigkeit, mit Musiknoten oder Worten der Macht geistesbeeinflussende Effekte zu stören. Als Aktion kannst du eine Darbietung beginnen, die bis zum Ende deines nächsten Zugs anhält. Während dieser Zeit hast du, ebenso wie alle befreundeten Kreaturen im Umkreis von {{distance:30ft|dat}} um dich, Vorteil bei Rettungswürfen, um nicht verängstigt oder bezaubert zu werden."
+    },
+    "Magical Secrets": {
+      "name": "Magische Geheimnisse",
+      "description": "Du hast magisches Wissen aus einem breiten Spektrum von Disziplinen geplündert. Wähle zwei Zauber aus beliebigen Klassen, einschließlich dieser. Ein gewählter Zauber muss von einer Stufe sein, die du wirken kannst. Die gewählten Zauber gelten für dich als Bardenzauber."
+    },
+    "Superior Inspiration": {
+      "name": "Überlegene Inspiration",
+      "description": "Wenn du die Initiative würfelst und Bardische Inspiration nicht mehr nutzen kannst, erhältst du einen Einsatz zurück."
+    }
+  },
+  "Cleric": {
+    "Spellcasting": {
+      "name": "Zauberwirken",
+      "description": "Als Kanal für göttliche Macht kannst du Klerikerzauber wirken. Weisheit ist dein Zauberattribut."
+    },
+    "Divine Domain": {
+      "name": "Göttliche Domäne",
+      "description": "Wähle eine Domäne, die mit deiner Gottheit verbunden ist. Deine Wahl gewährt dir Domänenzauber und andere Merkmale."
+    },
+    "Channel Divinity": {
+      "name": "Göttliche Macht fokussieren",
+      "description": "Du erhältst die Fähigkeit, göttliche Energie direkt von deiner Gottheit zu kanalisieren und mit dieser Energie magische Effekte zu speisen. Du beginnst mit zwei solchen Effekten: „Untote vertreiben“ und einem Effekt, der von deiner Domäne bestimmt wird. Wenn du Göttliche Macht fokussieren einsetzt, entscheidest du, welchen Effekt du erzeugst."
+    },
+    "Ability Score Improvement": {
+      "name": "Attributswertverbesserung",
+      "description": "Erhöhe einen Attributswert um 2 oder zwei Attributswerte um jeweils 1. Kein Attributswert darf dadurch 20 überschreiten."
+    },
+    "Destroy Undead": {
+      "name": "Untote vernichten",
+      "description": "Wenn ein Untoter seinen Rettungswurf gegen dein Merkmal „Untote vertreiben“ misslingt, wird die Kreatur sofort zerstört, wenn ihr Herausforderungsgrad niedrig genug ist: HG 1/2 auf Klerikerstufe 5, HG 1 auf Stufe 8, HG 2 auf Stufe 11, HG 3 auf Stufe 14 und HG 4 auf Stufe 17."
+    },
+    "Divine Intervention": {
+      "name": "Göttliches Eingreifen",
+      "description": "Du kannst deine Gottheit anrufen, damit sie zu deinen Gunsten eingreift, wenn deine Not groß ist. Erflehe den Beistand deiner Gottheit als Aktion. Beschreibe die Hilfe, die du suchst, und würfle mit Prozentwürfeln. Wenn du eine Zahl würfelst, die gleich deiner Klerikerstufe oder niedriger ist, greift deine Gottheit ein."
+    }
+  },
+  "Druid": {
+    "Druidic": {
+      "name": "Druidisch",
+      "description": "Du kennst Druidisch, die Geheimsprache der Druiden. Du kannst diese Sprache sprechen und mit ihr versteckte Botschaften hinterlassen."
+    },
+    "Spellcasting": {
+      "name": "Zauberwirken",
+      "description": "Du schöpfst aus der göttlichen Essenz der Natur selbst und kannst Zauber wirken, um diese Essenz nach deinem Willen zu formen. Weisheit ist dein Zauberattribut."
+    },
+    "Wild Shape": {
+      "name": "Wilde Form",
+      "description": "Ab der 2. Stufe kannst du deine Aktion nutzen, um auf magische Weise die Gestalt eines Tieres anzunehmen, das du schon einmal gesehen hast. Du kannst dieses Merkmal zweimal nutzen. Du erhältst verbrauchte Anwendungen zurück, wenn du eine kurze oder lange Rast beendest."
+    },
+    "Druid Circle": {
+      "name": "Druidenzirkel",
+      "description": "Du identifizierst dich mit einem Zirkel von Druiden."
+    },
+    "Ability Score Improvement": {
+      "name": "Attributswertverbesserung",
+      "description": "Erhöhe einen Attributswert um 2 oder zwei Attributswerte um jeweils 1. Kein Attributswert darf dadurch 20 überschreiten."
+    },
+    "Timeless Body": {
+      "name": "Zeitloser Körper",
+      "description": "Die Urmagie, die du ausübst, lässt dich langsamer altern. Für je 10 Jahre, die vergehen, altert dein Körper nur um 1 Jahr."
+    },
+    "Beast Spells": {
+      "name": "Zauber in Tiergestalt",
+      "description": "Du kannst viele deiner Druidenzauber in jeder Gestalt wirken, die du mit Wilde Form annimmst. Du kannst die somatischen und verbalen Komponenten eines Druidenzaubers ausführen, während du in Tiergestalt bist, aber du kannst keine Materialkomponenten bereitstellen."
+    },
+    "Archdruid": {
+      "name": "Erzdruide",
+      "description": "Du kannst Wilde Form unbegrenzt oft verwenden. Außerdem kannst du die verbalen und somatischen Komponenten deiner Druidenzauber ignorieren, ebenso wie alle Materialkomponenten, die keine Kosten haben und von einem Zauber nicht verbraucht werden."
+    }
+  },
+  "Fighter": {
+    "Fighting Style": {
+      "name": "Kampfstil",
+      "description": "Du machst einen bestimmten Kampfstil zu deiner Spezialität. Wähle einen Kampfstil: Bogenschießen, Verteidigung, Duell, Großwaffenkampf, Schutz oder Zwei-Waffen-Kampf."
+    },
+    "Second Wind": {
+      "name": "Zweiter Atem",
+      "description": "Du verfügst über einen begrenzten Vorrat an Ausdauer, aus dem du schöpfen kannst, um dich vor Schaden zu schützen. In deinem Zug kannst du eine Bonusaktion nutzen, um Trefferpunkte in Höhe von 1W10 + deiner Kämpferstufe zurückzuerhalten."
+    },
+    "Action Surge": {
+      "name": "Tatendrang",
+      "description": "Ab der 2. Stufe kannst du für einen Moment über deine normalen Grenzen hinausgehen. In deinem Zug kannst du zusätzlich zu deiner regulären Aktion und einer möglichen Bonusaktion eine weitere Aktion ausführen."
+    },
+    "Martial Archetype": {
+      "name": "Kampfarchetyp",
+      "description": "Du wählst einen Archetyp, dem du in deinen Kampfstilen und -techniken nacheiferst."
+    },
+    "Ability Score Improvement": {
+      "name": "Attributswertverbesserung",
+      "description": "Erhöhe einen Attributswert um 2 oder zwei Attributswerte um jeweils 1. Kein Attributswert darf dadurch 20 überschreiten."
+    },
+    "Extra Attack": {
+      "name": "Zusätzlicher Angriff",
+      "description": "Du kannst zweimal statt einmal angreifen, wenn du in deinem Zug die Angriffsaktion ausführst."
+    },
+    "Indomitable": {
+      "name": "Unbeugsam",
+      "description": "Du kannst einen misslungenen Rettungswurf wiederholen. Wenn du das tust, musst du den neuen Wurf verwenden und kannst dieses Merkmal erst wieder nutzen, wenn du eine lange Rast beendet hast."
+    }
+  },
+  "Monk": {
+    "Unarmored Defense": {
+      "name": "Rüstungslose Verteidigung",
+      "description": "Solange du keine Rüstung trägst und keinen Schild führst, beträgt deine RK 10 + dein Geschicklichkeitsmodifikator + dein Weisheitsmodifikator."
+    },
+    "Martial Arts": {
+      "name": "Kampfkunst",
+      "description": "Deine Übung der Kampfkünste verleiht dir Meisterschaft in Kampfstilen, die waffenlose Schläge und Mönchswaffen nutzen. Du kannst Geschicklichkeit statt Stärke für Angriffs- und Schadenswürfe verwenden. Dein Kampfkunst-Würfel für einen waffenlosen Schlag oder eine Mönchswaffe ist ein W4 auf den Mönchsstufen 1–4, ein W6 auf den Stufen 5–10, ein W8 auf den Stufen 11–16 und ein W10 auf den Stufen 17–20. Wenn du die Angriffsaktion mit einem waffenlosen Schlag oder einer Mönchswaffe ausführst, kannst du als Bonusaktion einen waffenlosen Schlag ausführen."
+    },
+    "Ki": {
+      "name": "Ki",
+      "description": "Dein Training ermöglicht es dir, die mystische Energie des Ki zu nutzen. Dein Zugang zu dieser Energie wird durch eine Anzahl von Ki-Punkten dargestellt, die deiner Mönchsstufe entspricht. Du kannst Ki-Punkte ausgeben, um Ki-Merkmale anzutreiben: Schlaghagel, Geduldige Verteidigung, Schritt des Windes."
+    },
+    "Unarmored Movement": {
+      "name": "Bewegung ohne Rüstung",
+      "description": "Deine Geschwindigkeit erhöht sich, während du keine Rüstung trägst oder keinen Schild führst: +{{distance:10ft}} auf Mönchsstufe 2, +{{distance:15ft}} auf Stufe 6, +{{distance:20ft}} auf Stufe 10, +{{distance:25ft}} auf Stufe 14 und +{{distance:30ft}} auf Stufe 18."
+    },
+    "Monastic Tradition": {
+      "name": "Klostertradition",
+      "description": "Du verschreibst dich einer klösterlichen Tradition."
+    },
+    "Deflect Missiles": {
+      "name": "Geschosse abwehren",
+      "description": "Du kannst deine Reaktion nutzen, um das Geschoss abzulenken oder zu fangen, wenn du von einem Fernkampfwaffenangriff getroffen wirst. Wenn du das tust, wird der Schaden, den du durch den Angriff erleidest, um 1W10 + deinen Geschicklichkeitsmodifikator + deine Mönchsstufe verringert."
+    },
+    "Ability Score Improvement": {
+      "name": "Attributswertverbesserung",
+      "description": "Erhöhe einen Attributswert um 2 oder zwei Attributswerte um jeweils 1. Kein Attributswert darf dadurch 20 überschreiten."
+    },
+    "Slow Fall": {
+      "name": "Sanfter Fall",
+      "description": "Du kannst deine Reaktion bei einem Sturz nutzen, um den erlittenen Fallschaden um den Betrag zu reduzieren, der dem Fünffachen deiner Mönchsstufe entspricht."
+    },
+    "Extra Attack": {
+      "name": "Zusätzlicher Angriff",
+      "description": "Du kannst zweimal statt einmal angreifen, wenn du in deinem Zug die Angriffsaktion ausführst."
+    },
+    "Stunning Strike": {
+      "name": "Betäubender Schlag",
+      "description": "Sie können den Ki-Fluss im Körper eines Gegners stören. Wenn du eine andere Kreatur mit einem Nahkampfwaffenangriff triffst, kannst du 1 Ki-Punkt ausgeben, um einen Betäubenden Schlag zu versuchen. Dem Ziel muss ein Konstitutionsrettungswurf gelingen, sonst ist es bis zum Ende seines nächsten Zuges betäubt."
+    },
+    "Stillness of Mind": {
+      "name": "Stille des Geistes",
+      "description": "Du kannst deine Aktion nutzen, um einen Effekt auf dir zu beenden, der dich bezaubert oder verängstigt."
+    },
+    "Timeless Body": {
+      "name": "Zeitloser Körper",
+      "description": "Dein Ki erhält dich, sodass du nicht unter den Gebrechen des Alters leidest und nicht magisch altern kannst. An Altersschwäche stirbst du jedoch trotzdem. Außerdem brauchst du weder Nahrung noch Wasser mehr."
+    },
+    "Empty Body": {
+      "name": "Leerer Körper",
+      "description": "Du kannst deine Aktion nutzen und 4 Ki-Punkte ausgeben, um 1 Minute lang unsichtbar zu werden. Während dieser Zeit hast du außerdem Resistenz gegen jeglichen Schaden außer Energieschaden."
+    },
+    "Perfect Self": {
+      "name": "Perfektes Selbst",
+      "description": "Wenn du die Initiative würfelst und keine Ki-Punkte mehr übrig hast, erhältst du 4 Ki-Punkte zurück."
+    }
+  },
+  "Paladin": {
+    "Divine Sense": {
+      "name": "Göttlicher Sinn",
+      "description": "Die Anwesenheit des starken Bösen dringt wie ein widerlicher Geruch in deine Sinne, und mächtiges Gutes klingt wie himmlische Musik in deinen Ohren. Als Aktion kannst du dein Bewusstsein öffnen, um solche Kräfte zu erkennen. Bis zum Ende deines nächsten Zugs weißt du, wo sich alle Himmlischen, Unholde oder Untoten im Umkreis von {{distance:60ft|dat}} um dich befinden, die nicht hinter vollständiger Deckung sind."
+    },
+    "Lay on Hands": {
+      "name": "Handauflegen",
+      "description": "Deine gesegnete Berührung kann Wunden heilen. Du verfügst über einen Vorrat an Heilkraft, der sich nach einer langen Rast wieder auffüllt. Mit diesem Vorrat kannst du insgesamt so viele Trefferpunkte wiederherstellen, wie deiner Paladinstufe × 5 entspricht."
+    },
+    "Fighting Style": {
+      "name": "Kampfstil",
+      "description": "Mache einen bestimmten Kampfstil zu deiner Spezialität. Wähle aus: Verteidigung, Duell, Großwaffenkampf oder Schutz."
+    },
+    "Spellcasting": {
+      "name": "Zauberwirken",
+      "description": "Du hast gelernt, durch Meditation und Gebet göttliche Magie zu nutzen, um Zauber zu wirken. Charisma ist dein Zauberattribut."
+    },
+    "Divine Smite": {
+      "name": "Göttliches Niederstrecken",
+      "description": "Wenn du eine Kreatur mit einem Nahkampfwaffenangriff triffst, kannst du einen Zauberplatz aufwenden, um dem Ziel zusätzlich zum Schaden der Waffe gleißenden Schaden zuzufügen. Der zusätzliche Schaden beträgt 2W8 für einen Zauberplatz der 1. Stufe, plus 1W8 für jede höhere Zauberstufe als die 1. Stufe, bis zu einem Maximum von 5W8."
+    },
+    "Sacred Oath": {
+      "name": "Heiliger Eid",
+      "description": "Du schwörst den Eid, der dich für immer als Paladin bindet. Bis zu diesem Zeitpunkt warst du in einer Vorbereitungsphase, dem Weg verpflichtet, aber noch nicht auf ihn eingeschworen."
+    },
+    "Channel Divinity": {
+      "name": "Göttliche Macht fokussieren",
+      "description": "Dein Eid ermöglicht es dir, göttliche Energie zu kanalisieren, um magische Effekte zu speisen. Wenn du Göttliche Macht fokussieren einsetzt, entscheidest du, welche Option du nutzt. Du erhältst verbrauchte Anwendungen zurück, wenn du eine kurze oder lange Rast beendest."
+    },
+    "Ability Score Improvement": {
+      "name": "Attributswertverbesserung",
+      "description": "Erhöhe einen Attributswert um 2 oder zwei Attributswerte um jeweils 1. Kein Attributswert darf dadurch 20 überschreiten."
+    },
+    "Extra Attack": {
+      "name": "Zusätzlicher Angriff",
+      "description": "Du kannst zweimal statt einmal angreifen, wenn du in deinem Zug die Angriffsaktion ausführst."
+    },
+    "Aura of Protection": {
+      "name": "Aura des Schutzes",
+      "description": "Immer wenn du oder eine befreundete Kreatur in einem Umkreis von {{distance:10ft|dat}} um dich einen Rettungswurf ausführen musst, erhält die Kreatur einen Bonus auf den Rettungswurf in Höhe deines Charisma-Modifikators (mit einem Mindestbonus von +1). Sie müssen sich bewusst sein, diesen Bonus zu gewähren."
+    },
+    "Aura of Courage": {
+      "name": "Aura des Mutes",
+      "description": "Du und freundliche Kreaturen im Umkreis von {{distance:10ft|dat}} um dich herum können nicht erschreckt werden, solange du bei Bewusstsein bist."
+    },
+    "Cleansing Touch": {
+      "name": "Reinigende Berührung",
+      "description": "Mit deiner Aktion kannst du einen Zauber auf dich selbst oder auf eine willige Kreatur, die du berührst, beenden."
+    }
+  },
+  "Ranger": {
+    "Favored Enemy": {
+      "name": "Erzfeind",
+      "description": "Du hast umfangreiche Erfahrung darin, bestimmte Feinde zu studieren, aufzuspüren, zu jagen und sogar mit ihnen zu sprechen. Wähle einen Erzfeindtyp auf Waldläuferstufe 1, einen weiteren auf Stufe 6 und einen weiteren auf Stufe 14: Aberrationen, Bestien, Himmlische, Konstrukte, Drachen, Elementare, Feenwesen, Unholde, Riesen, Monstrositäten, Schlicke, Pflanzen oder Untote. Du hast Vorteil bei Würfen auf Weisheit (Überleben), um deine Erzfeinde aufzuspüren, sowie bei Intelligenzwürfen, um dich an Informationen über sie zu erinnern."
+    },
+    "Natural Explorer": {
+      "name": "Natürlicher Entdecker",
+      "description": "Du bist mit einer bestimmten Art von natürlicher Umgebung besonders vertraut und kannst dich in solchen Regionen geschickt fortbewegen und überleben. Wähle ein bevorzugtes Gelände auf Waldläuferstufe 1, ein weiteres auf Stufe 6 und ein weiteres auf Stufe 10: Arktis, Küste, Wüste, Wald, Grasland, Berg, Sumpf oder Unterreich."
+    },
+    "Fighting Style": {
+      "name": "Kampfstil",
+      "description": "Mache einen bestimmten Kampfstil zu deiner Spezialität. Wähle aus: Bogenschießen, Verteidigung, Duell oder Zwei-Waffen-Kampf."
+    },
+    "Spellcasting": {
+      "name": "Zauberwirken",
+      "description": "Du hast gelernt, die magische Essenz der Natur zu nutzen, um Zauber zu wirken. Weisheit ist deine Zauberfähigkeit."
+    },
+    "Ranger Archetype": {
+      "name": "Waldläufer-Archetyp",
+      "description": "Du wählst einen Archetyp, dem du nacheiferst."
+    },
+    "Primeval Awareness": {
+      "name": "Urzeitliches Bewusstsein",
+      "description": "Du kannst deine Aktion nutzen und einen Waldläufer-Zauberplatz verbrauchen, um deine Aufmerksamkeit auf die Region um dich herum zu richten. Für 1 Minute pro Stufe des verbrauchten Zauberplatzes kannst du spüren, ob sich im Umkreis von {{distance:1mi|dat}} um dich Aberrationen, Himmlische, Drachen, Elementare, Feenwesen, Unholde oder Untote befinden."
+    },
+    "Ability Score Improvement": {
+      "name": "Attributswertverbesserung",
+      "description": "Erhöhe einen Attributswert um 2 oder zwei Attributswerte um jeweils 1. Kein Attributswert darf dadurch 20 überschreiten."
+    },
+    "Extra Attack": {
+      "name": "Zusätzlicher Angriff",
+      "description": "Du kannst zweimal statt einmal angreifen, wenn du in deinem Zug die Angriffsaktion ausführst."
+    },
+    "Land's Stride": {
+      "name": "Schritt des Landes",
+      "description": "Das Bewegen durch nichtmagisches schwieriges Gelände kostet dich keine zusätzliche Bewegung. Außerdem kannst du nichtmagische Pflanzen durchqueren, ohne von ihnen verlangsamt zu werden und ohne durch sie Schaden zu erleiden, falls sie Dornen, Stacheln oder eine ähnliche Gefahr aufweisen."
+    },
+    "Hide in Plain Sight": {
+      "name": "Vor aller Augen verborgen",
+      "description": "Du kannst 1 Minute damit verbringen, dir eine Tarnung zu schaffen. Du brauchst Zugang zu frischem Schlamm, Erde, Pflanzen, Ruß und anderen natürlich vorkommenden Materialien, um deine Tarnung herzustellen. Sobald du auf diese Weise getarnt bist, kannst du versuchen, dich zu verstecken, indem du dich gegen eine feste Oberfläche wie einen Baum oder eine Wand drückst, die mindestens so hoch und breit ist wie du. Du erhältst einen Bonus von +10 auf Würfe auf Geschicklichkeit (Heimlichkeit), solange du dort bleibst, ohne dich zu bewegen oder Aktionen auszuführen."
+    },
+    "Vanish": {
+      "name": "Verschwinden",
+      "description": "Du kannst in deinem Zug die Verstecken-Aktion als Bonusaktion ausführen. Außerdem kannst du mit nichtmagischen Mitteln nicht verfolgt werden, es sei denn, du entscheidest dich, eine Spur zu hinterlassen."
+    },
+    "Feral Senses": {
+      "name": "Wilde Sinne",
+      "description": "Du erhältst übernatürliche Sinne, die dir helfen, Kreaturen zu bekämpfen, die du nicht sehen kannst. Wenn du eine Kreatur angreifst, die du nicht sehen kannst, führt deine Unfähigkeit, sie zu sehen, nicht zu einem Nachteil bei deinen Angriffswürfen gegen sie."
+    },
+    "Foe Slayer": {
+      "name": "Feindbezwinger",
+      "description": "Du wirst zu einem unvergleichlichen Jäger deiner Feinde. Einmal in jedem deiner Züge kannst du deinen Weisheitsmodifikator zum Angriffswurf oder zum Schadenswurf eines Angriffs addieren, den du gegen einen deiner Erzfeinde ausführst."
+    }
+  },
+  "Rogue": {
+    "Expertise": {
+      "name": "Expertise",
+      "description": "Wähle zwei Fertigkeiten, in denen du geübt bist, oder eine Fertigkeit, in der du geübt bist, und deine Übung mit Diebeswerkzeug. Dein Übungsbonus wird bei jedem Attributswurf verdoppelt, den du ausführst und für den eine der gewählten Übungen gilt."
+    },
+    "Sneak Attack": {
+      "name": "Hinterhältiger Angriff",
+      "description": "Du weißt, wie man subtil zuschlägt und die Ablenkung eines Gegners ausnutzt. Einmal pro Zug kannst du einer Kreatur, die du mit einem Angriff triffst, zusätzlichen Schaden zufügen, wenn du beim Angriffswurf Vorteil hast. Der Angriff muss mit einer Finesse- oder einer Fernkampfwaffe erfolgen. Du brauchst keinen Vorteil, wenn sich ein anderer Feind des Ziels im Umkreis von {{distance:5ft|dat}} um das Ziel befindet, dieser Feind nicht handlungsunfähig ist und du keinen Nachteil hast. Der zusätzliche Schaden beträgt 1W6 auf den Schurkenstufen 1–2 und steigt dann alle zwei Schurkenstufen um 1W6: 2W6 auf Stufe 3, 3W6 auf Stufe 5, 4W6 auf Stufe 7, 5W6 auf Stufe 9, 6W6 auf Stufe 11, 7W6 auf Stufe 13, 8W6 auf Stufe 15, 9W6 auf Stufe 17 und 10W6 auf Stufe 19."
+    },
+    "Thieves' Cant": {
+      "name": "Diebessprache",
+      "description": "Während deiner Schurkenausbildung hast du die Diebessprache gelernt, eine geheime Mischung aus Dialekt, Jargon und Code, mit der du Botschaften in scheinbar normalen Gesprächen verbergen kannst."
+    },
+    "Cunning Action": {
+      "name": "Gerissene Aktion",
+      "description": "Dein schnelles Denken und deine Beweglichkeit ermöglichen es dir, dich schnell zu bewegen und zu handeln. Du kannst in jedem deiner Züge im Kampf eine Bonusaktion ausführen. Diese Aktion kann nur für die Aktionen Spurt, Rückzug oder Verstecken verwendet werden."
+    },
+    "Roguish Archetype": {
+      "name": "Schurkenarchetyp",
+      "description": "Du wählst einen Archetyp, dem du bei der Ausübung deiner Schurkenfähigkeiten nacheiferst."
+    },
+    "Ability Score Improvement": {
+      "name": "Attributswertverbesserung",
+      "description": "Erhöhe einen Attributswert um 2 oder zwei Attributswerte um jeweils 1. Kein Attributswert darf dadurch 20 überschreiten."
+    },
+    "Uncanny Dodge": {
+      "name": "Unheimliches Ausweichen",
+      "description": "Wenn ein Angreifer, den du sehen kannst, dich mit einem Angriff trifft, kannst du deine Reaktion nutzen, um den Schaden des Angriffs gegen dich zu halbieren."
+    },
+    "Evasion": {
+      "name": "Entrinnen",
+      "description": "Wenn du einem Effekt ausgesetzt bist, bei dem du mit einem Geschicklichkeitsrettungswurf nur halben Schaden erleiden kannst, erleidest du stattdessen keinen Schaden, wenn dir der Rettungswurf gelingt, und nur halben Schaden, wenn er dir misslingt."
+    },
+    "Reliable Talent": {
+      "name": "Verlässliches Talent",
+      "description": "Du hast deine gewählten Fertigkeiten verfeinert, bis sie der Perfektion nahekommen. Immer wenn du einen Attributswurf ausführst, bei dem du deinen Übungsbonus addieren darfst, kannst du ein W20-Ergebnis von 9 oder weniger als 10 behandeln."
+    },
+    "Blindsense": {
+      "name": "Blindsinn",
+      "description": "Wenn du hören kannst, weißt du, wo sich alle versteckten oder unsichtbaren Kreaturen im Umkreis von {{distance:10ft|dat}} um dich befinden."
+    },
+    "Slippery Mind": {
+      "name": "Wendiger Geist",
+      "description": "Sie haben eine größere mentale Stärke erlangt. Du erwirbst Kenntnisse in Weisheitsrettungswürfen."
+    },
+    "Elusive": {
+      "name": "Unfassbar",
+      "description": "Du bist so schwer zu fassen, dass Angreifer selten die Oberhand gegen dich gewinnen. Kein Angriffswurf hat Vorteil gegen dich, solange du nicht handlungsunfähig bist."
+    },
+    "Stroke of Luck": {
+      "name": "Glückstreffer",
+      "description": "Du hast ein unheimliches Talent dafür, erfolgreich zu sein, wenn es darauf ankommt. Wenn dein Angriff ein Ziel in Reichweite verfehlt, kannst du den Fehlschlag in einen Treffer umwandeln. Alternativ kannst du, wenn dir ein Attributswurf misslingt, den W20-Wurf als 20 behandeln."
+    }
+  },
+  "Sorcerer": {
+    "Spellcasting": {
+      "name": "Zauberwirken",
+      "description": "Ein Ereignis in deiner Vergangenheit oder im Leben eines Elternteils oder Vorfahren hat ein unauslöschliches Mal an dir hinterlassen und dich mit arkaner Magie erfüllt. Charisma ist dein Zauberattribut."
+    },
+    "Sorcerous Origin": {
+      "name": "Zauberischer Ursprung",
+      "description": "Wähle einen zauberischen Ursprung, der die Quelle deiner angeborenen magischen Kraft beschreibt."
+    },
+    "Font of Magic": {
+      "name": "Quelle der Magie",
+      "description": "Du erschließt eine tiefe Quelle der Magie in deinem Inneren. Diese Quelle wird durch Zaubereipunkte dargestellt, mit denen du eine Vielzahl magischer Effekte erzeugen kannst. Du hast auf der 2. Stufe 2 Zaubereipunkte und erhältst für jede Stufe über der 2. einen zusätzlichen Punkt."
+    },
+    "Metamagic": {
+      "name": "Metamagie",
+      "description": "Du erhältst die Fähigkeit, deine Zauber nach deinen Bedürfnissen zu verändern. Du erhältst zwei Metamagie-Optionen deiner Wahl aus: Vorsichtiger Zauber, Fernzauber, Machtvoller Zauber, Erweiterter Zauber, Erhöhter Zauber, Beschleunigter Zauber, Subtiler Zauber, Zwillingszauber."
+    },
+    "Ability Score Improvement": {
+      "name": "Attributswertverbesserung",
+      "description": "Erhöhe einen Attributswert um 2 oder zwei Attributswerte um jeweils 1. Kein Attributswert darf dadurch 20 überschreiten."
+    },
+    "Sorcerous Restoration": {
+      "name": "Magische Erholung",
+      "description": "Nach einer kurzen Rast erhältst du 4 verbrauchte Zaubereipunkte zurück."
+    }
+  },
+  "Warlock": {
+    "Otherworldly Patron": {
+      "name": "Jenseitiger Gönner",
+      "description": "Du hast einen Handel mit einem jenseitigen Wesen deiner Wahl geschlossen: der Erzfee, dem Unhold oder dem Großen Alten, die jeweils am Ende der Klassenbeschreibung ausführlich beschrieben werden."
+    },
+    "Pact Magic": {
+      "name": "Paktmagie",
+      "description": "Deine arkanen Forschungen und die Magie, die dir dein Gönner verliehen hat, haben dir den Umgang mit Zaubern erleichtert. Charisma ist dein Zauberattribut. Anders als bei anderen Zauberwirkern werden alle deine verbrauchten Zauberplätze bei einer kurzen oder langen Rast wiederhergestellt."
+    },
+    "Eldritch Invocations": {
+      "name": "Andersweltliche Anrufungen",
+      "description": "Bei deinem Studium verborgener Überlieferungen bist du auf andersweltliche Anrufungen gestoßen, Fragmente verbotenen Wissens, die dir eine dauerhafte magische Fähigkeit verleihen. Du erhältst zwei andersweltliche Anrufungen deiner Wahl."
+    },
+    "Pact Boon": {
+      "name": "Paktgabe",
+      "description": "Dein jenseitiger Gönner macht dir für deinen treuen Dienst ein Geschenk. Du erhältst eines der folgenden Merkmale deiner Wahl: Pakt der Kette, Pakt der Klinge oder Pakt des Wälzers."
+    },
+    "Ability Score Improvement": {
+      "name": "Attributswertverbesserung",
+      "description": "Erhöhe einen Attributswert um 2 oder zwei Attributswerte um jeweils 1. Kein Attributswert darf dadurch 20 überschreiten."
+    },
+    "Mystic Arcanum": {
+      "name": "Mystisches Arkanum",
+      "description": "Dein Gönner schenkt dir ein magisches Geheimnis namens Arkanum. Wähle als dieses Arkanum einen Zauber der 6. Stufe aus der Hexenmeister-Zauberliste. Du kannst deinen Arkanumzauber einmal wirken, ohne einen Zauberplatz zu verbrauchen. Du musst eine lange Rast beenden, bevor du das erneut tun kannst."
+    },
+    "Eldritch Master": {
+      "name": "Andersweltlicher Meister",
+      "description": "Du kannst auf deine innere Reserve an mystischer Kraft zurückgreifen und zugleich deinen Gönner anflehen, um verbrauchte Zauberplätze zurückzuerhalten. Du kannst 1 Minute damit verbringen, deinen Gönner um Hilfe anzuflehen, um alle verbrauchten Zauberplätze deines Merkmals Paktmagie zurückzuerhalten. Sobald du mit diesem Merkmal Zauberplätze zurückerhalten hast, musst du eine lange Rast beenden, bevor du das erneut tun kannst."
+    }
+  },
+  "Wizard": {
+    "Spellcasting": {
+      "name": "Zauberwirken",
+      "description": "Als Schüler der arkanen Magie besitzt du ein Zauberbuch mit 6 Zaubern der 1. Stufe deiner Wahl. Intelligenz ist dein Zauberattribut."
+    },
+    "Arcane Recovery": {
+      "name": "Arkane Erholung",
+      "description": "Du hast gelernt, einen Teil deiner magischen Energie durch das Studium deines Zauberbuchs zurückzugewinnen. Einmal pro Tag kannst du, wenn du eine kurze Rast beendest, verbrauchte Zauberplätze zur Wiederherstellung auswählen. Die Zauberplätze können zusammen eine Stufe haben, die höchstens der Hälfte deiner Magierstufe (aufgerundet) entspricht, und keiner der Plätze darf der 6. Stufe oder höher angehören."
+    },
+    "Arcane Tradition": {
+      "name": "Arkane Tradition",
+      "description": "Du entscheidest dich für eine arkane Tradition und prägst deine Magieausübung durch eine der folgenden Schulen: Abschwörung, Beschwörung, Wahrsagerei, Verzauberung, Evokation, Illusion, Nekromantie oder Transmutation."
+    },
+    "Ability Score Improvement": {
+      "name": "Attributswertverbesserung",
+      "description": "Erhöhe einen Attributswert um 2 oder zwei Attributswerte um jeweils 1. Kein Attributswert darf dadurch 20 überschreiten."
+    },
+    "Spell Mastery": {
+      "name": "Zaubermeisterschaft",
+      "description": "Du hast bestimmte Zauber so gut gemeistert, dass du sie nach Belieben wirken kannst. Wähle einen Magierzauber der 1. Stufe und einen Magierzauber der 2. Stufe aus, die in deinem Zauberbuch stehen. Du kannst diese Zauber auf ihrer niedrigsten Stufe wirken, ohne einen Zauberplatz zu verbrauchen, wenn du sie vorbereitet hast."
+    },
+    "Signature Spells": {
+      "name": "Signaturzauber",
+      "description": "Du meisterst zwei mächtige Zauber und kannst sie mit geringem Aufwand wirken. Wähle zwei Magierzauber der 3. Stufe aus deinem Zauberbuch als deine Signaturzauber. Du hast diese Zauber immer vorbereitet, sie zählen nicht zu der Anzahl deiner vorbereiteten Zauber, und du kannst jeden von ihnen einmal auf der 3. Stufe wirken, ohne einen Zauberplatz zu verbrauchen. Wenn du das tust, kannst du es erst wieder tun, wenn du eine kurze oder lange Rast beendet hast."
+    }
+  }
+}

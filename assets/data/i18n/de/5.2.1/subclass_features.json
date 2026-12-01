@@ -1,0 +1,1086 @@
+{
+  "Barbarian": {
+    "Path of the Berserker": {
+      "Frenzy": {
+        "name": "Raserei",
+        "description": "Solange du in Wut bist und Rücksichtsloser Angriff verwendest, erleidet das erste Ziel, das du in deinem Zug mit einem stärkebasierten Angriff triffst, zusätzlichen Schaden: so viele W6, wie dein Wutschadensbonus beträgt. Die Schadensart entspricht dem Angriff."
+      },
+      "Mindless Rage": {
+        "name": "Gedankenlose Wut",
+        "description": "Während deiner Wut bist du immun gegen Bezaubert und Verängstigt. Wenn du in Wut verfällst, endet jeder dieser Zustände bei dir."
+      },
+      "Retaliation": {
+        "name": "Vergeltung",
+        "description": "Wenn eine Kreatur innerhalb von {{distance:5ft|dat}} dir Schaden zufügt, kannst du als Reaktion einen Nahkampfangriff mit einer Waffe oder einem Waffenlosen Schlag gegen sie ausführen."
+      },
+      "Intimidating Presence": {
+        "name": "Einschüchternde Präsenz",
+        "description": "Als Bonusaktion legen von dir gewählte Kreaturen in einer Ausstrahlung von {{distance:30ft|dat}} einen Weisheitsrettungswurf ab (SG 8 + Stärkemodifikator + Übungsbonus) oder werden 1 Minute Verängstigt; am Ende jedes Zuges wiederholen sie den Wurf. Einmal pro Langer Rast, oder verbrauche eine Wutnutzung, um das Merkmal wiederherzustellen."
+      }
+    },
+    "Path of the Wild Heart": {
+      "Animal Speaker": {
+        "name": "Tiersprecher",
+        "description": "Wirke Tiersinn und Mit Tieren sprechen als Rituale mit Weisheit."
+      },
+      "Rage of the Wilds": {
+        "name": "Zorn der Wildnis",
+        "description": "Wähle bei jedem Beginn eines Kampfrauschs Bär, Adler oder Wolf für Resistenz, Beweglichkeit oder Vorteile bei verbündeten Angriffen."
+      },
+      "Aspect of the Wilds": {
+        "name": "Aspekt der Wildnis",
+        "description": "Wähle nach einer Langen Rast Eule, Panther oder Lachs, um Wahrnehmung, Klettern oder Schwimmen zu verbessern."
+      },
+      "Nature Speaker": {
+        "name": "Natursprecher",
+        "description": "Wirke Zwiesprache mit der Natur als Ritual mit Weisheit."
+      },
+      "Power of the Wilds": {
+        "name": "Macht der Wildnis",
+        "description": "Wähle beim Beginn eines Kampfrauschs Falke, Löwe oder Widder für Flug, Schutz oder das Niederwerfen von Gegnern."
+      }
+    },
+    "Path of the World Tree": {
+      "Vitality of the Tree": {
+        "name": "Lebenskraft des Baums",
+        "description": "Der Beginn eines Kampfrauschs gewährt Temporäre Trefferpunkte; während des Kampfrauschs teilst du vorübergehende Lebenskraft mit nahen Verbündeten."
+      },
+      "Branches of the Tree": {
+        "name": "Äste des Baums",
+        "description": "Nutze im Kampfrausch eine Reaktion, um eine nahe Kreatur neben dich zu teleportieren und möglicherweise ihre Bewegung zu stoppen."
+      },
+      "Battering Roots": {
+        "name": "Schlagende Wurzeln",
+        "description": "Schwere oder Vielseitige Nahkampfwaffen erhalten mehr Reichweite und können die Meisterschaften Stoßen oder Niederwerfen ergänzen."
+      },
+      "Travel Along the Tree": {
+        "name": "Reise entlang des Baums",
+        "description": "Teleportiere dich im Kampfrausch; eine längere Reise kann nahe, willige Gefährten mitnehmen."
+      }
+    },
+    "Path of the Zealot": {
+      "Divine Fury": {
+        "name": "Göttlicher Zorn",
+        "description": "Im Kampfrausch verursacht dein erster Treffer mit einer Waffe oder einem Waffenlosen Schlag in jedem Zug zusätzlichen gleißenden oder nekrotischen Schaden."
+      },
+      "Warrior of the Gods": {
+        "name": "Krieger der Götter",
+        "description": "Gib als Bonusaktion Heilungswürfel aus, um Trefferpunkte zurückzugewinnen; der Vorrat erneuert sich nach einer Langen Rast."
+      },
+      "Fanatical Focus": {
+        "name": "Fanatischer Fokus",
+        "description": "Wiederhole einmal pro Kampfrausch einen misslungenen Rettungswurf und addiere deinen Kampfrausch-Schadensbonus."
+      },
+      "Zealous Presence": {
+        "name": "Eifernde Präsenz",
+        "description": "Eine Bonusaktion gewährt nahen Verbündeten bis zu deinem nächsten Zug Vorteil auf Angriffe und Rettungswürfe."
+      },
+      "Rage of the Gods": {
+        "name": "Kampfrausch der Götter",
+        "description": "Verstärke einen Kampfrausch mit Flug und Resistenzen; gib Kampfrausch aus, um einen Verbündeten vor dem Zusammenbrechen zu retten."
+      }
+    }
+  },
+  "Bard": {
+    "College of Lore": {
+      "Bonus Proficiencies": {
+        "name": "Zusätzliche Fertigkeiten",
+        "description": "Erhalte Übung in drei Fertigkeiten deiner Wahl."
+      },
+      "Cutting Words": {
+        "name": "Schneidende Worte",
+        "description": "Wenn eine sichtbare Kreatur innerhalb von {{distance:60ft|dat}} Schaden würfelt oder bei einer Attributsprobe oder einem Angriffswurf Erfolg hat, verwende deine Reaktion und eine Bardische Inspiration. Ziehe einen Wurf deines Inspirationswürfels vom Ergebnis ab; dadurch kann ein Erfolg scheitern."
+      },
+      "Magical Discoveries": {
+        "name": "Magische Entdeckungen",
+        "description": "Wähle zwei Zaubertricks oder Zauber aus den Listen von Kleriker, Druide oder Magier, deren Grade du wirken kannst. Sie sind immer vorbereitet. Bei jedem Bardenstufenaufstieg kannst du einen durch einen anderen zulässigen Zauber ersetzen."
+      },
+      "Peerless Skill": {
+        "name": "Unvergleichliches Können",
+        "description": "Wenn eine Attributsprobe oder ein Angriffswurf misslingt, verbrauche Bardische Inspiration und addiere ihren Würfel zum W20; vielleicht gelingt der Wurf. Misslingt er dennoch, wird die Inspiration nicht verbraucht."
+      }
+    },
+    "College of Dance": {
+      "Dazzling Footwork": {
+        "name": "Blendende Beinarbeit",
+        "description": "Erhalte ungerüstete Verteidigung, Übungsvorteile beim Tanzen und durch Bardische Inspiration verstärkte Waffenlose Schläge."
+      },
+      "Inspiring Movement": {
+        "name": "Inspirierende Bewegung",
+        "description": "Gib als Reaktion Bardische Inspiration aus, um dich und einen Verbündeten ohne Gelegenheitsangriffe zu bewegen."
+      },
+      "Tandem Footwork": {
+        "name": "Gemeinsame Beinarbeit",
+        "description": "Gib beim Initiativewurf Bardische Inspiration aus, um die Initiative naher Verbündeter zu verbessern."
+      },
+      "Leading Evasion": {
+        "name": "Führendes Ausweichen",
+        "description": "Erfolgreiche Geschicklichkeitsrettungswürfe vermeiden Schaden; nahe Gefährten können diesen Schutz teilen."
+      }
+    },
+    "College of Glamour": {
+      "Beguiling Magic": {
+        "name": "Betörende Magie",
+        "description": "Verzauberungen und Illusionen können einen Zeugen bezaubern oder verängstigen; erhalte Person bezaubern und Spiegelbilder."
+      },
+      "Mantle of Inspiration": {
+        "name": "Mantel der Inspiration",
+        "description": "Gib Bardische Inspiration aus, um Temporäre Trefferpunkte zu gewähren und Verbündeten eine neue Position zu ermöglichen."
+      },
+      "Mantle of Majesty": {
+        "name": "Mantel der Majestät",
+        "description": "Wirke Befehl durch einen magischen Mantel; ein Zauberplatz ab Grad 3 kann die Nutzung wiederherstellen."
+      },
+      "Unbreakable Majesty": {
+        "name": "Unerschütterliche Majestät",
+        "description": "Offenbare Feenmajestät, die gegen dich gerichtete Angriffe verfehlen lassen kann."
+      }
+    },
+    "College of Valor": {
+      "Combat Inspiration": {
+        "name": "Kampfinspiration",
+        "description": "Deine Bardische Inspiration kann Waffenschaden oder Rüstungsklasse verbessern."
+      },
+      "Martial Training": {
+        "name": "Kampfausbildung",
+        "description": "Erhalte Übung mit Kriegswaffen und Ausbildung mit mittelschweren Rüstungen und Schilden; Waffen können als Zauberfokus dienen."
+      },
+      "Extra Attack": {
+        "name": "Zusätzlicher Angriff",
+        "description": "Greife zweimal an; ein Angriff kann durch einen Zaubertrick mit einer Wirkzeit von einer Aktion ersetzt werden."
+      },
+      "Battle Magic": {
+        "name": "Kampfmagie",
+        "description": "Führe nach einem Zauber mit einer Wirkzeit von einer Aktion als Bonusaktion einen Waffenangriff aus."
+      }
+    }
+  },
+  "Cleric": {
+    "Life Domain": {
+      "Disciple of Life": {
+        "name": "Jünger des Lebens",
+        "description": "Wenn ein mit Zauberplatz gewirkter Zauber Trefferpunkte wiederherstellt, erhält das Ziel im Wirkungszug zusätzlich 2 + Grad des Platzes Trefferpunkte."
+      },
+      "Life Domain Spells": {
+        "name": "Zauber der Lebensdomäne",
+        "description": "Immer vorbereitet: Stufe 3 Hilfe, Segnen, Wunden heilen, Schwache Genesung; Stufe 5 Massenheilendes Wort, Wiederbeleben; Stufe 7 Aura des Lebens, Todesschutz; Stufe 9 Mächtige Genesung, Massenwunden heilen."
+      },
+      "Preserve Life": {
+        "name": "Leben bewahren",
+        "description": "Verbrauche als Aktion Magie Göttliche Macht und verteile Trefferpunkte in Höhe des Fünffachen deiner Klerikerstufe auf Blutende Kreaturen innerhalb von {{distance:30ft|dat}}, dich eingeschlossen. Damit kann niemand über die Hälfte seines Trefferpunktemaximums geheilt werden."
+      },
+      "Blessed Healer": {
+        "name": "Gesegneter Heiler",
+        "description": "Nachdem du einen Zauber mit Zauberplatz gewirkt hast, der jemand anderen heilt, erhältst du 2 + Grad des Platzes Trefferpunkte zurück."
+      },
+      "Supreme Healing": {
+        "name": "Höchste Heilung",
+        "description": "Wenn ein Zauber oder Göttliche Macht Würfel zur Heilung würfeln würde, verwende stattdessen das Höchstergebnis jedes Heilungswürfels."
+      }
+    },
+    "Light Domain": {
+      "Light Domain Spells": {
+        "name": "Zauber der Lichtdomäne",
+        "description": "Deine Domänenzauber sind immer vorbereitet."
+      },
+      "Warding Flare": {
+        "name": "Schützendes Flackern",
+        "description": "Nutze eine Reaktion, um einem Angriff gegen eine nahe Kreatur Nachteil zu geben."
+      },
+      "Radiance of the Dawn": {
+        "name": "Strahlen der Morgendämmerung",
+        "description": "Gib eine Nutzung von „Göttliche Macht fokussieren“ aus, um magische Dunkelheit aufzulösen und nahen Gegnern gleißenden Schaden zuzufügen."
+      },
+      "Improved Warding Flare": {
+        "name": "Verbessertes Schützendes Flackern",
+        "description": "Schützendes Flackern gewährt auch Temporäre Trefferpunkte und erneuert seine Nutzungen nach Kurzen Rasten."
+      },
+      "Corona of Light": {
+        "name": "Lichtkranz",
+        "description": "Erzeuge eine strahlende Aura, die Rettungswürfe gegen deine Feuer- und gleißenden Effekte sowie Strahlen der Morgendämmerung schwächt."
+      }
+    },
+    "Trickery Domain": {
+      "Trickery Domain Spells": {
+        "name": "Zauber der Listdomäne",
+        "description": "Deine Domänenzauber sind immer vorbereitet."
+      },
+      "Blessing of the Trickster": {
+        "name": "Segen des Tricksters",
+        "description": "Gewähre dir oder einer anderen Kreatur bis zu deiner nächsten Langen Rast Vorteil auf Heimlichkeitswürfe."
+      },
+      "Invoke Duplicity": {
+        "name": "Duplikat erschaffen",
+        "description": "Gib als Bonusaktion eine Nutzung von „Göttliche Macht fokussieren“ aus, um ohne Konzentration ein Duplikat zu erschaffen."
+      },
+      "Trickster's Transposition": {
+        "name": "Positionswechsel des Tricksters",
+        "description": "Tausche beim Erschaffen oder Bewegen deines Duplikats den Platz mit ihm."
+      },
+      "Improved Duplicity": {
+        "name": "Verbessertes Duplikat",
+        "description": "Das Duplikat hilft Verbündeten beim Angriff auf nahe Gegner und kann beim Verschwinden Trefferpunkte wiederherstellen."
+      }
+    },
+    "War Domain": {
+      "War Domain Spells": {
+        "name": "Zauber der Kriegsdomäne",
+        "description": "Deine Domänenzauber sind immer vorbereitet."
+      },
+      "War Priest": {
+        "name": "Kriegspriester",
+        "description": "Führe als Bonusaktion einen Waffenangriff oder Waffenlosen Schlag aus; die Nutzungen erneuern sich nach Kurzen oder Langen Rasten."
+      },
+      "Guided Strike": {
+        "name": "Geführter Schlag",
+        "description": "Gib eine Nutzung von „Göttliche Macht fokussieren“ aus, um einem verfehlten Angriffswurf +10 hinzuzufügen."
+      },
+      "War God's Blessing": {
+        "name": "Segen des Kriegsgottes",
+        "description": "Gib eine Nutzung von „Göttliche Macht fokussieren“ aus, um Schild des Glaubens oder Spirituelle Waffe ohne Zauberplatz und Konzentration zu wirken."
+      },
+      "Avatar of Battle": {
+        "name": "Avatar der Schlacht",
+        "description": "Erhalte Resistenz gegen Wucht-, Stich- und Hiebschaden."
+      }
+    }
+  },
+  "Druid": {
+    "Circle of the Land": {
+      "Circle of the Land Spells": {
+        "name": "Zauber des Landzirkels",
+        "description": "Wähle nach jeder Langen Rast Ödland, Polarland, gemäßigtes oder tropisches Land; seine Zauber für deine Stufe und darunter sind immer vorbereitet. Ödland: Stufe 3 Verschwimmen, Brennende Hände, Feuerpfeil; 5 Feuerball; 7 Verdorren; 9 Steinwand. Polar: 3 Nebelwolke, Person festhalten, Kältestrahl; 5 Schneesturm; 7 Eissturm; 9 Kältekegel. Gemäßigt: 3 Nebelschritt, Schockgriff, Schlaf; 5 Blitz; 7 Bewegungsfreiheit; 9 Hölzerner Weg. Tropisch: 3 Säurespritzer, Strahl der Übelkeit, Spinnennetz; 5 Stinkende Wolke; 7 Verwandlung; 9 Insektenplage."
+      },
+      "Land's Aid": {
+        "name": "Hilfe des Landes",
+        "description": "Verbrauche als Aktion Magie Tiergestalt, um eine Kugel mit {{distance:10ft}} Radius innerhalb von {{distance:60ft|dat}} zu erschaffen. Gewählte Kreaturen darin legen einen Konstitutionsrettungswurf ab: 2W6 nekrotischer Schaden bei Misserfolg, halb so viel bei Erfolg; eine Kreatur darin heilt außerdem 2W6. Beide steigen auf 3W6 auf Druidenstufe 10 und 4W6 auf Stufe 14."
+      },
+      "Natural Recovery": {
+        "name": "Natürliche Erholung",
+        "description": "Einmal pro Langer Rast kannst du einen vorbereiteten Zirkelzauber ab Grad 1 ohne Zauberplatz wirken. Ebenfalls einmal pro Langer Rast kannst du nach einer Kurzen Rast verbrauchte Plätze zurückerhalten, deren Grade zusammen höchstens die Hälfte deiner Druidenstufe (aufgerundet) betragen; keiner darf Grad 6 oder höher sein."
+      },
+      "Nature's Ward": {
+        "name": "Schutz der Natur",
+        "description": "Du bist immun gegen Vergiftet und hast je nach aktuellem Land Resistenz: Ödland Feuer, Polar Kälte, gemäßigt Blitz, tropisch Gift."
+      },
+      "Nature's Sanctuary": {
+        "name": "Zuflucht der Natur",
+        "description": "Verbrauche als Aktion Magie Tiergestalt, um für 1 Minute einen Würfel von {{distance:15ft|dat}} auf dem Boden innerhalb von {{distance:120ft|dat}} zu erschaffen. Er endet, wenn du kampfunfähig wirst oder stirbst. Du und Verbündete darin haben Halbe Deckung; Verbündete erhalten auch deine Resistenz durch Schutz der Natur. Als Bonusaktion bewege den Würfel bis zu {{distance:60ft}} zu Boden innerhalb von {{distance:120ft|dat}}."
+      }
+    },
+    "Circle of the Moon": {
+      "Circle Forms": {
+        "name": "Zirkelgestalten",
+        "description": "Tiergestalt erlaubt einen HG in Höhe deiner Druidenstufe geteilt durch drei, eine verbesserte Rüstungsklasse und Temporäre Trefferpunkte in Höhe der dreifachen Stufe."
+      },
+      "Circle of the Moon Spells": {
+        "name": "Zauber des Mondzirkels",
+        "description": "Deine Zirkelzauber sind immer vorbereitet und können in Tiergestalt gewirkt werden."
+      },
+      "Improved Circle Forms": {
+        "name": "Verbesserte Zirkelgestalten",
+        "description": "Tierangriffe können gleißenden Schaden verursachen; in verwandelter Gestalt kannst du deinen Weisheitsmodifikator zu Konstitutionsrettungswürfen addieren."
+      },
+      "Moonlight Step": {
+        "name": "Mondlichtschritt",
+        "description": "Teleportiere dich als Bonusaktion und erhalte Vorteil auf deinen nächsten Angriff in diesem Zug."
+      },
+      "Lunar Form": {
+        "name": "Mondgestalt",
+        "description": "Tierangriffe verursachen einmal pro Zug zusätzlichen gleißenden Schaden; Mondlichtschritt kann einen willigen Gefährten mitnehmen."
+      }
+    },
+    "Circle of the Sea": {
+      "Circle of the Sea Spells": {
+        "name": "Zauber des Meereszirkels",
+        "description": "Deine Zirkelzauber sind immer vorbereitet."
+      },
+      "Wrath of the Sea": {
+        "name": "Zorn des Meeres",
+        "description": "Gib eine Tiergestaltnutzung für eine Meeresaura aus; mit einer Bonusaktion kannst du einer nahen Kreatur schaden und sie wegstoßen."
+      },
+      "Aquatic Affinity": {
+        "name": "Wasserverbundenheit",
+        "description": "Erhalte eine Schwimmbewegungsrate und vergrößere die Reichweite von Zorn des Meeres."
+      },
+      "Stormborn": {
+        "name": "Sturmgeboren",
+        "description": "Zorn des Meeres gewährt Flug und Resistenz gegen Kälte-, Blitz- und Schallschaden."
+      },
+      "Oceanic Gift": {
+        "name": "Gabe des Ozeans",
+        "description": "Teile Zorn des Meeres mit einer willigen Kreatur; gib eine weitere Tiergestaltnutzung aus, um euch beide zu schützen."
+      }
+    },
+    "Circle of the Stars": {
+      "Star Map": {
+        "name": "Sternenkarte",
+        "description": "Erhalte eine Sternenkarte als Fokus, Göttliche Führung und Lenkendes Geschoss mit begrenzten kostenlosen Anwendungen."
+      },
+      "Starry Form": {
+        "name": "Sternengestalt",
+        "description": "Gib eine Tiergestaltnutzung für das Sternbild Schütze, Kelch oder Drache aus, das Angriffe, Heilung oder Konzentration verbessert."
+      },
+      "Cosmic Omen": {
+        "name": "Kosmisches Omen",
+        "description": "Nach einer Langen Rast erlaubt ein Omen, mit Reaktionen verbündete Würfe zu verbessern oder gegnerische zu behindern."
+      },
+      "Twinkling Constellations": {
+        "name": "Funkelnde Sternbilder",
+        "description": "Verbessere die Vorteile deines Sternbilds und wechsle es zu Beginn jedes Zuges."
+      },
+      "Full of Stars": {
+        "name": "Sternenkörper",
+        "description": "Sternengestalt gewährt Resistenz gegen Wucht-, Stich- und Hiebschaden."
+      }
+    }
+  },
+  "Fighter": {
+    "Champion": {
+      "Improved Critical": {
+        "name": "Verbesserter kritischer Treffer",
+        "description": "Angriffswürfe mit Waffen und Waffenlosen Schlägen erzielen bei 19 oder 20 auf dem W20 einen kritischen Treffer."
+      },
+      "Remarkable Athlete": {
+        "name": "Bemerkenswerter Athlet",
+        "description": "Du hast Vorteil auf Initiativewürfe und Stärkeproben (Athletik). Nach einem kritischen Treffer kannst du dich bis zu deiner halben Bewegungsrate bewegen, ohne Gelegenheitsangriffe auszulösen."
+      },
+      "Additional Fighting Style": {
+        "name": "Zusätzlicher Kampfstil",
+        "description": "Erhalte ein weiteres Kampfstiltalent deiner Wahl."
+      },
+      "Heroic Warrior": {
+        "name": "Heroischer Krieger",
+        "description": "Wenn du im Kampf einen Zug ohne Heldenhafte Inspiration beginnst, kannst du sie dir selbst geben."
+      },
+      "Superior Critical": {
+        "name": "Überlegener kritischer Treffer",
+        "description": "Waffenangriffe und Waffenlose Schläge erzielen nun bei 18 bis 20 auf dem W20 einen kritischen Treffer."
+      },
+      "Survivor": {
+        "name": "Überlebender",
+        "description": "Du hast Vorteil auf Todesrettungswürfe; 18 bis 20 gelten als 20. Zu Beginn deines Zuges, wenn du Blutend bist und mindestens 1 Trefferpunkt hast, erhältst du 5 + Konstitutionsmodifikator Trefferpunkte zurück."
+      }
+    },
+    "Battle Master": {
+      "Combat Superiority": {
+        "name": "Kampfüberlegenheit",
+        "description": "Lerne Manöver, die Überlegenheitswürfel verbrauchen; diese erneuern sich nach einer Kurzen oder Langen Rast."
+      },
+      "Student of War": {
+        "name": "Schüler des Krieges",
+        "description": "Erhalte Übung in einer Fertigkeit und mit einem Handwerkszeug."
+      },
+      "Know Your Enemy": {
+        "name": "Kenne deinen Feind",
+        "description": "Eine Bonusaktion offenbart die Schadensimmunitäten, -resistenzen und -verwundbarkeiten einer Kreatur."
+      },
+      "Improved Combat Superiority": {
+        "name": "Verbesserte Kampfüberlegenheit",
+        "description": "Deine Überlegenheitswürfel werden zu d10."
+      },
+      "Relentless": {
+        "name": "Unermüdlich",
+        "description": "Nutze einmal pro Zug einen d8 für ein Manöver, statt einen Überlegenheitswürfel auszugeben."
+      },
+      "Ultimate Combat Superiority": {
+        "name": "Vollendete Kampfüberlegenheit",
+        "description": "Deine Überlegenheitswürfel werden zu d12."
+      }
+    },
+    "Eldritch Knight": {
+      "Spellcasting": {
+        "name": "Zauberwirken",
+        "description": "Bereite Magierzauber mit Intelligenz und der Zaubertabelle der Unterklasse vor, ohne Beschränkung der Zauberschulen."
+      },
+      "War Bond": {
+        "name": "Kriegsbund",
+        "description": "Binde Waffen an dich, um Entwaffnung zu widerstehen und eine gebundene Waffe herbeizurufen."
+      },
+      "War Magic": {
+        "name": "Kriegsmagie",
+        "description": "Ersetze einen Angriff der Angriffsaktion durch einen Magier-Zaubertrick mit einer Wirkzeit von einer Aktion."
+      },
+      "Eldritch Strike": {
+        "name": "Mystischer Schlag",
+        "description": "Ein Waffentreffer behindert den nächsten Rettungswurf des Ziels gegen deine Magie."
+      },
+      "Arcane Charge": {
+        "name": "Arkaner Vorstoß",
+        "description": "Teleportiere dich, wenn du Tatendrang nutzt."
+      },
+      "Improved War Magic": {
+        "name": "Verbesserte Kriegsmagie",
+        "description": "Ersetze zwei Angriffe durch einen Magierzauber des Grades 1 oder 2 mit einer Wirkzeit von einer Aktion."
+      }
+    },
+    "Psi Warrior": {
+      "Psionic Power": {
+        "name": "Psionische Macht",
+        "description": "Gib psionische Energiewürfel für Schutzfeld, Psionischen Schlag und Telekinetische Bewegung aus."
+      },
+      "Telekinetic Adept": {
+        "name": "Telekinetischer Adept",
+        "description": "Erhalte Psi-Sprung und die Fähigkeit, Ziele mit Psionischem Schlag zu bewegen oder niederzuwerfen."
+      },
+      "Guarded Mind": {
+        "name": "Geschützter Geist",
+        "description": "Erhalte Resistenz gegen psychischen Schaden und gib psionische Energie aus, um Bezaubert oder Verängstigt zu beenden."
+      },
+      "Bulwark of Force": {
+        "name": "Bollwerk der Energie",
+        "description": "Schütze nahe Kreaturen durch Halbdeckung."
+      },
+      "Telekinetic Master": {
+        "name": "Meister der Telekinese",
+        "description": "Wirke Telekinese mit Intelligenz und verbinde seine Kontrolle mit Waffenangriffen."
+      }
+    }
+  },
+  "Monk": {
+    "Warrior of the Open Hand": {
+      "Open Hand Technique": {
+        "name": "Technik der offenen Hand",
+        "description": "Trifft ein Angriff deines Schlaghagels, wähle: Das Ziel kann bis zu seinem nächsten Zug keine Gelegenheitsangriffe machen; ein misslungener Stärkerettungswurf stößt es bis zu {{distance:15ft}} weg; oder ein misslungener Geschicklichkeitsrettungswurf wirft es Liegend."
+      },
+      "Wholeness of Body": {
+        "name": "Ganzheit des Körpers",
+        "description": "Als Bonusaktion heile Trefferpunkte in Höhe eines Kampfkunstwürfels + Weisheitsmodifikator (mindestens 1). Nutzungen in Höhe deines Weisheitsmodifikators (mindestens einmal) pro Langer Rast."
+      },
+      "Fleet Step": {
+        "name": "Schneller Schritt",
+        "description": "Wenn du eine Bonusaktion außer Schritt des Windes ausführst, kannst du unmittelbar danach auch Schritt des Windes nutzen."
+      },
+      "Quivering Palm": {
+        "name": "Zitternde Handfläche",
+        "description": "Trifft ein Waffenloser Schlag, verbrauche 4 Fokuspunkte, um Schwingungen für Tage in Höhe deiner Mönchsstufe einzusetzen. Mit einer Aktion oder statt eines Angriffs der Angriffsaktion kannst du sie auf derselben Ebene beenden; das Ziel legt einen Konstitutionsrettungswurf ab und erleidet 10W12 Energieschaden bei Misserfolg, halb so viel bei Erfolg. Nur ein Ziel zugleich."
+      }
+    },
+    "Warrior of Mercy": {
+      "Hand of Harm": {
+        "name": "Hand des Leids",
+        "description": "Gib einmal pro Zug Fokuspunkte aus, um einem Waffenlosen Schlag nekrotischen Schaden hinzuzufügen."
+      },
+      "Hand of Healing": {
+        "name": "Heilende Hand",
+        "description": "Gib Fokuspunkte aus, um eine berührte Kreatur zu heilen, oder ersetze einen Schlag von Schlaghagel durch Heilung."
+      },
+      "Implements of Mercy": {
+        "name": "Werkzeuge der Gnade",
+        "description": "Erhalte Übung in Motiv erkennen, Medizin und mit dem Kräuterkunde-Set."
+      },
+      "Physician's Touch": {
+        "name": "Berührung des Heilers",
+        "description": "Heilende Hand entfernt schädliche Zustände; Hand des Leids kann Vergiftet verursachen."
+      },
+      "Flurry of Healing and Harm": {
+        "name": "Hagel aus Heilung und Leid",
+        "description": "Schlaghagel kann zusätzliche Heilung und Schaden ohne die üblichen Fokuskosten dieser Fähigkeiten gewähren."
+      },
+      "Hand of Ultimate Mercy": {
+        "name": "Hand der höchsten Gnade",
+        "description": "Gib 5 Fokuspunkte aus, um eine seit weniger als 24 Stunden tote Kreatur wiederzubeleben; einmal pro Langer Rast."
+      }
+    },
+    "Warrior of Shadow": {
+      "Shadow Arts": {
+        "name": "Schattenkünste",
+        "description": "Lerne Kleine Illusion, erhalte Dunkelsicht und gib Fokus aus, um Dunkelheit zu wirken und zu versetzen, durch die du sehen kannst."
+      },
+      "Shadow Step": {
+        "name": "Schattenschritt",
+        "description": "Teleportiere dich zwischen Bereichen mit dämmrigem Licht oder Dunkelheit und erhalte Vorteil auf deinen nächsten Nahkampfangriff."
+      },
+      "Improved Shadow Step": {
+        "name": "Verbesserter Schattenschritt",
+        "description": "Gib Fokuspunkte aus, um die Lichtbeschränkung von Schattenschritt zu ignorieren und nach der Teleportation einen Waffenlosen Schlag auszuführen."
+      },
+      "Cloak of Shadows": {
+        "name": "Schattenmantel",
+        "description": "Gib Fokuspunkte für Unsichtbarkeit, Bewegung durch Kreaturen und kostenlosen Schlaghagel aus, solange die Schatten anhalten."
+      }
+    },
+    "Warrior of the Elements": {
+      "Elemental Attunement": {
+        "name": "Elementare Einstimmung",
+        "description": "Gib Fokuspunkte aus, um die Reichweite Waffenloser Schläge zu erhöhen, ihren Elementarschaden zu ändern und Ziele zu stoßen oder heranzuziehen."
+      },
+      "Manipulate Elements": {
+        "name": "Elemente formen",
+        "description": "Lerne Elementarismus mit Weisheit."
+      },
+      "Elemental Burst": {
+        "name": "Elementarer Ausbruch",
+        "description": "Gib Fokuspunkte aus, um Kreaturen in einer elementaren Sphäre Schaden zuzufügen."
+      },
+      "Stride of the Elements": {
+        "name": "Schritt der Elemente",
+        "description": "Elementare Einstimmung gewährt Flug- und Schwimmbewegungsraten."
+      },
+      "Elemental Epitome": {
+        "name": "Elementare Vollendung",
+        "description": "Die Einstimmung gewährt elementare Resistenz, erhöhten Schaden und eine Bewegung, die Schaden verursacht."
+      }
+    }
+  },
+  "Paladin": {
+    "Oath of Devotion": {
+      "Oath of Devotion Spells": {
+        "name": "Zauber des Hingabeschwurs",
+        "description": "Immer vorbereitet: Stufe 3 Schutz vor Gut und Böse, Schild des Glaubens; Stufe 5 Hilfe, Zone der Wahrheit; Stufe 9 Hoffnungsschimmer, Magie bannen; Stufe 13 Bewegungsfreiheit, Wächter des Glaubens; Stufe 17 Verbindung, Flammenschlag."
+      },
+      "Sacred Weapon": {
+        "name": "Heilige Waffe",
+        "description": "Bei der Angriffsaktion verbrauche Göttliche Macht, um eine gehaltene Nahkampfwaffe 10 Minuten zu stärken. Addiere deinen Charismamodifikator (mindestens +1) zu Angriffswürfen; jeder Treffer kann normalen oder gleißenden Schaden verursachen. Sie spendet {{distance:20ft}} helles und weitere {{distance:20ft}} dämmriges Licht; der Effekt endet, wenn du sie nicht mehr trägst."
+      },
+      "Aura of Devotion": {
+        "name": "Aura der Hingabe",
+        "description": "Du und Verbündete in deiner Schutzaura sind immun gegen Bezaubert; ein bereits bezauberter Verbündeter wird in der Aura nicht davon betroffen."
+      },
+      "Smite of Protection": {
+        "name": "Schützender Göttlicher Schlag",
+        "description": "Wenn du Göttlichen Schlag wirkst, erhalten du und Verbündete in deiner Schutzaura bis zum Beginn deines nächsten Zuges Halbe Deckung."
+      },
+      "Holy Nimbus": {
+        "name": "Heiliger Nimbus",
+        "description": "Als Bonusaktion stärke deine Schutzaura für 10 Minuten. Du hast Vorteil auf Rettungswürfe durch Unholde oder Untote; Feinde, die ihren Zug in der Aura beginnen, erleiden gleißenden Schaden in Höhe von Charismamodifikator + Übungsbonus; ihr helles Licht ist Sonnenlicht. Einmal pro Langer Rast oder verbrauche einen Zauberplatz des 5. Grades zur Wiederherstellung."
+      }
+    },
+    "Oath of Glory": {
+      "Oath of Glory Spells": {
+        "name": "Zauber des Ruhmeids",
+        "description": "Deine Eidzauber sind immer vorbereitet."
+      },
+      "Inspiring Smite": {
+        "name": "Inspirierendes Niederstrecken",
+        "description": "Gib nach Göttliches Niederstrecken eine Nutzung von „Göttliche Macht fokussieren“ aus, um Temporäre Trefferpunkte zu verteilen."
+      },
+      "Peerless Athlete": {
+        "name": "Unvergleichlicher Athlet",
+        "description": "Gib eine Nutzung von „Göttliche Macht fokussieren“ aus, um athletische Würfe, Tragkraft und Sprünge eine Stunde lang zu verbessern."
+      },
+      "Aura of Alacrity": {
+        "name": "Aura der Behändigkeit",
+        "description": "Erhöhe deine Bewegungsrate und die der Verbündeten in deiner Aura des Schutzes."
+      },
+      "Glorious Defense": {
+        "name": "Ruhmreiche Verteidigung",
+        "description": "Nutze eine Reaktion, um einen nahen Verbündeten zu schützen und möglicherweise einen Gegenangriff auszuführen."
+      },
+      "Living Legend": {
+        "name": "Lebende Legende",
+        "description": "Nimm eine legendäre Gestalt mit verbesserten Charismawürfen, Angriffen und Rettungswürfen an."
+      }
+    },
+    "Oath of the Ancients": {
+      "Oath of the Ancients Spells": {
+        "name": "Zauber des Eids der Alten",
+        "description": "Deine Eidzauber sind immer vorbereitet."
+      },
+      "Nature's Wrath": {
+        "name": "Zorn der Natur",
+        "description": "Gib eine Nutzung von „Göttliche Macht fokussieren“ aus, um nahe Gegner mit geisterhaften Ranken festzusetzen."
+      },
+      "Aura of Warding": {
+        "name": "Aura der Wacht",
+        "description": "Deine Aura des Schutzes gewährt Resistenz gegen nekrotischen, psychischen und gleißenden Schaden."
+      },
+      "Undying Sentinel": {
+        "name": "Unsterblicher Wächter",
+        "description": "Überlebe das Absinken auf null Trefferpunkte durch erhebliche Heilung und widerstehe dem Altern."
+      },
+      "Elder Champion": {
+        "name": "Uralter Streiter",
+        "description": "Nimm eine urtümliche Gestalt mit Regeneration, schnellerem Zauberwirken und stärkerer Magie an."
+      }
+    },
+    "Oath of Vengeance": {
+      "Oath of Vengeance Spells": {
+        "name": "Zauber des Racheeids",
+        "description": "Deine Eidzauber sind immer vorbereitet."
+      },
+      "Vow of Enmity": {
+        "name": "Schwur der Feindschaft",
+        "description": "Gib während eines Angriffs eine Nutzung von „Göttliche Macht fokussieren“ aus, um Vorteil gegen einen Feind zu erhalten; übertrage den Schwur nach dessen Niederlage."
+      },
+      "Relentless Avenger": {
+        "name": "Unerbittlicher Rächer",
+        "description": "Treffer mit Gelegenheitsangriffen halten das Ziel auf und erlauben dir Bewegung, ohne solche Angriffe auszulösen."
+      },
+      "Soul of Vengeance": {
+        "name": "Seele der Rache",
+        "description": "Reagiere auf einen Angriff deines Schwurfeinds mit einem Nahkampfangriff."
+      },
+      "Avenging Angel": {
+        "name": "Rächender Engel",
+        "description": "Erhalte Flug und eine furchterregende Aura; ein Zauberplatz des Grades 5 stellt diese Verwandlung wieder her."
+      }
+    }
+  },
+  "Ranger": {
+    "Hunter": {
+      "Hunter's Lore": {
+        "name": "Wissen des Jägers",
+        "description": "Solange eine Kreatur durch dein Mal des Jägers markiert ist, erfährst du, ob und welche Schadensimmunitäten, Resistenzen oder Anfälligkeiten sie hat."
+      },
+      "Hunter's Prey": {
+        "name": "Beute des Jägers",
+        "description": "Wähle eine Option, nach Kurzer oder Langer Rast änderbar. Kolosstöter: Einmal pro Zug verursacht ein Waffentreffer gegen eine Kreatur mit verlorenen Trefferpunkten +1W8 Schaden. Hordenbrecher: Einmal in deinem Zug bei einem Waffenangriff greife eine andere Kreatur innerhalb von {{distance:5ft|dat}} vom ersten Ziel, in Reichweite und bisher in diesem Zug nicht angegriffen, an."
+      },
+      "Defensive Tactics": {
+        "name": "Verteidigungstaktiken",
+        "description": "Wähle eine Option, nach Kurzer oder Langer Rast änderbar. Der Horde entkommen: Gelegenheitsangriffe gegen dich haben Nachteil. Mehrfachangriffsverteidigung: Nachdem eine Kreatur dich trifft, haben ihre übrigen Angriffswürfe gegen dich in diesem Zug Nachteil."
+      },
+      "Superior Hunter's Prey": {
+        "name": "Überlegene Beute des Jägers",
+        "description": "Einmal pro Zug, wenn du einer mit Mal des Jägers markierten Kreatur Schaden zufügst, füge einer anderen sichtbaren Kreatur innerhalb von {{distance:30ft|dat}} vom markierten Ziel den zusätzlichen Zauberschaden zu."
+      },
+      "Superior Hunter's Defense": {
+        "name": "Überlegene Verteidigung des Jägers",
+        "description": "Wenn du Schaden erleidest, verwende deine Reaktion, um bis zum Ende des aktuellen Zuges Resistenz gegen diesen und anderen Schaden derselben Art zu erhalten."
+      }
+    },
+    "Beast Master": {
+      "Primal Companion": {
+        "name": "Urtümlicher Gefährte",
+        "description": "Beschwöre ein Tier des Landes, Meeres oder Himmels; befehlige es mit einer Bonusaktion oder einem Angriff."
+      },
+      "Exceptional Training": {
+        "name": "Außergewöhnliche Ausbildung",
+        "description": "Dein Gefährte kann zusätzliche Bewegungsaktionen ausführen und Energieschaden verursachen."
+      },
+      "Bestial Fury": {
+        "name": "Tierischer Zorn",
+        "description": "Der Gefährte greift zweimal an und profitiert vom Schaden deines Mal des Jägers."
+      },
+      "Share Spells": {
+        "name": "Zauber teilen",
+        "description": "Zauber, die du auf dich selbst wirkst, können auch deinen nahen Gefährten betreffen."
+      }
+    },
+    "Fey Wanderer": {
+      "Dreadful Strikes": {
+        "name": "Furchtbare Schläge",
+        "description": "Waffentreffer verursachen einmal pro Ziel in jedem Zug zusätzlichen psychischen Schaden."
+      },
+      "Fey Wanderer Spells": {
+        "name": "Zauber des Feenwanderers",
+        "description": "Deine Feenzauber sind immer vorbereitet."
+      },
+      "Otherworldly Glamour": {
+        "name": "Überweltlicher Glamour",
+        "description": "Addiere deinen Weisheitsmodifikator (mindestens +1) zu Charismawürfen und erhalte Übung in einer sozialen Fertigkeit."
+      },
+      "Beguiling Twist": {
+        "name": "Betörende Wendung",
+        "description": "Widerstehe Bezauberung und Furcht und lenke diese Effekte um, wenn nahe Kreaturen ihnen widerstehen."
+      },
+      "Fey Reinforcements": {
+        "name": "Feenverstärkung",
+        "description": "Erhalte Fee herbeirufen, eine kostenlose Anwendung und die Möglichkeit, die Konzentration dafür aufzuheben."
+      },
+      "Misty Wanderer": {
+        "name": "Nebelwanderer",
+        "description": "Wirke Nebelschritt begrenzt oft kostenlos und nimm einen nahen Gefährten mit."
+      }
+    },
+    "Gloom Stalker": {
+      "Dread Ambusher": {
+        "name": "Furchtbarer Hinterhalt",
+        "description": "Verbessere Initiative und anfängliche Bewegung; Furchtbarer Schlag fügt begrenzt oft psychischen Schaden hinzu."
+      },
+      "Gloom Stalker Spells": {
+        "name": "Zauber des Düsterpirschers",
+        "description": "Deine Schattenzauber sind immer vorbereitet."
+      },
+      "Umbral Sight": {
+        "name": "Schattensicht",
+        "description": "Erhalte Dunkelsicht und entziehe dich Kreaturen, die darauf angewiesen sind, um dich in Dunkelheit zu sehen."
+      },
+      "Iron Mind": {
+        "name": "Eiserner Geist",
+        "description": "Erhalte Übung in Weisheitsrettungswürfen oder einem anderen zulässigen Rettungswurf, falls du diese Übung bereits besitzt."
+      },
+      "Stalker's Flurry": {
+        "name": "Hagel des Pirschers",
+        "description": "Furchtbarer Schlag kann einen zusätzlichen Angriff auslösen oder nahe Gegner verängstigen."
+      },
+      "Shadowy Dodge": {
+        "name": "Schattenhaftes Ausweichen",
+        "description": "Nutze eine Reaktion, um einen gegen dich gerichteten Angriff zu behindern und dich zu teleportieren."
+      }
+    }
+  },
+  "Rogue": {
+    "Thief": {
+      "Fast Hands": {
+        "name": "Schnelle Hände",
+        "description": "Als Bonusaktion: Geschicklichkeit (Fingerfertigkeit), um mit Diebeswerkzeug ein Schloss zu knacken oder eine Falle zu entschärfen oder eine Tasche zu leeren; die Aktion Benutzen; oder die Aktion Magie, um einen entsprechenden magischen Gegenstand zu verwenden."
+      },
+      "Second-Story Work": {
+        "name": "Arbeit im zweiten Stock",
+        "description": "Deine Kletterbewegungsrate entspricht deiner Bewegungsrate, und du kannst die Sprungweite mit Geschicklichkeit statt Stärke bestimmen."
+      },
+      "Supreme Sneak": {
+        "name": "Höchste Heimlichkeit",
+        "description": "Erhalte Heimlicher Angriff als Listiger-Schlag-Option (Kosten 1W6). Wenn du aus dem Versteck heraus unsichtbar angreifst, bleibst du unsichtbar, falls du den Zug hinter Dreivierteldeckung oder Vollständiger Deckung beendest."
+      },
+      "Use Magic Device": {
+        "name": "Magische Geräte verwenden",
+        "description": "Du kannst dich auf vier magische Gegenstände einstimmen. Beim Verbrauch von Ladungen würfle 1W6; bei 6 wird keine verbraucht. Du kannst jede Zauberschriftrolle mit Intelligenz als Zauberattribut verwenden; bei Zaubern über Grad 1 musst du zuerst Intelligenz (Arkane Kunde) SG 10 + Zaubergrad bestehen, sonst zerfällt die Schriftrolle."
+      },
+      "Thief's Reflexes": {
+        "name": "Diebesreflexe",
+        "description": "Du hast zwei Züge in der ersten Kampfrunde: bei deiner normalen Initiative und bei Initiative minus 10."
+      }
+    },
+    "Arcane Trickster": {
+      "Spellcasting": {
+        "name": "Zauberwirken",
+        "description": "Bereite Magierzauber mit Intelligenz vor; lerne Magierhand und weitere Zaubertricks."
+      },
+      "Mage Hand Legerdemain": {
+        "name": "Geschickte Magierhand",
+        "description": "Deine unsichtbare Magierhand kann feine Arbeiten erledigen und mit „Gerissene Aktion“ gesteuert werden."
+      },
+      "Magical Ambush": {
+        "name": "Magischer Hinterhalt",
+        "description": "Zauber aus einem Versteck können Gegnern Nachteil auf Rettungswürfe gegen deinen Zauber geben."
+      },
+      "Versatile Trickster": {
+        "name": "Vielseitiger Trickster",
+        "description": "Die Option Zu Fall bringen von „Gerissener Schlag“ kann eine weitere Kreatur nahe Magierhand betreffen."
+      },
+      "Spell Thief": {
+        "name": "Zauberdieb",
+        "description": "Nutze eine Reaktion, um nach dem Widerstehen einen zulässigen gegnerischen Zauber zu stehlen."
+      }
+    },
+    "Assassin": {
+      "Assassinate": {
+        "name": "Meucheln",
+        "description": "Erhalte Vorteil auf Initiative, Angriffsvorteile in der ersten Runde und zusätzlichen Schaden für „Hinterhältiger Angriff“ in Höhe deiner Schurkenstufe."
+      },
+      "Assassin's Tools": {
+        "name": "Werkzeuge des Attentäters",
+        "description": "Erhalte Übung mit Verkleidungsset und Vergiftungsausrüstung."
+      },
+      "Infiltration Expertise": {
+        "name": "Infiltrationsexperte",
+        "description": "Verbessere deine Fähigkeit, andere zu imitieren, und behalte deine Bewegung nach „Ruhiges Zielen“."
+      },
+      "Envenom Weapons": {
+        "name": "Waffen vergiften",
+        "description": "Die Giftoption von „Gerissener Schlag“ verursacht zusätzlichen Giftschaden und ignoriert Giftresistenz."
+      },
+      "Death Strike": {
+        "name": "Todesstoß",
+        "description": "Hinterhältige Angriffe in der ersten Runde können nach einem misslungenen Konstitutionsrettungswurf des Ziels doppelten Schaden verursachen."
+      }
+    },
+    "Soulknife": {
+      "Psionic Power": {
+        "name": "Psionische Macht",
+        "description": "Nutze psionische Energiewürfel, um misslungene Würfe mit vorhandener Übung zu verbessern und telepathische Kommunikation aufzubauen."
+      },
+      "Psychic Blades": {
+        "name": "Psychische Klingen",
+        "description": "Erschaffe psychische Klingen mit der Meisterschaft Bedrängen und nutze sie für Angriffe einschließlich Gelegenheitsangriffen."
+      },
+      "Soul Blades": {
+        "name": "Seelenklingen",
+        "description": "Nutze psionische Energie, um verfehlte Klingenangriffe zu lenken oder dich zu teleportieren."
+      },
+      "Psychic Veil": {
+        "name": "Psychischer Schleier",
+        "description": "Werde Unsichtbar; der Effekt endet, wenn du einer Kreatur schadest oder einen Rettungswurf erzwingst."
+      },
+      "Rend Mind": {
+        "name": "Geist zerreißen",
+        "description": "Ein Hinterhältiger Angriff mit einer Psychischen Klinge kann ein Ziel betäuben."
+      }
+    }
+  },
+  "Sorcerer": {
+    "Draconic Sorcery": {
+      "Draconic Resilience": {
+        "name": "Drachenhafte Widerstandskraft",
+        "description": "Dein Trefferpunktemaximum steigt auf Zaubererstufe 3 um 3 und auf jeder weiteren Zaubererstufe um 1. Ohne Rüstung beträgt deine Grundrüstungsklasse 10 + Geschicklichkeitsmodifikator + Charismamodifikator."
+      },
+      "Draconic Spells": {
+        "name": "Drachenzauber",
+        "description": "Immer vorbereitet: Stufe 3 Selbstverwandlung, Chromatische Kugel, Befehl, Drachenodem; Stufe 5 Furcht, Fliegen; Stufe 7 Arkanes Auge, Monster bezaubern; Stufe 9 Legendäre Kunde, Drachen beschwören."
+      },
+      "Elemental Affinity": {
+        "name": "Elementare Affinität",
+        "description": "Wähle Säure, Kälte, Feuer, Blitz oder Gift. Du bist gegen diese Schadensart resistent und kannst deinen Charismamodifikator zu einem Schadenswurf eines entsprechenden Zaubers addieren."
+      },
+      "Dragon Wings": {
+        "name": "Drachenflügel",
+        "description": "Als Bonusaktion erhalte Flügel und eine Flugbewegungsrate von {{distance:60ft|dat}} für 1 Stunde oder bis du sie auflöst. Einmal pro Langer Rast, oder verbrauche 3 Zaubereipunkte zur Wiederherstellung."
+      },
+      "Dragon Companion": {
+        "name": "Drachengefährte",
+        "description": "Wirke Drachen beschwören ohne materielle Komponente und einmal ohne Zauberplatz pro Langer Rast. Beim Wirken kannst du die Konzentration entfernen; dieser Zauber hält dann 1 Minute."
+      }
+    },
+    "Aberrant Sorcery": {
+      "Psionic Spells": {
+        "name": "Psionische Zauber",
+        "description": "Deine psionischen Zauber sind immer vorbereitet."
+      },
+      "Telepathic Speech": {
+        "name": "Telepathische Sprache",
+        "description": "Erschaffe eine vorübergehende telepathische Verbindung in beide Richtungen mit einer anderen Kreatur."
+      },
+      "Psionic Sorcery": {
+        "name": "Psionische Zauberei",
+        "description": "Wirke psionische Zauber mit Zaubereipunkten statt Zauberplätzen und verzichte auf die meisten Komponenten."
+      },
+      "Psychic Defenses": {
+        "name": "Psychische Abwehr",
+        "description": "Erhalte Resistenz gegen psychischen Schaden und Vorteil gegen Bezaubert und Verängstigt."
+      },
+      "Revelation in Flesh": {
+        "name": "Offenbarung des Fleisches",
+        "description": "Gib Zaubereipunkte für übernatürliche Sinne, Flug, Schwimmen oder einen formlosen Körper aus."
+      },
+      "Warping Implosion": {
+        "name": "Verzerrende Implosion",
+        "description": "Teleportiere dich und ziehe nahe Kreaturen mit Energieschaden zu deiner vorherigen Position."
+      }
+    },
+    "Clockwork Sorcery": {
+      "Clockwork Spells": {
+        "name": "Uhrwerkzauber",
+        "description": "Deine Uhrwerkzauber sind immer vorbereitet."
+      },
+      "Restore Balance": {
+        "name": "Gleichgewicht wiederherstellen",
+        "description": "Nutze eine Reaktion, um Vorteil oder Nachteil auf den d20-Wurf einer nahen Kreatur aufzuheben."
+      },
+      "Bastion of Law": {
+        "name": "Bastion des Gesetzes",
+        "description": "Gib Zaubereipunkte aus, um schützende Würfel zu gewähren, die Schaden reduzieren."
+      },
+      "Trance of Order": {
+        "name": "Trance der Ordnung",
+        "description": "Tritt in einen Zustand ein, der gegnerischen Vorteil aufhebt und deine niedrigen d20-Ergebnisse als 10 behandelt."
+      },
+      "Clockwork Cavalcade": {
+        "name": "Uhrwerkgefolge",
+        "description": "Beschwöre Geister, die heilen, Gegenstände reparieren und zulässige Zauber beenden."
+      }
+    },
+    "Wild Magic Sorcery": {
+      "Wild Magic Surge": {
+        "name": "Wilde Magiewoge",
+        "description": "Deine Zauber können einen Wurf auf der Tabelle für Wilde Magiewogen auslösen."
+      },
+      "Tides of Chaos": {
+        "name": "Gezeiten des Chaos",
+        "description": "Erhalte Vorteil auf einen d20-Test; ein späterer Zauber löst eine Woge aus und stellt diesen Vorteil wieder her."
+      },
+      "Bend Luck": {
+        "name": "Glück beugen",
+        "description": "Gib als Reaktion 1 Zaubereipunkt aus, um 1d4 zum d20-Wurf einer anderen Kreatur zu addieren oder davon abzuziehen."
+      },
+      "Controlled Chaos": {
+        "name": "Kontrolliertes Chaos",
+        "description": "Würfle für eine Wilde Magiewoge zweimal und wähle das Ergebnis."
+      },
+      "Tamed Surge": {
+        "name": "Gezähmte Woge",
+        "description": "Wähle einmal pro Langer Rast ein zulässiges Ergebnis der Wilden Magiewoge, statt zu würfeln."
+      }
+    }
+  },
+  "Warlock": {
+    "Fiend Patron": {
+      "Dark One's Blessing": {
+        "name": "Segen des Dunklen",
+        "description": "Wenn du einen Feind auf 0 Trefferpunkte bringst, erhältst du temporäre Trefferpunkte in Höhe von Charismamodifikator + Hexenmeisterstufe (mindestens 1). Du erhältst sie auch, wenn jemand anderes einen Feind innerhalb von {{distance:10ft|dat}} von dir auf 0 bringt."
+      },
+      "Fiend Spells": {
+        "name": "Zauber des Unholds",
+        "description": "Immer vorbereitet: Stufe 3 Brennende Hände, Befehl, Sengender Strahl, Einflüsterung; Stufe 5 Feuerball, Stinkende Wolke; Stufe 7 Feuerschild, Feuerwand; Stufe 9 Geas, Insektenplage."
+      },
+      "Dark One's Own Luck": {
+        "name": "Glück des Dunklen",
+        "description": "Nachdem du eine Attributsprobe oder einen Rettungswurf gesehen hast, aber vor dessen Folgen, addiere 1W10. Nutzungen in Höhe deines Charismamodifikators (mindestens einmal) pro Langer Rast, höchstens einmal je Wurf."
+      },
+      "Fiendish Resilience": {
+        "name": "Unhold-Widerstandskraft",
+        "description": "Wähle nach einer Kurzen oder Langen Rast eine Schadensart außer Energie. Du bist dagegen resistent, bis du mit diesem Merkmal eine andere Art wählst."
+      },
+      "Hurl Through Hell": {
+        "name": "Durch die Hölle schleudern",
+        "description": "Einmal pro Zug nach einem Treffer durch einen Angriffswurf legt das Ziel einen Charismarettungswurf gegen deinen Zauber-SG ab. Bei Misserfolg verschwindet es, ist bis zum Ende deines nächsten Zuges kampfunfähig und kehrt an seinen Ort oder den nächsten freien zurück; ist es kein Unhold, erleidet es 8W10 psychischen Schaden. Einmal pro Langer Rast oder verbrauche einen Paktmagieplatz zur Wiederherstellung."
+      }
+    },
+    "Archfey Patron": {
+      "Archfey Spells": {
+        "name": "Erzfeenzauber",
+        "description": "Deine Patronzauber sind immer vorbereitet."
+      },
+      "Steps of the Fey": {
+        "name": "Feenschritte",
+        "description": "Erhalte kostenlose Anwendungen von Nebelschritt und zusätzliche Effekte bei der Teleportation."
+      },
+      "Misty Escape": {
+        "name": "Nebelflucht",
+        "description": "Wirke Nebelschritt als Reaktion auf erlittenen Schaden, mit zusätzlichen Teleportationseffekten."
+      },
+      "Beguiling Defenses": {
+        "name": "Betörende Verteidigung",
+        "description": "Werde immun gegen Bezaubert; verringere erlittenen Schaden und lenke ihn möglicherweise um."
+      },
+      "Bewitching Magic": {
+        "name": "Verhexende Magie",
+        "description": "Ein Verzauberungs- oder Illusionszauber mit einer Wirkzeit von einer Aktion kann ein kostenloses Nebelschritt einschließen."
+      }
+    },
+    "Celestial Patron": {
+      "Celestial Spells": {
+        "name": "Himmlische Zauber",
+        "description": "Deine Patronzauber und zusätzlichen Zaubertricks sind immer vorbereitet."
+      },
+      "Healing Light": {
+        "name": "Heilendes Licht",
+        "description": "Gib als Bonusaktion Würfel aus einem d6-Vorrat aus, um eine nahe Kreatur zu heilen."
+      },
+      "Radiant Soul": {
+        "name": "Strahlende Seele",
+        "description": "Erhalte Resistenz gegen gleißenden Schaden. Verursacht dein Zauber Feuer- oder gleißenden Schaden, kannst du einmal pro Zug deinen Charismamodifikator zum Schaden gegen ein einzelnes Ziel addieren."
+      },
+      "Celestial Resilience": {
+        "name": "Himmlische Widerstandskraft",
+        "description": "Magische List und Rasten gewähren dir und Gefährten Temporäre Trefferpunkte."
+      },
+      "Searing Vengeance": {
+        "name": "Sengende Rache",
+        "description": "Stehst du oder ein Verbündeter vor einem Todesrettungswurf, rette die Kreatur mit Heilung und einem strahlenden Ausbruch."
+      }
+    },
+    "Great Old One Patron": {
+      "Great Old One Spells": {
+        "name": "Zauber des Großen Alten",
+        "description": "Deine Patronzauber sind immer vorbereitet."
+      },
+      "Awakened Mind": {
+        "name": "Erwachter Geist",
+        "description": "Erschaffe eine telepathische Verbindung in beide Richtungen."
+      },
+      "Psychic Spells": {
+        "name": "Psychische Zauber",
+        "description": "Ändere Zauberschaden in psychischen Schaden und wirke Verzauberungs- oder Illusionszauber des Hexenmeisters ohne verbale oder gestische Komponenten."
+      },
+      "Clairvoyant Combatant": {
+        "name": "Hellsehender Kämpfer",
+        "description": "Nutze „Erwachter Geist“, um die Angriffe einer Kreatur vorherzusehen und deine eigenen gegen sie zu verbessern."
+      },
+      "Eldritch Hex": {
+        "name": "Mystischer Fluch",
+        "description": "Verhexen behindert auch Rettungswürfe des gewählten Attributs."
+      },
+      "Thought Shield": {
+        "name": "Gedankenschild",
+        "description": "Erhalte Resistenz gegen psychischen Schaden, schütze deine Gedanken und wirf psychischen Schaden zurück."
+      },
+      "Create Thrall": {
+        "name": "Diener erschaffen",
+        "description": "Verstärke Aberration herbeirufen mit geringeren Konzentrationsanforderungen, vorübergehender Lebenskraft und einer Wechselwirkung mit Verhexen."
+      }
+    }
+  },
+  "Wizard": {
+    "Evoker": {
+      "Evocation Savant": {
+        "name": "Evokationsgelehrter",
+        "description": "Füge deinem Zauberbuch kostenlos zwei Evokationszauber für Magier des 1. oder 2. Grades hinzu. Wann immer du in dieser Klasse Zugang zu einem neuen Zauberplatzgrad erhältst, füge kostenlos einen wirkbaren Evokationszauber für Magier hinzu."
+      },
+      "Potent Cantrip": {
+        "name": "Mächtiger Zaubertrick",
+        "description": "Wenn dein schädigender Zaubertrick verfehlt oder das Ziel den Rettungswurf besteht, erleidet es dennoch die Hälfte des Zauberschadens, aber keine anderen Wirkungen."
+      },
+      "Sculpt Spells": {
+        "name": "Zauber formen",
+        "description": "Wenn du einen Evokationszauber auf sichtbare Kreaturen wirkst, wähle bis zu 1 + Zaubergrad Ziele. Sie bestehen automatisch ihre Rettungswürfe und erleiden keinen Schaden, falls Erfolg ihn normalerweise halbieren würde."
+      },
+      "Empowered Evocation": {
+        "name": "Verstärkte Evokation",
+        "description": "Addiere deinen Intelligenzmodifikator zu einem Schadenswurf eines von dir gewirkten Evokationszaubers für Magier."
+      },
+      "Overchannel": {
+        "name": "Überkanalisieren",
+        "description": "Bei einem schädigenden Magierzauber mit Zauberplatz Grad 1 bis 5 maximierst du den Schaden im Wirkungszug. Die erste Nutzung nach einer Langen Rast ist sicher; weitere verursachen 2W12 nekrotischen Schaden pro Platzgrad an dir, für jede zusätzliche Nutzung vor der nächsten Langen Rast steigend um 1W12 pro Grad. Dieser Schaden ignoriert Resistenz und Immunität."
+      }
+    },
+    "Abjurer": {
+      "Abjuration Savant": {
+        "name": "Meister der Bannmagie",
+        "description": "Füge deinem Zauberbuch jetzt und beim Erschließen neuer Zaubergrade kostenlos Bannzauber hinzu."
+      },
+      "Arcane Ward": {
+        "name": "Arkaner Schutzschild",
+        "description": "Bannzauber erschaffen einen Schutzschild; Zauberplätze können ihn direkt erneuern."
+      },
+      "Projected Ward": {
+        "name": "Projizierter Schutzschild",
+        "description": "Nutze eine Reaktion, damit dein Schutzschild Schaden an einer nahen Kreatur absorbiert."
+      },
+      "Spell Breaker": {
+        "name": "Zauberbrecher",
+        "description": "Gegenzauber und Magie bannen sind immer vorbereitet; misslungene Anwendungen erhalten die Zauberplätze und Magie bannen kann als Bonusaktion gewirkt werden."
+      },
+      "Spell Resistance": {
+        "name": "Zauberresistenz",
+        "description": "Erhalte Vorteil auf Rettungswürfe gegen Zauber und Resistenz gegen Zauberschaden."
+      }
+    },
+    "Diviner": {
+      "Divination Savant": {
+        "name": "Meister der Erkenntnismagie",
+        "description": "Füge deinem Zauberbuch jetzt und beim Erschließen neuer Zaubergrade kostenlos Erkenntniszauber hinzu."
+      },
+      "Portent": {
+        "name": "Vorzeichen",
+        "description": "Notiere nach einer Langen Rast zwei d20-Würfe und ersetze damit zulässige d20-Tests."
+      },
+      "Expert Divination": {
+        "name": "Expertenhafte Erkenntnismagie",
+        "description": "Ein mit Zauberplatz gewirkter Erkenntniszauber stellt einen Zauberplatz niedrigeren Grades wieder her."
+      },
+      "The Third Eye": {
+        "name": "Drittes Auge",
+        "description": "Eine Bonusaktion gewährt eine übernatürliche Sichtoption, einschließlich verbesserter Dunkelsicht oder Unsichtbares sehen."
+      },
+      "Greater Portent": {
+        "name": "Mächtiges Vorzeichen",
+        "description": "Notiere drei Vorzeichenwürfe statt zwei."
+      }
+    },
+    "Illusionist": {
+      "Illusion Savant": {
+        "name": "Meister der Illusionsmagie",
+        "description": "Füge deinem Zauberbuch jetzt und beim Erschließen neuer Zaubergrade kostenlos Illusionszauber hinzu."
+      },
+      "Improved Illusions": {
+        "name": "Verbesserte Illusionen",
+        "description": "Verbessere Kleine Illusion, verzichte auf verbale Illusionskomponenten und erhöhe die Reichweite zulässiger Zauber."
+      },
+      "Phantasmal Creatures": {
+        "name": "Phantasmale Kreaturen",
+        "description": "Erhalte Tier herbeirufen und Fee herbeirufen einschließlich kostenloser, illusionsbasierter Anwendungen mit veränderten Kreaturen."
+      },
+      "Illusory Self": {
+        "name": "Illusionäres Selbst",
+        "description": "Nutze eine Reaktion, um den auslösenden Treffer verfehlen zu lassen; ein Zauberplatz ab Grad 2 stellt diese Fähigkeit wieder her."
+      },
+      "Illusory Reality": {
+        "name": "Illusionäre Realität",
+        "description": "Mache einen nichtmagischen Gegenstand einer Illusion vorübergehend real, ohne direkt Schaden zu verursachen."
+      }
+    }
+  }
+}

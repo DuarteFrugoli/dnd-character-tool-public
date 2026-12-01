@@ -1,0 +1,218 @@
+{
+  "Barbarian": {
+    "Path of the Berserker": {
+      "name": "Voie du Berserker",
+      "description": "Transformez votre Rage en offensive implacable. Les attaques téméraires peuvent ajouter des dégâts de Frénésie ; les aptitudes ultérieures renforcent votre résolution, vous permettent de riposter et terrifient vos ennemis."
+    },
+    "Path of the Wild Heart": {
+      "name": "Voie du Cœur sauvage",
+      "description": "Canalisez les esprits animaux par la Rage."
+    },
+    "Path of the World Tree": {
+      "name": "Voie de l’Arbre-Monde",
+      "description": "Protégez vos compagnons et téléportez-vous par des racines surnaturelles."
+    },
+    "Path of the Zealot": {
+      "name": "Voie du Zélote",
+      "description": "Associez dégâts divins et endurance surnaturelle."
+    }
+  },
+  "Bard": {
+    "College of Lore": {
+      "name": "Collège du Savoir",
+      "description": "Recueillez les connaissances de nombreuses traditions. Gagnez des compétences supplémentaires, gênez vos ennemis avec les Mots cinglants et découvrez des sorts hors de la liste du Barde."
+    },
+    "College of Dance": {
+      "name": "Collège de la Danse",
+      "description": "Inspirez vos alliés par le mouvement et le combat à mains nues."
+    },
+    "College of Glamour": {
+      "name": "Collège du Charme",
+      "description": "Mêlez des enchantements féeriques à des représentations inspirantes."
+    },
+    "College of Valor": {
+      "name": "Collège de la Valeur",
+      "description": "Alliez armes, armures et incantation."
+    }
+  },
+  "Cleric": {
+    "Life Domain": {
+      "name": "Domaine de la Vie",
+      "description": "Canalisez la puissance divine pour protéger et restaurer la vie. Votre domaine accorde des sorts de soin, améliore les soins et aide à préserver vos alliés en danger."
+    },
+    "Light Domain": {
+      "name": "Domaine de la lumière",
+      "description": "Défendez les alliés et brûlez les ennemis par la lumière divine."
+    },
+    "Trickery Domain": {
+      "name": "Domaine de la supercherie",
+      "description": "Usez de tromperie et d’un double divin."
+    },
+    "War Domain": {
+      "name": "Domaine de guerre",
+      "description": "Transformez la puissance divine en force martiale."
+    }
+  },
+  "Druid": {
+    "Circle of the Land": {
+      "name": "Cercle de la Terre",
+      "description": "Puisez la magie dans un paysage choisi. Changez de terre après un Repos long pour obtenir ses sorts de cercle ; plus tard, gagnez une protection et un sanctuaire liés à la nature."
+    },
+    "Circle of the Moon": {
+      "name": "Cercle de la Lune",
+      "description": "Spécialisez-vous dans de puissantes transformations en Bêtes."
+    },
+    "Circle of the Sea": {
+      "name": "Cercle de la Mer",
+      "description": "Maîtrisez les tempêtes et le déferlement des vagues."
+    },
+    "Circle of the Stars": {
+      "name": "Cercle des Étoiles",
+      "description": "Lisez les constellations et adoptez des formes célestes."
+    }
+  },
+  "Fighter": {
+    "Champion": {
+      "name": "Champion",
+      "description": "Recherchez l'excellence physique au combat. Élargissez votre plage de coups critiques et améliorez vos capacités athlétiques, vos options de Style de combat et votre résilience."
+    },
+    "Battle Master": {
+      "name": "Maître de bataille",
+      "description": "Contrôlez le combat par des manœuvres tactiques."
+    },
+    "Eldritch Knight": {
+      "name": "Chevalier surnaturel",
+      "description": "Associez les attaques du Guerrier à la magie du Magicien."
+    },
+    "Psi Warrior": {
+      "name": "Guerrier psi",
+      "description": "Renforcez vos prouesses martiales par la puissance psionique."
+    }
+  },
+  "Monk": {
+    "Warrior of the Open Hand": {
+      "name": "Guerrier de la Main ouverte",
+      "description": "Maîtrisez le combat à mains nues. Votre Déluge de coups peut perturber vos ennemis ; vos aptitudes ultérieures améliorent récupération, mobilité et frappes précises."
+    },
+    "Warrior of Mercy": {
+      "name": "Guerrier de la Miséricorde",
+      "description": "Soignez ou faites souffrir grâce aux arts martiaux."
+    },
+    "Warrior of Shadow": {
+      "name": "Guerrier de l’Ombre",
+      "description": "Contrôlez les ténèbres et téléportez-vous entre les ombres."
+    },
+    "Warrior of the Elements": {
+      "name": "Guerrier des Éléments",
+      "description": "Imprégnez votre combat à mains nues de puissance élémentaire."
+    }
+  },
+  "Paladin": {
+    "Oath of Devotion": {
+      "name": "Serment de Dévotion",
+      "description": "Défendez la justice et protégez les plus vulnérables. Renforcez une arme grâce à la Canalisation d'énergie divine et obtenez des sorts de serment ainsi qu'une aura protectrice."
+    },
+    "Oath of Glory": {
+      "name": "Serment de la Gloire",
+      "description": "Inspirez des exploits héroïques par vos prouesses athlétiques."
+    },
+    "Oath of the Ancients": {
+      "name": "Serment des Anciens",
+      "description": "Protégez la vie grâce à une magie divine primordiale."
+    },
+    "Oath of Vengeance": {
+      "name": "Serment de vengeance",
+      "description": "Poursuivez et punissez un ennemi choisi."
+    }
+  },
+  "Ranger": {
+    "Hunter": {
+      "name": "Chasseur",
+      "description": "Étudiez les proies marquées et choisissez des techniques de chasse. Découvrez les défenses d'une cible, adaptez votre attaque et votre défense, puis améliorez vos attaques contre les ennemis marqués."
+    },
+    "Beast Master": {
+      "name": "Maître des bêtes",
+      "description": "Combattez aux côtés d’une Bête primordiale qui vous accompagne."
+    },
+    "Fey Wanderer": {
+      "name": "Vagabond féerique",
+      "description": "Associez charme féerique et frappes d’arme psychiques."
+    },
+    "Gloom Stalker": {
+      "name": "Traqueur des ombres",
+      "description": "Tendez des embuscades et échappez à la vue des ennemis."
+    }
+  },
+  "Rogue": {
+    "Thief": {
+      "name": "Voleur",
+      "description": "Excellez dans l'infiltration, l'exploration et l'utilisation des trésors. Gagnez des interactions rapides avec les objets et de la mobilité ; apprenez ensuite à mieux exploiter les objets magiques."
+    },
+    "Arcane Trickster": {
+      "name": "Filou des arcanes",
+      "description": "Employez la magie du Magicien pour renforcer la discrétion et la ruse."
+    },
+    "Assassin": {
+      "name": "Assassin",
+      "description": "Excellez dans les embuscades, les poisons et l’infiltration."
+    },
+    "Soulknife": {
+      "name": "Lame de l’âme",
+      "description": "Manifestez des lames psychiques et des talents télépathiques."
+    }
+  },
+  "Sorcerer": {
+    "Draconic Sorcery": {
+      "name": "Sorcellerie draconique",
+      "description": "Manifestez une magie liée aux dragons. Gagnez une résilience draconique et des sorts, puis développez une puissance élémentaire et des capacités draconiques accrues."
+    },
+    "Aberrant Sorcery": {
+      "name": "Sorcellerie aberrante",
+      "description": "Manifestez télépathie et magie psychique étrangère à ce monde."
+    },
+    "Clockwork Sorcery": {
+      "name": "Sorcellerie mécanique",
+      "description": "Rétablissez l’ordre cosmique par une magie protectrice."
+    },
+    "Wild Magic Sorcery": {
+      "name": "Sorcellerie sauvage",
+      "description": "Canalisez une magie imprévisible et infléchissez le destin."
+    }
+  },
+  "Warlock": {
+    "Fiend Patron": {
+      "name": "Fiélon comme protecteur",
+      "description": "Puisez votre pouvoir auprès d'un puissant fiélon des Plans inférieurs. Gagnez des sorts de protecteur, une vitalité temporaire, une protection et d'autres dons infernaux."
+    },
+    "Archfey Patron": {
+      "name": "Protecteur Archifée",
+      "description": "Téléportez-vous sur le champ de bataille grâce à la magie féerique."
+    },
+    "Celestial Patron": {
+      "name": "Protecteur Céleste",
+      "description": "Puisez dans une puissance radiante pour soigner et protéger."
+    },
+    "Great Old One Patron": {
+      "name": "Protecteur Grand Ancien",
+      "description": "Assaillez les esprits et commandez une puissance aberrante."
+    }
+  },
+  "Wizard": {
+    "Evoker": {
+      "name": "Évocateur",
+      "description": "Spécialisez-vous dans la magie d'évocation. Façonnez les sorts destructeurs pour épargner vos alliés et augmentez les dégâts de vos évocations."
+    },
+    "Abjurer": {
+      "name": "Abjurateur",
+      "description": "Protégez-vous et vos alliés par une protection arcanique."
+    },
+    "Diviner": {
+      "name": "Devin",
+      "description": "Prévoyez les événements et révélez les vérités cachées."
+    },
+    "Illusionist": {
+      "name": "Illusionniste",
+      "description": "Créez des illusions convaincantes et des alliés fantasmatiques."
+    }
+  }
+}

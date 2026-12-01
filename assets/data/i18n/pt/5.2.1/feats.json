@@ -1,0 +1,302 @@
+{
+  "Alert": {
+    "name": "Alerta",
+    "description": "Adicione seu Bônus de Proficiência às jogadas de Iniciativa. Imediatamente após rolar Iniciativa, você pode trocar seu resultado pelo de um aliado voluntário no mesmo combate, desde que nenhum dos dois esteja Incapacitado."
+  },
+  "Magic Initiate": {
+    "name": "Iniciado Mágico",
+    "description": "Escolha a lista de magias de Clérigo, Druida ou Mago. Aprenda dois truques e prepare uma magia de nível 1 dessa lista. Escolha Inteligência, Sabedoria ou Carisma para essas magias. Você pode conjurar a magia de nível 1 uma vez sem gastar espaço por Descanso Longo ou conjurá-la usando um espaço. Ao ganhar um nível, você pode substituir uma magia escolhida por outra do mesmo nível e da mesma lista. Cada escolha repetida deste talento deve usar uma lista diferente."
+  },
+  "Savage Attacker": {
+    "name": "Atacante Selvagem",
+    "description": "Uma vez por turno, ao atingir um alvo com uma arma, role os dados de dano da arma duas vezes e use qualquer um dos resultados."
+  },
+  "Skilled": {
+    "name": "Habilidoso",
+    "description": "Ganhe proficiência em três perícias, ferramentas ou uma combinação delas. Você pode escolher este talento mais de uma vez."
+  },
+  "Ability Score Improvement": {
+    "name": "Melhoria de Atributo",
+    "description": "Aumente em 2 o valor de um atributo, ou em 1 o valor de dois atributos, até o máximo de 20. Você pode escolher este talento mais de uma vez."
+  },
+  "Grappler": {
+    "name": "Agarrador",
+    "description": "Aumente Força ou Destreza em 1, até o máximo de 20. Uma vez por turno, um Golpe Desarmado realizado como parte da ação Atacar pode causar dano e agarrar ao mesmo tempo. Você tem Vantagem em ataques contra criaturas que esteja agarrando, e mover uma criatura agarrada do seu tamanho ou menor não custa deslocamento adicional."
+  },
+  "Archery": {
+    "name": "Arquearia",
+    "description": "Receba um bônus de +2 nas jogadas de ataque com armas à distância."
+  },
+  "Defense": {
+    "name": "Defesa",
+    "description": "Receba +1 na Classe de Armadura enquanto estiver usando armadura leve, média ou pesada."
+  },
+  "Great Weapon Fighting": {
+    "name": "Combate com Armas Grandes",
+    "description": "Ao rolar o dano de um ataque com arma corpo a corpo segurando uma arma de Duas Mãos ou Versátil com ambas as mãos, trate cada resultado 1 ou 2 nos dados de dano como 3."
+  },
+  "Two-Weapon Fighting": {
+    "name": "Combate com Duas Armas",
+    "description": "Quando a propriedade Leve conceder um ataque adicional, adicione seu modificador de habilidade ao dano desse ataque, caso ele ainda não esteja incluído."
+  },
+  "Boon of Combat Prowess": {
+    "name": "Dádiva da Proeza em Combate",
+    "description": "Aumente um valor de habilidade em 1, até o máximo de 30. Quando uma jogada de ataque errar, você pode fazê-la acertar; recupera esse benefício no início do seu próximo turno."
+  },
+  "Boon of Dimensional Travel": {
+    "name": "Dádiva da Viagem Dimensional",
+    "description": "Aumente um valor de habilidade em 1, até o máximo de 30. Imediatamente após realizar a ação Atacar ou Magia, você pode se teleportar até {{distance:30ft}} para um espaço desocupado que consiga ver."
+  },
+  "Boon of Fate": {
+    "name": "Dádiva do Destino",
+    "description": "Aumente um valor de habilidade em 1, até o máximo de 30. Quando você ou uma criatura a até {{distance:60ft}} obtiver sucesso ou falhar em um Teste de D20, role 2d4 e aplique o total como bônus ou penalidade à jogada. Recupere o uso ao rolar Iniciativa ou terminar um Descanso Curto ou Longo."
+  },
+  "Boon of Irresistible Offense": {
+    "name": "Dádiva da Ofensiva Irresistível",
+    "description": "Aumente Força ou Destreza em 1, até o máximo de 30. Seu dano de concussão, perfuração e corte ignora Resistência. Ao obter 20 natural em uma jogada de ataque, cause dano adicional do mesmo tipo do ataque, igual ao valor de habilidade aumentado por este talento."
+  },
+  "Boon of Spell Recall": {
+    "name": "Dádiva da Recuperação de Magias",
+    "description": "Aumente Inteligência, Sabedoria ou Carisma em 1, até o máximo de 30. Sempre que conjurar uma magia usando um espaço de nível 1 a 4, role 1d4; se o resultado for igual ao nível do espaço, ele não é gasto."
+  },
+  "Boon of the Night Spirit": {
+    "name": "Dádiva do Espírito Noturno",
+    "description": "Aumente um valor de habilidade em 1, até o máximo de 30. Sob Penumbra ou Escuridão, você pode ficar Invisível com uma Ação Bônus até realizar uma ação, Ação Bônus ou Reação. Nessas condições de iluminação, você tem Resistência a todos os tipos de dano, exceto psíquico e radiante."
+  },
+  "Boon of Truesight": {
+    "name": "Dádiva da Visão Verdadeira",
+    "description": "Aumente um valor de habilidade em 1, até o máximo de 30. Ganhe Visão Verdadeira com alcance de {{distance:60ft}}."
+  },
+  "Crafter": {
+    "name": "Artesão",
+    "description": "Ganhe proficiência em três ferramentas de artesão diferentes da lista de Fabricação Rápida. Itens não mágicos que você compra custam 20% menos. Ao terminar um Descanso Longo, use uma dessas ferramentas para fabricar um equipamento simples associado a ela, como uma escada, pá ou lamparina; ele se desfaz ao terminar seu próximo Descanso Longo."
+  },
+  "Healer": {
+    "name": "Curandeiro",
+    "description": "Com um Kit de Curandeiro, use a ação Utilizar e gaste um uso do kit para tratar uma criatura a até {{distance:5ft}}. Ela pode gastar um Dado de Vida; você o rola e ela recupera Pontos de Vida iguais ao resultado mais seu Bônus de Proficiência. Sempre que rolar dados para recuperar Pontos de Vida com uma magia ou este talento, você pode rolar novamente qualquer dado que resulte em 1 e deve usar o novo resultado."
+  },
+  "Lucky": {
+    "name": "Sortudo",
+    "description": "Você tem Pontos de Sorte iguais ao seu Bônus de Proficiência e recupera todos ao terminar um Descanso Longo. Gaste um para ter Vantagem em um Teste de D20 ou impor Desvantagem a uma jogada de ataque feita contra você."
+  },
+  "Musician": {
+    "name": "Músico",
+    "description": "Ganhe proficiência em três instrumentos musicais à sua escolha. Ao terminar um Descanso Curto ou Longo, você pode tocar um deles e conceder Inspiração Heroica a aliados que ouçam a música, até um número igual ao seu Bônus de Proficiência."
+  },
+  "Tavern Brawler": {
+    "name": "Lutador de Taverna",
+    "description": "Seu Golpe Desarmado pode causar dano de Concussão igual a 1d4 + seu modificador de Força. Você pode rolar novamente um resultado 1 nesse dado, usando o novo resultado. Você tem proficiência em armas improvisadas. Uma vez por turno, ao atingir uma criatura com um Golpe Desarmado como parte da ação Atacar, você também pode empurrá-la {{distance:5ft}} em linha reta para longe de você."
+  },
+  "Tough": {
+    "name": "Robusto",
+    "description": "Seu máximo de Pontos de Vida aumenta em duas vezes seu nível de personagem ao receber este talento, e em mais 2 sempre que você ganhar um nível de personagem depois disso."
+  },
+  "Blind Fighting": {
+    "name": "Combate às Cegas",
+    "description": "Você tem Percepção às Cegas com alcance de {{distance:10ft}}."
+  },
+  "Dueling": {
+    "name": "Duelo",
+    "description": "Enquanto empunhar uma arma Corpo a Corpo em uma mão e nenhuma outra arma, você recebe +2 nas jogadas de dano com essa arma."
+  },
+  "Interception": {
+    "name": "Interceptação",
+    "description": "Quando uma criatura que você vê acerta, com uma jogada de ataque, outra criatura a até {{distance:5ft}} de você, use uma Reação para reduzir o dano sofrido pelo alvo em 1d10 + seu Bônus de Proficiência. Você deve estar empunhando um Escudo ou uma arma Simples ou Marcial."
+  },
+  "Protection": {
+    "name": "Proteção",
+    "description": "Enquanto empunhar um Escudo, quando uma criatura que você vê ataca um alvo diferente de você a até {{distance:5ft}} de você, use uma Reação para impor Desvantagem a essa jogada de ataque e a todas as outras jogadas de ataque contra o alvo até o início do seu próximo turno, desde que você permaneça a até {{distance:5ft}} dele."
+  },
+  "Thrown Weapon Fighting": {
+    "name": "Combate com Armas de Arremesso",
+    "description": "Quando acertar com uma jogada de ataque à distância usando uma arma com a propriedade Arremesso, você recebe +2 na jogada de dano."
+  },
+  "Unarmed Fighting": {
+    "name": "Combate Desarmado",
+    "description": "Ao acertar com um Golpe Desarmado, você pode causar dano de Concussão igual a 1d6 + seu modificador de Força em vez do dano normal, ou 1d8 + seu modificador de Força se não empunhar arma nem Escudo ao atacar. No início de cada um de seus turnos, você pode causar 1d4 de dano de Concussão a uma criatura que esteja Agarrando."
+  },
+  "Actor": {
+    "name": "Ator",
+    "description": "Aumente Carisma em 1, até o máximo de 20. Enquanto estiver disfarçado de uma pessoa real ou fictícia, você tem Vantagem em testes de Carisma (Enganação ou Atuação) para se passar por ela. Você pode imitar a fala ou os sons de uma criatura que tenha ouvido por pelo menos 1 minuto; um ouvinte pode perceber que é uma imitação com um teste de Sabedoria (Intuição) contra CD 8 + seu modificador de Carisma + seu Bônus de Proficiência."
+  },
+  "Athlete": {
+    "name": "Atleta",
+    "description": "Aumente Força ou Destreza em 1, até o máximo de 20. Você ganha Deslocamento de Escalada igual ao seu Deslocamento. Levantar-se da condição Caído custa apenas {{distance:5ft}} de movimento, e você pode fazer um salto em distância ou em altura com corrida após se mover apenas {{distance:5ft}}."
+  },
+  "Charger": {
+    "name": "Investida",
+    "description": "Aumente Força ou Destreza em 1, até o máximo de 20. Quando você realiza a ação Disparada, seu Deslocamento aumenta em {{distance:10ft}} para essa ação. Uma vez por turno, se você se mover pelo menos {{distance:10ft}} em linha reta em direção a um alvo e depois acertá-lo com um ataque corpo a corpo como parte da ação Atacar, escolha entre causar 1d8 de dano adicional ou, se ele for no máximo uma categoria de tamanho maior que você, empurrá-lo até {{distance:10ft}} para longe."
+  },
+  "Chef": {
+    "name": "Cozinheiro",
+    "description": "Aumente Constituição ou Sabedoria em 1, até o máximo de 20, e ganhe proficiência com Utensílios de cozinheiro. Durante um Descanso Curto, você pode cozinhar para um número de criaturas igual a até 4 + seu Bônus de Proficiência; cada uma que gastar Dados de Vida nesse descanso recupera 1d8 Pontos de Vida adicionais. Com 1 hora de trabalho ou ao final de um Descanso Longo, você pode preparar uma quantidade de petiscos igual ao seu Bônus de Proficiência, que duram 8 horas; uma criatura pode comer um deles como Ação Bônus para ganhar Pontos de Vida Temporários iguais ao seu Bônus de Proficiência."
+  },
+  "Crossbow Expert": {
+    "name": "Especialista em Bestas",
+    "description": "Aumente Destreza em 1, até o máximo de 20. Você ignora a propriedade Recarga das bestas e pode carregá-las sem uma mão livre. Estar a até {{distance:5ft}} de um inimigo não impõe Desvantagem às suas jogadas de ataque com bestas. Quando fizer o ataque adicional da propriedade Leve com uma Besta de Mão, você adiciona seu modificador de atributo ao dano, caso ainda não o adicione."
+  },
+  "Crusher": {
+    "name": "Esmagador",
+    "description": "Aumente Força ou Constituição em 1, até o máximo de 20. Uma vez por turno, ao acertar uma criatura causando dano Contundente, você pode movê-la {{distance:5ft}} para um espaço desocupado, desde que ela seja no máximo uma categoria de tamanho maior que você. Quando você obtém um Acerto Crítico que causa dano Contundente, as jogadas de ataque contra essa criatura têm Vantagem até o início do seu próximo turno."
+  },
+  "Defensive Duelist": {
+    "name": "Duelista Defensivo",
+    "description": "Aumente Destreza em 1, até o máximo de 20. Enquanto empunhar uma arma com a propriedade Acuidade, quando uma criatura acertar você com um ataque corpo a corpo, você pode usar uma Reação para adicionar seu Bônus de Proficiência à sua Classe de Armadura, possivelmente fazendo o ataque errar. O bônus se aplica contra ataques corpo a corpo até o início do seu próximo turno."
+  },
+  "Dual Wielder": {
+    "name": "Combatente com Duas Armas",
+    "description": "Aumente Força ou Destreza em 1, até o máximo de 20. Quando você realiza a ação Atacar e ataca com uma arma Leve, pode fazer um ataque adicional como Ação Bônus mais tarde nesse turno com outra arma corpo a corpo que não tenha a propriedade Duas Mãos; você não adiciona seu modificador de atributo ao dano desse ataque, a menos que ele seja negativo. Você pode sacar ou guardar duas dessas armas quando poderia sacar ou guardar uma."
+  },
+  "Durable": {
+    "name": "Durável",
+    "description": "Aumente Constituição em 1, até o máximo de 20. Você tem Vantagem em Salvaguardas contra a Morte. Como Ação Bônus, pode gastar um Dado de Vida, rolá-lo e recuperar essa quantidade de Pontos de Vida."
+  },
+  "Elemental Adept": {
+    "name": "Adepto Elemental",
+    "description": "Aumente Inteligência, Sabedoria ou Carisma em 1, até o máximo de 20. Escolha Ácido, Frio, Fogo, Elétrico ou Trovejante. Suas magias ignoram Resistência a esse tipo de dano e, ao rolar esse tipo de dano para uma magia, você pode considerar qualquer resultado de 1 em um dado de dano como 2. Você pode escolher este talento mais de uma vez, escolhendo um tipo de dano diferente a cada vez."
+  },
+  "Fey Touched": {
+    "name": "Tocado pelas Fadas",
+    "description": "Aumente Inteligência, Sabedoria ou Carisma em 1, até o máximo de 20. Você sempre tem Passo Nebuloso e uma magia de nível 1 de Adivinhação ou Encantamento à sua escolha preparadas. Você pode conjurar cada uma uma vez sem gastar um espaço de magia, recuperando esse uso ao terminar um Descanso Longo, e também pode conjurá-las com espaços de magia. O atributo aumentado por este talento é seu atributo de conjuração para elas."
+  },
+  "Great Weapon Master": {
+    "name": "Grande Mestre de Armas",
+    "description": "Aumente Força em 1, até o máximo de 20. Quando você acerta uma criatura com uma arma Pesada como parte da ação Atacar, o ataque causa dano adicional igual ao seu Bônus de Proficiência. Imediatamente após obter um Acerto Crítico com uma arma corpo a corpo ou reduzir uma criatura a 0 Pontos de Vida com ela, você pode fazer um ataque com a mesma arma como Ação Bônus."
+  },
+  "Heavily Armored": {
+    "name": "Treinado em Armaduras Pesadas",
+    "description": "Aumente Constituição ou Força em 1, até o máximo de 20. Você ganha treinamento com armaduras Pesadas."
+  },
+  "Heavy Armor Master": {
+    "name": "Mestre de Armadura Pesada",
+    "description": "Aumente Constituição ou Força em 1, até o máximo de 20. Enquanto usar armadura Pesada, o dano Contundente, Perfurante e Cortante de um ataque que acerte você é reduzido pelo seu Bônus de Proficiência."
+  },
+  "Inspiring Leader": {
+    "name": "Líder Inspirador",
+    "description": "Aumente Sabedoria ou Carisma em 1, até o máximo de 20. Ao terminar um Descanso Curto ou Longo, você pode fazer uma apresentação inspiradora: até seis aliados, podendo incluir você, a até {{distance:30ft}} que a presenciarem ganham Pontos de Vida Temporários iguais ao seu nível de personagem + o modificador do atributo aumentado por este talento."
+  },
+  "Keen Mind": {
+    "name": "Mente Aguçada",
+    "description": "Aumente Inteligência em 1, até o máximo de 20. Escolha Arcanismo, História, Investigação, Natureza ou Religião: você ganha proficiência nessa perícia, ou Especialização caso já tenha proficiência nela. Você pode realizar a ação Estudar como Ação Bônus."
+  },
+  "Lightly Armored": {
+    "name": "Treinado em Armaduras Leves",
+    "description": "Aumente Força ou Destreza em 1, até o máximo de 20. Você ganha treinamento com armaduras Leves e Escudos."
+  },
+  "Mage Slayer": {
+    "name": "Matador de Magos",
+    "description": "Aumente Força ou Destreza em 1, até o máximo de 20. Quando você causa dano a uma criatura que esteja se concentrando, ela tem Desvantagem na salvaguarda para manter a Concentração. Quando você falha em uma salvaguarda de Inteligência, Sabedoria ou Carisma, pode obter sucesso em vez disso; após usar esse benefício, só pode usá-lo novamente ao terminar um Descanso Curto ou Longo."
+  },
+  "Martial Weapon Training": {
+    "name": "Treinamento com Armas Marciais",
+    "description": "Aumente Força ou Destreza em 1, até o máximo de 20. Você ganha proficiência com armas Marciais."
+  },
+  "Medium Armor Master": {
+    "name": "Mestre de Armadura Média",
+    "description": "Aumente Força ou Destreza em 1, até o máximo de 20. Enquanto usar armadura Média, você pode adicionar até 3, em vez de 2, à sua Classe de Armadura por Destreza, se sua Destreza for 16 ou maior."
+  },
+  "Moderately Armored": {
+    "name": "Treinado em Armaduras Médias",
+    "description": "Aumente Força ou Destreza em 1, até o máximo de 20. Você ganha treinamento com armaduras Médias."
+  },
+  "Mounted Combatant": {
+    "name": "Combatente Montado",
+    "description": "Aumente Força, Destreza ou Sabedoria em 1, até o máximo de 20. Enquanto estiver montado, você tem Vantagem em jogadas de ataque contra uma criatura desmontada a até {{distance:5ft}} da sua montaria que seja pelo menos uma categoria de tamanho menor que ela. Se sua montaria fizer uma salvaguarda de Destreza para sofrer apenas metade do dano, ela não sofre dano em um sucesso e sofre metade em uma falha, enquanto você estiver montado nela e nenhum dos dois estiver Incapacitado. Enquanto estiver montado e não estiver Incapacitado, você pode fazer com que um ataque que acerte sua montaria acerte você em vez disso."
+  },
+  "Observant": {
+    "name": "Atento",
+    "description": "Aumente Inteligência ou Sabedoria em 1, até o máximo de 20. Escolha Intuição, Investigação ou Percepção: você ganha proficiência nessa perícia, ou Especialização caso já tenha proficiência nela. Você pode realizar a ação Procurar como Ação Bônus."
+  },
+  "Piercer": {
+    "name": "Perfurador",
+    "description": "Aumente Força ou Destreza em 1, até o máximo de 20. Uma vez por turno, quando você acerta uma criatura com um ataque que causa dano Perfurante, pode rolar novamente um dos dados de dano e deve usar o novo resultado. Quando obtém um Acerto Crítico que causa dano Perfurante, você rola um dado de dano adicional para o dano Perfurante extra."
+  },
+  "Poisoner": {
+    "name": "Envenenador",
+    "description": "Aumente Destreza ou Inteligência em 1, até o máximo de 20, e ganhe proficiência com Kit de venenos. O dano Venenoso que você causa ignora Resistência a dano Venenoso. Com 1 hora de trabalho e 50 PO em materiais, você pode preparar uma quantidade de doses de veneno igual ao seu Bônus de Proficiência. Como Ação Bônus, pode revestir uma arma ou munição com uma dose por 1 minuto ou até ela causar dano; uma criatura atingida faz uma salvaguarda de Constituição contra CD 8 + o modificador do atributo aumentado por este talento + seu Bônus de Proficiência e, se falhar, sofre 2d8 de dano Venenoso e fica Envenenada até o final do seu próximo turno."
+  },
+  "Polearm Master": {
+    "name": "Mestre em Armas de Haste",
+    "description": "Aumente Força ou Destreza em 1, até o máximo de 20. Imediatamente após realizar a ação Atacar com um Bordão, uma Lança ou uma arma com as propriedades Pesada e Alcance, você pode fazer um ataque como Ação Bônus com a extremidade oposta da arma, que causa dano Contundente com um dado de dano d4. Enquanto empunhar uma dessas armas, você pode usar uma Reação para fazer um ataque corpo a corpo contra uma criatura que entre no seu alcance."
+  },
+  "Resilient": {
+    "name": "Resiliente",
+    "description": "Aumente em 1 um atributo no qual você não tenha proficiência em salvaguardas, até o máximo de 20. Você ganha proficiência em salvaguardas desse atributo."
+  },
+  "Ritual Caster": {
+    "name": "Conjurador Ritual",
+    "description": "Aumente Inteligência, Sabedoria ou Carisma em 1, até o máximo de 20. Escolha uma quantidade de magias de nível 1 com a etiqueta Ritual igual ao seu Bônus de Proficiência; você sempre as tem preparadas e pode conjurá-las com quaisquer espaços de magia que possua, usando o atributo aumentado por este talento. Sempre que seu Bônus de Proficiência aumentar, você pode adicionar outra magia desse tipo. Uma vez por Descanso Longo, você pode conjurar uma magia de Ritual preparada no tempo normal de conjuração sem gastar um espaço de magia."
+  },
+  "Sentinel": {
+    "name": "Sentinela",
+    "description": "Aumente Força ou Destreza em 1, até o máximo de 20. Imediatamente após uma criatura a até {{distance:5ft}} de você realizar a ação Desengajar ou acertar um alvo diferente de você com um ataque, você pode fazer um Ataque de Oportunidade contra ela. Quando você acerta uma criatura com um Ataque de Oportunidade, o Deslocamento dela se torna 0 pelo restante do turno atual."
+  },
+  "Shadow Touched": {
+    "name": "Tocado pelas Sombras",
+    "description": "Aumente Inteligência, Sabedoria ou Carisma em 1, até o máximo de 20. Você sempre tem Invisibilidade e uma magia de nível 1 de Ilusão ou Necromancia à sua escolha preparadas. Você pode conjurar cada uma uma vez sem gastar um espaço de magia, recuperando esse uso ao terminar um Descanso Longo, e também pode conjurá-las com espaços de magia. O atributo aumentado por este talento é seu atributo de conjuração para elas."
+  },
+  "Sharpshooter": {
+    "name": "Atirador de Elite",
+    "description": "Aumente Destreza em 1, até o máximo de 20. Seus ataques com armas à distância ignoram Meia Cobertura e Três Quartos de Cobertura. Estar a até {{distance:5ft}} de um inimigo não impõe Desvantagem às suas jogadas de ataque com armas à distância, e atacar no alcance longo não impõe Desvantagem a elas."
+  },
+  "Shield Master": {
+    "name": "Mestre do Escudo",
+    "description": "Aumente Força em 1, até o máximo de 20. Uma vez por turno, quando você acerta uma criatura a até {{distance:5ft}} com um ataque corpo a corpo como parte da ação Atacar, pode golpeá-la com seu Escudo: ela faz uma salvaguarda de Força contra CD 8 + seu modificador de Força + seu Bônus de Proficiência ou é empurrada {{distance:5ft}} ou fica Caída, à sua escolha. Enquanto empunhar um Escudo, se um efeito permitir que você faça uma salvaguarda de Destreza para sofrer metade do dano, você pode usar uma Reação para não sofrer dano em caso de sucesso."
+  },
+  "Skill Expert": {
+    "name": "Especialista em Perícias",
+    "description": "Aumente um atributo à sua escolha em 1, até o máximo de 20. Você ganha proficiência em uma perícia à sua escolha e Especialização em uma perícia na qual tenha proficiência, mas ainda não tenha Especialização."
+  },
+  "Skulker": {
+    "name": "Espreitador",
+    "description": "Aumente Destreza em 1, até o máximo de 20. Você tem Visão às Cegas com alcance de {{distance:10ft}}. Você tem Vantagem em testes de Destreza (Furtividade) feitos como parte da ação Esconder-se durante o combate. Se fizer uma jogada de ataque enquanto estiver escondido e errar, o ataque não revela sua localização."
+  },
+  "Slasher": {
+    "name": "Cortador",
+    "description": "Aumente Força ou Destreza em 1, até o máximo de 20. Uma vez por turno, quando você acerta uma criatura com um ataque que causa dano Cortante, pode reduzir o Deslocamento dela em {{distance:10ft}} até o início do seu próximo turno. Quando obtém um Acerto Crítico que causa dano Cortante, o alvo tem Desvantagem em jogadas de ataque até o início do seu próximo turno."
+  },
+  "Speedy": {
+    "name": "Veloz",
+    "description": "Aumente Destreza ou Constituição em 1, até o máximo de 20. Seu Deslocamento aumenta em {{distance:10ft}}. Quando você realiza a ação Disparada no seu turno, Terreno Difícil não custa movimento adicional pelo restante desse turno. Ataques de Oportunidade contra você têm Desvantagem."
+  },
+  "Spell Sniper": {
+    "name": "Atirador de Magias",
+    "description": "Aumente Inteligência, Sabedoria ou Carisma em 1, até o máximo de 20. Seus ataques com magias ignoram Meia Cobertura e Três Quartos de Cobertura, e estar a até {{distance:5ft}} de um inimigo não impõe Desvantagem às suas jogadas de ataque com magias. Uma magia com alcance de pelo menos {{distance:10ft}} que exija uma jogada de ataque tem seu alcance aumentado em {{distance:60ft}}."
+  },
+  "Telekinetic": {
+    "name": "Telecinético",
+    "description": "Aumente Inteligência, Sabedoria ou Carisma em 1, até o máximo de 20. Você aprende Mãos Mágicas e pode conjurá-la sem componentes Verbais ou Somáticos; pode tornar a mão Invisível, e tanto o alcance da magia quanto a distância máxima que a mão pode ficar de você aumentam em {{distance:30ft}} cada. Como Ação Bônus, você pode empurrar uma criatura que possa ver a até {{distance:30ft}}: ela faz uma salvaguarda de Força contra CD 8 + o modificador do atributo aumentado por este talento + seu Bônus de Proficiência ou é movida {{distance:5ft}} em sua direção ou para longe de você. O atributo aumentado é seu atributo de conjuração para este talento."
+  },
+  "Telepathic": {
+    "name": "Telepático",
+    "description": "Aumente Inteligência, Sabedoria ou Carisma em 1, até o máximo de 20. Você pode falar telepaticamente com qualquer criatura que possa ver a até {{distance:60ft}}; ela só entende você se conhecer o idioma usado e não pode responder telepaticamente. Você sempre tem Detectar Pensamentos preparada e pode conjurá-la uma vez sem espaço de magia nem componentes, recuperando esse uso ao terminar um Descanso Longo; também pode conjurá-la com espaços de magia. O atributo aumentado por este talento é seu atributo de conjuração para ela."
+  },
+  "War Caster": {
+    "name": "Conjurador de Guerra",
+    "description": "Aumente Inteligência, Sabedoria ou Carisma em 1, até o máximo de 20. Você tem Vantagem em salvaguardas de Constituição para manter a Concentração. Quando uma criatura provoca um Ataque de Oportunidade seu ao sair do seu alcance, você pode usar uma Reação para conjurar uma magia nela em vez de fazer o ataque, desde que a magia tenha tempo de conjuração de uma ação e tenha apenas essa criatura como alvo. Você pode executar componentes Somáticos de magias enquanto empunha armas ou um Escudo."
+  },
+  "Weapon Master": {
+    "name": "Mestre de Armas",
+    "description": "Aumente Força ou Destreza em 1, até o máximo de 20. Você pode usar a propriedade de maestria de um tipo de arma Simples ou Marcial à sua escolha com a qual tenha proficiência. Sempre que terminar um Descanso Longo, você pode mudar o tipo de arma."
+  },
+  "Boon of Energy Resistance": {
+    "name": "Dádiva da Resistência à Energia",
+    "description": "Aumente um atributo em 1, até o máximo de 30. Você tem Resistência a dois tipos de dano à sua escolha entre Ácido, Frio, Fogo, Elétrico, Necrótico, Venenoso, Psíquico, Radiante e Trovejante; pode mudá-los sempre que terminar um Descanso Longo. Quando sofrer dano de um desses tipos, você pode usar uma Reação para direcionar dano do mesmo tipo a outra criatura que possa ver a até {{distance:60ft}} e que não esteja atrás de Cobertura Total: ela faz uma salvaguarda de Destreza contra CD 8 + seu modificador de Constituição + seu Bônus de Proficiência e, se falhar, sofre 2d12 + seu modificador de Constituição de dano desse tipo."
+  },
+  "Boon of Fortitude": {
+    "name": "Dádiva da Fortitude",
+    "description": "Aumente um atributo em 1, até o máximo de 30. Seu máximo de Pontos de Vida aumenta em 40. Sempre que recuperar Pontos de Vida, você pode recuperar Pontos de Vida adicionais iguais ao seu modificador de Constituição; após usar esse benefício, só pode usá-lo novamente no início do seu próximo turno."
+  },
+  "Boon of Recovery": {
+    "name": "Dádiva da Recuperação",
+    "description": "Aumente um atributo em 1, até o máximo de 30. Quando você seria reduzido a 0 Pontos de Vida, pode ficar com 1 Ponto de Vida em vez disso e recuperar Pontos de Vida iguais à metade do seu máximo de Pontos de Vida; após usar esse benefício, só pode usá-lo novamente ao terminar um Descanso Longo. Você também tem uma reserva de dez d10: como Ação Bônus, pode gastar qualquer quantidade deles, rolá-los e recuperar Pontos de Vida iguais ao total. Você recupera todos os dados gastos ao terminar um Descanso Longo."
+  },
+  "Boon of Skill": {
+    "name": "Dádiva das Perícias",
+    "description": "Aumente um atributo em 1, até o máximo de 30. Você ganha proficiência em todas as perícias e Especialização em uma perícia à sua escolha na qual ainda não tenha Especialização."
+  },
+  "Boon of Speed": {
+    "name": "Dádiva da Velocidade",
+    "description": "Aumente um atributo em 1, até o máximo de 30. Como Ação Bônus, você pode realizar a ação Desengajar, que também encerra a condição Agarrado em você. Seu Deslocamento aumenta em {{distance:30ft}}."
+  }
+}

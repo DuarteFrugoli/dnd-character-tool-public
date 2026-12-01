@@ -1,0 +1,145 @@
+{
+  "Dwarf": {
+    "name": "Nano",
+    "languages": [
+      "Comune",
+      "Nanico"
+    ],
+    "subraces": [
+      {
+        "name": "Nano delle Colline"
+      },
+      {
+        "name": "Nano delle Montagne"
+      }
+    ]
+  },
+  "Elf": {
+    "name": "Elfo",
+    "languages": [
+      "Comune",
+      "Elfico"
+    ],
+    "subraces": [
+      {
+        "name": "Elfo Alto"
+      },
+      {
+        "name": "Elfo dei Boschi"
+      },
+      {
+        "name": "Elfo Oscuro (Drow)"
+      }
+    ]
+  },
+  "Halfling": {
+    "name": "Halfling",
+    "languages": [
+      "Comune",
+      "Halfling"
+    ],
+    "subraces": [
+      {
+        "name": "Piedelesto"
+      },
+      {
+        "name": "Tozzo"
+      }
+    ]
+  },
+  "Human": {
+    "name": "Umano",
+    "languages": [
+      "Comune",
+      "Una lingua aggiuntiva a scelta"
+    ],
+    "subraces": []
+  },
+  "Variant Human": {
+    "name": "Umano (variante)",
+    "languages": [
+      "Comune",
+      "Una lingua aggiuntiva a scelta"
+    ],
+    "subraces": []
+  },
+  "Dragonborn": {
+    "name": "Dragonide",
+    "languages": [
+      "Comune",
+      "Draconico"
+    ],
+    "subraces": [
+      {
+        "name": "Nero (acido)"
+      },
+      {
+        "name": "Blu (fulmine)"
+      },
+      {
+        "name": "Ottone (fuoco)"
+      },
+      {
+        "name": "Bronzo (fulmine)"
+      },
+      {
+        "name": "Rame (acido)"
+      },
+      {
+        "name": "Oro (fuoco)"
+      },
+      {
+        "name": "Verde (veleno)"
+      },
+      {
+        "name": "Rosso (fuoco)"
+      },
+      {
+        "name": "Argento (freddo)"
+      },
+      {
+        "name": "Bianco (freddo)"
+      }
+    ]
+  },
+  "Gnome": {
+    "name": "Gnomo",
+    "languages": [
+      "Comune",
+      "Gnomesco"
+    ],
+    "subraces": [
+      {
+        "name": "Gnomo delle Foreste"
+      },
+      {
+        "name": "Gnomo delle Rocce"
+      }
+    ]
+  },
+  "Half-Elf": {
+    "name": "Mezzelfo",
+    "languages": [
+      "Comune",
+      "Elfico",
+      "Una lingua aggiuntiva a scelta"
+    ],
+    "subraces": []
+  },
+  "Half-Orc": {
+    "name": "Mezzorco",
+    "languages": [
+      "Comune",
+      "Orchesco"
+    ],
+    "subraces": []
+  },
+  "Tiefling": {
+    "name": "Tiefling",
+    "languages": [
+      "Comune",
+      "Infernale"
+    ],
+    "subraces": []
+  }
+}

@@ -1,0 +1,684 @@
+{
+  "Club": {
+    "name": "Garrote"
+  },
+  "Dagger": {
+    "name": "Daga"
+  },
+  "Greatclub": {
+    "name": "Garrote grande"
+  },
+  "Handaxe": {
+    "name": "hacha de mano"
+  },
+  "Javelin": {
+    "name": "Jabalina"
+  },
+  "Light Hammer": {
+    "name": "Martillo ligero"
+  },
+  "Mace": {
+    "name": "Maza"
+  },
+  "Quarterstaff": {
+    "name": "Bastón"
+  },
+  "Sickle": {
+    "name": "Hoz"
+  },
+  "Spear": {
+    "name": "Lanza"
+  },
+  "Crossbow, Light": {
+    "name": "Ballesta ligera"
+  },
+  "Dart": {
+    "name": "Dardo"
+  },
+  "Shortbow": {
+    "name": "arco corto"
+  },
+  "Sling": {
+    "name": "Honda"
+  },
+  "Battleaxe": {
+    "name": "Hacha de batalla"
+  },
+  "Flail": {
+    "name": "Mayal"
+  },
+  "Glaive": {
+    "name": "guja"
+  },
+  "Greataxe": {
+    "name": "Gran hacha"
+  },
+  "Greatsword": {
+    "name": "Gran espada"
+  },
+  "Halberd": {
+    "name": "Alabarda"
+  },
+  "Lance": {
+    "name": "Lanza"
+  },
+  "Longsword": {
+    "name": "Espada larga"
+  },
+  "Maul": {
+    "name": "Mazo"
+  },
+  "Morningstar": {
+    "name": "Estrella del alba"
+  },
+  "Pike": {
+    "name": "Pica"
+  },
+  "Rapier": {
+    "name": "Estoque"
+  },
+  "Scimitar": {
+    "name": "Cimitarra"
+  },
+  "Shortsword": {
+    "name": "Espada corta"
+  },
+  "Trident": {
+    "name": "Tridente"
+  },
+  "War Pick": {
+    "name": "Pico de guerra"
+  },
+  "Warhammer": {
+    "name": "martillo de guerra"
+  },
+  "Whip": {
+    "name": "Látigo"
+  },
+  "Blowgun": {
+    "name": "Cerbatana"
+  },
+  "Crossbow, Hand": {
+    "name": "Ballesta de mano"
+  },
+  "Crossbow, Heavy": {
+    "name": "Ballesta pesada"
+  },
+  "Longbow": {
+    "name": "Arco"
+  },
+  "Net": {
+    "name": "Red"
+  },
+  "Padded": {
+    "name": "Armadura acolchada"
+  },
+  "Leather": {
+    "name": "Armadura de cuero"
+  },
+  "Studded Leather": {
+    "name": "Armadura de cuero tachonado"
+  },
+  "Hide": {
+    "name": "Armadura de pieles"
+  },
+  "Chain Shirt": {
+    "name": "Camisote de malla"
+  },
+  "Scale Mail": {
+    "name": "Cota de escamas"
+  },
+  "Breastplate": {
+    "name": "Coraza"
+  },
+  "Half Plate": {
+    "name": "Media armadura"
+  },
+  "Ring Mail": {
+    "name": "Cota de anillas"
+  },
+  "Chain Mail": {
+    "name": "Cota de malla"
+  },
+  "Splint": {
+    "name": "Armadura de tablillas"
+  },
+  "Plate": {
+    "name": "Armadura de placas"
+  },
+  "Shield": {
+    "name": "Blindaje"
+  },
+  "Abacus": {
+    "name": "Ábaco",
+    "description": "Una herramienta de conteo utilizada para los cálculos."
+  },
+  "Acid (vial)": {
+    "name": "Ácido (frasco)",
+    "description": "Como acción, puedes salpicar el contenido de este vial sobre una criatura a {{distance:5ft}} o lanzarlo hasta {{distance:20ft}}, rompiéndolo con el impacto. Una criatura sufre 2d6 daños por ácido con cada golpe."
+  },
+  "Alchemist's Fire": {
+    "name": "Fuego del alquimista",
+    "description": "Este fluido adhesivo y pegajoso se enciende cuando se expone al aire. Una criatura sufre 1d4 de daño por fuego al comienzo de cada uno de sus turnos mientras se quema. Una acción y una prueba de Destreza CD 10 lo apagan."
+  },
+  "Arrows (20)": {
+    "name": "Flechas (20)",
+    "description": "Municiones para arcos cortos y arcos largos."
+  },
+  "Blowgun Needles (50)": {
+    "name": "Agujas para cerbatana (50)",
+    "description": "Municiones para cerbatanas."
+  },
+  "Crossbow Bolts (20)": {
+    "name": "Virotes de ballesta (20)",
+    "description": "Municiones para ballestas."
+  },
+  "Sling Bullets (20)": {
+    "name": "Balas de honda (20)",
+    "description": "Municiones para hondas."
+  },
+  "Antitoxin (vial)": {
+    "name": "Antitoxina (vial)",
+    "description": "Una criatura que bebe este frasco de líquido obtiene ventaja en las tiradas de salvación contra veneno durante 1 hora."
+  },
+  "Backpack": {
+    "name": "Mochila",
+    "description": "Capacidad para 30 libras/{{volume:1cuft}}."
+  },
+  "Burglar's Pack": {
+    "name": "Paquete de ladrón",
+    "description": "Una mochila con rodamientos de bolas, cuerda, campana, velas, palanca, martillo, pitones, linterna con capucha, aceite, raciones, yesquero, odre y cuerda de cáñamo."
+  },
+  "Diplomat's Pack": {
+    "name": "Paquete de diplomático",
+    "description": "Un cofre con estuches para mapas o pergaminos, ropa fina, tinta, pluma, lámpara, aceite, papel, perfume, lacre y jabón."
+  },
+  "Dungeoneer's Pack": {
+    "name": "Paquete de mazmorra",
+    "description": "Una mochila con palanca, martillo, pitones, antorchas, yesquero, raciones, odre de agua y cuerda de cáñamo."
+  },
+  "Entertainer's Pack": {
+    "name": "Paquete de animador",
+    "description": "Una mochila con petate, disfraces, velas, raciones, odre de agua y kit de disfraces."
+  },
+  "Explorer's Pack": {
+    "name": "Paquete de explorador",
+    "description": "Una mochila con petate, kit de comedor, yesquero, antorchas, raciones, odre de agua y cuerda de cáñamo."
+  },
+  "Priest's Pack": {
+    "name": "Paquete de sacerdote",
+    "description": "Una mochila con manta, velas, yesquero, caja de limosna, incienso, incensario, vestimentas, raciones y odre."
+  },
+  "Scholar's Pack": {
+    "name": "Paquete de erudito",
+    "description": "Una mochila con libro, tinta, bolígrafo, pergamino, arena y un cuchillo pequeño."
+  },
+  "Ball Bearings (bag of 1000)": {
+    "name": "Bolas de metal (bolsa de 1000)",
+    "description": "Como acción, dispersa estas pequeñas bolas de metal. Las criaturas deben superar una tirada de salvación de Destreza CD 10 o caerán boca abajo."
+  },
+  "Barrel": {
+    "name": "Barril",
+    "description": "Tiene capacidad para {{volume:40gal}} de líquido o {{volume:4cuft}} de sólidos."
+  },
+  "Basket": {
+    "name": "Cesta",
+    "description": "Capacidad para {{volume:2cuft}}/40 libras."
+  },
+  "Bedroll": {
+    "name": "petate",
+    "description": "Una colchoneta acolchada para dormir."
+  },
+  "Bell": {
+    "name": "Campana",
+    "description": "Una pequeña campana."
+  },
+  "Blanket": {
+    "name": "Frazada",
+    "description": "Una manta cálida."
+  },
+  "Block and Tackle": {
+    "name": "Aparejo de poleas",
+    "description": "Conjunto de poleas con cable que reduce el esfuerzo necesario para levantar cargas pesadas."
+  },
+  "Book": {
+    "name": "Libro",
+    "description": "Un libro de historia que contiene información sobre un tema elegido por el DJ."
+  },
+  "Bottle, glass": {
+    "name": "botella, vidrio",
+    "description": "Tiene capacidad para {{volume:1.5pint}} de líquido."
+  },
+  "Bucket": {
+    "name": "Balde",
+    "description": "Capacidad para {{volume:3gal}}."
+  },
+  "Caltrops (bag of 20)": {
+    "name": "Abrojos (bolsa de 20)",
+    "description": "Dispersarse en un área de {{distance:5ft}}. Las criaturas que se mueven deben realizar una salvación de Destreza CD 15 o detenerse y recibir 1 daño perforante (la velocidad se reduce en {{distance:10ft}} hasta que se curan)."
+  },
+  "Candle": {
+    "name": "Vela",
+    "description": "Ilumina un radio de {{distance:5ft}} de luz brillante y {{distance:5ft}} de luz tenue durante 1 hora."
+  },
+  "Case, crossbow bolt": {
+    "name": "Estuche, flecha de ballesta",
+    "description": "Capacidad para 20 virotes de ballesta."
+  },
+  "Case, map or scroll": {
+    "name": "Caso, mapa o pergamino",
+    "description": "Un estuche cilíndrico para mapas y pergaminos."
+  },
+  "Censer": {
+    "name": "Incensario",
+    "description": "Vasija utilizada para quemar incienso."
+  },
+  "Chain (10 feet)": {
+    "name": "Cadena (10 pies)",
+    "description": "Tiene 10 puntos de vida. Se puede explotar con una prueba de Fuerza CD 20."
+  },
+  "Chalk (1 piece)": {
+    "name": "Tiza (1 pieza)",
+    "description": "Escribir tiza."
+  },
+  "Chest": {
+    "name": "Pecho",
+    "description": "Capacidad para {{volume:12cuft}}/300 libras."
+  },
+  "Climber's Kit": {
+    "name": "Kit de escalador",
+    "description": "Incluye pitones especiales, puntas de botas, guantes y arnés. Otorga ventaja en los controles realizados para escalar."
+  },
+  "Clothes, common": {
+    "name": "ropa, común",
+    "description": "Ropa sencilla para el día a día."
+  },
+  "Clothes, costume": {
+    "name": "ropa, disfraz",
+    "description": "Un disfraz teatral o de disfraz."
+  },
+  "Clothes, fine": {
+    "name": "ropa, bien",
+    "description": "Ropa elegante adecuada para nobles."
+  },
+  "Clothes, traveler's": {
+    "name": "Ropa de viajero",
+    "description": "Ropa resistente diseñada para viajar."
+  },
+  "Component Pouch": {
+    "name": "Bolsa de componentes",
+    "description": "Una pequeña bolsa estanca que tiene compartimentos para guardar todos los componentes materiales de tus hechizos, excepto los componentes que tienen un coste específico."
+  },
+  "Crowbar": {
+    "name": "Palanca",
+    "description": "Otorga ventaja en pruebas de Fuerza donde se puede aplicar apalancamiento."
+  },
+  "Druidic Focus": {
+    "name": "Enfoque druídico",
+    "description": "Una ramita de muérdago, un tótem, un bastón de madera o una varita de tejo sirven como foco de lanzamiento de hechizos para los druidas."
+  },
+  "Flask or tankard": {
+    "name": "Frasco o jarra",
+    "description": "Capacidad para {{volume:1pint}} de líquido."
+  },
+  "Grappling Hook": {
+    "name": "Gancho de agarre",
+    "description": "Se puede lanzar para anclar una cuerda a una superficie."
+  },
+  "Hammer": {
+    "name": "Martillo",
+    "description": "Un martillo de carpintero."
+  },
+  "Hammer, sledge": {
+    "name": "martillo, trineo",
+    "description": "Un mazo pesado."
+  },
+  "Healer's Kit": {
+    "name": "Kit de sanador",
+    "description": "10 usos. Como acción, estabiliza una criatura con 0 HP sin una prueba de medicina."
+  },
+  "Holy Symbol": {
+    "name": "Símbolo Santo",
+    "description": "Un amuleto, emblema o relicario. Sirve como foco de lanzamiento de hechizos para clérigos y paladines."
+  },
+  "Holy Water (flask)": {
+    "name": "Agua Bendita (frasco)",
+    "description": "Como acción, salpica a una criatura a {{distance:5ft}} o lánzala hasta {{distance:20ft}}. Con un golpe, un demonio o un no-muerto sufre 2d6 de daño radiante."
+  },
+  "Hourglass": {
+    "name": "Reloj de arena",
+    "description": "Mide una hora."
+  },
+  "Hunting Trap": {
+    "name": "Trampa de caza",
+    "description": "Cuando está colocada, una criatura Grande o más pequeña que pise la trampa debe realizar una salvación de Destreza CD 13 o recibir 1d4 de daño perforante y dejar de moverse."
+  },
+  "Alms Box": {
+    "name": "Caja de limosna",
+    "description": "Una pequeña caja para recoger limosnas."
+  },
+  "Incense (block)": {
+    "name": "Incienso (bloque)",
+    "description": "Un bloque de incienso fragante."
+  },
+  "Ink (1 ounce bottle)": {
+    "name": "Tinta (botella de 1 onza)",
+    "description": "Tinta para escribir."
+  },
+  "Ink Pen": {
+    "name": "Pluma de tinta",
+    "description": "Una pluma o un bolígrafo de caña para escribir."
+  },
+  "Jug or Pitcher": {
+    "name": "Jarra o cántaro",
+    "description": "Capacidad para {{volume:1gal}} de líquido."
+  },
+  "Ladder (10-foot)": {
+    "name": "Escalera (10 pies)",
+    "description": "Una escalera de madera de {{distance:10ft}}."
+  },
+  "Lamp": {
+    "name": "Lámpara",
+    "description": "Quema aceite ({{volume:1pint}} = 6 horas). Arroja luz brillante en un radio de {{distance:15ft}} y luz tenue en {{distance:30ft}} adicionales."
+  },
+  "Lantern, bullseye": {
+    "name": "Linterna, diana",
+    "description": "Quema aceite ({{volume:1pint}} = 6 horas). Cono de luz brillante de {{distance:60ft}}, {{distance:60ft}} adicionales de luz tenue."
+  },
+  "Lantern, hooded": {
+    "name": "Linterna, con capucha",
+    "description": "Quema aceite ({{volume:1pint}} = 6 horas). Luz brillante de radio de {{distance:30ft}}, luz tenue adicional de {{distance:30ft}}. Se puede colocar una capucha para reducirla a una luz tenue a {{distance:5ft}}."
+  },
+  "Lock": {
+    "name": "Cerrar",
+    "description": "Un pequeño candado con llave. CD 15 Prueba de destreza con herramientas de ladrón para abrir sin llave."
+  },
+  "Magnifying Glass": {
+    "name": "Lupa",
+    "description": "Se puede utilizar para iniciar un fuego si recibe luz solar. Otorga ventaja en las pruebas de Percepción para examinar detalles finos."
+  },
+  "Manacles": {
+    "name": "Esposas",
+    "description": "Puede unir a una criatura Pequeña o Mediana. Escapar requiere una prueba de Destreza CD 20. Romper requiere Fuerza CD 20. Cada juego viene con una llave."
+  },
+  "Mess Kit": {
+    "name": "Kit de comida",
+    "description": "Una caja de hojalata con una taza y utensilios sencillos."
+  },
+  "Mirror, steel": {
+    "name": "Espejo, acero",
+    "description": "Un pequeño espejo de mano."
+  },
+  "Oil (flask)": {
+    "name": "Aceite (matraz)",
+    "description": "Combustible para lámparas (6 horas por matraz). También se puede encender y salpicar: el objetivo recibe 5 daños por fuego en el siguiente golpe, o 2d6 si se prende fuego."
+  },
+  "Paper (one sheet)": {
+    "name": "Papel (una hoja)",
+    "description": "Papel de escribir."
+  },
+  "Parchment (one sheet)": {
+    "name": "Pergamino (una hoja)",
+    "description": "Superficie de escritura de piel de animal."
+  },
+  "Perfume (vial)": {
+    "name": "Perfume (frasco)",
+    "description": "Un pequeño frasco de perfume."
+  },
+  "Pick, miner's": {
+    "name": "Escoger, minero",
+    "description": "Una elección pesada para la minería."
+  },
+  "Piton": {
+    "name": "Pitón",
+    "description": "Una púa de hierro para escalar y fondear."
+  },
+  "Poison, basic (vial)": {
+    "name": "Veneno básico (vial)",
+    "description": "Aplicar a un arma cortante o perforante. Una criatura golpeada debe tener éxito en una salvación de Constitución CD 10 o sufrir 1d4 de daño por veneno. Después de 1 minuto el veneno pierde potencia."
+  },
+  "Pole (10-foot)": {
+    "name": "Poste (10 pies)",
+    "description": "Un poste de madera de {{distance:10ft}}."
+  },
+  "Pot, iron": {
+    "name": "olla, hierro",
+    "description": "Una gran olla de hierro."
+  },
+  "Pouch": {
+    "name": "Bolsa",
+    "description": "Capacidad para hasta 20 balas de honda o 50 agujas de cerbatana, o 6 libras/{{volume:0.2cuft}} de equipo."
+  },
+  "Quiver": {
+    "name": "Carcaj",
+    "description": "Tiene capacidad para 20 flechas."
+  },
+  "Ram, portable": {
+    "name": "RAM, portátil",
+    "description": "Otorga una bonificación de +4 a las pruebas de Fuerza para derribar puertas. Dos personas pueden usarlo: una otorga ventaja."
+  },
+  "Rations (1 day)": {
+    "name": "Raciones (1 día)",
+    "description": "Alimentos secos adecuados para viajes prolongados, incluidos cecina, frutos secos, galletas duras y nueces."
+  },
+  "Rope, hempen (50 feet)": {
+    "name": "Cuerda, cáñamo (50 pies)",
+    "description": "Tiene 2 puntos de vida y puede explotar con una prueba de Fuerza CD 17."
+  },
+  "Rope, silk (50 feet)": {
+    "name": "Cuerda, seda (50 pies)",
+    "description": "Tiene 2 puntos de vida y puede explotar con una prueba de Fuerza CD 17."
+  },
+  "Sack": {
+    "name": "Bolsa",
+    "description": "Capacidad para {{volume:1cuft}}/30 libras."
+  },
+  "Sand (small bag)": {
+    "name": "Arena (bolsa pequeña)",
+    "description": "Una pequeña bolsa de arena, útil para secar la tinta."
+  },
+  "Scale, merchant's": {
+    "name": "Báscula de comerciante",
+    "description": "Una pequeña balanza con platillos para pesar monedas y gemas."
+  },
+  "Sealing Wax": {
+    "name": "Lacre",
+    "description": "Cera para sellar cartas y documentos."
+  },
+  "Shovel": {
+    "name": "Pala",
+    "description": "Una pala para cavar."
+  },
+  "Signal Whistle": {
+    "name": "Silbato de señal",
+    "description": "Un pequeño silbido de metal audible hasta {{distance:600ft}} de distancia."
+  },
+  "Signet Ring": {
+    "name": "Anillo de sello",
+    "description": "Un anillo de sello personal utilizado para autenticar documentos."
+  },
+  "Soap": {
+    "name": "Jabón",
+    "description": "Una pastilla de jabón."
+  },
+  "Spellbook": {
+    "name": "Libro de hechizos",
+    "description": "Esencial para los magos. Contiene 100 páginas para registrar hechizos (en blanco al momento de la compra)."
+  },
+  "Spikes, iron (10)": {
+    "name": "Picos de hierro (10)",
+    "description": "Diez púas de hierro con un martillo."
+  },
+  "Spyglass": {
+    "name": "Catalejo",
+    "description": "Los objetos vistos a través del catalejo se amplían al doble de su tamaño."
+  },
+  "String (10 feet)": {
+    "name": "Cuerda (10 pies)",
+    "description": "Una cuerda de {{distance:10ft}} de longitud."
+  },
+  "Tent, two-person": {
+    "name": "Tienda de campaña para dos personas",
+    "description": "Un refugio de lona sencillo y portátil."
+  },
+  "Tinderbox": {
+    "name": "Yesquero",
+    "description": "Contiene pedernal, acero para fuego y yesca. Encender una antorcha o fuego requiere 1 acción (o 1 minuto si la yesca está húmeda)."
+  },
+  "Torch": {
+    "name": "Antorcha",
+    "description": "Quema 1 hora. Luz brillante en un radio de {{distance:20ft}}, luz tenue en {{distance:20ft}} adicionales. Puede usarse como arma improvisada (1d4 de daño por fuego)."
+  },
+  "Vial": {
+    "name": "Frasco",
+    "description": "Tiene capacidad para 4 onzas de líquido."
+  },
+  "Vestments": {
+    "name": "Vestiduras",
+    "description": "Vestimenta religiosa ceremonial."
+  },
+  "Waterskin": {
+    "name": "Odre",
+    "description": "Capacidad para {{volume:4pint}} de líquido. Pesa 5 libras cuando está lleno."
+  },
+  "Whetstone": {
+    "name": "Piedra de afilar",
+    "description": "Se utiliza para afilar cuchillas."
+  },
+  "Crystal": {
+    "name": "Cristal",
+    "description": "Canalizador arcano para conjuros de hechicero, brujo o mago. Sustituye componentes materiales corrientes, pero no los que tienen coste ni los consumidos por el conjuro."
+  },
+  "Orb": {
+    "name": "Orbe",
+    "description": "Canalizador arcano para conjuros de hechicero, brujo o mago. Sustituye componentes materiales corrientes, pero no los que tienen coste ni los consumidos por el conjuro."
+  },
+  "Rod": {
+    "name": "Vara",
+    "description": "Canalizador arcano para conjuros de hechicero, brujo o mago. Sustituye componentes materiales corrientes, pero no los que tienen coste ni los consumidos por el conjuro."
+  },
+  "Staff": {
+    "name": "Bastón",
+    "description": "Canalizador arcano para conjuros de hechicero, brujo o mago. Sustituye componentes materiales corrientes, pero no los que tienen coste ni los consumidos por el conjuro."
+  },
+  "Wand": {
+    "name": "Varita",
+    "description": "Canalizador arcano para conjuros de hechicero, brujo o mago. Sustituye componentes materiales corrientes, pero no los que tienen coste ni los consumidos por el conjuro."
+  },
+  "Camel": {
+    "name": "Camello",
+    "description": "Montura con velocidad de {{distance:50ft}} y capacidad de carga de 480 libras. Su peso corporal no se incluye en el peso transportado del inventario. Un equipo que tira de un vehículo puede arrastrar cinco veces su capacidad normal combinada, incluido el peso del vehículo."
+  },
+  "Donkey": {
+    "name": "Burro",
+    "description": "Montura con velocidad de {{distance:40ft}} y capacidad de carga de 420 libras. Su peso corporal no se incluye en el peso transportado del inventario. Un equipo que tira de un vehículo puede arrastrar cinco veces su capacidad normal combinada, incluido el peso del vehículo."
+  },
+  "Mule": {
+    "name": "Mula",
+    "description": "Montura con velocidad de {{distance:40ft}} y capacidad de carga de 420 libras. Su peso corporal no se incluye en el peso transportado del inventario. Un equipo que tira de un vehículo puede arrastrar cinco veces su capacidad normal combinada, incluido el peso del vehículo."
+  },
+  "Elephant": {
+    "name": "Elefante",
+    "description": "Montura con velocidad de {{distance:40ft}} y capacidad de carga de 1320 libras. Su peso corporal no se incluye en el peso transportado del inventario. Un equipo que tira de un vehículo puede arrastrar cinco veces su capacidad normal combinada, incluido el peso del vehículo."
+  },
+  "Draft Horse": {
+    "name": "Caballo de tiro",
+    "description": "Montura con velocidad de {{distance:40ft}} y capacidad de carga de 540 libras. Su peso corporal no se incluye en el peso transportado del inventario. Un equipo que tira de un vehículo puede arrastrar cinco veces su capacidad normal combinada, incluido el peso del vehículo."
+  },
+  "Riding Horse": {
+    "name": "Caballo de monta",
+    "description": "Montura con velocidad de {{distance:60ft}} y capacidad de carga de 480 libras. Su peso corporal no se incluye en el peso transportado del inventario. Un equipo que tira de un vehículo puede arrastrar cinco veces su capacidad normal combinada, incluido el peso del vehículo."
+  },
+  "Mastiff": {
+    "name": "Mastín",
+    "description": "Montura con velocidad de {{distance:40ft}} y capacidad de carga de 195 libras. Su peso corporal no se incluye en el peso transportado del inventario. Un equipo que tira de un vehículo puede arrastrar cinco veces su capacidad normal combinada, incluido el peso del vehículo."
+  },
+  "Pony": {
+    "name": "Poni",
+    "description": "Montura con velocidad de {{distance:40ft}} y capacidad de carga de 225 libras. Su peso corporal no se incluye en el peso transportado del inventario. Un equipo que tira de un vehículo puede arrastrar cinco veces su capacidad normal combinada, incluido el peso del vehículo."
+  },
+  "Warhorse": {
+    "name": "Caballo de guerra",
+    "description": "Montura con velocidad de {{distance:60ft}} y capacidad de carga de 540 libras. Su peso corporal no se incluye en el peso transportado del inventario. Un equipo que tira de un vehículo puede arrastrar cinco veces su capacidad normal combinada, incluido el peso del vehículo."
+  },
+  "Bit and Bridle": {
+    "name": "Bocado y brida",
+    "description": "Arreos, suministros o transporte para viajar con monturas."
+  },
+  "Carriage": {
+    "name": "Carruaje",
+    "description": "Arreos, suministros o transporte para viajar con monturas."
+  },
+  "Cart": {
+    "name": "Carro",
+    "description": "Arreos, suministros o transporte para viajar con monturas."
+  },
+  "Chariot": {
+    "name": "Carro de guerra",
+    "description": "Arreos, suministros o transporte para viajar con monturas."
+  },
+  "Feed (per day)": {
+    "name": "Pienso (por día)",
+    "description": "Arreos, suministros o transporte para viajar con monturas."
+  },
+  "Saddlebags": {
+    "name": "Alforjas",
+    "description": "Recipientes transportados por una montura."
+  },
+  "Sled": {
+    "name": "Trineo",
+    "description": "Arreos, suministros o transporte para viajar con monturas."
+  },
+  "Stabling (per day)": {
+    "name": "Estabulación (por día)",
+    "description": "Arreos, suministros o transporte para viajar con monturas."
+  },
+  "Wagon": {
+    "name": "Carromato",
+    "description": "Arreos, suministros o transporte para viajar con monturas."
+  },
+  "Exotic Saddle": {
+    "name": "Silla exótica",
+    "description": "Necesaria para montar una criatura acuática o voladora."
+  },
+  "Military Saddle": {
+    "name": "Silla militar",
+    "description": "Concede ventaja en las pruebas para permanecer montado en una montura activa en combate."
+  },
+  "Pack Saddle": {
+    "name": "Silla de carga",
+    "description": "Arreos, suministros o transporte para viajar con monturas."
+  },
+  "Riding Saddle": {
+    "name": "Silla de monta",
+    "description": "Arreos, suministros o transporte para viajar con monturas."
+  },
+  "Galley": {
+    "name": "Galera",
+    "description": "Vehículo acuático; velocidad normal de {{distance:4mi}} por hora. Los botes de remos y barcos de quilla suman la corriente al bajar un río y no pueden remar contra una corriente fuerte. El peso no está especificado, salvo el bote de remos de 100 libras."
+  },
+  "Keelboat": {
+    "name": "Barco de quilla",
+    "description": "Vehículo acuático; velocidad normal de {{distance:1mi}} por hora. Los botes de remos y barcos de quilla suman la corriente al bajar un río y no pueden remar contra una corriente fuerte. El peso no está especificado, salvo el bote de remos de 100 libras."
+  },
+  "Longship": {
+    "name": "Drakkar",
+    "description": "Vehículo acuático; velocidad normal de {{distance:3mi}} por hora. Los botes de remos y barcos de quilla suman la corriente al bajar un río y no pueden remar contra una corriente fuerte. El peso no está especificado, salvo el bote de remos de 100 libras."
+  },
+  "Rowboat": {
+    "name": "Bote de remos",
+    "description": "Vehículo acuático; velocidad normal de {{distance:1.5mi}} por hora. Los botes de remos y barcos de quilla suman la corriente al bajar un río y no pueden remar contra una corriente fuerte. El peso no está especificado, salvo el bote de remos de 100 libras."
+  },
+  "Sailing Ship": {
+    "name": "Velero",
+    "description": "Vehículo acuático; velocidad normal de {{distance:2mi}} por hora. Los botes de remos y barcos de quilla suman la corriente al bajar un río y no pueden remar contra una corriente fuerte. El peso no está especificado, salvo el bote de remos de 100 libras."
+  },
+  "Warship": {
+    "name": "Buque de guerra",
+    "description": "Vehículo acuático; velocidad normal de {{distance:2.5mi}} por hora. Los botes de remos y barcos de quilla suman la corriente al bajar un río y no pueden remar contra una corriente fuerte. El peso no está especificado, salvo el bote de remos de 100 libras."
+  },
+  "Barding": {
+    "name": "Barda",
+    "description": "Armadura para animal: cuatro veces el coste y dos veces el peso de la armadura humanoide equivalente. El peso cero es un marcador; usa la armadura elegida para determinar el peso real."
+  }
+}

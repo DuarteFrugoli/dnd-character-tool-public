@@ -1,0 +1,53 @@
+{
+  "Common": {
+    "name": "Gemeinsprache"
+  },
+  "Dwarvish": {
+    "name": "Zwergisch"
+  },
+  "Elvish": {
+    "name": "Elbisch"
+  },
+  "Halfling": {
+    "name": "Halblingisch"
+  },
+  "Draconic": {
+    "name": "Drakonisch"
+  },
+  "Gnomish": {
+    "name": "Gnomisch"
+  },
+  "Orc": {
+    "name": "Orkisch"
+  },
+  "Infernal": {
+    "name": "Höllisch"
+  },
+  "Abyssal": {
+    "name": "Abgründig"
+  },
+  "Celestial": {
+    "name": "Himmlisch"
+  },
+  "Deep Speech": {
+    "name": "Tiefe Sprache"
+  },
+  "Giant": {
+    "name": "Riesisch"
+  },
+  "Gnoll": {
+    "name": "Gnoll"
+  },
+  "Goblin": {
+    "name": "Goblinisch"
+  },
+  "Primordial": {
+    "name": "Primordial"
+  },
+  "Sylvan": {
+    "name": "Sylvanisch"
+  },
+  "Undercommon": {
+    "name": "Untergemeinsprache"
+  }
+}

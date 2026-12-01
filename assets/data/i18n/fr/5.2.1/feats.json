@@ -1,0 +1,302 @@
+{
+  "Alert": {
+    "name": "Alerte",
+    "description": "Ajoutez votre bonus de maîtrise aux jets d'Initiative. Immédiatement après avoir lancé l'Initiative, vous pouvez échanger votre résultat avec celui d'un allié consentant participant au même combat, si aucun de vous n'est Neutralisé."
+  },
+  "Magic Initiate": {
+    "name": "Initié à la magie",
+    "description": "Choisissez la liste de sorts du Clerc, du Druide ou du Magicien. Apprenez deux sorts mineurs et préparez un sort de niveau 1 de cette liste. Choisissez Intelligence, Sagesse ou Charisme pour ces sorts. Vous pouvez lancer le sort de niveau 1 une fois sans emplacement par Repos long ou le lancer avec un emplacement. Quand vous gagnez un niveau, vous pouvez remplacer un sort choisi par un autre du même niveau et de la même liste. Chaque nouvelle sélection de ce don doit utiliser une liste différente."
+  },
+  "Savage Attacker": {
+    "name": "Attaquant sauvage",
+    "description": "Une fois par tour, quand vous touchez avec une arme, lancez deux fois ses dés de dégâts et utilisez l'un des résultats."
+  },
+  "Skilled": {
+    "name": "Doué",
+    "description": "Vous gagnez la maîtrise de trois compétences, outils ou d'une combinaison des deux. Vous pouvez choisir ce don plusieurs fois."
+  },
+  "Ability Score Improvement": {
+    "name": "Amélioration de caractéristique",
+    "description": "Augmentez une valeur de caractéristique de 2 ou deux valeurs de 1 chacune, jusqu'à un maximum de 20. Vous pouvez choisir ce don plusieurs fois."
+  },
+  "Grappler": {
+    "name": "Lutteur",
+    "description": "Augmentez votre Force ou votre Dextérité de 1, jusqu'à un maximum de 20. Une fois par tour, une Frappe à mains nues effectuée dans le cadre de l'action Attaquer peut à la fois infliger des dégâts et agripper. Vous avez l'Avantage aux attaques contre les créatures que vous agrippez ; déplacer une créature agrippée de votre taille ou plus petite ne coûte pas de déplacement supplémentaire."
+  },
+  "Archery": {
+    "name": "Tir à l'arc",
+    "description": "Vous gagnez un bonus de +2 aux jets d'attaque avec des armes à distance."
+  },
+  "Defense": {
+    "name": "Défense",
+    "description": "Vous gagnez +1 à la Classe d'armure tant que vous portez une armure légère, intermédiaire ou lourde."
+  },
+  "Great Weapon Fighting": {
+    "name": "Combat à l'arme lourde",
+    "description": "Quand vous lancez les dégâts d'une attaque d'arme de corps à corps en tenant à deux mains une arme à Deux mains ou Polyvalente, traitez chaque résultat de 1 ou 2 obtenu sur un dé de dégâts comme un 3."
+  },
+  "Two-Weapon Fighting": {
+    "name": "Combat à deux armes",
+    "description": "Quand la propriété Légère vous accorde une attaque supplémentaire, ajoutez votre modificateur de caractéristique aux dégâts de cette attaque s'il n'est pas déjà inclus."
+  },
+  "Boon of Combat Prowess": {
+    "name": "Faveur de prouesse martiale",
+    "description": "Augmentez une valeur de caractéristique de 1, jusqu'à un maximum de 30. Quand un jet d'attaque rate, vous pouvez le faire toucher à la place ; vous retrouvez ce bénéfice au début de votre prochain tour."
+  },
+  "Boon of Dimensional Travel": {
+    "name": "Faveur de voyage dimensionnel",
+    "description": "Augmentez une valeur de caractéristique de 1, jusqu'à un maximum de 30. Immédiatement après l'action Attaquer ou Magie, vous pouvez vous téléporter sur une distance maximale de {{distance:30ft}} vers un espace inoccupé que vous voyez."
+  },
+  "Boon of Fate": {
+    "name": "Faveur du destin",
+    "description": "Augmentez une valeur de caractéristique de 1, jusqu'à un maximum de 30. Quand vous ou une créature située à {{distance:60ft}} ou moins réussissez ou échouez à un Test de D20, lancez 2d4 et appliquez le total comme bonus ou malus au jet. Vous retrouvez l'usage de cet avantage quand vous lancez l'Initiative ou terminez un Repos court ou long."
+  },
+  "Boon of Irresistible Offense": {
+    "name": "Faveur d'offensive irrésistible",
+    "description": "Augmentez votre Force ou votre Dextérité de 1, jusqu'à un maximum de 30. Vos dégâts contondants, perforants et tranchants ignorent la Résistance. Sur un 20 naturel au jet d'attaque, infligez des dégâts supplémentaires du type de l'attaque égaux à la valeur de caractéristique augmentée par ce don."
+  },
+  "Boon of Spell Recall": {
+    "name": "Faveur de rappel des sorts",
+    "description": "Augmentez votre Intelligence, Sagesse ou Charisme de 1, jusqu'à un maximum de 30. Chaque fois que vous lancez un sort avec un emplacement de niveau 1 à 4, lancez 1d4 ; si le résultat correspond au niveau de l'emplacement, celui-ci n'est pas dépensé."
+  },
+  "Boon of the Night Spirit": {
+    "name": "Faveur de l'esprit nocturne",
+    "description": "Augmentez une valeur de caractéristique de 1, jusqu'à un maximum de 30. En lumière faible ou dans l'obscurité, vous pouvez devenir Invisible par une Action bonus jusqu'à ce que vous effectuiez une action, une Action bonus ou une Réaction. Dans ces conditions de luminosité, vous avez la Résistance à tous les dégâts sauf psychiques et radiants."
+  },
+  "Boon of Truesight": {
+    "name": "Faveur de vision véritable",
+    "description": "Augmentez une valeur de caractéristique de 1, jusqu'à un maximum de 30. Vous obtenez la Vision véritable sur une distance de {{distance:60ft}}."
+  },
+  "Crafter": {
+    "name": "Artisan",
+    "description": "Vous maîtrisez trois outils d’artisan différents de la liste de Fabrication rapide. Les objets non magiques que vous achetez vous coûtent 20% de moins. À la fin d’un Repos long, utilisez l’un de ces outils pour fabriquer une pièce d’équipement simple qui lui correspond, comme une échelle, une pelle ou une lampe ; elle se désagrège à la fin de votre prochain Repos long."
+  },
+  "Healer": {
+    "name": "Guérisseur",
+    "description": "Avec une trousse de soins, effectuez l’action Utiliser et dépensez une utilisation de la trousse pour soigner une créature à {{distance:5ft}} ou moins. Elle peut dépenser un Dé de vie ; vous le lancez et elle récupère un nombre de points de vie égal au résultat plus votre bonus de maîtrise. Chaque fois que vous lancez des dés pour rendre des points de vie avec un sort ou ce don, vous pouvez relancer tout dé ayant donné 1 et devez utiliser le nouveau résultat."
+  },
+  "Lucky": {
+    "name": "Chanceux",
+    "description": "Vous avez autant de points de chance que votre bonus de maîtrise et les récupérez tous à la fin d’un Repos long. Dépensez-en un pour avoir l’Avantage à un test de D20 ou imposer le Désavantage à un jet d’attaque effectué contre vous."
+  },
+  "Musician": {
+    "name": "Musicien",
+    "description": "Vous maîtrisez trois instruments de musique de votre choix. À la fin d’un Repos court ou long, vous pouvez jouer de l’un d’eux et accorder l’Inspiration héroïque à des alliés qui entendent la mélodie, jusqu’à un nombre égal à votre bonus de maîtrise."
+  },
+  "Tavern Brawler": {
+    "name": "Bagarreur de taverne",
+    "description": "Votre frappe à mains nues peut infliger des dégâts contondants égaux à 1d4 + votre modificateur de Force. Vous pouvez relancer un résultat de 1 sur ce dé et devez utiliser le nouveau résultat. Vous maîtrisez les armes improvisées. Une fois par tour, lorsque vous touchez une créature avec une frappe à mains nues dans le cadre de l’action Attaquer, vous pouvez aussi la repousser de {{distance:5ft}} en ligne droite à l’opposé de vous."
+  },
+  "Tough": {
+    "name": "Robuste",
+    "description": "Votre maximum de points de vie augmente de deux fois votre niveau de personnage lorsque vous obtenez ce don, puis de 2 chaque fois que vous gagnez ensuite un niveau de personnage."
+  },
+  "Blind Fighting": {
+    "name": "Combat à l’aveugle",
+    "description": "Vous bénéficiez de la Vision aveugle sur {{distance:10ft}}."
+  },
+  "Dueling": {
+    "name": "Duel",
+    "description": "Tant que vous tenez une arme de corps à corps dans une main et aucune autre arme, vous gagnez un bonus de +2 aux jets de dégâts de cette arme."
+  },
+  "Interception": {
+    "name": "Interception",
+    "description": "Quand une créature que vous voyez touche par un jet d’attaque une autre créature située à {{distance:5ft}} ou moins de vous, vous pouvez utiliser une Réaction pour réduire les dégâts subis par la cible de 1d10 + votre bonus de maîtrise. Vous devez tenir un Bouclier ou une arme courante ou de guerre."
+  },
+  "Protection": {
+    "name": "Protection",
+    "description": "Tant que vous tenez un Bouclier, quand une créature que vous voyez attaque une cible autre que vous à {{distance:5ft}} ou moins de vous, vous pouvez utiliser une Réaction pour imposer le Désavantage à ce jet d’attaque et à tous les autres jets d’attaque contre cette cible jusqu’au début de votre prochain tour, à condition de rester à {{distance:5ft}} ou moins d’elle."
+  },
+  "Thrown Weapon Fighting": {
+    "name": "Combat avec arme de lancer",
+    "description": "Lorsque vous touchez avec un jet d’attaque à distance utilisant une arme dotée de la propriété Lancer, vous gagnez un bonus de +2 au jet de dégâts."
+  },
+  "Unarmed Fighting": {
+    "name": "Combat à mains nues",
+    "description": "Quand vous touchez avec une frappe à mains nues, vous pouvez infliger des dégâts contondants égaux à 1d6 + votre modificateur de Force à la place des dégâts normaux, ou 1d8 + votre modificateur de Force si vous ne tenez ni arme ni Bouclier lors de l’attaque. Au début de chacun de vos tours, vous pouvez infliger 1d4 dégâts contondants à une créature que vous Agrippez."
+  },
+  "Actor": {
+    "name": "Acteur",
+    "description": "Augmentez votre Charisme de 1, jusqu'à un maximum de 20. Lorsque vous êtes déguisé en une personne réelle ou fictive, vous avez l'Avantage aux tests de Charisme (Tromperie ou Représentation) pour vous faire passer pour elle. Vous pouvez imiter la voix ou les sons d'une créature que vous avez entendue pendant au moins 1 minute ; une personne qui vous écoute peut déceler l'imitation avec un test de Sagesse (Intuition) contre un DD de 8 + votre modificateur de Charisme + votre bonus de maîtrise."
+  },
+  "Athlete": {
+    "name": "Athlète",
+    "description": "Augmentez votre Force ou votre Dextérité de 1, jusqu'à un maximum de 20. Vous gagnez une Vitesse d'escalade égale à votre Vitesse. Vous relever de l'état À terre ne vous coûte que {{distance:5ft}} de déplacement, et vous pouvez effectuer un saut en longueur ou en hauteur avec élan après vous être déplacé de seulement {{distance:5ft}}."
+  },
+  "Charger": {
+    "name": "Charge",
+    "description": "Augmentez votre Force ou votre Dextérité de 1, jusqu'à un maximum de 20. Lorsque vous effectuez l'action Foncer, votre Vitesse augmente de {{distance:10ft}} pour cette action. Une fois par tour, si vous vous déplacez d'au moins {{distance:10ft}} en ligne droite vers une cible, puis la touchez avec une attaque de corps à corps dans le cadre de l'action Attaquer, choisissez d'infliger 1d8 dégâts supplémentaires ou, si elle ne dépasse pas votre taille de plus d'une catégorie, de la repousser jusqu'à {{distance:10ft}}."
+  },
+  "Chef": {
+    "name": "Cuisinier",
+    "description": "Augmentez votre Constitution ou votre Sagesse de 1, jusqu'à un maximum de 20, et gagnez la maîtrise des Ustensiles de cuisine. Pendant un Repos court, vous pouvez cuisiner pour un nombre de créatures allant jusqu'à 4 + votre bonus de maîtrise ; chacune d'elles qui dépense des Dés de vie pendant ce repos récupère 1d8 points de vie supplémentaires. Après 1 heure de travail ou à la fin d'un Repos long, vous pouvez préparer un nombre de friandises égal à votre bonus de maîtrise, qui se conservent 8 heures ; une créature peut en manger une par une Action bonus pour gagner autant de points de vie temporaires que votre bonus de maîtrise."
+  },
+  "Crossbow Expert": {
+    "name": "Expert en arbalètes",
+    "description": "Augmentez votre Dextérité de 1, jusqu'à un maximum de 20. Vous ignorez la propriété Chargement des arbalètes et pouvez en charger une sans avoir de main libre. Vous trouver à {{distance:5ft}} ou moins d'un ennemi ne vous impose pas le Désavantage aux jets d'attaque avec une arbalète. Lorsque vous effectuez l'attaque supplémentaire de la propriété Légère avec une Arbalète de poing, vous ajoutez votre modificateur de caractéristique à ses dégâts si ce n'est pas déjà le cas."
+  },
+  "Crusher": {
+    "name": "Broyeur",
+    "description": "Augmentez votre Force ou votre Constitution de 1, jusqu'à un maximum de 20. Une fois par tour, lorsque vous touchez une créature en lui infligeant des dégâts Contondants, vous pouvez la déplacer de {{distance:5ft}} vers un espace inoccupé si elle ne dépasse pas votre taille de plus d'une catégorie. Lorsque vous obtenez un Coup critique qui inflige des dégâts Contondants, les jets d'attaque contre cette créature ont l'Avantage jusqu'au début de votre prochain tour."
+  },
+  "Defensive Duelist": {
+    "name": "Duelliste défensif",
+    "description": "Augmentez votre Dextérité de 1, jusqu'à un maximum de 20. Lorsque vous tenez une arme dotée de la propriété Finesse et qu'une créature vous touche avec une attaque de corps à corps, vous pouvez jouer une Réaction pour ajouter votre bonus de maîtrise à votre Classe d'armure, ce qui peut faire rater l'attaque. Ce bonus s'applique contre les attaques de corps à corps jusqu'au début de votre prochain tour."
+  },
+  "Dual Wielder": {
+    "name": "Combat à deux armes",
+    "description": "Augmentez votre Force ou votre Dextérité de 1, jusqu'à un maximum de 20. Lorsque vous effectuez l'action Attaquer et attaquez avec une arme Légère, vous pouvez effectuer une attaque supplémentaire par une Action bonus plus tard dans ce tour avec une autre arme de corps à corps dépourvue de la propriété À deux mains ; vous n'ajoutez pas votre modificateur de caractéristique à ses dégâts, sauf s'il est négatif. Vous pouvez dégainer ou ranger deux de ces armes lorsque vous pourriez en dégainer ou en ranger une."
+  },
+  "Durable": {
+    "name": "Endurant",
+    "description": "Augmentez votre Constitution de 1, jusqu'à un maximum de 20. Vous avez l'Avantage aux jets de sauvegarde contre la mort. Par une Action bonus, vous pouvez dépenser un Dé de vie, le lancer et récupérer autant de points de vie que le résultat."
+  },
+  "Elemental Adept": {
+    "name": "Adepte élémentaire",
+    "description": "Augmentez votre Intelligence, votre Sagesse ou votre Charisme de 1, jusqu'à un maximum de 20. Choisissez Acide, Froid, Feu, Foudre ou Tonnerre. Vos sorts ignorent la Résistance à ce type de dégâts, et lorsque vous lancez des dégâts de ce type pour un sort, vous pouvez traiter tout résultat de 1 sur un dé de dégâts comme un 2. Vous pouvez choisir ce don plusieurs fois, en sélectionnant un type de dégâts différent à chaque fois."
+  },
+  "Fey Touched": {
+    "name": "Touché par les fées",
+    "description": "Augmentez votre Intelligence, votre Sagesse ou votre Charisme de 1, jusqu'à un maximum de 20. Vous avez toujours Pas brumeux et un sort de Divination ou d'Enchantement de niveau 1 de votre choix préparés. Vous pouvez lancer chacun d'eux une fois sans emplacement de sort, et retrouvez cette utilisation à la fin d'un Repos long ; vous pouvez aussi les lancer avec des emplacements de sort. La caractéristique augmentée par ce don est votre caractéristique d'incantation pour ces sorts."
+  },
+  "Great Weapon Master": {
+    "name": "Grand maître d'armes",
+    "description": "Augmentez votre Force de 1, jusqu'à un maximum de 20. Lorsque vous touchez une créature avec une arme Lourde dans le cadre de l'action Attaquer, l'attaque inflige autant de dégâts supplémentaires que votre bonus de maîtrise. Immédiatement après avoir obtenu un Coup critique avec une arme de corps à corps ou réduit une créature à 0 point de vie avec une telle arme, vous pouvez effectuer une attaque avec la même arme par une Action bonus."
+  },
+  "Heavily Armored": {
+    "name": "Formation aux armures lourdes",
+    "description": "Augmentez votre Constitution ou votre Force de 1, jusqu'à un maximum de 20. Vous gagnez la formation aux armures Lourdes."
+  },
+  "Heavy Armor Master": {
+    "name": "Maître des armures lourdes",
+    "description": "Augmentez votre Constitution ou votre Force de 1, jusqu'à un maximum de 20. Lorsque vous portez une armure Lourde, les dégâts Contondants, Perforants et Tranchants d'une attaque qui vous touche sont réduits de votre bonus de maîtrise."
+  },
+  "Inspiring Leader": {
+    "name": "Meneur inspirant",
+    "description": "Augmentez votre Sagesse ou votre Charisme de 1, jusqu'à un maximum de 20. À la fin d'un Repos court ou long, vous pouvez donner une prestation inspirante : jusqu'à six alliés, dont vous-même si vous le souhaitez, à {{distance:30ft}} ou moins qui y assistent gagnent autant de points de vie temporaires que votre niveau de personnage + le modificateur de la caractéristique augmentée par ce don."
+  },
+  "Keen Mind": {
+    "name": "Esprit vif",
+    "description": "Augmentez votre Intelligence de 1, jusqu'à un maximum de 20. Choisissez Arcanes, Histoire, Enquête, Nature ou Religion : vous gagnez la maîtrise de cette compétence, ou l'Expertise si vous la maîtrisez déjà. Vous pouvez effectuer l'action Étudier par une Action bonus."
+  },
+  "Lightly Armored": {
+    "name": "Formation aux armures légères",
+    "description": "Augmentez votre Force ou votre Dextérité de 1, jusqu'à un maximum de 20. Vous gagnez la formation aux armures Légères et aux Boucliers."
+  },
+  "Mage Slayer": {
+    "name": "Tueur de mages",
+    "description": "Augmentez votre Force ou votre Dextérité de 1, jusqu'à un maximum de 20. Lorsque vous infligez des dégâts à une créature qui se concentre, elle a le Désavantage au jet de sauvegarde pour maintenir sa Concentration. Lorsque vous ratez un jet de sauvegarde d'Intelligence, de Sagesse ou de Charisme, vous pouvez le réussir à la place ; vous devez ensuite terminer un Repos court ou long avant de réutiliser ce bénéfice."
+  },
+  "Martial Weapon Training": {
+    "name": "Formation aux armes de guerre",
+    "description": "Augmentez votre Force ou votre Dextérité de 1, jusqu'à un maximum de 20. Vous gagnez la maîtrise des armes de guerre."
+  },
+  "Medium Armor Master": {
+    "name": "Maître des armures intermédiaires",
+    "description": "Augmentez votre Force ou votre Dextérité de 1, jusqu'à un maximum de 20. Lorsque vous portez une armure Intermédiaire, vous pouvez ajouter jusqu'à 3, au lieu de 2, à votre Classe d'armure grâce à votre Dextérité si celle-ci est au moins égale à 16."
+  },
+  "Moderately Armored": {
+    "name": "Formation aux armures intermédiaires",
+    "description": "Augmentez votre Force ou votre Dextérité de 1, jusqu'à un maximum de 20. Vous gagnez la formation aux armures Intermédiaires."
+  },
+  "Mounted Combatant": {
+    "name": "Combattant monté",
+    "description": "Augmentez votre Force, votre Dextérité ou votre Sagesse de 1, jusqu'à un maximum de 20. Tant que vous êtes en selle, vous avez l'Avantage aux jets d'attaque contre une créature non montée à {{distance:5ft}} ou moins de votre monture et dont la taille est inférieure d'au moins une catégorie à celle de la monture. Si votre monture effectue un jet de sauvegarde de Dextérité pour ne subir que la moitié des dégâts, elle n'en subit aucun en cas de réussite et seulement la moitié en cas d'échec, tant que vous la montez et qu'aucun de vous deux n'est Incapable d'agir. Tant que vous êtes en selle et n'êtes pas Incapable d'agir, vous pouvez faire en sorte qu'une attaque qui touche votre monture vous touche à sa place."
+  },
+  "Observant": {
+    "name": "Observateur",
+    "description": "Augmentez votre Intelligence ou votre Sagesse de 1, jusqu'à un maximum de 20. Choisissez Intuition, Enquête ou Perception : vous gagnez la maîtrise de cette compétence, ou l'Expertise si vous la maîtrisez déjà. Vous pouvez effectuer l'action Chercher par une Action bonus."
+  },
+  "Piercer": {
+    "name": "Perceur",
+    "description": "Augmentez votre Force ou votre Dextérité de 1, jusqu'à un maximum de 20. Une fois par tour, lorsque vous touchez une créature avec une attaque qui inflige des dégâts Perforants, vous pouvez relancer l'un de ses dés de dégâts et devez utiliser le nouveau résultat. Lorsque vous obtenez un Coup critique qui inflige des dégâts Perforants, vous lancez un dé de dégâts supplémentaire pour les dégâts Perforants additionnels."
+  },
+  "Poisoner": {
+    "name": "Empoisonneur",
+    "description": "Augmentez votre Dextérité ou votre Intelligence de 1, jusqu'à un maximum de 20, et gagnez la maîtrise du Kit d'empoisonneur. Les dégâts de Poison que vous infligez ignorent la Résistance aux dégâts de Poison. Avec 1 heure de travail et 50 PO de matériaux, vous pouvez préparer autant de doses de poison que votre bonus de maîtrise. Par une Action bonus, vous pouvez enduire une arme ou une munition d'une dose pendant 1 minute ou jusqu'à ce qu'elle inflige des dégâts ; une créature touchée par celle-ci effectue un jet de sauvegarde de Constitution contre un DD de 8 + le modificateur de la caractéristique augmentée par ce don + votre bonus de maîtrise et, en cas d'échec, subit 2d8 dégâts de Poison et est Empoisonnée jusqu'à la fin de votre prochain tour."
+  },
+  "Polearm Master": {
+    "name": "Maître des armes d'hast",
+    "description": "Augmentez votre Force ou votre Dextérité de 1, jusqu'à un maximum de 20. Immédiatement après avoir effectué l'action Attaquer avec un Bâton, une Lance ou une arme dotée des propriétés Lourde et Allonge, vous pouvez effectuer une attaque par une Action bonus avec l'autre extrémité de l'arme, qui inflige des dégâts Contondants avec un dé de dégâts d4. Tant que vous tenez une telle arme, vous pouvez jouer une Réaction pour effectuer une attaque de corps à corps contre une créature qui entre dans votre allonge."
+  },
+  "Resilient": {
+    "name": "Résilient",
+    "description": "Augmentez de 1 une valeur de caractéristique dont vous ne maîtrisez pas les jets de sauvegarde, jusqu'à un maximum de 20. Vous gagnez la maîtrise des jets de sauvegarde de cette caractéristique."
+  },
+  "Ritual Caster": {
+    "name": "Incantateur rituel",
+    "description": "Augmentez votre Intelligence, votre Sagesse ou votre Charisme de 1, jusqu'à un maximum de 20. Choisissez autant de sorts de niveau 1 portant la mention Rituel que votre bonus de maîtrise ; vous les avez toujours préparés et pouvez les lancer avec n'importe quel emplacement de sort dont vous disposez, en utilisant la caractéristique augmentée par ce don. Chaque fois que votre bonus de maîtrise augmente, vous pouvez ajouter un autre sort de ce type. Une fois par Repos long, vous pouvez lancer un sort Rituel préparé avec son temps d'incantation normal sans dépenser d'emplacement de sort."
+  },
+  "Sentinel": {
+    "name": "Sentinelle",
+    "description": "Augmentez votre Force ou votre Dextérité de 1, jusqu'à un maximum de 20. Immédiatement après qu'une créature à {{distance:5ft}} ou moins de vous a effectué l'action Se désengager ou touché une autre cible que vous avec une attaque, vous pouvez effectuer une Attaque d'opportunité contre elle. Lorsque vous touchez une créature avec une Attaque d'opportunité, sa Vitesse devient 0 jusqu'à la fin du tour en cours."
+  },
+  "Shadow Touched": {
+    "name": "Touché par les ombres",
+    "description": "Augmentez votre Intelligence, votre Sagesse ou votre Charisme de 1, jusqu'à un maximum de 20. Vous avez toujours Invisibilité et un sort d'Illusion ou de Nécromancie de niveau 1 de votre choix préparés. Vous pouvez lancer chacun d'eux une fois sans emplacement de sort, et retrouvez cette utilisation à la fin d'un Repos long ; vous pouvez aussi les lancer avec des emplacements de sort. La caractéristique augmentée par ce don est votre caractéristique d'incantation pour ces sorts."
+  },
+  "Sharpshooter": {
+    "name": "Tireur d'élite",
+    "description": "Augmentez votre Dextérité de 1, jusqu'à un maximum de 20. Vos attaques avec des armes à distance ignorent les Abris partiels et les Abris supérieurs. Vous trouver à {{distance:5ft}} ou moins d'un ennemi ne vous impose pas le Désavantage aux jets d'attaque avec des armes à distance, et attaquer à portée longue ne leur impose pas non plus le Désavantage."
+  },
+  "Shield Master": {
+    "name": "Maître du bouclier",
+    "description": "Augmentez votre Force de 1, jusqu'à un maximum de 20. Une fois par tour, lorsque vous touchez une créature à {{distance:5ft}} ou moins avec une attaque de corps à corps dans le cadre de l'action Attaquer, vous pouvez lui donner un coup de Bouclier : elle effectue un jet de sauvegarde de Force contre un DD de 8 + votre modificateur de Force + votre bonus de maîtrise ou est repoussée de {{distance:5ft}} ou mise À terre, à votre choix. Tant que vous tenez un Bouclier, si un effet vous permet d'effectuer un jet de sauvegarde de Dextérité pour ne subir que la moitié des dégâts, vous pouvez jouer une Réaction pour ne subir aucun dégât en cas de réussite."
+  },
+  "Skill Expert": {
+    "name": "Expert en compétences",
+    "description": "Augmentez une valeur de caractéristique de votre choix de 1, jusqu'à un maximum de 20. Vous gagnez la maîtrise d'une compétence de votre choix et l'Expertise dans une compétence que vous maîtrisez mais dans laquelle vous n'avez pas encore l'Expertise."
+  },
+  "Skulker": {
+    "name": "Furtif",
+    "description": "Augmentez votre Dextérité de 1, jusqu'à un maximum de 20. Vous bénéficiez de la Vision aveugle sur {{distance:10ft}}. Vous avez l'Avantage aux tests de Dextérité (Furtivité) effectués dans le cadre de l'action Se cacher pendant un combat. Si vous effectuez un jet d'attaque en étant caché et ratez, l'attaque ne révèle pas votre position."
+  },
+  "Slasher": {
+    "name": "Trancheur",
+    "description": "Augmentez votre Force ou votre Dextérité de 1, jusqu'à un maximum de 20. Une fois par tour, lorsque vous touchez une créature avec une attaque qui inflige des dégâts Tranchants, vous pouvez réduire sa Vitesse de {{distance:10ft}} jusqu'au début de votre prochain tour. Lorsque vous obtenez un Coup critique qui inflige des dégâts Tranchants, la cible a le Désavantage aux jets d'attaque jusqu'au début de votre prochain tour."
+  },
+  "Speedy": {
+    "name": "Véloce",
+    "description": "Augmentez votre Dextérité ou votre Constitution de 1, jusqu'à un maximum de 20. Votre Vitesse augmente de {{distance:10ft}}. Lorsque vous effectuez l'action Foncer à votre tour, le Terrain difficile ne vous coûte pas de déplacement supplémentaire pour le reste de ce tour. Les Attaques d'opportunité contre vous ont le Désavantage."
+  },
+  "Spell Sniper": {
+    "name": "Tireur de sorts",
+    "description": "Augmentez votre Intelligence, votre Sagesse ou votre Charisme de 1, jusqu'à un maximum de 20. Vos attaques de sort ignorent les Abris partiels et les Abris supérieurs, et vous trouver à {{distance:5ft}} ou moins d'un ennemi ne vous impose pas le Désavantage aux jets d'attaque de sort. Un sort dont la portée est d'au moins {{distance:10ft}} et qui nécessite un jet d'attaque voit sa portée augmenter de {{distance:60ft}}."
+  },
+  "Telekinetic": {
+    "name": "Télékinésiste",
+    "description": "Augmentez votre Intelligence, votre Sagesse ou votre Charisme de 1, jusqu'à un maximum de 20. Vous apprenez Main de mage et pouvez lancer ce sort sans composantes Verbales ni Somatiques ; vous pouvez rendre la main Invisible, et la portée du sort ainsi que la distance maximale à laquelle la main peut se trouver de vous augmentent chacune de {{distance:30ft}}. Par une Action bonus, vous pouvez bousculer une créature que vous voyez à {{distance:30ft}} ou moins : elle effectue un jet de sauvegarde de Force contre un DD de 8 + le modificateur de la caractéristique augmentée par ce don + votre bonus de maîtrise ou est déplacée de {{distance:5ft}} vers vous ou à l'opposé de vous. La caractéristique augmentée est votre caractéristique d'incantation pour ce don."
+  },
+  "Telepathic": {
+    "name": "Télépathe",
+    "description": "Augmentez votre Intelligence, votre Sagesse ou votre Charisme de 1, jusqu'à un maximum de 20. Vous pouvez parler par télépathie à toute créature que vous voyez à {{distance:60ft}} ou moins ; elle ne vous comprend que si elle connaît la langue que vous utilisez et ne peut pas répondre par télépathie. Le sort Détection des pensées est toujours préparé pour vous ; vous pouvez le lancer une fois sans emplacement de sort ni composantes, puis retrouvez cette utilisation à la fin d'un Repos long. Vous pouvez aussi le lancer avec des emplacements de sort. La caractéristique augmentée par ce don est votre caractéristique d'incantation pour ce sort."
+  },
+  "War Caster": {
+    "name": "Incantateur de guerre",
+    "description": "Augmentez votre Intelligence, votre Sagesse ou votre Charisme de 1, jusqu'à un maximum de 20. Vous avez l'Avantage aux jets de sauvegarde de Constitution pour maintenir votre Concentration. Lorsqu'une créature provoque une Attaque d'opportunité de votre part en quittant votre allonge, vous pouvez jouer une Réaction pour lancer un sort sur elle à la place de l'attaque, si ce sort a un temps d'incantation d'une action et ne cible que cette créature. Vous pouvez exécuter les composantes Somatiques des sorts en tenant des armes ou un Bouclier."
+  },
+  "Weapon Master": {
+    "name": "Maître d'armes",
+    "description": "Augmentez votre Force ou votre Dextérité de 1, jusqu'à un maximum de 20. Vous pouvez utiliser la propriété de maîtrise d'un type d'arme courante ou de guerre de votre choix que vous maîtrisez. Chaque fois que vous terminez un Repos long, vous pouvez changer le type d'arme."
+  },
+  "Boon of Energy Resistance": {
+    "name": "Faveur de résistance aux énergies",
+    "description": "Augmentez une valeur de caractéristique de 1, jusqu'à un maximum de 30. Vous avez la Résistance à deux types de dégâts de votre choix parmi Acide, Froid, Feu, Foudre, Nécrotique, Poison, Psychique, Radiant et Tonnerre ; vous pouvez les changer chaque fois que vous terminez un Repos long. Lorsque vous subissez des dégâts de l'un de ces types, vous pouvez jouer une Réaction pour diriger des dégâts du même type vers une autre créature que vous voyez à {{distance:60ft}} ou moins et qui n'est pas derrière un Abri total : elle effectue un jet de sauvegarde de Dextérité contre un DD de 8 + votre modificateur de Constitution + votre bonus de maîtrise et, en cas d'échec, subit un nombre de dégâts de ce type égal à 2d12 + votre modificateur de Constitution."
+  },
+  "Boon of Fortitude": {
+    "name": "Faveur de robustesse",
+    "description": "Augmentez une valeur de caractéristique de 1, jusqu'à un maximum de 30. Votre maximum de points de vie augmente de 40. Chaque fois que vous récupérez des points de vie, vous pouvez en récupérer un nombre supplémentaire égal à votre modificateur de Constitution ; vous devez ensuite attendre le début de votre prochain tour avant de réutiliser ce bénéfice."
+  },
+  "Boon of Recovery": {
+    "name": "Faveur de récupération",
+    "description": "Augmentez une valeur de caractéristique de 1, jusqu'à un maximum de 30. Lorsque vous devriez tomber à 0 point de vie, vous pouvez rester à 1 point de vie à la place et récupérer autant de points de vie que la moitié de votre maximum de points de vie ; vous devez ensuite terminer un Repos long avant de réutiliser ce bénéfice. Vous disposez également d'une réserve de dix d10 : par une Action bonus, vous pouvez en dépenser autant que vous le souhaitez, les lancer et récupérer autant de points de vie que le total. Vous récupérez tous les dés dépensés à la fin d'un Repos long."
+  },
+  "Boon of Skill": {
+    "name": "Faveur de compétence",
+    "description": "Augmentez une valeur de caractéristique de 1, jusqu'à un maximum de 30. Vous gagnez la maîtrise de toutes les compétences et l'Expertise dans une compétence de votre choix dans laquelle vous ne l'avez pas encore."
+  },
+  "Boon of Speed": {
+    "name": "Faveur de vitesse",
+    "description": "Augmentez une valeur de caractéristique de 1, jusqu'à un maximum de 30. Par une Action bonus, vous pouvez effectuer l'action Se désengager, ce qui met aussi fin à l'état Agrippé sur vous. Votre Vitesse augmente de {{distance:30ft}}."
+  }
+}

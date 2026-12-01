@@ -1,0 +1,119 @@
+{
+  "Alchemist's supplies": {
+    "name": "Fournitures d'alchimiste"
+  },
+  "Brewer's supplies": {
+    "name": "Fournitures du brasseur"
+  },
+  "Calligrapher's supplies": {
+    "name": "Fournitures de calligraphe"
+  },
+  "Carpenter's tools": {
+    "name": "Outils de menuisier"
+  },
+  "Cartographer's tools": {
+    "name": "Outils de cartographe"
+  },
+  "Cobbler's tools": {
+    "name": "Outils de cordonnier"
+  },
+  "Cook's utensils": {
+    "name": "Ustensiles de cuisine"
+  },
+  "Glassblower's tools": {
+    "name": "Outils de souffleur de verre"
+  },
+  "Jeweler's tools": {
+    "name": "Outils de bijoutier"
+  },
+  "Leatherworker's tools": {
+    "name": "Outils du maroquinier"
+  },
+  "Mason's tools": {
+    "name": "Outils de maçon"
+  },
+  "Painter's supplies": {
+    "name": "Fournitures de peintre"
+  },
+  "Potter's tools": {
+    "name": "Outils de potier"
+  },
+  "Smith's tools": {
+    "name": "Outils de forgeron"
+  },
+  "Tinker's tools": {
+    "name": "Outils de bricoleur"
+  },
+  "Weaver's tools": {
+    "name": "Outils de tisserand"
+  },
+  "Woodcarver's tools": {
+    "name": "Outils du sculpteur sur bois"
+  },
+  "Dice set": {
+    "name": "Jeu de dés"
+  },
+  "Dragonchess set": {
+    "name": "Jeu d'échecs draconiques"
+  },
+  "Playing card set": {
+    "name": "Jeu de cartes à jouer"
+  },
+  "Three-Dragon Ante set": {
+    "name": "Jeu de Three-Dragon Ante"
+  },
+  "Bagpipes": {
+    "name": "Cornemuse"
+  },
+  "Drum": {
+    "name": "Tambour"
+  },
+  "Dulcimer": {
+    "name": "Tympanon"
+  },
+  "Flute": {
+    "name": "Flûte"
+  },
+  "Lute": {
+    "name": "Luth"
+  },
+  "Lyre": {
+    "name": "Lyre"
+  },
+  "Horn": {
+    "name": "Corne"
+  },
+  "Pan flute": {
+    "name": "Flûte de Pan"
+  },
+  "Shawm": {
+    "name": "Chalemie"
+  },
+  "Viol": {
+    "name": "Viole"
+  },
+  "Disguise kit": {
+    "name": "Trousse de déguisement"
+  },
+  "Forgery kit": {
+    "name": "Kit de falsification"
+  },
+  "Thieves' tools": {
+    "name": "Outils de voleur"
+  },
+  "Herbalism kit": {
+    "name": "Kit d'herboristerie"
+  },
+  "Navigator's tools": {
+    "name": "Outils de navigation"
+  },
+  "Poisoner's kit": {
+    "name": "Kit d'empoisonneur"
+  },
+  "Vehicles (land)": {
+    "name": "Véhicules (terrestres)"
+  },
+  "Vehicles (water)": {
+    "name": "Véhicules (eau)"
+  }
+}

@@ -1,0 +1,1086 @@
+{
+  "Barbarian": {
+    "Path of the Berserker": {
+      "Frenzy": {
+        "name": "Frénésie",
+        "description": "En Rage, si vous utilisez Attaque téméraire, la première cible touchée pendant votre tour par une attaque fondée sur la Force subit des dégâts supplémentaires : autant de d6 que votre bonus de dégâts de Rage. Le type de dégâts est celui de l'attaque."
+      },
+      "Mindless Rage": {
+        "name": "Rage insensée",
+        "description": "En Rage, vous êtes immunisé aux états Charmé et Effrayé. Entrer en Rage met fin à l'un ou l'autre de ces états sur vous."
+      },
+      "Retaliation": {
+        "name": "Représailles",
+        "description": "Quand une créature à {{distance:5ft}} ou moins vous blesse, vous pouvez utiliser votre Réaction pour lui porter une attaque de corps à corps avec une arme ou une Frappe à mains nues."
+      },
+      "Intimidating Presence": {
+        "name": "Présence intimidante",
+        "description": "Par une Action bonus, les créatures de votre choix dans une Émanation de {{distance:30ft}} effectuent une sauvegarde de Sagesse (DD 8 + modificateur de Force + bonus de maîtrise) ou sont Effrayées pendant 1 minute ; elles la répètent à la fin de chacun de leurs tours. Une fois par Repos long, ou dépensez une utilisation de Rage pour retrouver ce pouvoir."
+      }
+    },
+    "Path of the Wild Heart": {
+      "Animal Speaker": {
+        "name": "Voix des animaux",
+        "description": "Lancez Sens animal et Communication avec les animaux comme rituels, avec la Sagesse."
+      },
+      "Rage of the Wilds": {
+        "name": "Rage sauvage",
+        "description": "Choisissez Ours, Aigle ou Loup chaque fois que vous entrez en Rage pour bénéficier de résistance, de mobilité ou d’avantages aux attaques alliées."
+      },
+      "Aspect of the Wilds": {
+        "name": "Aspect sauvage",
+        "description": "Choisissez Hibou, Panthère ou Saumon après un Repos long pour améliorer la perception, l’escalade ou la nage."
+      },
+      "Nature Speaker": {
+        "name": "Voix de la nature",
+        "description": "Lancez Communion avec la nature comme rituel, avec la Sagesse."
+      },
+      "Power of the Wilds": {
+        "name": "Puissance sauvage",
+        "description": "Choisissez Faucon, Lion ou Bélier en entrant en Rage pour voler, protéger ou faire tomber les ennemis À terre."
+      }
+    },
+    "Path of the World Tree": {
+      "Vitality of the Tree": {
+        "name": "Vitalité de l’arbre",
+        "description": "Entrer en Rage vous confère des Points de vie temporaires ; pendant la Rage, partagez une vitalité temporaire avec les alliés proches."
+      },
+      "Branches of the Tree": {
+        "name": "Branches de l’arbre",
+        "description": "Pendant la Rage, utilisez une Réaction pour téléporter une créature proche à vos côtés et éventuellement arrêter son déplacement."
+      },
+      "Battering Roots": {
+        "name": "Racines percutantes",
+        "description": "Les armes de corps à corps Lourdes ou Polyvalentes gagnent de l’allonge et peuvent ajouter les maîtrises Repousser ou Renverser."
+      },
+      "Travel Along the Tree": {
+        "name": "Voyage par l’arbre",
+        "description": "Téléportez-vous pendant la Rage ; un voyage plus long peut emmener des compagnons proches et consentants."
+      }
+    },
+    "Path of the Zealot": {
+      "Divine Fury": {
+        "name": "Fureur divine",
+        "description": "Pendant la Rage, votre première attaque d’arme ou frappe à mains nues qui touche à chaque tour inflige des dégâts radiants ou nécrotiques supplémentaires."
+      },
+      "Warrior of the Gods": {
+        "name": "Guerrier des dieux",
+        "description": "Dépensez des dés de soins par une Action bonus pour récupérer des Points de vie ; la réserve se reconstitue après un Repos long."
+      },
+      "Fanatical Focus": {
+        "name": "Focalisation fanatique",
+        "description": "Une fois par Rage, relancez un jet de sauvegarde raté en y ajoutant votre bonus de dégâts de Rage."
+      },
+      "Zealous Presence": {
+        "name": "Présence exaltée",
+        "description": "Une Action bonus confère aux alliés proches l’Avantage aux attaques et aux jets de sauvegarde jusqu’à votre prochain tour."
+      },
+      "Rage of the Gods": {
+        "name": "Rage des dieux",
+        "description": "Renforcez une Rage par le vol et des résistances ; dépensez de la Rage pour empêcher un allié de succomber."
+      }
+    }
+  },
+  "Bard": {
+    "College of Lore": {
+      "Bonus Proficiencies": {
+        "name": "Maîtrises supplémentaires",
+        "description": "Gagnez la maîtrise de trois compétences de votre choix."
+      },
+      "Cutting Words": {
+        "name": "Mots cinglants",
+        "description": "Quand une créature visible à {{distance:60ft}} ou moins lance des dégâts ou réussit un test de caractéristique ou jet d'attaque, utilisez votre Réaction et une Inspiration bardique. Soustrayez le résultat de votre dé d'Inspiration bardique, pouvant transformer la réussite en échec."
+      },
+      "Magical Discoveries": {
+        "name": "Découvertes magiques",
+        "description": "Choisissez deux sorts mineurs ou sorts des listes du Clerc, du Druide ou du Magicien, de niveaux que vous pouvez lancer. Ils sont toujours préparés. À chaque niveau de Barde, vous pouvez en remplacer un par un autre sort admissible."
+      },
+      "Peerless Skill": {
+        "name": "Talent incomparable",
+        "description": "Quand vous ratez un test de caractéristique ou jet d'attaque, dépensez une Inspiration bardique et ajoutez son dé au d20 ; vous pourriez réussir. Si vous échouez encore, l'utilisation n'est pas dépensée."
+      }
+    },
+    "College of Dance": {
+      "Dazzling Footwork": {
+        "name": "Pas éblouissants",
+        "description": "Gagnez une défense sans armure, des avantages de maîtrise liés à la danse et des frappes à mains nues renforcées par l’Inspiration bardique."
+      },
+      "Inspiring Movement": {
+        "name": "Mouvement inspirant",
+        "description": "Dépensez de l’Inspiration bardique par une Réaction pour vous déplacer avec un allié sans provoquer d’attaques d’opportunité."
+      },
+      "Tandem Footwork": {
+        "name": "Pas en tandem",
+        "description": "Dépensez de l’Inspiration bardique au jet d’Initiative pour améliorer l’Initiative des alliés proches."
+      },
+      "Leading Evasion": {
+        "name": "Esquive partagée",
+        "description": "Les jets de sauvegarde de Dextérité réussis évitent les dégâts ; les compagnons proches peuvent partager cette protection."
+      }
+    },
+    "College of Glamour": {
+      "Beguiling Magic": {
+        "name": "Magie envoûtante",
+        "description": "Les enchantements et illusions peuvent Charmer ou Effrayer un témoin ; obtenez Charme-personne et Image miroir."
+      },
+      "Mantle of Inspiration": {
+        "name": "Manteau d’inspiration",
+        "description": "Dépensez de l’Inspiration bardique pour conférer des Points de vie temporaires et permettre aux alliés de se repositionner."
+      },
+      "Mantle of Majesty": {
+        "name": "Manteau de majesté",
+        "description": "Lancez Injonction grâce à un manteau magique ; un emplacement de niveau 3 ou supérieur peut en restaurer l’utilisation."
+      },
+      "Unbreakable Majesty": {
+        "name": "Majesté inébranlable",
+        "description": "Manifestez une majesté féerique qui peut faire rater les attaques dirigées contre vous."
+      }
+    },
+    "College of Valor": {
+      "Combat Inspiration": {
+        "name": "Inspiration martiale",
+        "description": "Votre Inspiration bardique peut améliorer les dégâts d’arme ou la Classe d’armure."
+      },
+      "Martial Training": {
+        "name": "Entraînement martial",
+        "description": "Gagnez la maîtrise des armes de guerre et la formation aux armures intermédiaires et Boucliers ; les armes peuvent servir de focaliseurs d’incantation."
+      },
+      "Extra Attack": {
+        "name": "Attaque supplémentaire",
+        "description": "Attaquez deux fois ; une attaque peut être remplacée par un sort mineur dont l’incantation demande une action."
+      },
+      "Battle Magic": {
+        "name": "Magie de bataille",
+        "description": "Après avoir lancé un sort dont l’incantation demande une action, effectuez une attaque d’arme par une Action bonus."
+      }
+    }
+  },
+  "Cleric": {
+    "Life Domain": {
+      "Disciple of Life": {
+        "name": "Disciple de la vie",
+        "description": "Quand un de vos sorts lancé avec un emplacement rend des points de vie, la cible récupère 2 + niveau de l'emplacement points de vie supplémentaires pendant le tour de lancement."
+      },
+      "Life Domain Spells": {
+        "name": "Sorts du Domaine de la Vie",
+        "description": "Toujours préparés : niveau 3 Aide, Bénédiction, Soins, Restauration partielle ; niveau 5 Mot de guérison de groupe, Rappel à la vie ; niveau 7 Aura de vie, Protection contre la mort ; niveau 9 Restauration suprême, Soins de groupe."
+      },
+      "Preserve Life": {
+        "name": "Préservation de la vie",
+        "description": "Par l'action Magie, dépensez Canalisation d'énergie divine pour restaurer un total de points de vie égal à 5 fois votre niveau de Clerc, réparti entre des créatures Ensanglantées à {{distance:30ft}} ou moins, vous compris. Aucune ne peut ainsi dépasser la moitié de ses points de vie maximums."
+      },
+      "Blessed Healer": {
+        "name": "Guérisseur béni",
+        "description": "Après avoir lancé avec un emplacement un sort qui rend des points de vie à une autre personne, récupérez 2 + niveau de l'emplacement points de vie."
+      },
+      "Supreme Healing": {
+        "name": "Guérison suprême",
+        "description": "Si un sort ou une Canalisation d'énergie divine ferait lancer des dés pour rendre des points de vie, utilisez le maximum de chaque dé de soin."
+      }
+    },
+    "Light Domain": {
+      "Light Domain Spells": {
+        "name": "Sorts du domaine de la Lumière",
+        "description": "Vos sorts de domaine sont toujours préparés."
+      },
+      "Warding Flare": {
+        "name": "Illumination protectrice",
+        "description": "Utilisez une Réaction pour imposer le Désavantage à une attaque contre une créature proche."
+      },
+      "Radiance of the Dawn": {
+        "name": "Radiance de l’aube",
+        "description": "Dépensez une utilisation de Canalisation divine pour dissiper les ténèbres magiques et infliger des dégâts radiants aux ennemis proches."
+      },
+      "Improved Warding Flare": {
+        "name": "Illumination protectrice améliorée",
+        "description": "Illumination protectrice confère aussi des Points de vie temporaires et récupère ses utilisations lors des Repos courts."
+      },
+      "Corona of Light": {
+        "name": "Couronne de lumière",
+        "description": "Créez une aura radiante qui affaiblit les jets de sauvegarde contre vos effets de feu, vos effets radiants et Radiance de l’aube."
+      }
+    },
+    "Trickery Domain": {
+      "Trickery Domain Spells": {
+        "name": "Sorts du domaine de la Supercherie",
+        "description": "Vos sorts de domaine sont toujours préparés."
+      },
+      "Blessing of the Trickster": {
+        "name": "Bénédiction du filou",
+        "description": "Conférez à vous-même ou à une autre créature l’Avantage aux tests de Discrétion jusqu’à votre prochain Repos long."
+      },
+      "Invoke Duplicity": {
+        "name": "Invocation de duplicité",
+        "description": "Dépensez une utilisation de Canalisation divine par une Action bonus pour créer un double sans Concentration."
+      },
+      "Trickster's Transposition": {
+        "name": "Transposition du filou",
+        "description": "Échangez votre place avec celle de votre double lorsque vous le créez ou le déplacez."
+      },
+      "Improved Duplicity": {
+        "name": "Duplicité améliorée",
+        "description": "Le double aide les alliés à attaquer les ennemis proches et peut restaurer des Points de vie lorsqu’il disparaît."
+      }
+    },
+    "War Domain": {
+      "War Domain Spells": {
+        "name": "Sorts du domaine de la Guerre",
+        "description": "Vos sorts de domaine sont toujours préparés."
+      },
+      "War Priest": {
+        "name": "Prêtre de guerre",
+        "description": "Effectuez une attaque d’arme ou une frappe à mains nues par une Action bonus ; récupérez les utilisations lors des Repos courts ou longs."
+      },
+      "Guided Strike": {
+        "name": "Frappe guidée",
+        "description": "Dépensez une utilisation de Canalisation divine pour ajouter +10 à un jet d’attaque raté."
+      },
+      "War God's Blessing": {
+        "name": "Bénédiction du dieu de la guerre",
+        "description": "Dépensez une utilisation de Canalisation divine pour lancer Bouclier de la foi ou Arme spirituelle sans emplacement de sort ni Concentration."
+      },
+      "Avatar of Battle": {
+        "name": "Avatar de bataille",
+        "description": "Gagnez la Résistance aux dégâts contondants, perforants et tranchants."
+      }
+    }
+  },
+  "Druid": {
+    "Circle of the Land": {
+      "Circle of the Land Spells": {
+        "name": "Sorts du Cercle de la Terre",
+        "description": "Après chaque Repos long, choisissez Terre aride, polaire, tempérée ou tropicale ; les sorts de cette terre de votre niveau ou inférieur sont toujours préparés. Aride : niveau 3 Flou, Mains brûlantes, Trait de feu ; 5 Boule de feu ; 7 Flétrissement ; 9 Mur de pierre. Polaire : 3 Nappe de brouillard, Immobilisation de personne, Rayon de givre ; 5 Tempête de neige ; 7 Tempête de grêle ; 9 Cône de froid. Tempérée : 3 Pas brumeux, Poigne électrique, Sommeil ; 5 Éclair ; 7 Liberté de mouvement ; 9 Passage par les arbres. Tropicale : 3 Aspersion acide, Rayon affaiblissant, Toile d'araignée ; 5 Nuage nauséabond ; 7 Métamorphose ; 9 Nuée d'insectes."
+      },
+      "Land's Aid": {
+        "name": "Aide de la terre",
+        "description": "Par l'action Magie, dépensez Forme sauvage pour créer une Sphère de {{distance:10ft}} de rayon à {{distance:60ft}} ou moins. Les créatures choisies dans la zone effectuent une sauvegarde de Constitution : 2d6 dégâts Nécrotiques en cas d'échec, moitié en cas de réussite ; une créature dans la zone récupère aussi 2d6 points de vie. Les deux valeurs deviennent 3d6 au niveau 10 de Druide et 4d6 au niveau 14."
+      },
+      "Natural Recovery": {
+        "name": "Récupération naturelle",
+        "description": "Une fois par Repos long, lancez sans emplacement un sort du Cercle préparé de niveau 1 ou plus. Également une fois par Repos long, après un Repos court, récupérez des emplacements dépensés dont les niveaux cumulés atteignent au plus la moitié de votre niveau de Druide (arrondie au supérieur) ; aucun ne peut être de niveau 6 ou plus."
+      },
+      "Nature's Ward": {
+        "name": "Protection de la nature",
+        "description": "Vous êtes immunisé à l'état Empoisonné et résistez à un type de dégâts selon votre terre actuelle : aride, Feu ; polaire, Froid ; tempérée, Foudre ; tropicale, Poison."
+      },
+      "Nature's Sanctuary": {
+        "name": "Sanctuaire de la nature",
+        "description": "Par l'action Magie, dépensez Forme sauvage pour créer au sol un Cube de {{distance:15ft}} à {{distance:120ft}} ou moins pendant 1 minute ; il prend fin si vous êtes Neutralisé ou mourez. Vous et vos alliés à l'intérieur bénéficiez d'un Abri partiel ; les alliés gagnent aussi votre Résistance de Protection de la nature. Par une Action bonus, déplacez le Cube de {{distance:60ft}} au maximum vers le sol à {{distance:120ft}} ou moins."
+      }
+    },
+    "Circle of the Moon": {
+      "Circle Forms": {
+        "name": "Formes du cercle",
+        "description": "Forme sauvage permet un FP égal au niveau de Druide divisé par trois, une Classe d’armure améliorée et des Points de vie temporaires égaux au triple de ce niveau."
+      },
+      "Circle of the Moon Spells": {
+        "name": "Sorts du cercle de la Lune",
+        "description": "Vos sorts de cercle sont toujours préparés et peuvent être lancés sous Forme sauvage."
+      },
+      "Improved Circle Forms": {
+        "name": "Formes du cercle améliorées",
+        "description": "Les attaques de Bête peuvent infliger des dégâts radiants ; vous pouvez ajouter votre modificateur de Sagesse aux jets de sauvegarde de Constitution pendant la transformation."
+      },
+      "Moonlight Step": {
+        "name": "Pas de lune",
+        "description": "Téléportez-vous par une Action bonus et gagnez l’Avantage à votre prochaine attaque de ce tour."
+      },
+      "Lunar Form": {
+        "name": "Forme lunaire",
+        "description": "Les attaques de Bête infligent des dégâts radiants supplémentaires une fois par tour ; Pas de lune peut emmener un compagnon consentant."
+      }
+    },
+    "Circle of the Sea": {
+      "Circle of the Sea Spells": {
+        "name": "Sorts du cercle de la Mer",
+        "description": "Vos sorts de cercle sont toujours préparés."
+      },
+      "Wrath of the Sea": {
+        "name": "Courroux de la mer",
+        "description": "Dépensez Forme sauvage pour créer une aura océanique ; une Action bonus peut blesser et repousser une créature proche."
+      },
+      "Aquatic Affinity": {
+        "name": "Affinité aquatique",
+        "description": "Gagnez une Vitesse de nage et augmentez la portée de Courroux de la mer."
+      },
+      "Stormborn": {
+        "name": "Enfant de la tempête",
+        "description": "Courroux de la mer confère le vol et la Résistance au froid, à la foudre et au tonnerre."
+      },
+      "Oceanic Gift": {
+        "name": "Don océanique",
+        "description": "Partagez Courroux de la mer avec une créature consentante ; dépensez une utilisation supplémentaire de Forme sauvage pour vous protéger tous les deux."
+      }
+    },
+    "Circle of the Stars": {
+      "Star Map": {
+        "name": "Carte stellaire",
+        "description": "Gagnez une carte stellaire comme focaliseur, Assistance et Éclair traçant, avec un nombre limité d’incantations gratuites."
+      },
+      "Starry Form": {
+        "name": "Forme étoilée",
+        "description": "Dépensez Forme sauvage pour adopter la constellation de l’Archer, du Calice ou du Dragon, qui améliore les attaques, les soins ou la concentration."
+      },
+      "Cosmic Omen": {
+        "name": "Présage cosmique",
+        "description": "Après un Repos long, un présage vous permet d’utiliser des Réactions pour améliorer les jets alliés ou gêner les jets ennemis."
+      },
+      "Twinkling Constellations": {
+        "name": "Constellations scintillantes",
+        "description": "Améliorez les bénéfices de votre constellation et changez de constellation au début de chaque tour."
+      },
+      "Full of Stars": {
+        "name": "Corps étoilé",
+        "description": "Forme étoilée confère la Résistance aux dégâts contondants, perforants et tranchants."
+      }
+    }
+  },
+  "Fighter": {
+    "Champion": {
+      "Improved Critical": {
+        "name": "Critique amélioré",
+        "description": "Vos jets d'attaque avec des armes et vos Frappes à mains nues réalisent un coup critique sur 19 ou 20 au d20."
+      },
+      "Remarkable Athlete": {
+        "name": "Athlète remarquable",
+        "description": "Vous avez l'Avantage aux jets d'Initiative et aux tests de Force (Athlétisme). Après un coup critique, vous pouvez vous déplacer jusqu'à la moitié de votre Vitesse sans provoquer d'attaques d'opportunité."
+      },
+      "Additional Fighting Style": {
+        "name": "Style de combat supplémentaire",
+        "description": "Gagnez un autre don de Style de combat de votre choix."
+      },
+      "Heroic Warrior": {
+        "name": "Guerrier héroïque",
+        "description": "Pendant un combat, si vous commencez votre tour sans Inspiration héroïque, vous pouvez vous en accorder une."
+      },
+      "Superior Critical": {
+        "name": "Critique supérieur",
+        "description": "Vos jets d'attaque avec des armes et vos Frappes à mains nues réalisent désormais un coup critique sur 18 à 20 au d20."
+      },
+      "Survivor": {
+        "name": "Survivant",
+        "description": "Vous avez l'Avantage aux sauvegardes contre la mort ; un résultat de 18 à 20 compte comme un 20. Au début de votre tour, si vous êtes Ensanglanté et avez au moins 1 point de vie, récupérez 5 + modificateur de Constitution points de vie."
+      }
+    },
+    "Battle Master": {
+      "Combat Superiority": {
+        "name": "Supériorité au combat",
+        "description": "Apprenez des manœuvres alimentées par des dés de supériorité, récupérés après un Repos court ou long."
+      },
+      "Student of War": {
+        "name": "Disciple de la guerre",
+        "description": "Gagnez la maîtrise d’une compétence et d’un outil d’artisan."
+      },
+      "Know Your Enemy": {
+        "name": "Connaître son ennemi",
+        "description": "Une Action bonus révèle les Immunités, Résistances et Vulnérabilités d’une créature aux dégâts."
+      },
+      "Improved Combat Superiority": {
+        "name": "Supériorité au combat améliorée",
+        "description": "Vos dés de supériorité deviennent des d10."
+      },
+      "Relentless": {
+        "name": "Implacable",
+        "description": "Une fois par tour, utilisez un d8 pour une manœuvre au lieu de dépenser un dé de supériorité."
+      },
+      "Ultimate Combat Superiority": {
+        "name": "Supériorité au combat suprême",
+        "description": "Vos dés de supériorité deviennent des d12."
+      }
+    },
+    "Eldritch Knight": {
+      "Spellcasting": {
+        "name": "Incantation",
+        "description": "Préparez des sorts de Magicien avec l’Intelligence et la table d’incantation de la sous-classe, sans restriction d’école."
+      },
+      "War Bond": {
+        "name": "Lien de guerre",
+        "description": "Liez-vous à des armes pour résister au désarmement et invoquer une arme liée."
+      },
+      "War Magic": {
+        "name": "Magie de guerre",
+        "description": "Remplacez une attaque de l’action Attaquer par un sort mineur de Magicien dont l’incantation demande une action."
+      },
+      "Eldritch Strike": {
+        "name": "Frappe surnaturelle",
+        "description": "Toucher avec une arme gêne le prochain jet de sauvegarde de la cible contre votre magie."
+      },
+      "Arcane Charge": {
+        "name": "Charge arcanique",
+        "description": "Téléportez-vous lorsque vous utilisez Sursaut d’activité."
+      },
+      "Improved War Magic": {
+        "name": "Magie de guerre améliorée",
+        "description": "Remplacez deux attaques par un sort de Magicien de niveau 1 ou 2 dont l’incantation demande une action."
+      }
+    },
+    "Psi Warrior": {
+      "Psionic Power": {
+        "name": "Pouvoir psionique",
+        "description": "Dépensez des dés d’énergie psionique pour Champ protecteur, Frappe psionique et Déplacement télékinétique."
+      },
+      "Telekinetic Adept": {
+        "name": "Adepte télékinétique",
+        "description": "Gagnez Saut psionique et la capacité de déplacer ou de renverser des cibles avec Frappe psionique."
+      },
+      "Guarded Mind": {
+        "name": "Esprit protégé",
+        "description": "Gagnez la Résistance aux dégâts psychiques et dépensez de l’énergie psionique pour mettre fin aux états Charmé ou Effrayé."
+      },
+      "Bulwark of Force": {
+        "name": "Rempart de force",
+        "description": "Protégez les créatures proches par un abri partiel."
+      },
+      "Telekinetic Master": {
+        "name": "Maître télékinétique",
+        "description": "Lancez Télékinésie avec l’Intelligence et combinez son contrôle à des attaques d’arme."
+      }
+    }
+  },
+  "Monk": {
+    "Warrior of the Open Hand": {
+      "Open Hand Technique": {
+        "name": "Technique de la main ouverte",
+        "description": "Quand une attaque de Déluge de coups touche, choisissez : empêcher la cible de faire des attaques d'opportunité jusqu'à son prochain tour ; la repousser de {{distance:15ft}} au plus si elle rate une sauvegarde de Force ; ou la mettre À terre si elle rate une sauvegarde de Dextérité."
+      },
+      "Wholeness of Body": {
+        "name": "Plénitude du corps",
+        "description": "Par une Action bonus, récupérez des points de vie égaux à un jet de dé d'Arts martiaux + modificateur de Sagesse (minimum 1). Utilisations égales à votre modificateur de Sagesse (minimum une) par Repos long."
+      },
+      "Fleet Step": {
+        "name": "Pas rapide",
+        "description": "Quand vous effectuez une Action bonus autre que Pas du vent, vous pouvez aussi utiliser Pas du vent immédiatement après."
+      },
+      "Quivering Palm": {
+        "name": "Paume vibratoire",
+        "description": "Quand une Frappe à mains nues touche, dépensez 4 points de Focus pour placer des vibrations durant autant de jours que votre niveau de Moine. Utilisez une action, ou renoncez à une attaque de l'action Attaquer, pour les terminer sur le même plan ; la cible effectue une sauvegarde de Constitution et subit 10d12 dégâts de Force en cas d'échec, moitié en cas de réussite. Une seule cible peut être affectée."
+      }
+    },
+    "Warrior of Mercy": {
+      "Hand of Harm": {
+        "name": "Main de souffrance",
+        "description": "Dépensez des points de focalisation pour ajouter des dégâts nécrotiques à une frappe à mains nues une fois par tour."
+      },
+      "Hand of Healing": {
+        "name": "Main de guérison",
+        "description": "Dépensez des points de focalisation pour soigner une créature touchée, ou remplacez une frappe de Déluge de coups par des soins."
+      },
+      "Implements of Mercy": {
+        "name": "Instruments de miséricorde",
+        "description": "Gagnez la maîtrise d’Intuition, de Médecine et du Kit d'herboristerie."
+      },
+      "Physician's Touch": {
+        "name": "Toucher du médecin",
+        "description": "Main de guérison élimine des états néfastes ; Main de souffrance peut infliger l’état Empoisonné."
+      },
+      "Flurry of Healing and Harm": {
+        "name": "Déluge de soins et de souffrance",
+        "description": "Déluge de coups peut apporter des soins et des dégâts supplémentaires sans les coûts habituels en points de focalisation de ces capacités."
+      },
+      "Hand of Ultimate Mercy": {
+        "name": "Main de miséricorde suprême",
+        "description": "Dépensez 5 points de focalisation pour ranimer une créature morte depuis moins de 24 heures ; une fois par Repos long."
+      }
+    },
+    "Warrior of Shadow": {
+      "Shadow Arts": {
+        "name": "Arts de l’ombre",
+        "description": "Apprenez Illusion mineure, gagnez la Vision dans le noir et dépensez des points de focalisation pour lancer et repositionner Ténèbres, à travers lesquelles vous pouvez voir."
+      },
+      "Shadow Step": {
+        "name": "Pas de l’ombre",
+        "description": "Téléportez-vous entre des zones de Lumière faible ou de Ténèbres et gagnez l’Avantage à votre prochaine attaque de corps à corps."
+      },
+      "Improved Shadow Step": {
+        "name": "Pas de l’ombre amélioré",
+        "description": "Dépensez des points de focalisation pour ignorer la restriction d’éclairage de Pas de l’ombre et effectuer une frappe à mains nues après la téléportation."
+      },
+      "Cloak of Shadows": {
+        "name": "Manteau d’ombres",
+        "description": "Dépensez des points de focalisation pour devenir invisible, traverser les créatures et utiliser gratuitement Déluge de coups tant que les ombres persistent."
+      }
+    },
+    "Warrior of the Elements": {
+      "Elemental Attunement": {
+        "name": "Harmonie élémentaire",
+        "description": "Dépensez des points de focalisation pour augmenter l’allonge des frappes à mains nues, modifier leurs dégâts élémentaires et repousser ou attirer les cibles."
+      },
+      "Manipulate Elements": {
+        "name": "Manipulation des éléments",
+        "description": "Apprenez Élémentalisme, avec la Sagesse."
+      },
+      "Elemental Burst": {
+        "name": "Explosion élémentaire",
+        "description": "Dépensez des points de focalisation pour blesser des créatures dans une Sphère élémentaire."
+      },
+      "Stride of the Elements": {
+        "name": "Foulée des éléments",
+        "description": "Harmonie élémentaire confère des Vitesses de vol et de nage."
+      },
+      "Elemental Epitome": {
+        "name": "Apogée élémentaire",
+        "description": "L’harmonie confère une Résistance élémentaire, des dégâts accrus et un déplacement qui inflige des dégâts."
+      }
+    }
+  },
+  "Paladin": {
+    "Oath of Devotion": {
+      "Oath of Devotion Spells": {
+        "name": "Sorts du Serment de Dévotion",
+        "description": "Toujours préparés : niveau 3 Protection contre le Mal et le Bien, Bouclier de la foi ; niveau 5 Aide, Zone de vérité ; niveau 9 Lueur d'espoir, Dissipation de la magie ; niveau 13 Liberté de mouvement, Gardien de la foi ; niveau 17 Communion, Colonne de flamme."
+      },
+      "Sacred Weapon": {
+        "name": "Arme sacrée",
+        "description": "Lors de l'action Attaquer, dépensez Canalisation d'énergie divine pour renforcer pendant 10 minutes une arme de corps à corps tenue. Ajoutez votre modificateur de Charisme (minimum +1) aux jets d'attaque ; chaque coup peut infliger son type de dégâts normal ou Radiant. Elle produit une Lumière vive sur {{distance:20ft}} et faible sur {{distance:20ft}} de plus ; l'effet cesse si vous ne la portez plus."
+      },
+      "Aura of Devotion": {
+        "name": "Aura de dévotion",
+        "description": "Vous et vos alliés dans votre Aura de protection êtes immunisés à Charmé ; cet état n'affecte pas un allié déjà Charmé tant qu'il reste dans l'aura."
+      },
+      "Smite of Protection": {
+        "name": "Châtiment protecteur",
+        "description": "Chaque fois que vous lancez Châtiment divin, vous et vos alliés dans votre Aura de protection gagnez un Abri partiel jusqu'au début de votre prochain tour."
+      },
+      "Holy Nimbus": {
+        "name": "Halo sacré",
+        "description": "Par une Action bonus, renforcez votre Aura de protection pendant 10 minutes. Vous avez l'Avantage aux sauvegardes imposées par des Fiélons ou Morts-vivants ; les ennemis débutant leur tour dans l'aura subissent des dégâts Radiants égaux à modificateur de Charisme + bonus de maîtrise ; sa Lumière vive est solaire. Une fois par Repos long, ou dépensez un emplacement de niveau 5 pour récupérer l'utilisation."
+      }
+    },
+    "Oath of Glory": {
+      "Oath of Glory Spells": {
+        "name": "Sorts du serment de la Gloire",
+        "description": "Vos sorts de serment sont toujours préparés."
+      },
+      "Inspiring Smite": {
+        "name": "Châtiment inspirant",
+        "description": "Après Châtiment divin, dépensez une utilisation de Canalisation divine pour répartir des Points de vie temporaires."
+      },
+      "Peerless Athlete": {
+        "name": "Athlète sans égal",
+        "description": "Dépensez une utilisation de Canalisation divine pour améliorer vos tests athlétiques, votre capacité de charge et vos sauts pendant une heure."
+      },
+      "Aura of Alacrity": {
+        "name": "Aura de célérité",
+        "description": "Augmentez votre Vitesse et celle des alliés dans votre Aura de protection."
+      },
+      "Glorious Defense": {
+        "name": "Défense glorieuse",
+        "description": "Utilisez une Réaction pour protéger un allié proche et éventuellement contre-attaquer."
+      },
+      "Living Legend": {
+        "name": "Légende vivante",
+        "description": "Adoptez une forme légendaire qui améliore vos tests de Charisme, attaques et jets de sauvegarde."
+      }
+    },
+    "Oath of the Ancients": {
+      "Oath of the Ancients Spells": {
+        "name": "Sorts du serment des Anciens",
+        "description": "Vos sorts de serment sont toujours préparés."
+      },
+      "Nature's Wrath": {
+        "name": "Courroux de la nature",
+        "description": "Dépensez une utilisation de Canalisation divine pour Entraver les ennemis proches avec des lianes spectrales."
+      },
+      "Aura of Warding": {
+        "name": "Aura de garde",
+        "description": "Votre Aura de protection confère la Résistance aux dégâts nécrotiques, psychiques et radiants."
+      },
+      "Undying Sentinel": {
+        "name": "Sentinelle immortelle",
+        "description": "Survivez à une chute à zéro Point de vie grâce à des soins importants ; résistez au vieillissement."
+      },
+      "Elder Champion": {
+        "name": "Champion ancestral",
+        "description": "Adoptez une forme primordiale dotée de régénération, d’incantations plus rapides et d’une magie plus puissante."
+      }
+    },
+    "Oath of Vengeance": {
+      "Oath of Vengeance Spells": {
+        "name": "Sorts du serment de Vengeance",
+        "description": "Vos sorts de serment sont toujours préparés."
+      },
+      "Vow of Enmity": {
+        "name": "Vœu d’inimitié",
+        "description": "Dépensez une utilisation de Canalisation divine pendant une attaque pour gagner l’Avantage contre un ennemi ; transférez le vœu après sa défaite."
+      },
+      "Relentless Avenger": {
+        "name": "Vengeur implacable",
+        "description": "Toucher avec une attaque d’opportunité arrête la cible et vous permet de vous déplacer sans en provoquer."
+      },
+      "Soul of Vengeance": {
+        "name": "Âme de vengeance",
+        "description": "Ripostez à une attaque de l’ennemi visé par votre vœu en effectuant une attaque de corps à corps par une Réaction."
+      },
+      "Avenging Angel": {
+        "name": "Ange vengeur",
+        "description": "Gagnez le vol et une aura terrifiante ; un emplacement de sort de niveau 5 restaure cette transformation."
+      }
+    }
+  },
+  "Ranger": {
+    "Hunter": {
+      "Hunter's Lore": {
+        "name": "Savoir du chasseur",
+        "description": "Tant qu'une créature est marquée par votre Marque du chasseur, vous apprenez si elle a des Immunités, Résistances ou Vulnérabilités aux dégâts, et lesquelles."
+      },
+      "Hunter's Prey": {
+        "name": "Proie du chasseur",
+        "description": "Choisissez une option, modifiable après un Repos court ou long. Tueur de colosses : une fois par tour, un coup d'arme sur une créature ayant perdu des points de vie inflige +1d8 dégâts. Briseur de hordes : une fois pendant votre tour en attaquant avec une arme, attaquez une autre créature à {{distance:5ft}} ou moins de la cible initiale, à portée, non encore attaquée pendant ce tour."
+      },
+      "Defensive Tactics": {
+        "name": "Tactiques défensives",
+        "description": "Choisissez une option, modifiable après un Repos court ou long. Échapper à la horde : les attaques d'opportunité contre vous ont le Désavantage. Défense contre les attaques multiples : après qu'une créature vous touche, ses autres jets d'attaque contre vous pendant ce tour ont le Désavantage."
+      },
+      "Superior Hunter's Prey": {
+        "name": "Proie supérieure du chasseur",
+        "description": "Une fois par tour, quand vous blessez une créature marquée par Marque du chasseur, infligez les dégâts supplémentaires du sort à une autre créature visible à {{distance:30ft}} ou moins de la créature marquée."
+      },
+      "Superior Hunter's Defense": {
+        "name": "Défense supérieure du chasseur",
+        "description": "Lorsque vous subissez des dégâts, utilisez votre Réaction pour gagner la Résistance à ces dégâts et aux autres dégâts du même type jusqu'à la fin du tour en cours."
+      }
+    },
+    "Beast Master": {
+      "Primal Companion": {
+        "name": "Compagnon primordial",
+        "description": "Invoquez une Bête de la terre, de la mer ou du ciel ; commandez-la par une Action bonus ou en remplaçant une attaque."
+      },
+      "Exceptional Training": {
+        "name": "Entraînement exceptionnel",
+        "description": "Votre compagnon peut effectuer des actions de mobilité supplémentaires et infliger des dégâts de force."
+      },
+      "Bestial Fury": {
+        "name": "Fureur bestiale",
+        "description": "Le compagnon attaque deux fois et bénéficie des dégâts de votre Marque du chasseur."
+      },
+      "Share Spells": {
+        "name": "Partage de sorts",
+        "description": "Les sorts que vous lancez sur vous-même peuvent aussi affecter votre compagnon proche."
+      }
+    },
+    "Fey Wanderer": {
+      "Dreadful Strikes": {
+        "name": "Frappes redoutables",
+        "description": "Toucher avec une arme ajoute des dégâts psychiques, une fois par cible à chaque tour."
+      },
+      "Fey Wanderer Spells": {
+        "name": "Sorts du vagabond féerique",
+        "description": "Vos sorts féeriques sont toujours préparés."
+      },
+      "Otherworldly Glamour": {
+        "name": "Charme surnaturel",
+        "description": "Ajoutez votre modificateur de Sagesse (minimum +1) aux tests de Charisme et gagnez la maîtrise d’une compétence sociale."
+      },
+      "Beguiling Twist": {
+        "name": "Revirement envoûtant",
+        "description": "Résistez au charme et à la peur ; redirigez ces effets quand des créatures proches y résistent."
+      },
+      "Fey Reinforcements": {
+        "name": "Renforts féeriques",
+        "description": "Gagnez Convocation de fée, une incantation gratuite et la possibilité de supprimer sa Concentration."
+      },
+      "Misty Wanderer": {
+        "name": "Vagabond des brumes",
+        "description": "Lancez gratuitement Pas brumeux un nombre limité de fois et emmenez un compagnon proche."
+      }
+    },
+    "Gloom Stalker": {
+      "Dread Ambusher": {
+        "name": "Embusqué redoutable",
+        "description": "Améliorez l’Initiative et votre déplacement initial ; Frappe redoutable ajoute des dégâts psychiques un nombre limité de fois."
+      },
+      "Gloom Stalker Spells": {
+        "name": "Sorts du traqueur des ombres",
+        "description": "Vos sorts des ombres sont toujours préparés."
+      },
+      "Umbral Sight": {
+        "name": "Vision d’ombre",
+        "description": "Gagnez la Vision dans le noir et échappez aux créatures qui en dépendent pour vous voir dans les ténèbres."
+      },
+      "Iron Mind": {
+        "name": "Esprit de fer",
+        "description": "Gagnez la maîtrise des jets de sauvegarde de Sagesse, ou d’une autre sauvegarde admissible si vous la possédez déjà."
+      },
+      "Stalker's Flurry": {
+        "name": "Déluge du traqueur",
+        "description": "Frappe redoutable peut déclencher une attaque supplémentaire ou effrayer les ennemis proches."
+      },
+      "Shadowy Dodge": {
+        "name": "Esquive des ombres",
+        "description": "Utilisez une Réaction pour gêner une attaque dirigée contre vous et vous téléporter."
+      }
+    }
+  },
+  "Rogue": {
+    "Thief": {
+      "Fast Hands": {
+        "name": "Mains rapides",
+        "description": "Par une Action bonus, faites un test de Dextérité (Escamotage) pour crocheter une serrure ou désamorcer un piège avec des Outils de voleur, ou faire les poches ; effectuez l'action Utiliser ; ou l'action Magie pour employer un objet magique qui la requiert."
+      },
+      "Second-Story Work": {
+        "name": "Travail à l'étage",
+        "description": "Votre Vitesse d'escalade égale votre Vitesse, et vous pouvez utiliser Dextérité plutôt que Force pour déterminer la distance de saut."
+      },
+      "Supreme Sneak": {
+        "name": "Discrétion suprême",
+        "description": "Gagnez Attaque furtive comme option de Coup rusé (coût 1d6). En attaquant tout en étant Invisible grâce à Se cacher, vous gardez cet état si vous terminez le tour derrière un Abri aux trois quarts ou total."
+      },
+      "Use Magic Device": {
+        "name": "Utilisation d'objet magique",
+        "description": "Vous pouvez vous harmoniser avec quatre objets magiques. Quand vous dépensez des charges d'objet, lancez 1d6 ; sur un 6, aucune charge n'est dépensée. Vous pouvez utiliser tout Parchemin de sort avec Intelligence comme caractéristique d'incantation ; pour un sort supérieur au niveau 1, réussissez d'abord Intelligence (Arcanes) (DD 10 + niveau du sort), sinon le parchemin se désintègre."
+      },
+      "Thief's Reflexes": {
+        "name": "Réflexes de voleur",
+        "description": "Jouez deux tours au premier round du combat, à votre Initiative normale et à votre Initiative moins 10."
+      }
+    },
+    "Arcane Trickster": {
+      "Spellcasting": {
+        "name": "Incantation",
+        "description": "Préparez des sorts de Magicien avec l’Intelligence ; apprenez Main de mage et d’autres sorts mineurs."
+      },
+      "Mage Hand Legerdemain": {
+        "name": "Escamotage de main du mage",
+        "description": "Votre Main de mage invisible peut accomplir des tâches délicates et être contrôlée avec Action rusée."
+      },
+      "Magical Ambush": {
+        "name": "Embuscade magique",
+        "description": "Lancer un sort en étant caché peut imposer le Désavantage aux sauvegardes des ennemis contre ce sort."
+      },
+      "Versatile Trickster": {
+        "name": "Filou polyvalent",
+        "description": "L’option Croc-en-jambe de Frappe rusée peut cibler une autre créature proche de Main de mage."
+      },
+      "Spell Thief": {
+        "name": "Voleur de sorts",
+        "description": "Utilisez une Réaction pour voler un sort ennemi admissible après y avoir résisté."
+      }
+    },
+    "Assassin": {
+      "Assassinate": {
+        "name": "Assassinat",
+        "description": "Gagnez l’Avantage à l’Initiative, des bénéfices d’attaque au premier round et des dégâts d’Attaque sournoise supplémentaires égaux au niveau de Roublard."
+      },
+      "Assassin's Tools": {
+        "name": "Outils d’assassin",
+        "description": "Gagnez la maîtrise de la trousse de déguisement et du kit d’empoisonneur."
+      },
+      "Infiltration Expertise": {
+        "name": "Expertise en infiltration",
+        "description": "Améliorez l’usurpation d’identité et conservez votre déplacement après Visée stable."
+      },
+      "Envenom Weapons": {
+        "name": "Armes empoisonnées",
+        "description": "L’option Poison de Frappe rusée inflige des dégâts de poison supplémentaires et ignore la Résistance au poison."
+      },
+      "Death Strike": {
+        "name": "Frappe mortelle",
+        "description": "Les Attaques sournoises du premier round peuvent infliger le double des dégâts si la cible rate un jet de sauvegarde de Constitution."
+      }
+    },
+    "Soulknife": {
+      "Psionic Power": {
+        "name": "Pouvoir psionique",
+        "description": "Utilisez des dés d’énergie psionique pour améliorer des tests ratés dont vous avez la maîtrise et établir une communication télépathique."
+      },
+      "Psychic Blades": {
+        "name": "Lames psychiques",
+        "description": "Créez des lames psychiques dotées de la maîtrise Harceler ; utilisez-les pour attaquer, y compris lors d’attaques d’opportunité."
+      },
+      "Soul Blades": {
+        "name": "Lames de l’âme",
+        "description": "Utilisez l’énergie psionique pour guider des attaques de lame ratées ou vous téléporter."
+      },
+      "Psychic Veil": {
+        "name": "Voile psychique",
+        "description": "Devenez Invisible ; l’effet prend fin lorsque vous blessez une créature ou imposez une sauvegarde."
+      },
+      "Rend Mind": {
+        "name": "Déchirement de l’esprit",
+        "description": "Une Attaque sournoise avec une Lame psychique peut Étourdir une cible."
+      }
+    }
+  },
+  "Sorcerer": {
+    "Draconic Sorcery": {
+      "Draconic Resilience": {
+        "name": "Résilience draconique",
+        "description": "Votre maximum de points de vie augmente de 3 au niveau 3 d'Ensorceleur puis de 1 à chaque niveau ultérieur d'Ensorceleur. Sans armure, votre Classe d'armure de base est 10 + modificateur de Dextérité + modificateur de Charisme."
+      },
+      "Draconic Spells": {
+        "name": "Sorts draconiques",
+        "description": "Toujours préparés : niveau 3 Modification d'apparence, Orbe chromatique, Injonction, Souffle du dragon ; niveau 5 Terreur, Vol ; niveau 7 Œil magique, Charme-monstre ; niveau 9 Légende, Invocation de dragon."
+      },
+      "Elemental Affinity": {
+        "name": "Affinité élémentaire",
+        "description": "Choisissez Acide, Froid, Feu, Foudre ou Poison. Vous résistez à ce type de dégâts et pouvez ajouter votre modificateur de Charisme à un jet de dégâts d'un sort de ce type."
+      },
+      "Dragon Wings": {
+        "name": "Ailes de dragon",
+        "description": "Par une Action bonus, gagnez des ailes et une Vitesse de vol de {{distance:60ft}} pendant 1 heure ou jusqu'à leur révocation. Une fois par Repos long, ou dépensez 3 points de Sorcellerie pour récupérer l'utilisation."
+      },
+      "Dragon Companion": {
+        "name": "Compagnon dragon",
+        "description": "Lancez Invocation de dragon sans sa composante Matérielle et une fois sans emplacement par Repos long. Lors du lancement, vous pouvez supprimer l'exigence de Concentration ; cette incantation dure 1 minute."
+      }
+    },
+    "Aberrant Sorcery": {
+      "Psionic Spells": {
+        "name": "Sorts psioniques",
+        "description": "Vos sorts psioniques sont toujours préparés."
+      },
+      "Telepathic Speech": {
+        "name": "Parole télépathique",
+        "description": "Créez un lien télépathique temporaire à double sens avec une autre créature."
+      },
+      "Psionic Sorcery": {
+        "name": "Sorcellerie psionique",
+        "description": "Lancez des sorts psioniques avec des points de sorcellerie plutôt que des emplacements et dispensez-vous de la plupart des composantes."
+      },
+      "Psychic Defenses": {
+        "name": "Défenses psychiques",
+        "description": "Gagnez la Résistance aux dégâts psychiques et l’Avantage contre les états Charmé et Effrayé."
+      },
+      "Revelation in Flesh": {
+        "name": "Révélation de la chair",
+        "description": "Dépensez des points de sorcellerie pour gagner des sens surnaturels, le vol, la nage ou un corps amorphe."
+      },
+      "Warping Implosion": {
+        "name": "Implosion déformante",
+        "description": "Téléportez-vous et attirez les créatures proches vers votre ancienne position en infligeant des dégâts de force."
+      }
+    },
+    "Clockwork Sorcery": {
+      "Clockwork Spells": {
+        "name": "Sorts mécaniques",
+        "description": "Vos sorts mécaniques sont toujours préparés."
+      },
+      "Restore Balance": {
+        "name": "Rétablissement de l’équilibre",
+        "description": "Utilisez une Réaction pour annuler l’Avantage ou le Désavantage au jet de d20 d’une créature proche."
+      },
+      "Bastion of Law": {
+        "name": "Bastion de la loi",
+        "description": "Dépensez des points de sorcellerie pour conférer des dés protecteurs qui réduisent les dégâts."
+      },
+      "Trance of Order": {
+        "name": "Transe de l’ordre",
+        "description": "Entrez dans un état qui neutralise l’Avantage ennemi et traite vos faibles résultats au d20 comme des 10."
+      },
+      "Clockwork Cavalcade": {
+        "name": "Cavalcade mécanique",
+        "description": "Invoquez des esprits qui soignent, réparent les objets et mettent fin aux sorts admissibles."
+      }
+    },
+    "Wild Magic Sorcery": {
+      "Wild Magic Surge": {
+        "name": "Sursaut de magie sauvage",
+        "description": "Vos sorts peuvent déclencher un jet sur la table des Sursauts de magie sauvage."
+      },
+      "Tides of Chaos": {
+        "name": "Vagues du chaos",
+        "description": "Gagnez l’Avantage à un test de d20 ; un sort ultérieur déclenche un sursaut et restaure ce bénéfice."
+      },
+      "Bend Luck": {
+        "name": "Chance altérée",
+        "description": "Dépensez 1 point de sorcellerie par une Réaction pour ajouter ou soustraire 1d4 au jet de d20 d’une autre créature."
+      },
+      "Controlled Chaos": {
+        "name": "Chaos contrôlé",
+        "description": "Effectuez deux jets pour un Sursaut de magie sauvage et choisissez le résultat."
+      },
+      "Tamed Surge": {
+        "name": "Sursaut dompté",
+        "description": "Une fois par Repos long, choisissez un résultat admissible de Sursaut de magie sauvage au lieu de lancer les dés."
+      }
+    }
+  },
+  "Warlock": {
+    "Fiend Patron": {
+      "Dark One's Blessing": {
+        "name": "Bénédiction du Ténébreux",
+        "description": "Quand vous réduisez un ennemi à 0 point de vie, gagnez des points de vie temporaires égaux à votre modificateur de Charisme + niveau d'Occultiste (minimum 1). Vous les gagnez aussi si une autre personne réduit à 0 point de vie un ennemi à {{distance:10ft}} ou moins de vous."
+      },
+      "Fiend Spells": {
+        "name": "Sorts du Fiélon",
+        "description": "Toujours préparés : niveau 3 Mains brûlantes, Injonction, Rayon ardent, Suggestion ; niveau 5 Boule de feu, Nuage nauséabond ; niveau 7 Bouclier de feu, Mur de feu ; niveau 9 Quête, Nuée d'insectes."
+      },
+      "Dark One's Own Luck": {
+        "name": "Chance du Ténébreux",
+        "description": "Après avoir vu un test de caractéristique ou une sauvegarde, mais avant ses effets, ajoutez 1d10 au jet. Utilisations égales à votre modificateur de Charisme (minimum une) par Repos long, au plus une fois par jet."
+      },
+      "Fiendish Resilience": {
+        "name": "Résilience fiélonne",
+        "description": "Après un Repos court ou long, choisissez un type de dégâts sauf Force. Vous y résistez jusqu'à ce que vous choisissiez un autre type avec ce trait."
+      },
+      "Hurl Through Hell": {
+        "name": "Traversée des enfers",
+        "description": "Une fois par tour après avoir touché une créature avec un jet d'attaque, elle effectue une sauvegarde de Charisme contre le DD de vos sorts. En cas d'échec, elle disparaît, est Neutralisée jusqu'à la fin de votre prochain tour et revient à sa place ou dans l'espace libre le plus proche ; si ce n'est pas un Fiélon, elle subit 8d10 dégâts Psychiques. Une fois par Repos long, ou dépensez un emplacement de Magie du pacte pour récupérer l'utilisation."
+      }
+    },
+    "Archfey Patron": {
+      "Archfey Spells": {
+        "name": "Sorts de l’Archifée",
+        "description": "Vos sorts de protecteur sont toujours préparés."
+      },
+      "Steps of the Fey": {
+        "name": "Pas féeriques",
+        "description": "Gagnez des incantations gratuites de Pas brumeux et des effets supplémentaires lorsque vous vous téléportez."
+      },
+      "Misty Escape": {
+        "name": "Échappée brumeuse",
+        "description": "Lancez Pas brumeux par une Réaction lorsque vous subissez des dégâts, avec des effets de téléportation supplémentaires."
+      },
+      "Beguiling Defenses": {
+        "name": "Défenses envoûtantes",
+        "description": "Devenez immunisé contre l’état Charmé ; réduisez les dégâts reçus et redirigez-les éventuellement."
+      },
+      "Bewitching Magic": {
+        "name": "Magie ensorcelante",
+        "description": "Lancer un sort d’Enchantement ou d’Illusion dont l’incantation demande une action peut inclure un Pas brumeux gratuit."
+      }
+    },
+    "Celestial Patron": {
+      "Celestial Spells": {
+        "name": "Sorts célestes",
+        "description": "Vos sorts de protecteur et vos sorts mineurs supplémentaires sont toujours préparés."
+      },
+      "Healing Light": {
+        "name": "Lumière de guérison",
+        "description": "Dépensez des dés d’une réserve de d6 par une Action bonus pour soigner une créature proche."
+      },
+      "Radiant Soul": {
+        "name": "Âme radiante",
+        "description": "Gagnez la Résistance aux dégâts radiants. Une fois par tour, quand votre sort inflige des dégâts de feu ou radiants, vous pouvez ajouter votre modificateur de Charisme aux dégâts contre une seule cible."
+      },
+      "Celestial Resilience": {
+        "name": "Résilience céleste",
+        "description": "Ruse magique et les repos confèrent des Points de vie temporaires à vous-même et à vos compagnons."
+      },
+      "Searing Vengeance": {
+        "name": "Vengeance brûlante",
+        "description": "Quand vous ou un allié êtes sur le point de faire un jet de sauvegarde contre la mort, sauvez cette créature par des soins et une explosion radiante."
+      }
+    },
+    "Great Old One Patron": {
+      "Great Old One Spells": {
+        "name": "Sorts du Grand Ancien",
+        "description": "Vos sorts de protecteur sont toujours préparés."
+      },
+      "Awakened Mind": {
+        "name": "Esprit éveillé",
+        "description": "Créez un lien télépathique à double sens."
+      },
+      "Psychic Spells": {
+        "name": "Sorts psychiques",
+        "description": "Changez les dégâts des sorts en dégâts psychiques et lancez les sorts d’Occultiste d’Enchantement ou d’Illusion sans composantes verbales ni somatiques."
+      },
+      "Clairvoyant Combatant": {
+        "name": "Combattant clairvoyant",
+        "description": "Utilisez Esprit éveillé pour prévoir les attaques d’une créature et améliorer vos propres attaques contre elle."
+      },
+      "Eldritch Hex": {
+        "name": "Maléfice surnaturel",
+        "description": "Maléfice gêne aussi les jets de sauvegarde de la caractéristique choisie."
+      },
+      "Thought Shield": {
+        "name": "Bouclier mental",
+        "description": "Gagnez la Résistance aux dégâts psychiques, protégez vos pensées et renvoyez les dégâts psychiques."
+      },
+      "Create Thrall": {
+        "name": "Création de serviteur",
+        "description": "Renforcez Convocation d’aberration avec des exigences de Concentration réduites, une vitalité temporaire et une synergie avec Maléfice."
+      }
+    }
+  },
+  "Wizard": {
+    "Evoker": {
+      "Evocation Savant": {
+        "name": "Prodige de l'évocation",
+        "description": "Ajoutez gratuitement à votre grimoire deux sorts d'Évocation de Magicien de niveau 1 ou 2. Chaque fois que cette classe vous donne accès à un nouveau niveau d'emplacement, ajoutez gratuitement un sort d'Évocation de Magicien d'un niveau que vous pouvez lancer."
+      },
+      "Potent Cantrip": {
+        "name": "Sort mineur puissant",
+        "description": "Quand votre sort mineur infligeant des dégâts manque son attaque ou que sa cible réussit sa sauvegarde, elle subit tout de même la moitié des dégâts du sort, mais aucun autre effet."
+      },
+      "Sculpt Spells": {
+        "name": "Façonner les sorts",
+        "description": "Quand vous lancez un sort d'Évocation affectant des créatures visibles, choisissez-en jusqu'à 1 + niveau du sort. Elles réussissent automatiquement leurs sauvegardes et ne subissent aucun dégât si une sauvegarde réussie réduirait normalement les dégâts de moitié."
+      },
+      "Empowered Evocation": {
+        "name": "Évocation renforcée",
+        "description": "Ajoutez votre modificateur d'Intelligence à un jet de dégâts d'un sort d'Évocation de Magicien que vous lancez."
+      },
+      "Overchannel": {
+        "name": "Canalisation suprême",
+        "description": "Quand vous lancez un sort de Magicien infligeant des dégâts avec un emplacement de niveau 1 à 5, maximisez ses dégâts pendant le tour de lancement. Le premier usage après un Repos long est sûr ; les suivants vous infligent 2d12 dégâts Nécrotiques par niveau d'emplacement, plus 1d12 par niveau pour chaque usage supplémentaire avant le prochain Repos long. Ces dégâts ignorent Résistance et Immunité."
+      }
+    },
+    "Abjurer": {
+      "Abjuration Savant": {
+        "name": "Érudit en Abjuration",
+        "description": "Ajoutez gratuitement des sorts d’Abjuration à votre grimoire maintenant et lorsque vous accédez à de nouveaux niveaux de sorts."
+      },
+      "Arcane Ward": {
+        "name": "Protection arcanique",
+        "description": "Les sorts d’Abjuration créent une protection ; les emplacements de sort peuvent la reconstituer directement."
+      },
+      "Projected Ward": {
+        "name": "Protection projetée",
+        "description": "Utilisez une Réaction pour que votre protection absorbe les dégâts subis par une créature proche."
+      },
+      "Spell Breaker": {
+        "name": "Briseur de sorts",
+        "description": "Contresort et Dissipation de la magie sont toujours préparés ; les incantations ratées préservent les emplacements et vous pouvez lancer Dissipation de la magie par une Action bonus."
+      },
+      "Spell Resistance": {
+        "name": "Résistance aux sorts",
+        "description": "Gagnez l’Avantage aux sauvegardes contre les sorts et la Résistance aux dégâts des sorts."
+      }
+    },
+    "Diviner": {
+      "Divination Savant": {
+        "name": "Érudit en Divination",
+        "description": "Ajoutez gratuitement des sorts de Divination à votre grimoire maintenant et lorsque vous accédez à de nouveaux niveaux de sorts."
+      },
+      "Portent": {
+        "name": "Présage",
+        "description": "Notez deux jets de d20 après un Repos long et substituez-les à des tests de d20 admissibles."
+      },
+      "Expert Divination": {
+        "name": "Divination experte",
+        "description": "Lancer un sort de Divination avec un emplacement restaure un emplacement de sort de niveau inférieur."
+      },
+      "The Third Eye": {
+        "name": "Troisième œil",
+        "description": "Une Action bonus confère une option de vision surnaturelle, notamment une Vision dans le noir améliorée ou Détection de l'invisibilité."
+      },
+      "Greater Portent": {
+        "name": "Présage supérieur",
+        "description": "Notez trois jets de Présage au lieu de deux."
+      }
+    },
+    "Illusionist": {
+      "Illusion Savant": {
+        "name": "Érudit en Illusion",
+        "description": "Ajoutez gratuitement des sorts d’Illusion à votre grimoire maintenant et lorsque vous accédez à de nouveaux niveaux de sorts."
+      },
+      "Improved Illusions": {
+        "name": "Illusions améliorées",
+        "description": "Améliorez Illusion mineure, dispensez-vous des composantes verbales d’Illusion et augmentez la portée des sorts admissibles."
+      },
+      "Phantasmal Creatures": {
+        "name": "Créatures fantasmatiques",
+        "description": "Gagnez Convocation de bête et Convocation de fée, y compris des incantations gratuites fondées sur l’illusion, avec des créatures modifiées."
+      },
+      "Illusory Self": {
+        "name": "Double illusoire",
+        "description": "Utilisez une Réaction pour faire rater le coup qui la déclenche ; un emplacement de niveau 2 ou supérieur restaure cette capacité."
+      },
+      "Illusory Reality": {
+        "name": "Réalité illusoire",
+        "description": "Rendez temporairement réel un objet non magique d’une illusion, sans infliger de dégâts directs."
+      }
+    }
+  }
+}

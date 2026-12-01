@@ -1,0 +1,53 @@
+{
+  "Common": {
+    "name": "공용어"
+  },
+  "Dwarvish": {
+    "name": "드워프어"
+  },
+  "Elvish": {
+    "name": "엘프어"
+  },
+  "Halfling": {
+    "name": "하플링어"
+  },
+  "Draconic": {
+    "name": "드라코닉어"
+  },
+  "Gnomish": {
+    "name": "노움어"
+  },
+  "Orc": {
+    "name": "오크어"
+  },
+  "Infernal": {
+    "name": "지옥어"
+  },
+  "Abyssal": {
+    "name": "심연어"
+  },
+  "Celestial": {
+    "name": "천상어"
+  },
+  "Deep Speech": {
+    "name": "심층어"
+  },
+  "Giant": {
+    "name": "거인어"
+  },
+  "Gnoll": {
+    "name": "놀어"
+  },
+  "Goblin": {
+    "name": "고블린어"
+  },
+  "Primordial": {
+    "name": "원시어"
+  },
+  "Sylvan": {
+    "name": "실반어"
+  },
+  "Undercommon": {
+    "name": "언더커먼어"
+  }
+}

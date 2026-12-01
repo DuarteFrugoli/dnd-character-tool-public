@@ -1,0 +1,1791 @@
+{
+  "Ape": {
+    "name": "유인원",
+    "actions": {
+      "fist": {
+        "name": "주먹",
+        "description": "근접 무기 공격: 명중 +5, 간격 {{distance:5ft}}, 대상 하나. 명중 시: 6 (1d6 + 3) 타격 피해."
+      },
+      "rock": {
+        "name": "바위 던지기",
+        "description": "원거리 무기 공격: 명중 +5, 사거리 {{distance:25/50ft}}, 대상 하나. 명중 시: 6 (1d6 + 3) 타격 피해."
+      },
+      "multiattack": {
+        "name": "다중 공격",
+        "description": "유인원은 주먹 공격을 두 번 합니다."
+      }
+    }
+  },
+  "Axe Beak": {
+    "name": "도끼부리새",
+    "actions": {
+      "beak": {
+        "name": "부리",
+        "description": "근접 무기 공격: 명중 +4, 간격 {{distance:5ft}}, 대상 하나. 명중 시: 6 (1d8 + 2) 참격 피해."
+      }
+    }
+  },
+  "Baboon": {
+    "name": "개코원숭이",
+    "actions": {
+      "bite": {
+        "name": "물기",
+        "description": "근접 무기 공격: 명중 +1, 간격 {{distance:5ft}}, 대상 하나. 명중 시: 1 (1d4 - 1) 관통 피해."
+      }
+    },
+    "traits": {
+      "pack_tactics": {
+        "name": "무리 전술",
+        "description": "개코원숭이의 아군 중 최소 하나가 어떤 생물로부터 {{distance:5ft}} 이내에 있고 그 아군이 행동 불능 상태가 아니라면, 개코원숭이는 그 생물에 대한 명중 굴림에 이점을 얻습니다."
+      }
+    }
+  },
+  "Badger": {
+    "name": "오소리",
+    "actions": {
+      "bite": {
+        "name": "물기",
+        "description": "근접 무기 공격: 명중 +2, 간격 {{distance:5ft}}, 대상 하나. 명중 시: 1 관통 피해."
+      }
+    },
+    "traits": {
+      "keen_smell": {
+        "name": "예리한 후각",
+        "description": "오소리는 후각에 의존하는 지혜(지각) 판정에 이점을 얻습니다."
+      }
+    }
+  },
+  "Bat": {
+    "name": "박쥐",
+    "actions": {
+      "bite": {
+        "name": "물기",
+        "description": "근접 무기 공격: 명중 +0, 간격 {{distance:5ft}}, 생물 하나. 명중 시: 1 관통 피해."
+      }
+    },
+    "traits": {
+      "echolocation": {
+        "name": "반향정위",
+        "description": "박쥐는 청각 상실 상태인 동안 맹안시야를 사용할 수 없습니다."
+      },
+      "keen_hearing": {
+        "name": "예리한 청각",
+        "description": "박쥐는 청각에 의존하는 지혜(지각) 판정에 이점을 얻습니다."
+      }
+    }
+  },
+  "Black Bear": {
+    "name": "흑곰",
+    "actions": {
+      "bite": {
+        "name": "물기",
+        "description": "근접 무기 공격: 명중 +4, 간격 {{distance:5ft}}, 대상 하나. 명중 시: 5 (1d6 + 2) 관통 피해."
+      },
+      "claws": {
+        "name": "양발톱",
+        "description": "근접 무기 공격: 명중 +4, 간격 {{distance:5ft}}, 대상 하나. 명중 시: 7 (2d4 + 2) 참격 피해."
+      },
+      "multiattack": {
+        "name": "다중 공격",
+        "description": "곰은 공격을 두 번 합니다. 한 번은 물기로, 한 번은 발톱으로 공격합니다."
+      }
+    },
+    "traits": {
+      "keen_smell": {
+        "name": "예리한 후각",
+        "description": "곰은 후각에 의존하는 지혜(지각) 판정에 이점을 얻습니다."
+      }
+    }
+  },
+  "Blood Hawk": {
+    "name": "피매",
+    "actions": {
+      "beak": {
+        "name": "부리",
+        "description": "근접 무기 공격: 명중 +4, 간격 {{distance:5ft}}, 대상 하나. 명중 시: 4 (1d4 + 2) 관통 피해."
+      }
+    },
+    "traits": {
+      "keen_sight": {
+        "name": "예리한 시각",
+        "description": "매는 시각에 의존하는 지혜(지각) 판정에 이점을 얻습니다."
+      },
+      "pack_tactics": {
+        "name": "무리 전술",
+        "description": "매의 아군 중 최소 하나가 어떤 생물로부터 {{distance:5ft}} 이내에 있고 그 아군이 행동 불능 상태가 아니라면, 매는 그 생물에 대한 명중 굴림에 이점을 얻습니다."
+      }
+    }
+  },
+  "Boar": {
+    "name": "멧돼지",
+    "actions": {
+      "tusk": {
+        "name": "엄니",
+        "description": "근접 무기 공격: 명중 +3, 간격 {{distance:5ft}}, 대상 하나. 명중 시: 4 (1d6 + 1) 참격 피해."
+      }
+    },
+    "traits": {
+      "charge": {
+        "name": "돌격",
+        "description": "멧돼지가 대상을 향해 일직선으로 최소 {{distance:20ft|obj}} 이동한 뒤 같은 턴에 엄니 공격으로 그 대상을 맞히면, 대상은 추가로 3 (1d6) 참격 피해를 받습니다. 대상이 생물이라면 DC 11 근력 내성 굴림에 성공하지 못하면 넘어집니다."
+      },
+      "relentless": {
+        "name": "끈질김",
+        "description": "멧돼지가 7 이하의 피해를 받아 히트 포인트가 0이 될 경우, 대신 히트 포인트가 1이 됩니다."
+      }
+    }
+  },
+  "Brown Bear": {
+    "name": "불곰",
+    "actions": {
+      "bite": {
+        "name": "물기",
+        "description": "근접 무기 공격: 명중 +6, 간격 {{distance:5ft}}, 대상 하나. 명중 시: 8 (1d8 + 4) 관통 피해."
+      },
+      "claws": {
+        "name": "양발톱",
+        "description": "근접 무기 공격: 명중 +6, 간격 {{distance:5ft}}, 대상 하나. 명중 시: 11 (2d6 + 4) 참격 피해."
+      },
+      "multiattack": {
+        "name": "다중 공격",
+        "description": "곰은 공격을 두 번 합니다. 한 번은 물기로, 한 번은 발톱으로 공격합니다."
+      }
+    },
+    "traits": {
+      "keen_smell": {
+        "name": "예리한 후각",
+        "description": "곰은 후각에 의존하는 지혜(지각) 판정에 이점을 얻습니다."
+      }
+    }
+  },
+  "Camel": {
+    "name": "낙타",
+    "actions": {
+      "bite": {
+        "name": "물기",
+        "description": "근접 무기 공격: 명중 +5, 간격 {{distance:5ft}}, 대상 하나. 명중 시: 2 (1d4) 타격 피해."
+      }
+    }
+  },
+  "Cat": {
+    "name": "고양이",
+    "actions": {
+      "claws": {
+        "name": "양발톱",
+        "description": "근접 무기 공격: 명중 +0, 간격 {{distance:5ft}}, 대상 하나. 명중 시: 1 참격 피해."
+      }
+    },
+    "traits": {
+      "keen_smell": {
+        "name": "예리한 후각",
+        "description": "고양이는 후각에 의존하는 지혜(지각) 판정에 이점을 얻습니다."
+      }
+    }
+  },
+  "Constrictor Snake": {
+    "name": "조임뱀",
+    "actions": {
+      "bite": {
+        "name": "물기",
+        "description": "근접 무기 공격: 명중 +4, 간격 {{distance:5ft}}, 생물 하나. 명중 시: 5 (1d6 + 2) 관통 피해."
+      },
+      "constrict": {
+        "name": "조이기",
+        "description": "근접 무기 공격: 명중 +4, 간격 {{distance:5ft}}, 생물 하나. 명중 시: 6 (1d8 + 2) 타격 피해를 주고, 대상은 붙잡힘 상태가 됩니다(탈출 DC 14). 이 붙잡기가 끝날 때까지 그 생물은 구속 상태이며, 뱀은 다른 대상을 조일 수 없습니다."
+      }
+    }
+  },
+  "Crab": {
+    "name": "게",
+    "actions": {
+      "claw": {
+        "name": "발톱",
+        "description": "근접 무기 공격: 명중 +0, 간격 {{distance:5ft}}, 대상 하나. 명중 시: 1 타격 피해."
+      }
+    },
+    "traits": {
+      "amphibious": {
+        "name": "양서",
+        "description": "게는 공기와 물 모두로 호흡할 수 있습니다."
+      }
+    }
+  },
+  "Crocodile": {
+    "name": "악어",
+    "actions": {
+      "bite": {
+        "name": "물기",
+        "description": "근접 무기 공격: 명중 +4, 간격 {{distance:5ft}}, 생물 하나. 명중 시: 7 (1d10 + 2) 관통 피해를 주고, 대상은 붙잡힘 상태가 됩니다(탈출 DC 12). 이 붙잡기가 끝날 때까지 대상은 구속 상태이며, 악어는 다른 대상을 물 수 없습니다."
+      }
+    },
+    "traits": {
+      "hold_breath": {
+        "name": "숨 참기",
+        "description": "악어는 15분 동안 숨을 참을 수 있습니다."
+      }
+    }
+  },
+  "Deer": {
+    "name": "사슴",
+    "actions": {
+      "bite": {
+        "name": "물기",
+        "description": "근접 무기 공격: 명중 +2, 간격 {{distance:5ft}}, 대상 하나. 명중 시: 2 (1d4) 관통 피해."
+      }
+    }
+  },
+  "Dire Wolf": {
+    "name": "다이어 울프",
+    "actions": {
+      "bite": {
+        "name": "물기",
+        "description": "근접 무기 공격: 명중 +5, 간격 {{distance:5ft}}, 대상 하나. 명중 시: 10 (2d6 + 3) 관통 피해. 대상이 생물이라면 DC 13 근력 내성 굴림에 성공하지 못하면 넘어집니다."
+      }
+    },
+    "traits": {
+      "keen_hearing_and_smell": {
+        "name": "예리한 청각과 후각",
+        "description": "늑대는 청각이나 후각에 의존하는 지혜(지각) 판정에 이점을 얻습니다."
+      },
+      "pack_tactics": {
+        "name": "무리 전술",
+        "description": "늑대의 아군 중 최소 하나가 어떤 생물로부터 {{distance:5ft}} 이내에 있고 그 아군이 행동 불능 상태가 아니라면, 늑대는 그 생물에 대한 명중 굴림에 이점을 얻습니다."
+      }
+    }
+  },
+  "Draft Horse": {
+    "name": "짐말",
+    "actions": {
+      "hooves": {
+        "name": "발굽",
+        "description": "근접 무기 공격: 명중 +6, 간격 {{distance:5ft}}, 대상 하나. 명중 시: 9 (2d4 + 4) 타격 피해."
+      }
+    }
+  },
+  "Eagle": {
+    "name": "독수리",
+    "actions": {
+      "talons": {
+        "name": "갈고리발톱",
+        "description": "근접 무기 공격: 명중 +4, 간격 {{distance:5ft}}, 대상 하나. 명중 시: 4 (1d4 + 2) 참격 피해."
+      }
+    },
+    "traits": {
+      "keen_sight": {
+        "name": "예리한 시각",
+        "description": "독수리는 시각에 의존하는 지혜(지각) 판정에 이점을 얻습니다."
+      }
+    }
+  },
+  "Elk": {
+    "name": "엘크",
+    "actions": {
+      "ram": {
+        "name": "돌진",
+        "description": "근접 무기 공격: 명중 +5, 간격 {{distance:5ft}}, 대상 하나. 명중 시: 6 (1d6 + 3) 타격 피해."
+      },
+      "hooves": {
+        "name": "발굽",
+        "description": "근접 무기 공격: 명중 +5, 간격 {{distance:5ft}}, 넘어진 생물 하나. 명중 시: 8 (2d4 + 3) 타격 피해."
+      }
+    },
+    "traits": {
+      "charge": {
+        "name": "돌격",
+        "description": "엘크가 대상을 향해 일직선으로 최소 {{distance:20ft|obj}} 이동한 뒤 같은 턴에 돌진 공격으로 그 대상을 맞히면, 대상은 추가로 7 (2d6) 피해를 받습니다. 대상이 생물이라면 DC 13 근력 내성 굴림에 성공하지 못하면 넘어집니다."
+      }
+    }
+  },
+  "Flying Snake": {
+    "name": "날뱀",
+    "actions": {
+      "bite": {
+        "name": "물기",
+        "description": "근접 무기 공격: 명중 +6, 간격 {{distance:5ft}}, 대상 하나. 명중 시: 1 관통 피해와 7 (3d4) 독 피해."
+      }
+    },
+    "traits": {
+      "flyby": {
+        "name": "스쳐 날기",
+        "description": "뱀은 적의 간격 밖으로 날아서 벗어날 때 기회 공격을 유발하지 않습니다."
+      }
+    }
+  },
+  "Frog": {
+    "name": "개구리",
+    "traits": {
+      "amphibious": {
+        "name": "양서",
+        "description": "개구리는 공기와 물 모두로 호흡할 수 있습니다."
+      },
+      "standing_leap": {
+        "name": "제자리 도약",
+        "description": "개구리는 도움닫기 여부와 관계없이 멀리뛰기로 최대 {{distance:10ft}}, 높이뛰기로 최대 {{distance:5ft|obj}} 뛸 수 있습니다."
+      }
+    }
+  },
+  "Giant Badger": {
+    "name": "거대 오소리",
+    "actions": {
+      "bite": {
+        "name": "물기",
+        "description": "근접 무기 공격: 명중 +3, 간격 {{distance:5ft}}, 대상 하나. 명중 시: 4 (1d6 + 1) 관통 피해."
+      },
+      "claws": {
+        "name": "양발톱",
+        "description": "근접 무기 공격: 명중 +3, 간격 {{distance:5ft}}, 대상 하나. 명중 시: 6 (2d4 + 1) 참격 피해."
+      },
+      "multiattack": {
+        "name": "다중 공격",
+        "description": "오소리는 공격을 두 번 합니다. 한 번은 물기로, 한 번은 발톱으로 공격합니다."
+      }
+    },
+    "traits": {
+      "keen_smell": {
+        "name": "예리한 후각",
+        "description": "오소리는 후각에 의존하는 지혜(지각) 판정에 이점을 얻습니다."
+      }
+    }
+  },
+  "Giant Bat": {
+    "name": "거대 박쥐",
+    "actions": {
+      "bite": {
+        "name": "물기",
+        "description": "근접 무기 공격: 명중 +4, 간격 {{distance:5ft}}, 생물 하나. 명중 시: 5 (1d6 + 2) 관통 피해."
+      }
+    },
+    "traits": {
+      "echolocation": {
+        "name": "반향정위",
+        "description": "박쥐는 청각 상실 상태인 동안 맹안시야를 사용할 수 없습니다."
+      },
+      "keen_hearing": {
+        "name": "예리한 청각",
+        "description": "박쥐는 청각에 의존하는 지혜(지각) 판정에 이점을 얻습니다."
+      }
+    }
+  },
+  "Giant Centipede": {
+    "name": "거대 지네",
+    "actions": {
+      "bite": {
+        "name": "물기",
+        "description": "근접 무기 공격: 명중 +4, 간격 {{distance:5ft}}, 생물 하나. 명중 시: 4 (1d4 + 2) 관통 피해를 주고, 대상은 DC 11 건강 내성 굴림에 성공하지 못하면 10 (3d6) 독 피해를 받습니다. 독 피해로 대상의 히트 포인트가 0이 되면, 대상은 안정 상태가 되지만 히트 포인트를 회복하더라도 1시간 동안 중독 상태이며, 이렇게 중독된 동안 마비 상태가 됩니다."
+      }
+    }
+  },
+  "Giant Crab": {
+    "name": "거대 게",
+    "actions": {
+      "claw": {
+        "name": "발톱",
+        "description": "근접 무기 공격: 명중 +3, 간격 {{distance:5ft}}, 대상 하나. 명중 시: 4 (1d6 + 1) 타격 피해를 주고, 대상은 붙잡힘 상태가 됩니다(탈출 DC 11). 게는 집게발이 두 개이며, 각 집게발은 대상 하나만 붙잡을 수 있습니다."
+      }
+    },
+    "traits": {
+      "amphibious": {
+        "name": "양서",
+        "description": "게는 공기와 물 모두로 호흡할 수 있습니다."
+      }
+    }
+  },
+  "Giant Eagle": {
+    "name": "거대 독수리",
+    "actions": {
+      "beak": {
+        "name": "부리",
+        "description": "근접 무기 공격: 명중 +5, 간격 {{distance:5ft}}, 대상 하나. 명중 시: 6 (1d6 + 3) 관통 피해."
+      },
+      "talons": {
+        "name": "갈고리발톱",
+        "description": "근접 무기 공격: 명중 +5, 간격 {{distance:5ft}}, 대상 하나. 명중 시: 10 (2d6 + 3) 참격 피해."
+      },
+      "multiattack": {
+        "name": "다중 공격",
+        "description": "독수리는 공격을 두 번 합니다. 한 번은 부리로, 한 번은 갈고리발톱으로 공격합니다."
+      }
+    },
+    "traits": {
+      "keen_sight": {
+        "name": "예리한 시각",
+        "description": "독수리는 시각에 의존하는 지혜(지각) 판정에 이점을 얻습니다."
+      }
+    },
+    "languages": [
+      "거대 독수리어, 공용어와 아우란어를 이해하지만 말하지 못함"
+    ]
+  },
+  "Giant Fire Beetle": {
+    "name": "거대 불딱정벌레",
+    "actions": {
+      "bite": {
+        "name": "물기",
+        "description": "근접 무기 공격: 명중 +1, 간격 {{distance:5ft}}, 대상 하나. 명중 시: 2 (1d6 - 1) 참격 피해."
+      }
+    },
+    "traits": {
+      "illumination": {
+        "name": "발광",
+        "description": "딱정벌레는 반경 {{distance:10ft}}에 밝은 빛을, 그 너머 {{distance:10ft}}까지 희미한 빛을 냅니다."
+      }
+    }
+  },
+  "Giant Frog": {
+    "name": "거대 개구리",
+    "actions": {
+      "bite": {
+        "name": "물기",
+        "description": "근접 무기 공격: 명중 +3, 간격 {{distance:5ft}}, 대상 하나. 명중 시: 4 (1d6 + 1) 관통 피해를 주고, 대상은 붙잡힘 상태가 됩니다(탈출 DC 11). 이 붙잡기가 끝날 때까지 대상은 구속 상태이며, 개구리는 다른 대상을 물 수 없습니다."
+      },
+      "swallow": {
+        "name": "삼키기",
+        "description": "개구리는 자신이 붙잡고 있는 소형 이하 대상에게 물기 공격을 한 번 합니다. 공격이 명중하면 대상은 삼켜지고 붙잡기는 끝납니다. 삼켜진 대상은 실명 및 구속 상태이며, 개구리 바깥에서 오는 공격과 기타 효과에 대해 완전 엄폐를 얻고, 개구리의 매 턴 시작 시 5 (2d4) 산성 피해를 받습니다. 개구리는 한 번에 대상 하나만 삼킨 상태로 있을 수 있습니다."
+      }
+    },
+    "traits": {
+      "amphibious": {
+        "name": "양서",
+        "description": "개구리는 공기와 물 모두로 호흡할 수 있습니다."
+      },
+      "standing_leap": {
+        "name": "제자리 도약",
+        "description": "개구리는 도움닫기 여부와 관계없이 멀리뛰기로 최대 {{distance:20ft}}, 높이뛰기로 최대 {{distance:10ft|obj}} 뛸 수 있습니다."
+      }
+    }
+  },
+  "Giant Goat": {
+    "name": "거대 염소",
+    "actions": {
+      "ram": {
+        "name": "돌진",
+        "description": "근접 무기 공격: 명중 +5, 간격 {{distance:5ft}}, 대상 하나. 명중 시: 8 (2d4 + 3) 타격 피해."
+      }
+    },
+    "traits": {
+      "charge": {
+        "name": "돌격",
+        "description": "염소가 대상을 향해 일직선으로 최소 {{distance:20ft|obj}} 이동한 뒤 같은 턴에 돌진 공격으로 그 대상을 맞히면, 대상은 추가로 5 (2d4) 타격 피해를 받습니다. 대상이 생물이라면 DC 13 근력 내성 굴림에 성공하지 못하면 넘어집니다."
+      },
+      "sure_footed": {
+        "name": "굳건한 발걸음",
+        "description": "염소는 자신을 넘어뜨리는 효과에 맞서는 근력 및 민첩 내성 굴림에 이점을 얻습니다."
+      }
+    }
+  },
+  "Giant Hyena": {
+    "name": "거대 하이에나",
+    "actions": {
+      "bite": {
+        "name": "물기",
+        "description": "근접 무기 공격: 명중 +5, 간격 {{distance:5ft}}, 대상 하나. 명중 시: 10 (2d6 + 3) 관통 피해."
+      }
+    },
+    "traits": {
+      "rampage": {
+        "name": "광란",
+        "description": "하이에나가 자신의 턴에 근접 공격으로 생물의 히트 포인트를 0으로 만들면, 하이에나는 보너스 행동으로 이동속도의 절반까지 이동하고 물기 공격을 할 수 있습니다."
+      }
+    }
+  },
+  "Giant Lizard": {
+    "name": "거대 도마뱀",
+    "actions": {
+      "bite": {
+        "name": "물기",
+        "description": "근접 무기 공격: 명중 +4, 간격 {{distance:5ft}}, 대상 하나. 명중 시: 6 (1d8 + 2) 관통 피해."
+      }
+    }
+  },
+  "Giant Octopus": {
+    "name": "거대 문어",
+    "actions": {
+      "tentacles": {
+        "name": "촉수",
+        "description": "근접 무기 공격: 명중 +5, 간격 {{distance:15ft}}, 대상 하나. 명중 시: 10 (2d6 + 3) 타격 피해. 대상이 생물이라면 붙잡힘 상태가 됩니다(탈출 DC 16). 이 붙잡기가 끝날 때까지 대상은 구속 상태이며, 문어는 다른 대상에게 촉수를 사용할 수 없습니다."
+      },
+      "ink_cloud": {
+        "name": "먹물 구름",
+        "description": "문어가 물속에 있다면 문어 주위 전체로 반경 {{distance:20ft}}의 먹물 구름이 퍼집니다. 그 영역은 1분 동안 심한 시야 가림 상태가 되지만, 강한 물살이 먹물을 흩어 버릴 수 있습니다. 먹물을 내뿜은 뒤 문어는 보너스 행동으로 질주 행동을 할 수 있습니다."
+      }
+    },
+    "traits": {
+      "hold_breath": {
+        "name": "숨 참기",
+        "description": "물 밖에 있는 동안 문어는 1시간 동안 숨을 참을 수 있습니다."
+      },
+      "underwater_camouflage": {
+        "name": "수중 위장",
+        "description": "문어는 물속에 있는 동안 하는 민첩(은신) 판정에 이점을 얻습니다."
+      },
+      "water_breathing": {
+        "name": "수중 호흡",
+        "description": "문어는 물속에서만 호흡할 수 있습니다."
+      }
+    }
+  },
+  "Giant Owl": {
+    "name": "거대 올빼미",
+    "actions": {
+      "talons": {
+        "name": "갈고리발톱",
+        "description": "근접 무기 공격: 명중 +3, 간격 {{distance:5ft}}, 대상 하나. 명중 시: 8 (2d6 + 1) 참격 피해."
+      }
+    },
+    "traits": {
+      "flyby": {
+        "name": "스쳐 날기",
+        "description": "올빼미는 적의 간격 밖으로 날아서 벗어날 때 기회 공격을 유발하지 않습니다."
+      },
+      "keen_hearing_and_sight": {
+        "name": "예리한 청각과 시각",
+        "description": "올빼미는 청각이나 시각에 의존하는 지혜(지각) 판정에 이점을 얻습니다."
+      }
+    },
+    "languages": [
+      "거대 올빼미어, 공용어, 엘프어, 실반어를 이해하지만 말하지 못함"
+    ]
+  },
+  "Giant Poisonous Snake": {
+    "name": "거대 독사",
+    "actions": {
+      "bite": {
+        "name": "물기",
+        "description": "근접 무기 공격: 명중 +6, 간격 {{distance:10ft}}, 대상 하나. 명중 시: 6 (1d4 + 4) 관통 피해를 주고, 대상은 DC 11 건강 내성 굴림을 해야 합니다. 실패하면 10 (3d6) 독 피해를, 성공하면 그 절반의 피해를 받습니다."
+      }
+    }
+  },
+  "Giant Rat": {
+    "name": "거대 쥐",
+    "actions": {
+      "bite": {
+        "name": "물기",
+        "description": "근접 무기 공격: 명중 +4, 간격 {{distance:5ft}}, 대상 하나. 명중 시: 4 (1d4 + 2) 관통 피해."
+      }
+    },
+    "traits": {
+      "keen_smell": {
+        "name": "예리한 후각",
+        "description": "쥐는 후각에 의존하는 지혜(지각) 판정에 이점을 얻습니다."
+      },
+      "pack_tactics": {
+        "name": "무리 전술",
+        "description": "쥐의 아군 중 최소 하나가 어떤 생물로부터 {{distance:5ft}} 이내에 있고 그 아군이 행동 불능 상태가 아니라면, 쥐는 그 생물에 대한 명중 굴림에 이점을 얻습니다."
+      }
+    }
+  },
+  "Giant Sea Horse": {
+    "name": "거대 해마",
+    "actions": {
+      "ram": {
+        "name": "돌진",
+        "description": "근접 무기 공격: 명중 +3, 간격 {{distance:5ft}}, 대상 하나. 명중 시: 4 (1d6 + 1) 타격 피해."
+      }
+    },
+    "traits": {
+      "charge": {
+        "name": "돌격",
+        "description": "해마가 대상을 향해 일직선으로 최소 {{distance:20ft|obj}} 이동한 뒤 같은 턴에 돌진 공격으로 그 대상을 맞히면, 대상은 추가로 7 (2d6) 타격 피해를 받습니다. 대상이 생물이라면 DC 11 근력 내성 굴림에 성공하지 못하면 넘어집니다."
+      },
+      "water_breathing": {
+        "name": "수중 호흡",
+        "description": "해마는 물속에서만 호흡할 수 있습니다."
+      }
+    }
+  },
+  "Giant Spider": {
+    "name": "거대 거미",
+    "actions": {
+      "bite": {
+        "name": "물기",
+        "description": "근접 무기 공격: 명중 +5, 간격 {{distance:5ft}}, 생물 하나. 명중 시: 7 (1d8 + 3) 관통 피해를 주고, 대상은 DC 11 건강 내성 굴림을 해야 합니다. 실패하면 9 (2d8) 독 피해를, 성공하면 그 절반의 피해를 받습니다. 독 피해로 대상의 히트 포인트가 0이 되면, 대상은 안정 상태가 되지만 히트 포인트를 회복하더라도 1시간 동안 중독 상태이며, 이렇게 중독된 동안 마비 상태가 됩니다."
+      },
+      "web": {
+        "name": "거미줄",
+        "description": "원거리 무기 공격: 명중 +5, 사거리 {{distance:30/60ft}}, 생물 하나. 명중 시: 대상은 거미줄에 걸려 구속 상태가 됩니다. 구속된 대상은 행동으로 DC 12 근력 판정을 할 수 있으며, 성공하면 거미줄을 찢고 벗어납니다. 거미줄을 공격해 파괴할 수도 있습니다(AC 10, 히트 포인트 5, 화염 피해에 취약, 타격·독·정신 피해에 면역)."
+      }
+    },
+    "traits": {
+      "spider_climb": {
+        "name": "거미 등반",
+        "description": "거미는 능력치 판정 없이도 천장에 거꾸로 매달리는 것을 포함해 오르기 어려운 표면을 기어오를 수 있습니다."
+      },
+      "web_sense": {
+        "name": "거미줄 감지",
+        "description": "거미줄에 닿아 있는 동안 거미는 같은 거미줄에 닿아 있는 다른 모든 생물의 정확한 위치를 압니다."
+      },
+      "web_walker": {
+        "name": "거미줄 보행",
+        "description": "거미는 거미줄로 인한 이동 제한을 무시합니다."
+      }
+    }
+  },
+  "Giant Toad": {
+    "name": "거대 두꺼비",
+    "actions": {
+      "bite": {
+        "name": "물기",
+        "description": "근접 무기 공격: 명중 +4, 간격 {{distance:5ft}}, 대상 하나. 명중 시: 7 (1d10 + 2) 관통 피해와 5 (1d10) 독 피해를 주고, 대상은 붙잡힘 상태가 됩니다(탈출 DC 13). 이 붙잡기가 끝날 때까지 대상은 구속 상태이며, 두꺼비는 다른 대상을 물 수 없습니다."
+      },
+      "swallow": {
+        "name": "삼키기",
+        "description": "두꺼비는 자신이 붙잡고 있는 중형 이하 대상에게 물기 공격을 한 번 합니다. 공격이 명중하면 대상은 삼켜지고 붙잡기는 끝납니다. 삼켜진 대상은 실명 및 구속 상태이며, 두꺼비 바깥에서 오는 공격과 기타 효과에 대해 완전 엄폐를 얻고, 두꺼비의 매 턴 시작 시 10 (3d6) 산성 피해를 받습니다. 두꺼비는 한 번에 대상 하나만 삼킨 상태로 있을 수 있습니다."
+      }
+    },
+    "traits": {
+      "amphibious": {
+        "name": "양서",
+        "description": "두꺼비는 공기와 물 모두로 호흡할 수 있습니다."
+      },
+      "standing_leap": {
+        "name": "제자리 도약",
+        "description": "두꺼비는 도움닫기 여부와 관계없이 멀리뛰기로 최대 {{distance:20ft}}, 높이뛰기로 최대 {{distance:10ft|obj}} 뛸 수 있습니다."
+      }
+    }
+  },
+  "Giant Vulture": {
+    "name": "거대 대머리독수리",
+    "actions": {
+      "beak": {
+        "name": "부리",
+        "description": "근접 무기 공격: 명중 +4, 간격 {{distance:5ft}}, 대상 하나. 명중 시: 7 (2d4 + 2) 관통 피해."
+      },
+      "talons": {
+        "name": "갈고리발톱",
+        "description": "근접 무기 공격: 명중 +4, 간격 {{distance:5ft}}, 대상 하나. 명중 시: 9 (2d6 + 2) 참격 피해."
+      },
+      "multiattack": {
+        "name": "다중 공격",
+        "description": "대머리독수리는 공격을 두 번 합니다. 한 번은 부리로, 한 번은 갈고리발톱으로 공격합니다."
+      }
+    },
+    "traits": {
+      "keen_sight_and_smell": {
+        "name": "예리한 시각과 후각",
+        "description": "대머리독수리는 시각이나 후각에 의존하는 지혜(지각) 판정에 이점을 얻습니다."
+      },
+      "pack_tactics": {
+        "name": "무리 전술",
+        "description": "대머리독수리의 아군 중 최소 하나가 어떤 생물로부터 {{distance:5ft}} 이내에 있고 그 아군이 행동 불능 상태가 아니라면, 대머리독수리는 그 생물에 대한 명중 굴림에 이점을 얻습니다."
+      }
+    },
+    "languages": [
+      "공용어를 이해하지만 말하지 못함"
+    ]
+  },
+  "Giant Wasp": {
+    "name": "거대 말벌",
+    "actions": {
+      "sting": {
+        "name": "침",
+        "description": "근접 무기 공격: 명중 +4, 간격 {{distance:5ft}}, 생물 하나. 명중 시: 5 (1d6 + 2) 관통 피해를 주고, 대상은 DC 11 건강 내성 굴림을 해야 합니다. 실패하면 10 (3d6) 독 피해를, 성공하면 그 절반의 피해를 받습니다. 독 피해로 대상의 히트 포인트가 0이 되면, 대상은 안정 상태가 되지만 히트 포인트를 회복하더라도 1시간 동안 중독 상태이며, 이렇게 중독된 동안 마비 상태가 됩니다."
+      }
+    }
+  },
+  "Giant Weasel": {
+    "name": "거대 족제비",
+    "actions": {
+      "bite": {
+        "name": "물기",
+        "description": "근접 무기 공격: 명중 +5, 간격 {{distance:5ft}}, 대상 하나. 명중 시: 5 (1d4 + 3) 관통 피해."
+      }
+    },
+    "traits": {
+      "keen_hearing_and_smell": {
+        "name": "예리한 청각과 후각",
+        "description": "족제비는 청각이나 후각에 의존하는 지혜(지각) 판정에 이점을 얻습니다."
+      }
+    }
+  },
+  "Giant Wolf Spider": {
+    "name": "거대 늑대거미",
+    "actions": {
+      "bite": {
+        "name": "물기",
+        "description": "근접 무기 공격: 명중 +3, 간격 {{distance:5ft}}, 생물 하나. 명중 시: 4 (1d6 + 1) 관통 피해를 주고, 대상은 DC 11 건강 내성 굴림을 해야 합니다. 실패하면 7 (2d6) 독 피해를, 성공하면 그 절반의 피해를 받습니다. 독 피해로 대상의 히트 포인트가 0이 되면, 대상은 안정 상태가 되지만 히트 포인트를 회복하더라도 1시간 동안 중독 상태이며, 이렇게 중독된 동안 마비 상태가 됩니다."
+      }
+    },
+    "traits": {
+      "spider_climb": {
+        "name": "거미 등반",
+        "description": "거미는 능력치 판정 없이도 천장에 거꾸로 매달리는 것을 포함해 오르기 어려운 표면을 기어오를 수 있습니다."
+      },
+      "web_sense": {
+        "name": "거미줄 감지",
+        "description": "거미줄에 닿아 있는 동안 거미는 같은 거미줄에 닿아 있는 다른 모든 생물의 정확한 위치를 압니다."
+      },
+      "web_walker": {
+        "name": "거미줄 보행",
+        "description": "거미는 거미줄로 인한 이동 제한을 무시합니다."
+      }
+    }
+  },
+  "Goat": {
+    "name": "염소",
+    "actions": {
+      "ram": {
+        "name": "돌진",
+        "description": "근접 무기 공격: 명중 +3, 간격 {{distance:5ft}}, 대상 하나. 명중 시: 3 (1d4 + 1) 타격 피해."
+      }
+    },
+    "traits": {
+      "charge": {
+        "name": "돌격",
+        "description": "염소가 대상을 향해 일직선으로 최소 {{distance:20ft|obj}} 이동한 뒤 같은 턴에 돌진 공격으로 그 대상을 맞히면, 대상은 추가로 2 (1d4) 타격 피해를 받습니다. 대상이 생물이라면 DC 10 근력 내성 굴림에 성공하지 못하면 넘어집니다."
+      },
+      "sure_footed": {
+        "name": "굳건한 발걸음",
+        "description": "염소는 자신을 넘어뜨리는 효과에 맞서는 근력 및 민첩 내성 굴림에 이점을 얻습니다."
+      }
+    }
+  },
+  "Hawk": {
+    "name": "매",
+    "actions": {
+      "talons": {
+        "name": "갈고리발톱",
+        "description": "근접 무기 공격: 명중 +5, 간격 {{distance:5ft}}, 대상 하나. 명중 시: 1 참격 피해."
+      }
+    },
+    "traits": {
+      "keen_sight": {
+        "name": "예리한 시각",
+        "description": "매는 시각에 의존하는 지혜(지각) 판정에 이점을 얻습니다."
+      }
+    }
+  },
+  "Hyena": {
+    "name": "하이에나",
+    "actions": {
+      "bite": {
+        "name": "물기",
+        "description": "근접 무기 공격: 명중 +2, 간격 {{distance:5ft}}, 대상 하나. 명중 시: 3 (1d6) 관통 피해."
+      }
+    },
+    "traits": {
+      "pack_tactics": {
+        "name": "무리 전술",
+        "description": "하이에나의 아군 중 최소 하나가 어떤 생물로부터 {{distance:5ft}} 이내에 있고 그 아군이 행동 불능 상태가 아니라면, 하이에나는 그 생물에 대한 명중 굴림에 이점을 얻습니다."
+      }
+    }
+  },
+  "Jackal": {
+    "name": "자칼",
+    "actions": {
+      "bite": {
+        "name": "물기",
+        "description": "근접 무기 공격: 명중 +1, 간격 {{distance:5ft}}, 대상 하나. 명중 시: 1 (1d4 - 1) 관통 피해."
+      }
+    },
+    "traits": {
+      "keen_hearing_and_smell": {
+        "name": "예리한 청각과 후각",
+        "description": "자칼은 청각이나 후각에 의존하는 지혜(지각) 판정에 이점을 얻습니다."
+      },
+      "pack_tactics": {
+        "name": "무리 전술",
+        "description": "자칼의 아군 중 최소 하나가 어떤 생물로부터 {{distance:5ft}} 이내에 있고 그 아군이 행동 불능 상태가 아니라면, 자칼은 그 생물에 대한 명중 굴림에 이점을 얻습니다."
+      }
+    }
+  },
+  "Lion": {
+    "name": "사자",
+    "actions": {
+      "bite": {
+        "name": "물기",
+        "description": "근접 무기 공격: 명중 +5, 간격 {{distance:5ft}}, 대상 하나. 명중 시: 7 (1d8 + 3) 관통 피해."
+      },
+      "claw": {
+        "name": "발톱",
+        "description": "근접 무기 공격: 명중 +5, 간격 {{distance:5ft}}, 대상 하나. 명중 시: 6 (1d6 + 3) 참격 피해."
+      }
+    },
+    "traits": {
+      "keen_smell": {
+        "name": "예리한 후각",
+        "description": "사자는 후각에 의존하는 지혜(지각) 판정에 이점을 얻습니다."
+      },
+      "pack_tactics": {
+        "name": "무리 전술",
+        "description": "사자의 아군 중 최소 하나가 어떤 생물로부터 {{distance:5ft}} 이내에 있고 그 아군이 행동 불능 상태가 아니라면, 사자는 그 생물에 대한 명중 굴림에 이점을 얻습니다."
+      },
+      "pounce": {
+        "name": "덮치기",
+        "description": "사자가 생물을 향해 일직선으로 최소 {{distance:20ft|obj}} 이동한 뒤 같은 턴에 발톱 공격으로 그 생물을 맞히면, 그 대상은 DC 13 근력 내성 굴림에 성공하지 못하면 넘어집니다. 대상이 넘어져 있다면 사자는 보너스 행동으로 그 대상에게 물기 공격을 한 번 할 수 있습니다."
+      },
+      "running_leap": {
+        "name": "도움닫기 도약",
+        "description": "{{distance:10ft|obj}} 도움닫기하면 사자는 멀리뛰기로 최대 {{distance:25ft|obj}} 뛸 수 있습니다."
+      }
+    }
+  },
+  "Lizard": {
+    "name": "도마뱀",
+    "actions": {
+      "bite": {
+        "name": "물기",
+        "description": "근접 무기 공격: 명중 +0, 간격 {{distance:5ft}}, 대상 하나. 명중 시: 1 관통 피해."
+      }
+    }
+  },
+  "Mastiff": {
+    "name": "마스티프",
+    "actions": {
+      "bite": {
+        "name": "물기",
+        "description": "근접 무기 공격: 명중 +3, 간격 {{distance:5ft}}, 대상 하나. 명중 시: 4 (1d6 + 1) 관통 피해. 대상이 생물이라면 DC 11 근력 내성 굴림에 성공하지 못하면 넘어집니다."
+      }
+    },
+    "traits": {
+      "keen_hearing_and_smell": {
+        "name": "예리한 청각과 후각",
+        "description": "마스티프는 청각이나 후각에 의존하는 지혜(지각) 판정에 이점을 얻습니다."
+      }
+    }
+  },
+  "Mule": {
+    "name": "노새",
+    "actions": {
+      "hooves": {
+        "name": "발굽",
+        "description": "근접 무기 공격: 명중 +2, 간격 {{distance:5ft}}, 대상 하나. 명중 시: 4 (1d4 + 2) 타격 피해."
+      }
+    },
+    "traits": {
+      "beast_of_burden": {
+        "name": "짐 나르는 짐승",
+        "description": "노새는 운반 용량을 정할 때 대형 동물로 간주합니다."
+      },
+      "sure_footed": {
+        "name": "굳건한 발걸음",
+        "description": "노새는 자신을 넘어뜨리는 효과에 맞서는 근력 및 민첩 내성 굴림에 이점을 얻습니다."
+      }
+    }
+  },
+  "Octopus": {
+    "name": "문어",
+    "actions": {
+      "tentacles": {
+        "name": "촉수",
+        "description": "근접 무기 공격: 명중 +4, 간격 {{distance:5ft}}, 대상 하나. 명중 시: 1 타격 피해를 주고, 대상은 붙잡힘 상태가 됩니다(탈출 DC 10). 이 붙잡기가 끝날 때까지 문어는 다른 대상에게 촉수를 사용할 수 없습니다."
+      },
+      "ink_cloud": {
+        "name": "먹물 구름",
+        "description": "문어가 물속에 있다면 문어 주위 전체로 반경 {{distance:5ft}}의 먹물 구름이 퍼집니다. 그 영역은 1분 동안 심한 시야 가림 상태가 되지만, 강한 물살이 먹물을 흩어 버릴 수 있습니다. 먹물을 내뿜은 뒤 문어는 보너스 행동으로 질주 행동을 할 수 있습니다."
+      }
+    },
+    "traits": {
+      "hold_breath": {
+        "name": "숨 참기",
+        "description": "물 밖에 있는 동안 문어는 30분 동안 숨을 참을 수 있습니다."
+      },
+      "underwater_camouflage": {
+        "name": "수중 위장",
+        "description": "문어는 물속에 있는 동안 하는 민첩(은신) 판정에 이점을 얻습니다."
+      },
+      "water_breathing": {
+        "name": "수중 호흡",
+        "description": "문어는 물속에서만 호흡할 수 있습니다."
+      }
+    }
+  },
+  "Owl": {
+    "name": "올빼미",
+    "actions": {
+      "talons": {
+        "name": "갈고리발톱",
+        "description": "근접 무기 공격: 명중 +3, 간격 {{distance:5ft}}, 대상 하나. 명중 시: 1 참격 피해."
+      }
+    },
+    "traits": {
+      "flyby": {
+        "name": "스쳐 날기",
+        "description": "올빼미는 적의 간격 밖으로 날아서 벗어날 때 기회 공격을 유발하지 않습니다."
+      },
+      "keen_hearing_and_sight": {
+        "name": "예리한 청각과 시각",
+        "description": "올빼미는 청각이나 시각에 의존하는 지혜(지각) 판정에 이점을 얻습니다."
+      }
+    }
+  },
+  "Panther": {
+    "name": "표범",
+    "actions": {
+      "bite": {
+        "name": "물기",
+        "description": "근접 무기 공격: 명중 +4, 간격 {{distance:5ft}}, 대상 하나. 명중 시: 5 (1d6 + 2) 관통 피해."
+      },
+      "claw": {
+        "name": "발톱",
+        "description": "근접 무기 공격: 명중 +4, 간격 {{distance:5ft}}, 대상 하나. 명중 시: 4 (1d4 + 2) 참격 피해."
+      }
+    },
+    "traits": {
+      "keen_smell": {
+        "name": "예리한 후각",
+        "description": "표범은 후각에 의존하는 지혜(지각) 판정에 이점을 얻습니다."
+      },
+      "pounce": {
+        "name": "덮치기",
+        "description": "표범이 생물을 향해 일직선으로 최소 {{distance:20ft|obj}} 이동한 뒤 같은 턴에 발톱 공격으로 그 생물을 맞히면, 그 대상은 DC 12 근력 내성 굴림에 성공하지 못하면 넘어집니다. 대상이 넘어져 있다면 표범은 보너스 행동으로 그 대상에게 물기 공격을 한 번 할 수 있습니다."
+      }
+    }
+  },
+  "Poisonous Snake": {
+    "name": "독사",
+    "actions": {
+      "bite": {
+        "name": "물기",
+        "description": "근접 무기 공격: 명중 +5, 간격 {{distance:5ft}}, 대상 하나. 명중 시: 1 관통 피해를 주고, 대상은 DC 10 건강 내성 굴림을 해야 합니다. 실패하면 5 (2d4) 독 피해를, 성공하면 그 절반의 피해를 받습니다."
+      }
+    }
+  },
+  "Pony": {
+    "name": "조랑말",
+    "actions": {
+      "hooves": {
+        "name": "발굽",
+        "description": "근접 무기 공격: 명중 +4, 간격 {{distance:5ft}}, 대상 하나. 명중 시: 7 (2d4 + 2) 타격 피해."
+      }
+    }
+  },
+  "Quipper": {
+    "name": "퀴퍼",
+    "actions": {
+      "bite": {
+        "name": "물기",
+        "description": "근접 무기 공격: 명중 +5, 간격 {{distance:5ft}}, 대상 하나. 명중 시: 1 관통 피해."
+      }
+    },
+    "traits": {
+      "blood_frenzy": {
+        "name": "피의 광란",
+        "description": "퀴퍼는 히트 포인트가 최대치가 아닌 생물을 상대로 한 근접 명중 굴림에 이점을 얻습니다."
+      },
+      "water_breathing": {
+        "name": "수중 호흡",
+        "description": "퀴퍼는 물속에서만 호흡할 수 있습니다."
+      }
+    }
+  },
+  "Rat": {
+    "name": "쥐",
+    "actions": {
+      "bite": {
+        "name": "물기",
+        "description": "근접 무기 공격: 명중 +0, 간격 {{distance:5ft}}, 대상 하나. 명중 시: 1 관통 피해."
+      }
+    },
+    "traits": {
+      "keen_smell": {
+        "name": "예리한 후각",
+        "description": "쥐는 후각에 의존하는 지혜(지각) 판정에 이점을 얻습니다."
+      }
+    }
+  },
+  "Raven": {
+    "name": "까마귀",
+    "actions": {
+      "beak": {
+        "name": "부리",
+        "description": "근접 무기 공격: 명중 +4, 간격 {{distance:5ft}}, 대상 하나. 명중 시: 1 관통 피해."
+      }
+    },
+    "traits": {
+      "mimicry": {
+        "name": "흉내",
+        "description": "까마귀는 사람이 속삭이는 소리, 아기가 우는 소리, 동물이 찍찍거리는 소리처럼 들은 적 있는 단순한 소리를 흉내 낼 수 있습니다. 그 소리를 들은 생물은 DC 10 지혜(통찰) 판정에 성공하면 흉내임을 알아챌 수 있습니다."
+      }
+    }
+  },
+  "Reef Shark": {
+    "name": "암초상어",
+    "actions": {
+      "bite": {
+        "name": "물기",
+        "description": "근접 무기 공격: 명중 +4, 간격 {{distance:5ft}}, 대상 하나. 명중 시: 6 (1d8 + 2) 관통 피해."
+      }
+    },
+    "traits": {
+      "pack_tactics": {
+        "name": "무리 전술",
+        "description": "상어의 아군 중 최소 하나가 어떤 생물로부터 {{distance:5ft}} 이내에 있고 그 아군이 행동 불능 상태가 아니라면, 상어는 그 생물에 대한 명중 굴림에 이점을 얻습니다."
+      },
+      "water_breathing": {
+        "name": "수중 호흡",
+        "description": "상어는 물속에서만 호흡할 수 있습니다."
+      }
+    }
+  },
+  "Riding Horse": {
+    "name": "승용마",
+    "actions": {
+      "hooves": {
+        "name": "발굽",
+        "description": "근접 무기 공격: 명중 +5, 간격 {{distance:5ft}}, 대상 하나. 명중 시: 8 (2d4 + 3) 타격 피해."
+      }
+    }
+  },
+  "Scorpion": {
+    "name": "전갈",
+    "actions": {
+      "sting": {
+        "name": "침",
+        "description": "근접 무기 공격: 명중 +2, 간격 {{distance:5ft}}, 생물 하나. 명중 시: 1 관통 피해를 주고, 대상은 DC 9 건강 내성 굴림을 해야 합니다. 실패하면 4 (1d8) 독 피해를, 성공하면 그 절반의 피해를 받습니다."
+      }
+    }
+  },
+  "Sea Horse": {
+    "name": "해마",
+    "traits": {
+      "water_breathing": {
+        "name": "수중 호흡",
+        "description": "해마는 물속에서만 호흡할 수 있습니다."
+      }
+    }
+  },
+  "Spider": {
+    "name": "거미",
+    "actions": {
+      "bite": {
+        "name": "물기",
+        "description": "근접 무기 공격: 명중 +4, 간격 {{distance:5ft}}, 생물 하나. 명중 시: 1 관통 피해를 주고, 대상은 DC 9 건강 내성 굴림에 성공하지 못하면 2 (1d4) 독 피해를 받습니다."
+      }
+    },
+    "traits": {
+      "spider_climb": {
+        "name": "거미 등반",
+        "description": "거미는 능력치 판정 없이도 천장에 거꾸로 매달리는 것을 포함해 오르기 어려운 표면을 기어오를 수 있습니다."
+      },
+      "web_sense": {
+        "name": "거미줄 감지",
+        "description": "거미줄에 닿아 있는 동안 거미는 같은 거미줄에 닿아 있는 다른 모든 생물의 정확한 위치를 압니다."
+      },
+      "web_walker": {
+        "name": "거미줄 보행",
+        "description": "거미는 거미줄로 인한 이동 제한을 무시합니다."
+      }
+    }
+  },
+  "Stirge": {
+    "name": "스터지",
+    "actions": {
+      "blood_drain": {
+        "name": "피 빨기",
+        "description": "근접 무기 공격: 명중 +5, 간격 {{distance:5ft}}, 생물 하나. 명중 시: 5 (1d4 + 3) 관통 피해를 주고, 스터지가 대상에게 달라붙습니다. 달라붙어 있는 동안 스터지는 공격하지 않습니다. 대신 스터지의 매 턴 시작 시 대상은 피를 빨려 5 (1d4 + 3) 히트 포인트를 잃습니다."
+      }
+    }
+  },
+  "Swarm of Bats": {
+    "name": "박쥐 떼",
+    "actions": {
+      "bites": {
+        "name": "연속 물기",
+        "description": "근접 무기 공격: 명중 +4, 간격 {{distance:0ft}}, 떼의 공간에 있는 생물 하나. 명중 시: 5 (2d4) 관통 피해. 떼의 히트 포인트가 절반 이하라면 2 (1d4) 관통 피해."
+      }
+    },
+    "traits": {
+      "echolocation": {
+        "name": "반향정위",
+        "description": "떼는 청각 상실 상태인 동안 맹안시야를 사용할 수 없습니다."
+      },
+      "keen_hearing": {
+        "name": "예리한 청각",
+        "description": "떼는 청각에 의존하는 지혜(지각) 판정에 이점을 얻습니다."
+      },
+      "swarm": {
+        "name": "떼",
+        "description": "떼는 다른 생물의 공간을 차지할 수 있고 다른 생물도 떼의 공간을 차지할 수 있으며, 떼는 초소형 박쥐가 지나갈 수 있을 만큼 큰 틈이라면 어디든 통과할 수 있습니다. 떼는 히트 포인트를 회복하거나 임시 히트 포인트를 얻을 수 없습니다."
+      }
+    }
+  },
+  "Swarm of Insects": {
+    "name": "벌레 떼",
+    "actions": {
+      "bites": {
+        "name": "연속 물기",
+        "description": "근접 무기 공격: 명중 +3, 간격 {{distance:0ft}}, 떼의 공간에 있는 대상 하나. 명중 시: 10 (4d4) 관통 피해. 떼의 히트 포인트가 절반 이하라면 5 (2d4) 관통 피해."
+      }
+    },
+    "traits": {
+      "swarm": {
+        "name": "떼",
+        "description": "떼는 다른 생물의 공간을 차지할 수 있고 다른 생물도 떼의 공간을 차지할 수 있으며, 떼는 초소형 벌레가 지나갈 수 있을 만큼 큰 틈이라면 어디든 통과할 수 있습니다. 떼는 히트 포인트를 회복하거나 임시 히트 포인트를 얻을 수 없습니다."
+      }
+    }
+  },
+  "Swarm of Quippers": {
+    "name": "퀴퍼 떼",
+    "actions": {
+      "bites": {
+        "name": "연속 물기",
+        "description": "근접 무기 공격: 명중 +5, 간격 {{distance:0ft}}, 떼의 공간에 있는 생물 하나. 명중 시: 14 (4d6) 관통 피해. 떼의 히트 포인트가 절반 이하라면 7 (2d6) 관통 피해."
+      }
+    },
+    "traits": {
+      "blood_frenzy": {
+        "name": "피의 광란",
+        "description": "떼는 히트 포인트가 최대치가 아닌 생물을 상대로 한 근접 명중 굴림에 이점을 얻습니다."
+      },
+      "swarm": {
+        "name": "떼",
+        "description": "떼는 다른 생물의 공간을 차지할 수 있고 다른 생물도 떼의 공간을 차지할 수 있으며, 떼는 초소형 퀴퍼가 지나갈 수 있을 만큼 큰 틈이라면 어디든 통과할 수 있습니다. 떼는 히트 포인트를 회복하거나 임시 히트 포인트를 얻을 수 없습니다."
+      },
+      "water_breathing": {
+        "name": "수중 호흡",
+        "description": "떼는 물속에서만 호흡할 수 있습니다."
+      }
+    }
+  },
+  "Swarm of Rats": {
+    "name": "쥐 떼",
+    "actions": {
+      "bites": {
+        "name": "연속 물기",
+        "description": "근접 무기 공격: 명중 +2, 간격 {{distance:0ft}}, 떼의 공간에 있는 대상 하나. 명중 시: 7 (2d6) 관통 피해. 떼의 히트 포인트가 절반 이하라면 3 (1d6) 관통 피해."
+      }
+    },
+    "traits": {
+      "keen_smell": {
+        "name": "예리한 후각",
+        "description": "떼는 후각에 의존하는 지혜(지각) 판정에 이점을 얻습니다."
+      },
+      "swarm": {
+        "name": "떼",
+        "description": "떼는 다른 생물의 공간을 차지할 수 있고 다른 생물도 떼의 공간을 차지할 수 있으며, 떼는 초소형 쥐가 지나갈 수 있을 만큼 큰 틈이라면 어디든 통과할 수 있습니다. 떼는 히트 포인트를 회복하거나 임시 히트 포인트를 얻을 수 없습니다."
+      }
+    }
+  },
+  "Swarm of Ravens": {
+    "name": "까마귀 떼",
+    "actions": {
+      "beaks": {
+        "name": "쪼기",
+        "description": "근접 무기 공격: 명중 +4, 간격 {{distance:5ft}}, 떼의 공간에 있는 대상 하나. 명중 시: 7 (2d6) 관통 피해. 떼의 히트 포인트가 절반 이하라면 3 (1d6) 관통 피해."
+      }
+    },
+    "traits": {
+      "swarm": {
+        "name": "떼",
+        "description": "떼는 다른 생물의 공간을 차지할 수 있고 다른 생물도 떼의 공간을 차지할 수 있으며, 떼는 초소형 까마귀가 지나갈 수 있을 만큼 큰 틈이라면 어디든 통과할 수 있습니다. 떼는 히트 포인트를 회복하거나 임시 히트 포인트를 얻을 수 없습니다."
+      }
+    }
+  },
+  "Tiger": {
+    "name": "호랑이",
+    "actions": {
+      "bite": {
+        "name": "물기",
+        "description": "근접 무기 공격: 명중 +5, 간격 {{distance:5ft}}, 대상 하나. 명중 시: 8 (1d10 + 3) 관통 피해."
+      },
+      "claw": {
+        "name": "발톱",
+        "description": "근접 무기 공격: 명중 +5, 간격 {{distance:5ft}}, 대상 하나. 명중 시: 7 (1d8 + 3) 참격 피해."
+      }
+    },
+    "traits": {
+      "keen_smell": {
+        "name": "예리한 후각",
+        "description": "호랑이는 후각에 의존하는 지혜(지각) 판정에 이점을 얻습니다."
+      },
+      "pounce": {
+        "name": "덮치기",
+        "description": "호랑이가 생물을 향해 일직선으로 최소 {{distance:20ft|obj}} 이동한 뒤 같은 턴에 발톱 공격으로 그 생물을 맞히면, 그 대상은 DC 13 근력 내성 굴림에 성공하지 못하면 넘어집니다. 대상이 넘어져 있다면 호랑이는 보너스 행동으로 그 대상에게 물기 공격을 한 번 할 수 있습니다."
+      }
+    }
+  },
+  "Vulture": {
+    "name": "대머리독수리",
+    "actions": {
+      "beak": {
+        "name": "부리",
+        "description": "근접 무기 공격: 명중 +2, 간격 {{distance:5ft}}, 대상 하나. 명중 시: 2 (1d4) 관통 피해."
+      }
+    },
+    "traits": {
+      "keen_sight_and_smell": {
+        "name": "예리한 시각과 후각",
+        "description": "대머리독수리는 시각이나 후각에 의존하는 지혜(지각) 판정에 이점을 얻습니다."
+      },
+      "pack_tactics": {
+        "name": "무리 전술",
+        "description": "대머리독수리의 아군 중 최소 하나가 어떤 생물로부터 {{distance:5ft}} 이내에 있고 그 아군이 행동 불능 상태가 아니라면, 대머리독수리는 그 생물에 대한 명중 굴림에 이점을 얻습니다."
+      }
+    }
+  },
+  "Warhorse": {
+    "name": "군마",
+    "actions": {
+      "hooves": {
+        "name": "발굽",
+        "description": "근접 무기 공격: 명중 +6, 간격 {{distance:5ft}}, 대상 하나. 명중 시: 11 (2d6 + 4) 타격 피해."
+      }
+    },
+    "traits": {
+      "trampling_charge": {
+        "name": "짓밟는 돌격",
+        "description": "말이 생물을 향해 일직선으로 최소 {{distance:20ft|obj}} 이동한 뒤 같은 턴에 발굽 공격으로 그 생물을 맞히면, 그 대상은 DC 14 근력 내성 굴림에 성공하지 못하면 넘어집니다. 대상이 넘어져 있다면 말은 보너스 행동으로 그 대상에게 발굽 공격을 한 번 더 할 수 있습니다."
+      }
+    }
+  },
+  "Weasel": {
+    "name": "족제비",
+    "actions": {
+      "bite": {
+        "name": "물기",
+        "description": "근접 무기 공격: 명중 +5, 간격 {{distance:5ft}}, 대상 하나. 명중 시: 1 관통 피해."
+      }
+    },
+    "traits": {
+      "keen_hearing_and_smell": {
+        "name": "예리한 청각과 후각",
+        "description": "족제비는 청각이나 후각에 의존하는 지혜(지각) 판정에 이점을 얻습니다."
+      }
+    }
+  },
+  "Wolf": {
+    "name": "늑대",
+    "actions": {
+      "bite": {
+        "name": "물기",
+        "description": "근접 무기 공격: 명중 +4, 간격 {{distance:5ft}}, 대상 하나. 명중 시: 7 (2d4 + 2) 관통 피해. 대상이 생물이라면 DC 11 근력 내성 굴림에 성공하지 못하면 넘어집니다."
+      }
+    },
+    "traits": {
+      "keen_hearing_and_smell": {
+        "name": "예리한 청각과 후각",
+        "description": "늑대는 청각이나 후각에 의존하는 지혜(지각) 판정에 이점을 얻습니다."
+      },
+      "pack_tactics": {
+        "name": "무리 전술",
+        "description": "늑대의 아군 중 최소 하나가 어떤 생물로부터 {{distance:5ft}} 이내에 있고 그 아군이 행동 불능 상태가 아니라면, 늑대는 그 생물에 대한 명중 굴림에 이점을 얻습니다."
+      }
+    }
+  },
+  "Air Elemental": {
+    "name": "공기 정령",
+    "traits": {
+      "air_form": {
+        "name": "공기의 형체",
+        "description": "정령은 적대적인 크리처의 공간에 들어가 머무를 수 있습니다. 몸을 비집고 들어가지 않아도 폭 {{distance:1in}}의 틈을 통과할 수 있습니다."
+      },
+      "nonmagical_resistance": {
+        "name": "비마법 피해 저항",
+        "description": "정령은 비마법 공격에 의한 타격, 관통, 참격 피해에 저항을 가집니다."
+      }
+    },
+    "actions": {
+      "multiattack": {
+        "name": "다중 공격",
+        "description": "정령은 후려치기 공격을 두 번 합니다."
+      },
+      "slam": {
+        "name": "후려치기",
+        "description": "근접 무기 공격: 명중 +8, 사정거리 {{distance:5ft|short}}, 대상 하나. 명중: 타격 피해 14 (2d8 + 5)."
+      },
+      "whirlwind": {
+        "name": "회오리바람",
+        "description": "정령의 공간에 있는 각 크리처는 DC 13 근력 내성 굴림을 합니다. 실패하면 타격 피해 15(3d8 + 2)를 받고 무작위 방향으로 최대 {{distance:20ft}} 던져지며 넘어집니다. 벽이나 바닥 같은 물체에 부딪히면 던져진 거리 {{distance:10ft}}마다 타격 피해 3(1d6)를 받습니다. 다른 크리처에 부딪히면 그 크리처도 DC 13 민첩 내성 굴림에 성공하지 않는 한 같은 피해를 받고 넘어집니다. 최초 내성 굴림에 성공하면 타격 피해의 절반만 받고 던져지거나 넘어지지 않습니다."
+      }
+    }
+  },
+  "Earth Elemental": {
+    "name": "대지 정령",
+    "traits": {
+      "earth_glide": {
+        "name": "대지 활주",
+        "description": "정령은 비마법적이며 가공되지 않은 흙과 돌을 파고들어 이동할 수 있습니다. 이때 통과한 물질을 흐트러뜨리지 않습니다."
+      },
+      "siege_monster": {
+        "name": "공성 괴물",
+        "description": "정령은 물체와 구조물에 두 배의 피해를 줍니다."
+      },
+      "nonmagical_resistance": {
+        "name": "비마법 피해 저항",
+        "description": "정령은 비마법 공격에 의한 타격, 관통, 참격 피해에 저항을 가집니다."
+      }
+    },
+    "actions": {
+      "multiattack": {
+        "name": "다중 공격",
+        "description": "정령은 후려치기 공격을 두 번 합니다."
+      },
+      "slam": {
+        "name": "후려치기",
+        "description": "근접 무기 공격: 명중 +8, 사정거리 {{distance:10ft|short}}, 대상 하나. 명중: 타격 피해 14 (2d8 + 5)."
+      }
+    }
+  },
+  "Elephant": {
+    "name": "코끼리",
+    "traits": {
+      "trampling_charge": {
+        "name": "짓밟는 돌진",
+        "description": "크리처가 대상을 향해 최소 {{distance:20ft}} 똑바로 이동한 뒤 같은 턴에 엄니 공격을 적중시키면, 대상은 DC 12 근력 내성 굴림에 성공하지 않는 한 넘어집니다. 대상이 넘어져 있으면 크리처는 추가 행동으로 그 대상에게 짓밟기 공격을 한 번 할 수 있습니다."
+      }
+    },
+    "actions": {
+      "gore": {
+        "name": "들이받기",
+        "description": "근접 무기 공격: 명중 +8, 사정거리 {{distance:5ft|short}}, 대상 하나. 명중: 관통 피해 19 (3d8 + 6)."
+      },
+      "stomp": {
+        "name": "짓밟기",
+        "description": "근접 무기 공격: 명중 +8, 사정거리 {{distance:5ft|short}}, 넘어진 크리처 하나. 명중: 타격 피해 22 (3d10 + 6)."
+      }
+    }
+  },
+  "Fire Elemental": {
+    "name": "불 정령",
+    "traits": {
+      "fire_form": {
+        "name": "불의 형체",
+        "description": "정령은 몸을 비집고 들어가지 않아도 폭 {{distance:1in}}의 틈을 통과할 수 있습니다. 정령을 만지거나 {{distance:5ft}} 이내에서 근접 공격을 적중시킨 크리처는 화염 피해 5(1d10)를 받습니다. 정령은 적대적인 크리처의 공간에 들어가 머무를 수 있습니다. 한 턴에 처음으로 다른 크리처의 공간에 들어가면 그 크리처는 화염 피해 5(1d10)를 받고 불이 붙습니다. 누군가 행동을 사용하여 불을 끌 때까지, 불붙은 크리처는 자기 턴이 시작될 때마다 화염 피해 5(1d10)를 받습니다."
+      },
+      "illumination": {
+        "name": "발광",
+        "description": "정령은 반경 {{distance:30ft|adj}}에 밝은 빛을, 그 바깥 {{distance:30ft}}에 희미한 빛을 비춥니다."
+      },
+      "water_susceptibility": {
+        "name": "물에 대한 취약성",
+        "description": "정령은 물속에서 {{distance:5ft}} 이동할 때마다, 또는 물 1갤런을 뒤집어쓸 때마다 냉기 피해 1을 받습니다."
+      },
+      "nonmagical_resistance": {
+        "name": "비마법 피해 저항",
+        "description": "정령은 비마법 공격에 의한 타격, 관통, 참격 피해에 저항을 가집니다."
+      }
+    },
+    "actions": {
+      "multiattack": {
+        "name": "다중 공격",
+        "description": "정령은 접촉 공격을 두 번 합니다."
+      },
+      "touch": {
+        "name": "접촉",
+        "description": "근접 무기 공격: 명중 +6, 사정거리 {{distance:5ft|short}}, 대상 하나. 명중: 화염 피해 10 (2d6 + 3). 대상이 크리처나 가연성 물체라면 불이 붙습니다. 크리처가 행동을 사용하여 불을 끌 때까지, 대상은 자기 턴이 시작될 때마다 화염 피해 5(1d10)를 받습니다."
+      }
+    }
+  },
+  "Giant Boar": {
+    "name": "거대 멧돼지",
+    "traits": {
+      "charge": {
+        "name": "돌진",
+        "description": "크리처가 대상을 향해 최소 {{distance:20ft}} 똑바로 이동한 뒤 같은 턴에 엄니 공격을 적중시키면, 대상은 추가로 참격 피해 7 (2d6)를 받습니다. 대상이 크리처라면 DC 13 근력 내성 굴림에 성공하지 않는 한 넘어집니다."
+      },
+      "relentless": {
+        "name": "끈질김",
+        "description": "피해 10 이하를 받아 멧돼지의 히트 포인트가 0이 된다면, 대신 히트 포인트가 1이 됩니다."
+      }
+    },
+    "actions": {
+      "tusk": {
+        "name": "엄니",
+        "description": "근접 무기 공격: 명중 +5, 사정거리 {{distance:5ft|short}}, 대상 하나. 명중: 참격 피해 10 (2d6 + 3)."
+      }
+    }
+  },
+  "Giant Constrictor Snake": {
+    "name": "거대 조임뱀",
+    "actions": {
+      "bite": {
+        "name": "물기",
+        "description": "근접 무기 공격: 명중 +6, 사정거리 {{distance:10ft|short}}, 크리처 하나. 명중: 관통 피해 11 (2d6 + 4)."
+      },
+      "constrict": {
+        "name": "휘감기",
+        "description": "근접 무기 공격: 명중 +6, 사정거리 {{distance:5ft|short}}, 크리처 하나. 명중: 타격 피해 13 (2d8 + 4). 또한 대상은 붙잡힙니다(탈출 DC 16). 붙잡힌 동안 대상은 구속 상태이며, 뱀은 다른 대상을 휘감을 수 없습니다."
+      }
+    }
+  },
+  "Giant Crocodile": {
+    "name": "거대 악어",
+    "traits": {
+      "hold_breath": {
+        "name": "숨 참기",
+        "description": "크리처는 30분 동안 숨을 참을 수 있습니다."
+      }
+    },
+    "actions": {
+      "multiattack": {
+        "name": "다중 공격",
+        "description": "악어는 물기 한 번과 꼬리 한 번, 총 두 번 공격합니다."
+      },
+      "bite": {
+        "name": "물기",
+        "description": "근접 무기 공격: 명중 +8, 사정거리 {{distance:5ft|short}}, 대상 하나. 명중: 관통 피해 21 (3d10 + 5). 또한 대상은 붙잡힙니다(탈출 DC 16). 붙잡힌 동안 대상은 구속 상태이며, 악어는 다른 대상을 물 수 없습니다."
+      },
+      "tail": {
+        "name": "꼬리",
+        "description": "근접 무기 공격: 명중 +8, 사정거리 {{distance:10ft|short}}, 악어에게 붙잡혀 있지 않은 대상 하나. 명중: 타격 피해 14 (2d8 + 5). 대상이 크리처라면 DC 16 근력 내성 굴림에 성공하지 않는 한 넘어집니다."
+      }
+    }
+  },
+  "Giant Elk": {
+    "name": "거대 엘크",
+    "traits": {
+      "charge": {
+        "name": "돌진",
+        "description": "크리처가 대상을 향해 최소 {{distance:20ft}} 똑바로 이동한 뒤 같은 턴에 들이받기 공격을 적중시키면, 대상은 추가로 피해 7 (2d6)를 받습니다. 대상이 크리처라면 DC 14 근력 내성 굴림에 성공하지 않는 한 넘어집니다."
+      }
+    },
+    "actions": {
+      "ram": {
+        "name": "들이받기",
+        "description": "근접 무기 공격: 명중 +6, 사정거리 {{distance:10ft|short}}, 대상 하나. 명중: 타격 피해 11 (2d6 + 4)."
+      },
+      "hooves": {
+        "name": "발굽",
+        "description": "근접 무기 공격: 명중 +6, 사정거리 {{distance:5ft|short}}, 넘어진 크리처 하나. 명중: 타격 피해 22 (4d8 + 4). 위엄 있는 거대 엘크는 매우 희귀하여 왕의 탄생 같은 중대한 사건을 예고한다고 여겨집니다. 신들이 물질계를 방문할 때 이 모습을 취한다는 전설이 있어, 많은 문화권에서는 거대 엘크를 사냥하면 신의 분노를 산다고 믿습니다."
+      }
+    }
+  },
+  "Giant Scorpion": {
+    "name": "거대 전갈",
+    "actions": {
+      "multiattack": {
+        "name": "다중 공격",
+        "description": "전갈은 집게로 두 번, 독침으로 한 번, 총 세 번 공격합니다."
+      },
+      "claw": {
+        "name": "집게",
+        "description": "근접 무기 공격: 명중 +4, 사정거리 {{distance:5ft|short}}, 대상 하나. 명중: 타격 피해 6 (1d8 + 2). 또한 대상은 붙잡힙니다(탈출 DC 12). 전갈은 집게가 두 개 있으며, 각 집게로 대상 하나씩만 붙잡을 수 있습니다."
+      },
+      "sting": {
+        "name": "독침",
+        "description": "근접 무기 공격: 명중 +4, 사정거리 {{distance:5ft|short}}, 크리처 하나. 명중: 관통 피해 7 (1d10 + 2). 또한 대상은 DC 12 건강 내성 굴림을 하여, 실패하면 독 피해 22(4d10)를, 성공하면 절반의 피해를 받습니다."
+      }
+    }
+  },
+  "Giant Shark": {
+    "name": "거대 상어",
+    "traits": {
+      "blood_frenzy": {
+        "name": "피의 광란",
+        "description": "상어는 히트 포인트가 최대치보다 낮은 크리처를 대상으로 하는 근접 공격 굴림에 이점을 받습니다."
+      },
+      "water_breathing": {
+        "name": "수중 호흡",
+        "description": "상어는 물속에서만 호흡할 수 있습니다."
+      }
+    },
+    "actions": {
+      "bite": {
+        "name": "물기",
+        "description": "근접 무기 공격: 명중 +9, 사정거리 {{distance:5ft|short}}, 대상 하나. 명중: 관통 피해 22 (3d10 + 6). 거대 상어는 길이가 {{distance:30ft}}에 이르며 보통 깊은 바다에 삽니다. 전혀 두려움을 모르고 고래나 배를 포함하여 앞을 가로지르는 것은 무엇이든 공격합니다."
+      }
+    }
+  },
+  "Hunter Shark": {
+    "name": "사냥 상어",
+    "traits": {
+      "blood_frenzy": {
+        "name": "피의 광란",
+        "description": "상어는 히트 포인트가 최대치보다 낮은 크리처를 대상으로 하는 근접 공격 굴림에 이점을 받습니다."
+      },
+      "water_breathing": {
+        "name": "수중 호흡",
+        "description": "상어는 물속에서만 호흡할 수 있습니다."
+      }
+    },
+    "actions": {
+      "bite": {
+        "name": "물기",
+        "description": "근접 무기 공격: 명중 +6, 사정거리 {{distance:5ft|short}}, 대상 하나. 명중: 관통 피해 13 (2d8 + 4). 사냥 상어는 암초 상어보다 크고 사납지만 거대 상어보다 작으며 깊은 물에 삽니다. 대개 혼자 사냥하지만 여러 마리가 같은 곳에서 먹이를 먹기도 합니다. 성체의 길이는 {{distance:15ft|num}}~{{distance:20ft}}입니다."
+      }
+    }
+  },
+  "Imp": {
+    "name": "임프",
+    "traits": {
+      "shapechanger": {
+        "name": "변신 생물",
+        "description": "임프는 행동을 사용하여 쥐(이동속도 {{distance:20ft|short}}), 큰까마귀({{distance:20ft|short}}, 비행 {{distance:60ft|short}}), 거미({{distance:20ft|short}}, 등반 {{distance:20ft|short}})와 닮은 야수 형태로 변하거나 본래 모습으로 돌아올 수 있습니다. 명시된 이동속도 외의 능력치는 같습니다. 착용하거나 운반하는 장비는 변하지 않습니다. 죽으면 본래 모습으로 돌아옵니다."
+      },
+      "devil_s_sight": {
+        "name": "악마의 시야",
+        "description": "마법적 어둠은 임프의 암시야를 방해하지 않습니다."
+      },
+      "magic_resistance": {
+        "name": "마법 저항",
+        "description": "크리처는 주문과 기타 마법 효과에 대한 내성 굴림에 이점을 받습니다."
+      },
+      "conditional_damage_resistance": {
+        "name": "조건부 피해 저항",
+        "description": "임프는 은을 사용한 공격을 제외한 비마법 공격에 의한 타격, 관통, 참격 피해에 저항을 가집니다."
+      }
+    },
+    "actions": {
+      "sting_bite_in_beast_form": {
+        "name": "독침 (야수 형태에서는 물기)",
+        "description": "근접 무기 공격: 명중 +5, 사정거리 {{distance:5ft|short}}, 대상 하나. 명중: 관통 피해 5(1d4 + 3). 대상은 DC 11 건강 내성 굴림을 하여, 실패하면 독 피해 10(3d6)를, 성공하면 절반의 피해를 받습니다."
+      },
+      "invisibility": {
+        "name": "투명화",
+        "description": "임프는 마법으로 투명해집니다. 공격하거나 주문에 집중할 때와 같은 방식으로 집중이 끝나면 투명화가 끝납니다. 착용하거나 운반하는 장비도 함께 투명해집니다."
+      }
+    }
+  },
+  "Killer Whale": {
+    "name": "범고래",
+    "traits": {
+      "echolocation": {
+        "name": "반향 정위",
+        "description": "범고래는 청각상실 상태일 때 맹시를 사용할 수 없습니다."
+      },
+      "hold_breath": {
+        "name": "숨 참기",
+        "description": "크리처는 30분 동안 숨을 참을 수 있습니다."
+      },
+      "keen_hearing": {
+        "name": "예민한 청각",
+        "description": "크리처는 청각에 의존하는 지혜(지각) 판정에 이점을 받습니다."
+      }
+    },
+    "actions": {
+      "bite": {
+        "name": "물기",
+        "description": "근접 무기 공격: 명중 +6, 사정거리 {{distance:5ft|short}}, 대상 하나. 명중: 관통 피해 21 (5d6 + 4)."
+      }
+    }
+  },
+  "Mammoth": {
+    "name": "매머드",
+    "traits": {
+      "trampling_charge": {
+        "name": "짓밟는 돌진",
+        "description": "크리처가 대상을 향해 최소 {{distance:20ft}} 똑바로 이동한 뒤 같은 턴에 엄니 공격을 적중시키면, 대상은 DC 18 근력 내성 굴림에 성공하지 않는 한 넘어집니다. 대상이 넘어져 있으면 크리처는 추가 행동으로 그 대상에게 짓밟기 공격을 한 번 할 수 있습니다."
+      }
+    },
+    "actions": {
+      "gore": {
+        "name": "엄니로 들이받기",
+        "description": "근접 무기 공격: 명중 +10, 사정거리 {{distance:10ft|short}}, 대상 하나. 명중: 관통 피해 25 (4d8 + 7)."
+      },
+      "stomp": {
+        "name": "짓밟기",
+        "description": "근접 무기 공격: 명중 +10, 사정거리 {{distance:5ft|short}}, 넘어진 크리처 하나. 명중: 타격 피해 29 (4d10 + 7). 매머드는 두꺼운 털과 긴 엄니를 가진 코끼리와 비슷한 동물입니다. 일반 코끼리보다 튼튼하고 사나우며 아한대부터 아열대까지 다양한 기후에 삽니다."
+      }
+    }
+  },
+  "Plesiosaurus": {
+    "name": "플레시오사우루스",
+    "traits": {
+      "hold_breath": {
+        "name": "숨 참기",
+        "description": "크리처는 1시간 동안 숨을 참을 수 있습니다."
+      }
+    },
+    "actions": {
+      "bite": {
+        "name": "물기",
+        "description": "근접 무기 공격: 명중 +6, 사정거리 {{distance:10ft|short}}, 대상 하나. 명중: 관통 피해 14 (3d6 + 4)."
+      }
+    }
+  },
+  "Polar Bear": {
+    "name": "북극곰",
+    "traits": {
+      "keen_smell": {
+        "name": "예민한 후각",
+        "description": "크리처는 후각에 의존하는 지혜(지각) 판정에 이점을 받습니다."
+      }
+    },
+    "actions": {
+      "multiattack": {
+        "name": "다중 공격",
+        "description": "곰은 물기 한 번과 발톱 한 번, 총 두 번 공격합니다."
+      },
+      "bite": {
+        "name": "물기",
+        "description": "근접 무기 공격: 명중 +7, 사정거리 {{distance:5ft|short}}, 대상 하나. 명중: 관통 피해 9 (1d8 + 5)."
+      },
+      "claws": {
+        "name": "발톱",
+        "description": "근접 무기 공격: 명중 +7, 사정거리 {{distance:5ft|short}}, 대상 하나. 명중: 참격 피해 12 (2d6 + 5)."
+      }
+    }
+  },
+  "Pseudodragon": {
+    "name": "슈도드래곤",
+    "traits": {
+      "keen_senses": {
+        "name": "예민한 감각",
+        "description": "슈도드래곤은 시각, 청각, 후각에 의존하는 지혜(지각) 판정에 이점을 받습니다."
+      },
+      "magic_resistance": {
+        "name": "마법 저항",
+        "description": "크리처는 주문과 기타 마법 효과에 대한 내성 굴림에 이점을 받습니다."
+      },
+      "limited_telepathy": {
+        "name": "제한적 텔레파시",
+        "description": "슈도드래곤은 {{distance:100ft}} 이내에서 언어 하나 이상을 이해하는 크리처에게 간단한 생각, 감정, 이미지를 마법적 텔레파시로 전할 수 있습니다."
+      }
+    },
+    "actions": {
+      "bite": {
+        "name": "물기",
+        "description": "근접 무기 공격: 명중 +4, 사정거리 {{distance:5ft|short}}, 대상 하나. 명중: 관통 피해 4 (1d4 + 2)."
+      },
+      "sting": {
+        "name": "독침",
+        "description": "근접 무기 공격: 명중 +4, 사정거리 {{distance:5ft|short}}, 크리처 하나. 명중: 관통 피해 4(1d4 + 2). 대상은 DC 11 건강 내성 굴림에 성공하지 않는 한 1시간 동안 중독됩니다. 내성 굴림이 DC보다 5 이상 낮으면 같은 시간 동안 의식불명 상태도 됩니다. 피해를 받거나 다른 크리처가 행동을 사용하여 흔들어 깨우면 의식불명 상태가 끝납니다."
+      }
+    }
+  },
+  "Quasit": {
+    "name": "콰짓",
+    "traits": {
+      "shapechanger": {
+        "name": "변신 생물",
+        "description": "콰짓은 행동을 사용하여 박쥐(이동속도 {{distance:10ft|short}}, 비행 {{distance:40ft|short}}), 지네({{distance:40ft|short}}, 등반 {{distance:40ft|short}}), 두꺼비({{distance:40ft|short}}, 수영 {{distance:40ft|short}})와 닮은 야수 형태로 변하거나 본래 모습으로 돌아올 수 있습니다. 명시된 이동속도 외의 능력치는 같습니다. 착용하거나 운반하는 장비는 변하지 않습니다. 죽으면 본래 모습으로 돌아옵니다."
+      },
+      "magic_resistance": {
+        "name": "마법 저항",
+        "description": "크리처는 주문과 기타 마법 효과에 대한 내성 굴림에 이점을 받습니다."
+      },
+      "nonmagical_damage_resistance": {
+        "name": "비마법 피해 저항",
+        "description": "콰짓은 비마법 공격에 의한 타격, 관통, 참격 피해에 저항을 가집니다."
+      }
+    },
+    "actions": {
+      "claws_bite_in_beast_form": {
+        "name": "발톱 (야수 형태에서는 물기)",
+        "description": "근접 무기 공격: 명중 +4, 사정거리 {{distance:5ft|short}}, 대상 하나. 명중: 관통 피해 5(1d4 + 3). 대상은 DC 10 건강 내성 굴림에 성공하지 않는 한 독 피해 5(2d4)를 받고 1분 동안 중독됩니다. 대상은 자기 턴이 끝날 때마다 내성 굴림을 반복하여 성공하면 자신에게 걸린 효과를 끝낼 수 있습니다."
+      },
+      "scare": {
+        "name": "겁주기",
+        "description": "콰짓이 선택한 {{distance:20ft}} 이내의 크리처 하나는 DC 10 지혜 내성 굴림에 성공하지 않는 한 1분 동안 공포 상태가 됩니다. 대상은 자기 턴이 끝날 때마다 내성 굴림을 반복할 수 있으며, 콰짓이 시선이 닿는 곳에 있으면 이 굴림에 불리점을 받습니다. 성공하면 자신에게 걸린 효과가 끝납니다."
+      },
+      "invisibility": {
+        "name": "투명화",
+        "description": "콰짓은 마법으로 투명해집니다. 공격하거나 겁주기를 사용하거나 주문에 집중할 때와 같은 방식으로 집중이 끝나면 투명화가 끝납니다. 착용하거나 운반하는 장비도 함께 투명해집니다."
+      }
+    }
+  },
+  "Rhinoceros": {
+    "name": "코뿔소",
+    "traits": {
+      "charge": {
+        "name": "돌진",
+        "description": "크리처가 대상을 향해 최소 {{distance:20ft}} 똑바로 이동한 뒤 같은 턴에 뿔 공격을 적중시키면, 대상은 추가로 타격 피해 9 (2d8)를 받습니다. 대상이 크리처라면 DC 15 근력 내성 굴림에 성공하지 않는 한 넘어집니다."
+      }
+    },
+    "actions": {
+      "gore": {
+        "name": "들이받기",
+        "description": "근접 무기 공격: 명중 +7, 사정거리 {{distance:5ft|short}}, 대상 하나. 명중: 타격 피해 14 (2d8 + 5)."
+      }
+    }
+  },
+  "Saber-Toothed Tiger": {
+    "name": "검치호",
+    "traits": {
+      "keen_smell": {
+        "name": "예민한 후각",
+        "description": "크리처는 후각에 의존하는 지혜(지각) 판정에 이점을 받습니다."
+      },
+      "pounce": {
+        "name": "덮치기",
+        "description": "크리처가 대상을 향해 최소 {{distance:20ft}} 똑바로 이동한 뒤 같은 턴에 발톱 공격을 적중시키면, 대상은 DC 14 근력 내성 굴림에 성공하지 않는 한 넘어집니다. 대상이 넘어져 있으면 크리처는 추가 행동으로 그 대상에게 물기 공격을 한 번 할 수 있습니다."
+      }
+    },
+    "actions": {
+      "bite": {
+        "name": "물기",
+        "description": "근접 무기 공격: 명중 +6, 사정거리 {{distance:5ft|short}}, 대상 하나. 명중: 관통 피해 10 (1d10 + 5)."
+      },
+      "claw": {
+        "name": "발톱",
+        "description": "근접 무기 공격: 명중 +6, 사정거리 {{distance:5ft|short}}, 대상 하나. 명중: 참격 피해 12 (2d6 + 5)."
+      }
+    }
+  },
+  "Sprite": {
+    "name": "스프라이트",
+    "actions": {
+      "longsword": {
+        "name": "장검",
+        "description": "근접 무기 공격: 명중 +2, 사정거리 {{distance:5ft|short}}, 대상 하나. 명중: 참격 피해 1."
+      },
+      "shortbow": {
+        "name": "단궁",
+        "description": "원거리 무기 공격: 명중 +6, 사거리 {{distance:40/160ft|short}}, 대상 하나. 명중: 관통 피해 1. 대상은 DC 10 건강 내성 굴림에 성공하지 않는 한 1분 동안 중독됩니다. 내성 굴림 결과가 5 이하라면 중독된 대상은 같은 시간 동안 의식불명 상태도 됩니다. 피해를 받거나 다른 크리처가 행동을 사용하여 흔들어 깨우면 의식불명 상태가 끝납니다."
+      },
+      "heart_sight": {
+        "name": "마음 꿰뚫기",
+        "description": "스프라이트는 크리처를 만져 현재 감정 상태를 마법적으로 알아냅니다. 대상이 DC 10 매력 내성 굴림에 실패하면 성향도 알아냅니다. 천상체, 악마류, 언데드는 이 내성 굴림에 자동으로 실패합니다."
+      },
+      "invisibility": {
+        "name": "투명화",
+        "description": "스프라이트는 마법으로 투명해집니다. 공격하거나 주문을 시전하거나 주문에 집중할 때와 같은 방식으로 집중이 끝나면 투명화가 끝납니다. 착용하거나 운반하는 장비도 함께 투명해집니다."
+      }
+    }
+  },
+  "Swarm of Poisonous Snakes": {
+    "name": "독사 무리",
+    "traits": {
+      "swarm": {
+        "name": "무리",
+        "description": "무리는 다른 크리처의 공간을 차지할 수 있고, 다른 크리처도 무리의 공간을 차지할 수 있습니다. 초소형 뱀이 통과할 수 있는 틈이라면 어디든 통과할 수 있습니다. 히트 포인트를 회복하거나 임시 히트 포인트를 얻을 수 없습니다."
+      }
+    },
+    "actions": {
+      "bites": {
+        "name": "물기",
+        "description": "근접 무기 공격: 명중 +6, 사정거리 {{distance:0ft|short}}, 무리의 공간에 있는 크리처 하나. 명중: 관통 피해 7 (2d6). 무리의 현재 히트 포인트가 최대치의 절반 이하라면 대신 관통 피해 3(1d6)를 줍니다. 대상은 DC 10 건강 내성 굴림을 하여, 실패하면 독 피해 14(4d6)를, 성공하면 절반의 피해를 받습니다."
+      }
+    }
+  },
+  "Triceratops": {
+    "name": "트리케라톱스",
+    "traits": {
+      "trampling_charge": {
+        "name": "짓밟는 돌진",
+        "description": "크리처가 대상을 향해 최소 {{distance:20ft}} 똑바로 이동한 뒤 같은 턴에 뿔 공격을 적중시키면, 대상은 DC 13 근력 내성 굴림에 성공하지 않는 한 넘어집니다. 대상이 넘어져 있으면 크리처는 추가 행동으로 그 대상에게 짓밟기 공격을 한 번 할 수 있습니다."
+      }
+    },
+    "actions": {
+      "gore": {
+        "name": "들이받기",
+        "description": "근접 무기 공격: 명중 +9, 사정거리 {{distance:5ft|short}}, 대상 하나. 명중: 관통 피해 24 (4d8 + 6)."
+      },
+      "stomp": {
+        "name": "짓밟기",
+        "description": "근접 무기 공격: 명중 +9, 사정거리 {{distance:5ft|short}}, 넘어진 크리처 하나. 명중: 타격 피해 22 (3d10 + 6)."
+      }
+    }
+  },
+  "Water Elemental": {
+    "name": "물 정령",
+    "traits": {
+      "water_form": {
+        "name": "물의 형체",
+        "description": "정령은 적대적인 크리처의 공간에 들어가 머무를 수 있습니다. 몸을 비집고 들어가지 않아도 폭 {{distance:1in}}의 틈을 통과할 수 있습니다."
+      },
+      "freeze": {
+        "name": "동결",
+        "description": "정령은 냉기 피해를 받으면 일부가 얼어붙어 자기 다음 턴이 끝날 때까지 이동속도가 {{distance:20ft}} 감소합니다."
+      },
+      "nonmagical_resistance": {
+        "name": "비마법 피해 저항",
+        "description": "정령은 비마법 공격에 의한 타격, 관통, 참격 피해에 저항을 가집니다."
+      }
+    },
+    "actions": {
+      "multiattack": {
+        "name": "다중 공격",
+        "description": "정령은 후려치기 공격을 두 번 합니다."
+      },
+      "slam": {
+        "name": "후려치기",
+        "description": "근접 무기 공격: 명중 +7, 사정거리 {{distance:5ft|short}}, 대상 하나. 명중: 타격 피해 13 (2d8 + 4)."
+      },
+      "whelm": {
+        "name": "집어삼키기",
+        "description": "정령의 공간에 있는 각 크리처는 DC 15 근력 내성 굴림을 합니다. 실패하면 타격 피해 13(2d8 + 4)를 받습니다. 크기가 대형 이하라면 정령에게 붙잡히기도 합니다(탈출 DC 14). 붙잡힌 동안 구속 상태가 되며 수중 호흡 능력이 없다면 숨을 쉴 수 없습니다. 내성 굴림에 성공하면 정령의 공간 밖으로 밀려납니다. 정령은 동시에 대형 크리처 하나 또는 중형 이하 크리처 최대 둘을 붙잡을 수 있습니다. 정령의 턴이 시작될 때마다 붙잡힌 각 대상은 타격 피해 13(2d8 + 4)를 받습니다. 정령으로부터 {{distance:5ft}} 이내의 크리처는 행동을 사용하고 DC 14 근력 판정에 성공하여 정령 안에 있는 크리처나 물체를 끌어낼 수 있습니다."
+      }
+    }
+  }
+}

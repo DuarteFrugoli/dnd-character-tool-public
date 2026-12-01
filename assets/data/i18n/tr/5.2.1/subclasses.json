@@ -1,0 +1,218 @@
+{
+  "Barbarian": {
+    "Path of the Berserker": {
+      "name": "Vahşi Savaşçının Yolu",
+      "description": "Öfkeni amansız bir saldırıya dönüştür. Gözü kara saldırılar Çılgınlık hasarı ekleyebilir; sonraki özellikler kararlılığını güçlendirir, karşılık vermeni ve düşmanları dehşete düşürmeni sağlar."
+    },
+    "Path of the Wild Heart": {
+      "name": "Vahşi Kalbin Yolu",
+      "description": "Öfke aracılığıyla hayvan ruhlarının gücünü yönlendir."
+    },
+    "Path of the World Tree": {
+      "name": "Dünya Ağacının Yolu",
+      "description": "Yoldaşlarını koru ve doğaüstü kökler boyunca ışınlan."
+    },
+    "Path of the Zealot": {
+      "name": "Bağnazın Yolu",
+      "description": "İlahi hasarı doğaüstü dayanıklılıkla birleştir."
+    }
+  },
+  "Bard": {
+    "College of Lore": {
+      "name": "Bilgi Koleji",
+      "description": "Birçok gelenekten bilgi topla. Ek beceriler kazan, Keskin Sözler ile düşmanları engelle ve Ozan listesinin dışındaki büyüleri keşfet."
+    },
+    "College of Dance": {
+      "name": "Dans Koleji",
+      "description": "Hareket ve silahsız dövüşle müttefiklerine ilham ver."
+    },
+    "College of Glamour": {
+      "name": "Cazibe Koleji",
+      "description": "Fey efsunlarını ilham veren gösterilere işle."
+    },
+    "College of Valor": {
+      "name": "Yiğitlik Koleji",
+      "description": "Silahları, zırhı ve büyü yapmayı birleştir."
+    }
+  },
+  "Cleric": {
+    "Life Domain": {
+      "name": "Yaşam Alanı",
+      "description": "Hayatı korumak ve iyileştirmek için ilahi gücü yönlendir. Alanın iyileştirme büyüleri sağlar, iyileştirmeyi güçlendirir ve tehlikedeki müttefiklerin hayatını korumaya yardımcı olur."
+    },
+    "Light Domain": {
+      "name": "Işık Alanı",
+      "description": "Müttefikleri savun ve düşmanları ilahi ışıkla yak."
+    },
+    "Trickery Domain": {
+      "name": "Hile Alanı",
+      "description": "Aldatma ve ilahi bir suret kullan."
+    },
+    "War Domain": {
+      "name": "Savaş Alanı",
+      "description": "İlahi kudreti savaş gücüne dönüştür."
+    }
+  },
+  "Druid": {
+    "Circle of the Land": {
+      "name": "Toprak Çemberi",
+      "description": "Seçtiğin bir coğrafyadan büyü gücü çek. Uzun Dinlenme sonrasında toprağını değiştirerek o çemberin büyülerini kazan; daha sonra doğaya dayalı koruma ve sığınak elde et."
+    },
+    "Circle of the Moon": {
+      "name": "Ay Çemberi",
+      "description": "Güçlü Hayvan dönüşümlerinde uzmanlaş."
+    },
+    "Circle of the Sea": {
+      "name": "Deniz Çemberi",
+      "description": "Fırtınalara ve çarpan dalgalara hükmet."
+    },
+    "Circle of the Stars": {
+      "name": "Yıldızlar Çemberi",
+      "description": "Takımyıldızları yorumla ve göksel biçimler al."
+    }
+  },
+  "Fighter": {
+    "Champion": {
+      "name": "Şampiyon",
+      "description": "Savaşta fiziksel mükemmelliğin peşinden git. Kritik vuruş aralığını genişlet; atletizmini, Dövüş Tarzı seçeneklerini ve dayanıklılığını geliştir."
+    },
+    "Battle Master": {
+      "name": "Savaş Ustası",
+      "description": "Taktik manevralarla savaşı kontrol et."
+    },
+    "Eldritch Knight": {
+      "name": "Arkan Şövalye",
+      "description": "Savaşçı saldırılarını Büyücü sihriyle birleştir."
+    },
+    "Psi Warrior": {
+      "name": "Psi Savaşçısı",
+      "description": "Psiyonik güçle savaş yeteneğini artır."
+    }
+  },
+  "Monk": {
+    "Warrior of the Open Hand": {
+      "name": "Açık El Savaşçısı",
+      "description": "Silahsız dövüşte ustalaş. Darbe Sağanağın düşmanları bozabilir; sonraki özellikler iyileşmeni, hareketliliğini ve isabetli vuruşlarını geliştirir."
+    },
+    "Warrior of Mercy": {
+      "name": "Merhamet Savaşçısı",
+      "description": "Dövüş sanatlarıyla iyileştir veya acı ver."
+    },
+    "Warrior of Shadow": {
+      "name": "Gölge Savaşçısı",
+      "description": "Karanlığı kontrol et ve gölgeler arasında ışınlan."
+    },
+    "Warrior of the Elements": {
+      "name": "Element Savaşçısı",
+      "description": "Silahsız dövüşüne element gücü kat."
+    }
+  },
+  "Paladin": {
+    "Oath of Devotion": {
+      "name": "Bağlılık Yemini",
+      "description": "Adaleti savun ve savunmasızları koru. Kutsal Güç Aktarma ile bir silahı güçlendir; yemin büyüleri ve koruyucu bir aura kazan."
+    },
+    "Oath of Glory": {
+      "name": "Şan Yemini",
+      "description": "Atletik ustalıkla kahramanca işlere ilham ver."
+    },
+    "Oath of the Ancients": {
+      "name": "Kadimlerin Yemini",
+      "description": "Kadim ilahi büyüyle yaşamı koru."
+    },
+    "Oath of Vengeance": {
+      "name": "İntikam Yemini",
+      "description": "Seçtiğin düşmanı takip et ve cezalandır."
+    }
+  },
+  "Ranger": {
+    "Hunter": {
+      "name": "Avcı",
+      "description": "İşaretlenmiş avları incele ve av teknikleri seç. Hedefin savunmasını öğren, saldırı ve savunmanı uyarla ve işaretli düşmanlara karşı saldırılarını geliştir."
+    },
+    "Beast Master": {
+      "name": "Hayvan Ustası",
+      "description": "Kadim bir Hayvan yoldaşla yan yana savaş."
+    },
+    "Fey Wanderer": {
+      "name": "Fey Gezgini",
+      "description": "Fey cazibesini psişik silah darbeleriyle birleştir."
+    },
+    "Gloom Stalker": {
+      "name": "Kasvet Avcısı",
+      "description": "Düşmanlara pusu kur ve bakışlarından kaç."
+    }
+  },
+  "Rogue": {
+    "Thief": {
+      "name": "Hırsız",
+      "description": "Sızma, keşif ve hazineleri kullanma konusunda üstün ol. Nesnelerle hızlı etkileşim ve hareketlilik kazan; daha sonra büyülü eşyaları daha etkili kullanmayı öğren."
+    },
+    "Arcane Trickster": {
+      "name": "Arkan Düzenbaz",
+      "description": "Gizliliği ve hileyi geliştirmek için Büyücü sihri kullan."
+    },
+    "Assassin": {
+      "name": "Suikastçı",
+      "description": "Pusu, zehir ve sızmada ustalaş."
+    },
+    "Soulknife": {
+      "name": "Ruh Bıçağı",
+      "description": "Psişik bıçaklar ve telepatik yetenekler ortaya çıkar."
+    }
+  },
+  "Sorcerer": {
+    "Draconic Sorcery": {
+      "name": "Ejderha Büyücülüğü",
+      "description": "Ejderhalarla bağlantılı büyüler ortaya çıkar. Ejderha dayanıklılığı ve büyüler kazan; ardından daha büyük elemental güç ve ejderha yetenekleri geliştir."
+    },
+    "Aberrant Sorcery": {
+      "name": "Aykırı Büyücülük",
+      "description": "Telepati ve yabancı psişik sihir ortaya çıkar."
+    },
+    "Clockwork Sorcery": {
+      "name": "Saat Mekanizması Büyücülüğü",
+      "description": "Koruyucu sihirle kozmik düzeni yeniden kur."
+    },
+    "Wild Magic Sorcery": {
+      "name": "Vahşi Büyücülük",
+      "description": "Öngörülemeyen sihri yönlendir ve kaderi etkile."
+    }
+  },
+  "Warlock": {
+    "Fiend Patron": {
+      "name": "İfrit Hamisi",
+      "description": "Alt Düzlemlerden güçlü bir ifritten güç al. Hami büyüleri, geçici canlılık, koruma ve başka cehennemi armağanlar kazan."
+    },
+    "Archfey Patron": {
+      "name": "Başfey Hamisi",
+      "description": "Fey sihriyle savaş alanında ışınlan."
+    },
+    "Celestial Patron": {
+      "name": "Göksel Hami",
+      "description": "İyileştirmek ve korumak için parlak güçten yararlan."
+    },
+    "Great Old One Patron": {
+      "name": "Büyük Kadim Hami",
+      "description": "Zihinlere saldır ve aykırı güce hükmet."
+    }
+  },
+  "Wizard": {
+    "Evoker": {
+      "name": "Çağırma Büyücüsü",
+      "description": "Çağırma okulunun büyülerinde uzmanlaş. Yıkıcı büyüleri müttefiklerinden uzak tutacak şekilde biçimlendir ve bu büyülerin hasarını artır."
+    },
+    "Abjurer": {
+      "name": "Koruma Büyücüsü",
+      "description": "Kendini ve müttefikleri arkan bir korumayla savun."
+    },
+    "Diviner": {
+      "name": "Kâhin",
+      "description": "Sonuçları öngör ve gizli gerçekleri ortaya çıkar."
+    },
+    "Illusionist": {
+      "name": "İllüzyoncu",
+      "description": "İnandırıcı illüzyonlar ve hayali müttefikler oluştur."
+    }
+  }
+}

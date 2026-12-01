@@ -1,0 +1,830 @@
+{
+  "optionSources": {
+    "battle_master_maneuvers": {
+      "commanders_strike": {
+        "name": "Kommandantenschlag",
+        "description": "Wenn du die Angriffsaktion ausführst, verzichte auf einen Angriff und verwende eine Bonusaktion, damit ein Verbündeter, der dich sehen oder hören kann, mit seiner Reaktion einen Waffenangriff ausführen kann. Wenn er trifft, addiere deinen Überlegenheitswürfel zum Schaden des Angriffs."
+      },
+      "disarming_attack": {
+        "name": "Entwaffnender Angriff",
+        "description": "Wenn du mit einem Waffenangriff triffst, gib einen Überlegenheitswürfel aus und addiere ihn zum Schaden. Dem Ziel muss ein Stärkerettungswurf gelingen, sonst lässt es einen Gegenstand deiner Wahl fallen, den es hält."
+      },
+      "distracting_strike": {
+        "name": "Ablenkender Schlag",
+        "description": "Wenn du mit einem Waffenangriff triffst, gib einen Überlegenheitswürfel aus und addiere ihn zum Schaden. Der nächste Angriffswurf gegen das Ziel hat Vorteil, wenn er vor Beginn deines nächsten Zugs von einer anderen Kreatur als dir ausgeführt wird."
+      },
+      "evasive_footwork": {
+        "name": "Ausweichende Beinarbeit",
+        "description": "Wenn du dich bewegst, kannst du einen Überlegenheitswürfel ausgeben und das Ergebnis zu deiner RK addieren, bis du aufhörst, dich zu bewegen."
+      },
+      "feinting_attack": {
+        "name": "Täuschungsangriff",
+        "description": "Gib eine Bonusaktion und einen Überlegenheitswürfel aus, um eine Finte gegen eine Kreatur im Umkreis von {{distance:5ft|dat}} auszuführen. Du hast in diesem Zug Vorteil bei deinem nächsten Angriff gegen sie, und wenn dieser Angriff trifft, addiere den Überlegenheitswürfel zum Schaden."
+      },
+      "goading_attack": {
+        "name": "Provozierender Angriff",
+        "description": "Wenn du mit einem Waffenangriff triffst, gib einen Überlegenheitswürfel aus und addiere ihn zum Schaden. Dem Ziel muss ein Weisheitsrettungswurf gelingen, sonst hat es bis zum Ende deines nächsten Zugs Nachteil bei Angriffen gegen andere Kreaturen als dich."
+      },
+      "lunging_attack": {
+        "name": "Ausfallangriff",
+        "description": "Wenn du einen Nahkampfwaffenangriff ausführst, gib einen Überlegenheitswürfel aus, um deine Reichweite für diesen Angriff um {{distance:5ft}} zu erhöhen. Wenn der Angriff trifft, addiere den Überlegenheitswürfel zum Schaden."
+      },
+      "maneuvering_attack": {
+        "name": "Manövrierender Angriff",
+        "description": "Wenn du mit einem Waffenangriff triffst, gib einen Überlegenheitswürfel aus und addiere ihn zum Schaden. Wähle einen Verbündeten, der dich sehen oder hören kann; dieser Verbündete kann seine Reaktion nutzen, um sich bis zur Hälfte seiner Bewegungsrate zu bewegen, ohne Gelegenheitsangriffe des Ziels zu provozieren."
+      },
+      "menacing_attack": {
+        "name": "Bedrohlicher Angriff",
+        "description": "Wenn du mit einem Waffenangriff triffst, gib einen Überlegenheitswürfel aus und addiere ihn zum Schaden. Dem Ziel muss ein Weisheitsrettungswurf gelingen, sonst ist es bis zum Ende deines nächsten Zugs vor dir verängstigt."
+      },
+      "parry": {
+        "name": "Parieren",
+        "description": "Wenn eine andere Kreatur dir mit einem Nahkampfangriff Schaden zufügt, nutze deine Reaktion und verwende einen Überlegenheitswürfel, um den Schaden um den Würfelwurf + deinen Geschicklichkeitsmodifikator zu reduzieren."
+      },
+      "precision_attack": {
+        "name": "Präzisionsangriff",
+        "description": "Wenn du einen Waffenangriffswurf ausführst, kannst du einen Überlegenheitswürfel ausgeben und ihn zum Wurf addieren."
+      },
+      "pushing_attack": {
+        "name": "Stoßangriff",
+        "description": "Wenn du mit einem Waffenangriff triffst, gib einen Überlegenheitswürfel aus und addiere ihn zum Schaden. Wenn das Ziel von der Größe Groß oder kleiner ist, muss ihm ein Stärkerettungswurf gelingen, sonst wird es bis zu {{distance:15ft}} von dir weggestoßen."
+      },
+      "rally": {
+        "name": "Sammeln",
+        "description": "Gib in deinem Zug eine Bonusaktion und einen Überlegenheitswürfel aus, um einem Verbündeten, der dich sehen oder hören kann, temporäre Trefferpunkte in Höhe des Würfelergebnisses + deines Charismamodifikators zu geben."
+      },
+      "riposte": {
+        "name": "Riposte",
+        "description": "Wenn eine Kreatur dich mit einem Nahkampfangriff verfehlt, nutze deine Reaktion und gib einen Überlegenheitswürfel aus, um einen Nahkampfwaffenangriff gegen sie auszuführen. Wenn du triffst, addiere den Überlegenheitswürfel zum Schaden."
+      },
+      "sweeping_attack": {
+        "name": "Schwungangriff",
+        "description": "Wenn du mit einem Nahkampfwaffenangriff triffst, gib einen Überlegenheitswürfel aus, um einer anderen Kreatur im Umkreis von {{distance:5ft|dat}} um das ursprüngliche Ziel und in deiner Reichweite Schaden zuzufügen. Wenn der ursprüngliche Angriffswurf die zweite Kreatur treffen würde, erleidet sie Schaden in Höhe des Überlegenheitswürfels."
+      },
+      "trip_attack": {
+        "name": "Umstoßender Angriff",
+        "description": "Wenn du mit einem Waffenangriff triffst, gib einen Überlegenheitswürfel aus und addiere ihn zum Schaden. Wenn das Ziel von der Größe Groß oder kleiner ist, muss ihm ein Stärkerettungswurf gelingen, sonst fällt es liegend zu Boden."
+      }
+    },
+    "fighting_styles_fighter": {
+      "archery": {
+        "name": "Bogenschießen",
+        "description": "Du erhältst einen Bonus von +2 auf Angriffswürfe, die du mit Fernkampfwaffen ausführst."
+      },
+      "defense": {
+        "name": "Verteidigung",
+        "description": "Während du eine Rüstung trägst, erhältst du einen Bonus von +1 auf deine RK."
+      },
+      "dueling": {
+        "name": "Duell",
+        "description": "Wenn du eine Nahkampfwaffe in einer Hand und keine anderen Waffen führst, erhältst du einen Bonus von +2 auf Schadenswürfe mit dieser Waffe."
+      },
+      "great_weapon_fighting": {
+        "name": "Großwaffenkampf",
+        "description": "Wenn du bei einer mit zwei Händen geführten Nahkampfwaffe eine 1 oder 2 auf einem Schadenswürfel würfelst, würfle den Würfel erneut und verwende das neue Ergebnis. Die Waffe muss die Eigenschaft zweihändig oder vielseitig haben."
+      },
+      "protection": {
+        "name": "Schutz",
+        "description": "Wenn eine Kreatur ein anderes Ziel als dich im Umkreis von {{distance:5ft|dat}} angreift, kannst du deine Reaktion nutzen, um dem Angriffswurf einen Nachteil zu verschaffen. Du musst einen Schild tragen."
+      },
+      "two_weapon_fighting": {
+        "name": "Zwei-Waffen-Kampf",
+        "description": "Addiere deinen Fähigkeitsmodifikator zum Schaden deines zweiten Waffenangriffs, wenn du mit zwei Waffen kämpfst."
+      }
+    },
+    "fighting_styles_paladin": {
+      "defense": {
+        "name": "Verteidigung",
+        "description": "Während du eine Rüstung trägst, erhältst du einen Bonus von +1 auf deine RK."
+      },
+      "dueling": {
+        "name": "Duell",
+        "description": "Wenn du eine Nahkampfwaffe in einer Hand und keine anderen Waffen führst, erhältst du einen Bonus von +2 auf Schadenswürfe mit dieser Waffe."
+      },
+      "great_weapon_fighting": {
+        "name": "Großwaffenkampf",
+        "description": "Wenn du bei einer mit zwei Händen geführten Nahkampfwaffe eine 1 oder 2 auf einem Schadenswürfel würfelst, würfle den Würfel erneut und verwende das neue Ergebnis. Die Waffe muss die Eigenschaft zweihändig oder vielseitig haben."
+      },
+      "protection": {
+        "name": "Schutz",
+        "description": "Wenn eine Kreatur ein anderes Ziel als dich im Umkreis von {{distance:5ft|dat}} angreift, kannst du deine Reaktion nutzen, um dem Angriffswurf einen Nachteil zu verschaffen. Du musst einen Schild tragen."
+      }
+    },
+    "fighting_styles_ranger": {
+      "archery": {
+        "name": "Bogenschießen",
+        "description": "Du erhältst einen Bonus von +2 auf Angriffswürfe, die du mit Fernkampfwaffen ausführst."
+      },
+      "defense": {
+        "name": "Verteidigung",
+        "description": "Während du eine Rüstung trägst, erhältst du einen Bonus von +1 auf deine RK."
+      },
+      "dueling": {
+        "name": "Duell",
+        "description": "Wenn du eine Nahkampfwaffe in einer Hand und keine anderen Waffen führst, erhältst du einen Bonus von +2 auf Schadenswürfe mit dieser Waffe."
+      },
+      "two_weapon_fighting": {
+        "name": "Zwei-Waffen-Kampf",
+        "description": "Addiere deinen Fähigkeitsmodifikator zum Schaden deines zweiten Waffenangriffs, wenn du mit zwei Waffen kämpfst."
+      }
+    },
+    "metamagic_options": {
+      "careful_spell": {
+        "name": "Vorsichtiger Zauber",
+        "description": "Gib 1 Zaubereipunkt aus und wähle Kreaturen bis zu deinem Charisma-Modifikator (mindestens 1). Ausgewählte Kreaturen haben beim Rettungswurf des Zaubers automatisch Erfolg."
+      },
+      "distant_spell": {
+        "name": "Fernzauber",
+        "description": "Gib 1 Zaubereipunkt aus, um die Reichweite eines Zaubers zu verdoppeln, wenn er eine Reichweite von {{distance:5ft|dat}} oder mehr hat. Wenn der Zauber die Reichweite Berührung hat, beträgt seine Reichweite {{distance:30ft}}."
+      },
+      "empowered_spell": {
+        "name": "Machtvoller Zauber",
+        "description": "Gib 1 Zaubereipunkt aus, um eine Anzahl der Schadenswürfel eines Zaubers bis zu deinem Charismamodifikator (mindestens 1) neu zu würfeln. Du musst die neuen Ergebnisse verwenden."
+      },
+      "extended_spell": {
+        "name": "Erweiterter Zauber",
+        "description": "Gib 1 Zaubereipunkt aus, um die Wirkungsdauer eines Zaubers zu verdoppeln, wenn er 1 Minute oder länger anhält, bis zu einer Höchstdauer von 24 Stunden."
+      },
+      "heightened_spell": {
+        "name": "Erhöhter Zauber",
+        "description": "Gib 3 Zaubereipunkte aus, um einem Ziel Nachteil bei seinem ersten Rettungswurf gegen den Zauber zu geben."
+      },
+      "quickened_spell": {
+        "name": "Beschleunigter Zauber",
+        "description": "Gib 2 Zaubereipunkte aus, um einen Zauber mit einer Zauberzeit von 1 Aktion stattdessen als Bonusaktion zu wirken."
+      },
+      "subtle_spell": {
+        "name": "Subtiler Zauber",
+        "description": "Gib 1 Zaubereipunkt aus, um einen Zauber ohne somatische oder verbale Komponenten zu wirken."
+      },
+      "twinned_spell": {
+        "name": "Zwillingszauber",
+        "description": "Gib Zaubereipunkte in Höhe der Stufe des Zaubers aus, oder 1 Punkt bei einem Zaubertrick, um eine zweite Kreatur mit einem Zauber als Ziel zu wählen, der normalerweise nur eine Kreatur zum Ziel hat und nicht die Reichweite Selbst hat."
+      }
+    },
+    "favored_enemies": {
+      "aberrations": {
+        "name": "Aberrationen",
+        "description": "Wähle Aberrationen als einen deiner Erzfeindtypen."
+      },
+      "beasts": {
+        "name": "Bestien",
+        "description": "Wähle Bestien als einen deiner Erzfeindtypen."
+      },
+      "celestials": {
+        "name": "Himmlische",
+        "description": "Wähle Himmlische als einen deiner Erzfeindtypen."
+      },
+      "constructs": {
+        "name": "Konstrukte",
+        "description": "Wähle Konstrukte als einen deiner Erzfeindtypen."
+      },
+      "dragons": {
+        "name": "Drachen",
+        "description": "Wähle Drachen als einen deiner Erzfeindtypen."
+      },
+      "elementals": {
+        "name": "Elementare",
+        "description": "Wähle Elementare als einen deiner Erzfeindtypen."
+      },
+      "fey": {
+        "name": "Feenwesen",
+        "description": "Wähle Feenwesen als einen deiner Erzfeindtypen."
+      },
+      "fiends": {
+        "name": "Unholde",
+        "description": "Wähle Unholde als einen deiner Erzfeindtypen."
+      },
+      "giants": {
+        "name": "Riesen",
+        "description": "Wähle Riesen als einen deiner Erzfeindtypen."
+      },
+      "monstrosities": {
+        "name": "Monstrositäten",
+        "description": "Wähle Monstrositäten als einen deiner Erzfeindtypen."
+      },
+      "oozes": {
+        "name": "Schlicke",
+        "description": "Wähle Schlicke als einen deiner Erzfeindtypen."
+      },
+      "plants": {
+        "name": "Pflanzen",
+        "description": "Wähle Pflanzen als einen deiner Erzfeindtypen."
+      },
+      "undead": {
+        "name": "Untote",
+        "description": "Wähle Untote als einen deiner Erzfeindtypen."
+      }
+    },
+    "favored_terrain": {
+      "arctic": {
+        "name": "Arktis",
+        "description": "Wähle arktisches Gelände als eines deiner bevorzugten Gelände."
+      },
+      "coast": {
+        "name": "Küste",
+        "description": "Wähle Küstengelände als eines deiner bevorzugten Gelände."
+      },
+      "desert": {
+        "name": "Wüste",
+        "description": "Wähle Wüstengelände als eines deiner bevorzugten Gelände."
+      },
+      "forest": {
+        "name": "Wald",
+        "description": "Wähle Waldgelände als eines deiner bevorzugten Gelände."
+      },
+      "grassland": {
+        "name": "Grasland",
+        "description": "Wähle Grasland als eines deiner bevorzugten Gelände."
+      },
+      "mountain": {
+        "name": "Berg",
+        "description": "Wähle Berggelände als eines deiner bevorzugten Gelände."
+      },
+      "swamp": {
+        "name": "Sumpf",
+        "description": "Wähle Sumpfgelände als eines deiner bevorzugten Gelände."
+      },
+      "underdark": {
+        "name": "Unterreich",
+        "description": "Wähle das Unterreich als eines deiner bevorzugten Gelände."
+      }
+    },
+    "damage_types_elemental": {
+      "acid": {
+        "name": "Säure",
+        "description": "Wähle Säure als Schadensart, die von diesem Merkmal betroffen ist."
+      },
+      "cold": {
+        "name": "Kälte",
+        "description": "Wähle Kälte als Schadensart, die von diesem Merkmal betroffen ist."
+      },
+      "fire": {
+        "name": "Feuer",
+        "description": "Wähle Feuer als Schadensart, die von diesem Merkmal betroffen ist."
+      },
+      "lightning": {
+        "name": "Blitz",
+        "description": "Wähle Blitz als Schadensart, die von diesem Merkmal betroffen ist."
+      },
+      "thunder": {
+        "name": "Schall",
+        "description": "Wähle Schall als Schadensart, die von diesem Merkmal betroffen ist."
+      }
+    },
+    "ability_scores": {
+      "strength": {
+        "name": "Stärke",
+        "description": "Wähle Stärke für die Attributserhöhung, die Übung oder den Rettungswurf-SG dieses Merkmals."
+      },
+      "dexterity": {
+        "name": "Geschicklichkeit",
+        "description": "Wähle Geschicklichkeit für die Attributserhöhung, die Übung oder den Rettungswurf-SG dieses Merkmals."
+      },
+      "constitution": {
+        "name": "Konstitution",
+        "description": "Wähle Konstitution für die Attributserhöhung, die Übung oder den Rettungswurf-SG dieses Merkmals."
+      },
+      "intelligence": {
+        "name": "Intelligenz",
+        "description": "Wähle Intelligenz für die Attributserhöhung, die Übung oder den Rettungswurf-SG dieses Merkmals."
+      },
+      "wisdom": {
+        "name": "Weisheit",
+        "description": "Wähle Weisheit für die Attributserhöhung, die Übung oder den Rettungswurf-SG dieses Merkmals."
+      },
+      "charisma": {
+        "name": "Charisma",
+        "description": "Wähle Charisma für die Attributserhöhung, die Übung oder den Rettungswurf-SG dieses Merkmals."
+      }
+    },
+    "draconic_ancestry": {
+      "black": {
+        "name": "Schwarz",
+        "description": "Wähle die Abstammung vom schwarzen Drachen, verbunden mit Säureschaden."
+      },
+      "blue": {
+        "name": "Blau",
+        "description": "Wähle die Abstammung vom blauen Drachen, verbunden mit Blitzschaden."
+      },
+      "brass": {
+        "name": "Messing",
+        "description": "Wähle die Abstammung vom Messingdrachen, verbunden mit Feuerschaden."
+      },
+      "bronze": {
+        "name": "Bronze",
+        "description": "Wähle die Abstammung vom Bronzedrachen, verbunden mit Blitzschaden."
+      },
+      "copper": {
+        "name": "Kupfer",
+        "description": "Wähle die Abstammung vom Kupferdrachen, verbunden mit Säureschaden."
+      },
+      "gold": {
+        "name": "Gold",
+        "description": "Wähle die Abstammung vom goldenen Drachen, verbunden mit Feuerschaden."
+      },
+      "green": {
+        "name": "Grün",
+        "description": "Wähle die Abstammung vom grünen Drachen, verbunden mit Giftschaden."
+      },
+      "red": {
+        "name": "Rot",
+        "description": "Wähle die Abstammung vom roten Drachen, verbunden mit Feuerschaden."
+      },
+      "silver": {
+        "name": "Silber",
+        "description": "Wähle die Abstammung vom silbernen Drachen, verbunden mit Kälteschaden."
+      },
+      "white": {
+        "name": "Weiß",
+        "description": "Wähle die Abstammung vom weißen Drachen, verbunden mit Kälteschaden."
+      }
+    },
+    "eldritch_invocations_2014": {
+      "agonizing_blast": {
+        "name": "Quälender Strahl",
+        "description": "Addiere deinen Charismamodifikator zum Schaden jedes Treffers mit Schauriger Strahl."
+      },
+      "armor_of_shadows": {
+        "name": "Schattenrüstung",
+        "description": "Wirke Magierrüstung auf dich selbst beliebig oft ohne Zauberplatz oder Materialkomponenten."
+      },
+      "ascendant_step": {
+        "name": "Aufsteigender Schritt",
+        "description": "Wirke Schweben auf dich selbst beliebig oft ohne Zauberplatz oder Materialkomponenten."
+      },
+      "beast_speech": {
+        "name": "Tiersprache",
+        "description": "Wirke Mit Tieren sprechen beliebig oft ohne Zauberplatz."
+      },
+      "beguiling_influence": {
+        "name": "Betörender Einfluss",
+        "description": "Du erhältst Übung in Täuschen und Überzeugen."
+      },
+      "bewitching_whispers": {
+        "name": "Behexendes Flüstern",
+        "description": "Wirke Zwang mit einem Hexenmeister-Zauberplatz, einmal pro langer Rast."
+      },
+      "book_of_ancient_secrets": {
+        "name": "Buch der uralten Geheimnisse",
+        "description": "Pakt des Buches erforderlich. Trage zwei Rituale des 1. Grades aus beliebigen Zauberlisten in dein Buch ein. Du kannst sie nur als Rituale wirken, sofern du sie nicht anderweitig lernst. Auch bekannte Hexenmeisterzauber mit dem Ritualmerkmal kannst du als Rituale wirken. Gefundene Rituale bis zu einem Grad in Höhe deiner halben Hexenmeisterstufe, aufgerundet, kannst du abschreiben: 2 Stunden und 50 GM pro Zaubergrad."
+      },
+      "chains_of_carceri": {
+        "name": "Ketten von Carceri",
+        "description": "Pakt der Kette erforderlich. Wirke Monster festhalten beliebig oft ohne Zauberplatz oder Materialkomponenten, aber nur gegen himmlische Wesen, Unholde oder Elementare. Bevor du dieselbe Kreatur erneut zum Ziel machst, musst du eine lange Rast beenden."
+      },
+      "devil_s_sight": {
+        "name": "Teufelssicht",
+        "description": "Du siehst in magischer und nichtmagischer Dunkelheit innerhalb von {{distance:120ft}} normal."
+      },
+      "dreadful_word": {
+        "name": "Schreckliches Wort",
+        "description": "Wirke Verwirrung mit einem Hexenmeister-Zauberplatz, einmal pro langer Rast."
+      },
+      "eldritch_sight": {
+        "name": "Magische Sicht",
+        "description": "Wirke Magie entdecken beliebig oft ohne Zauberplatz oder Materialkomponenten."
+      },
+      "eldritch_spear": {
+        "name": "Schauriger Speer",
+        "description": "Schauriger Strahl hat eine Reichweite von {{distance:300ft}}."
+      },
+      "eyes_of_the_rune_keeper": {
+        "name": "Augen des Runenwächters",
+        "description": "Du kannst jede Schrift lesen."
+      },
+      "fiendish_vigor": {
+        "name": "Teuflische Vitalität",
+        "description": "Wirke Falsches Leben beliebig oft als Zauber des 1. Grades auf dich selbst, ohne Zauberplatz oder Materialkomponenten."
+      },
+      "gaze_of_two_minds": {
+        "name": "Blick zweier Geister",
+        "description": "Berühre mit einer Aktion einen willigen Humanoiden, um bis zum Ende deines nächsten Zuges durch seine Sinne wahrzunehmen. Mit einer Aktion in späteren Zügen kannst du die Verbindung verlängern. Du erhältst seine besonderen Sinne, bist aber während der Verbindung gegenüber deiner eigenen Umgebung blind und taub."
+      },
+      "lifedrinker": {
+        "name": "Lebensraub",
+        "description": "Pakt der Klinge erforderlich. Treffer mit deiner Paktwaffe verursachen zusätzlich nekrotischen Schaden in Höhe deines Charismamodifikators, mindestens 1."
+      },
+      "mask_of_many_faces": {
+        "name": "Maske der vielen Gesichter",
+        "description": "Wirke Selbstverkleidung beliebig oft ohne Zauberplatz."
+      },
+      "master_of_myriad_forms": {
+        "name": "Meister der unzähligen Gestalten",
+        "description": "Wirke Selbstverwandlung beliebig oft ohne Zauberplatz."
+      },
+      "minions_of_chaos": {
+        "name": "Diener des Chaos",
+        "description": "Wirke Elementar beschwören mit einem Hexenmeister-Zauberplatz, einmal pro langer Rast."
+      },
+      "mire_the_mind": {
+        "name": "Geist verlangsamen",
+        "description": "Wirke Verlangsamen mit einem Hexenmeister-Zauberplatz, einmal pro langer Rast."
+      },
+      "misty_visions": {
+        "name": "Nebelbilder",
+        "description": "Wirke Lautloses Trugbild beliebig oft ohne Zauberplatz oder Materialkomponenten."
+      },
+      "one_with_shadows": {
+        "name": "Eins mit den Schatten",
+        "description": "Bei dämmrigem Licht oder Dunkelheit kannst du mit einer Aktion unsichtbar werden, bis du dich bewegst oder eine Aktion oder Reaktion ausführst."
+      },
+      "otherworldly_leap": {
+        "name": "Jenseitiger Sprung",
+        "description": "Wirke Springen auf dich selbst beliebig oft ohne Zauberplatz oder Materialkomponenten."
+      },
+      "repelling_blast": {
+        "name": "Zurückstoßender Strahl",
+        "description": "Bei jedem Treffer mit Schauriger Strahl kannst du die Kreatur bis zu {{distance:10ft}} in gerader Linie von dir wegstoßen."
+      },
+      "sculptor_of_flesh": {
+        "name": "Bildhauer des Fleisches",
+        "description": "Wirke Verwandlung mit einem Hexenmeister-Zauberplatz, einmal pro langer Rast."
+      },
+      "sign_of_ill_omen": {
+        "name": "Zeichen des bösen Omens",
+        "description": "Wirke Fluch auferlegen mit einem Hexenmeister-Zauberplatz, einmal pro langer Rast."
+      },
+      "thief_of_five_fates": {
+        "name": "Dieb der fünf Schicksale",
+        "description": "Wirke Verderben mit einem Hexenmeister-Zauberplatz, einmal pro langer Rast."
+      },
+      "thirsting_blade": {
+        "name": "Dürstende Klinge",
+        "description": "Pakt der Klinge erforderlich. Wenn du die Angriffsaktion ausführst, greifst du mit deiner Paktwaffe zweimal statt einmal an."
+      },
+      "visions_of_distant_realms": {
+        "name": "Visionen ferner Reiche",
+        "description": "Wirke Arkanes Auge beliebig oft ohne Zauberplatz."
+      },
+      "voice_of_the_chain_master": {
+        "name": "Stimme des Kettenmeisters",
+        "description": "Pakt der Kette erforderlich. Auf derselben Ebene kannst du telepathisch mit deinem Vertrauten kommunizieren und durch seine Sinne wahrnehmen. Währenddessen kannst du mit deiner eigenen Stimme durch ihn sprechen."
+      },
+      "whispers_of_the_grave": {
+        "name": "Flüstern des Grabes",
+        "description": "Wirke Mit Toten sprechen beliebig oft ohne Zauberplatz."
+      },
+      "witch_sight": {
+        "name": "Hexensicht",
+        "description": "Innerhalb von {{distance:30ft}} und deiner Sichtlinie erkennst du die wahre Gestalt von Gestaltwandlern und Kreaturen, die durch Illusions- oder Verwandlungsmagie verborgen sind."
+      }
+    },
+    "elemental_disciplines_2014": {
+      "breath_of_winter": {
+        "name": "Atem des Winters",
+        "description": "6 Ki-Punkte: Wirke Kältekegel."
+      },
+      "clench_of_the_north_wind": {
+        "name": "Griff des Nordwinds",
+        "description": "3 Ki-Punkte: Wirke Person festhalten."
+      },
+      "eternal_mountain_defense": {
+        "name": "Verteidigung des ewigen Berges",
+        "description": "5 Ki-Punkte: Wirke Steinhaut nur auf dich selbst."
+      },
+      "fangs_of_the_fire_snake": {
+        "name": "Fänge der Feuerschlange",
+        "description": "Angriffsaktion: Für 1 Ki-Punkt steigt die Reichweite deiner waffenlosen Angriffe in diesem Zug um {{distance:10ft}}; Treffer verursachen Feuerschaden. Bei jedem Treffer kannst du 1 weiteren Ki-Punkt für +1d10 Feuerschaden ausgeben."
+      },
+      "fist_of_four_thunders": {
+        "name": "Faust der vier Donner",
+        "description": "2 Ki-Punkte: Wirke Donnerwoge."
+      },
+      "fist_of_unbroken_air": {
+        "name": "Faust der ungebrochenen Luft",
+        "description": "Aktion, 2 Ki-Punkte, Ziel innerhalb von {{distance:30ft}}: Stärkerettungswurf. Bei einem Fehlschlag erleidet das Ziel 3d10 Wuchtschaden, wird bis zu {{distance:20ft}} weggestoßen und zu Boden geworfen. Bei Erfolg erleidet es halben Schaden und wird weder bewegt noch zu Boden geworfen. Jeder zusätzliche Ki-Punkt erhöht den Schaden um 1d10."
+      },
+      "flames_of_the_phoenix": {
+        "name": "Flammen des Phönix",
+        "description": "4 Ki-Punkte: Wirke Feuerball."
+      },
+      "gong_of_the_summit": {
+        "name": "Gong des Gipfels",
+        "description": "3 Ki-Punkte: Wirke Zerschmettern."
+      },
+      "mist_stance": {
+        "name": "Nebelgestalt",
+        "description": "4 Ki-Punkte: Wirke Gasförmige Gestalt nur auf dich selbst."
+      },
+      "ride_the_wind": {
+        "name": "Den Wind reiten",
+        "description": "4 Ki-Punkte: Wirke Fliegen nur auf dich selbst."
+      },
+      "river_of_hungry_flame": {
+        "name": "Fluss der hungrigen Flamme",
+        "description": "5 Ki-Punkte: Wirke Feuerwand."
+      },
+      "rush_of_the_gale_spirits": {
+        "name": "Ansturm der Sturmgeister",
+        "description": "2 Ki-Punkte: Wirke Windstoß."
+      },
+      "shape_the_flowing_river": {
+        "name": "Den fließenden Fluss formen",
+        "description": "Aktion, 1 Ki-Punkt: Forme Wasser oder Eis innerhalb von {{distance:120ft}} in einem Bereich von bis zu {{distance:30ft}} Seitenlänge. Du kannst Wasser gefrieren lassen, Eis auftauen oder umformen; Höhenänderungen dürfen die halbe Ausdehnung des Bereichs nicht überschreiten. Du kannst keine Kreaturen einschließen oder verletzen."
+      },
+      "sweeping_cinder_strike": {
+        "name": "Fegender Aschenschlag",
+        "description": "2 Ki-Punkte: Wirke Brennende Hände."
+      },
+      "water_whip": {
+        "name": "Wasserpeitsche",
+        "description": "Aktion, 2 Ki-Punkte, sichtbares Ziel innerhalb von {{distance:30ft}}: Geschicklichkeitsrettungswurf. Bei einem Fehlschlag erleidet es 3d10 Wuchtschaden und wird nach deiner Wahl zu Boden geworfen oder bis zu {{distance:25ft}} herangezogen. Bei Erfolg erleidet es halben Schaden und wird weder bewegt noch zu Boden geworfen. Jeder zusätzliche Ki-Punkt erhöht den Schaden um 1d10."
+      },
+      "wave_of_rolling_earth": {
+        "name": "Welle der rollenden Erde",
+        "description": "6 Ki-Punkte: Wirke Steinwand."
+      }
+    },
+    "circle_lands_2014": {
+      "arctic": {
+        "name": "Arktis",
+        "description": "Auf Druidenstufe 3, 5, 7 und 9 erhältst du stets vorbereitete Zirkelzauber. Diese zählen nicht gegen dein Vorbereitungslimit."
+      },
+      "coast": {
+        "name": "Küste",
+        "description": "Auf Druidenstufe 3, 5, 7 und 9 erhältst du stets vorbereitete Zirkelzauber. Diese zählen nicht gegen dein Vorbereitungslimit."
+      },
+      "desert": {
+        "name": "Wüste",
+        "description": "Auf Druidenstufe 3, 5, 7 und 9 erhältst du stets vorbereitete Zirkelzauber. Diese zählen nicht gegen dein Vorbereitungslimit."
+      },
+      "forest": {
+        "name": "Wald",
+        "description": "Auf Druidenstufe 3, 5, 7 und 9 erhältst du stets vorbereitete Zirkelzauber. Diese zählen nicht gegen dein Vorbereitungslimit."
+      },
+      "grassland": {
+        "name": "Grasland",
+        "description": "Auf Druidenstufe 3, 5, 7 und 9 erhältst du stets vorbereitete Zirkelzauber. Diese zählen nicht gegen dein Vorbereitungslimit."
+      },
+      "mountain": {
+        "name": "Gebirge",
+        "description": "Auf Druidenstufe 3, 5, 7 und 9 erhältst du stets vorbereitete Zirkelzauber. Diese zählen nicht gegen dein Vorbereitungslimit."
+      },
+      "swamp": {
+        "name": "Sumpf",
+        "description": "Auf Druidenstufe 3, 5, 7 und 9 erhältst du stets vorbereitete Zirkelzauber. Diese zählen nicht gegen dein Vorbereitungslimit."
+      },
+      "underdark": {
+        "name": "Unterreich",
+        "description": "Auf Druidenstufe 3, 5, 7 und 9 erhältst du stets vorbereitete Zirkelzauber. Diese zählen nicht gegen dein Vorbereitungslimit."
+      }
+    },
+    "totem_spirits_2014": {
+      "bear": {
+        "name": "Bär",
+        "description": "Im Kampfrausch hast du Resistenz gegen jeden Schaden außer psychischem Schaden."
+      },
+      "eagle": {
+        "name": "Adler",
+        "description": "Im Kampfrausch ohne schwere Rüstung haben Gelegenheitsangriffe gegen dich Nachteil, und du kannst die Spurtaktion als Bonusaktion ausführen."
+      },
+      "wolf": {
+        "name": "Wolf",
+        "description": "Im Kampfrausch haben Verbündete Vorteil auf Nahkampfangriffe gegen feindliche Kreaturen innerhalb von {{distance:5ft}} um dich."
+      }
+    },
+    "totem_aspects_2014": {
+      "bear": {
+        "name": "Bär",
+        "description": "Deine Traglast verdoppelt sich. Du hast Vorteil auf Stärkewürfe, um Gegenstände zu schieben, zu ziehen, zu heben oder zu zerbrechen."
+      },
+      "eagle": {
+        "name": "Adler",
+        "description": "Du siehst bis zu {{distance:1mi}} weit ohne Schwierigkeiten und erkennst feine Einzelheiten wie aus {{distance:100ft}} Entfernung. Dämmriges Licht behindert keine sichtbasierten Wahrnehmungswürfe mehr."
+      },
+      "wolf": {
+        "name": "Wolf",
+        "description": "Du kannst bei schnellem Reisetempo Spuren verfolgen und dich bei normalem Reisetempo heimlich bewegen."
+      }
+    },
+    "totem_attunements_2014": {
+      "bear": {
+        "name": "Bär",
+        "description": "Im Kampfrausch haben feindliche Kreaturen innerhalb von {{distance:5ft}} Nachteil auf Angriffe gegen andere Ziele. Kreaturen, die gegen Furcht immun sind oder dich weder sehen noch hören können, sind nicht betroffen."
+      },
+      "eagle": {
+        "name": "Adler",
+        "description": "Im Kampfrausch erhältst du eine Flugbewegungsrate in Höhe deiner Schrittbewegungsrate. Beendest du deinen Zug in der Luft, fällst du, sofern dich kein anderer Effekt oben hält."
+      },
+      "wolf": {
+        "name": "Wolf",
+        "description": "Im Kampfrausch kannst du eine große oder kleinere Kreatur, die du mit einem Nahkampf-Waffenangriff getroffen hast, mit einer Bonusaktion zu Boden werfen."
+      }
+    }
+  },
+  "classFeatures": {
+    "Warlock": {
+      "Pact Boon": {
+        "choices": {
+          "pact_boon": {
+            "options": {
+              "pact_of_the_chain": {
+                "name": "Pakt der Kette",
+                "description": "Du lernst, Vertrauten finden als Ritual zu wirken. Wenn du die Magie wirkst, kannst du einen normalen Vertrauten oder eine dieser besonderen Formen wählen: Imp, Pseudodrache, Quasit oder Sprite."
+              },
+              "pact_of_the_blade": {
+                "name": "Pakt der Klinge",
+                "description": "Erschaffe eine Paktwaffe in deiner leeren Hand oder binde eine magische Waffe als deine Paktwaffe."
+              },
+              "pact_of_the_tome": {
+                "name": "Pakt des Wälzers",
+                "description": "Erhalte ein Buch der Schatten mit drei Zaubertricks aus der Zauberliste einer beliebigen Klasse."
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "subclassFeatures": {
+    "Fighter": {
+      "Battle Master": {
+        "Combat Superiority": {
+          "choices": {
+            "maneuver_dc_ability": {
+              "options": {
+                "strength": {
+                  "name": "Stärke",
+                  "description": "Verwende Stärke, um den Rettungswurf-SG für deine Manöver zu berechnen."
+                },
+                "dexterity": {
+                  "name": "Geschicklichkeit",
+                  "description": "Verwende Geschicklichkeit, um den Rettungswurf-SG für deine Manöver zu berechnen."
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "Ranger": {
+      "Hunter": {
+        "Hunter's Prey": {
+          "choices": {
+            "hunters_prey": {
+              "options": {
+                "colossus_slayer": {
+                  "name": "Kolosstöter",
+                  "description": "Einmal in jedem deiner Züge, wenn du mit einem Waffenangriff eine Kreatur triffst, die unter ihrem maximalen Trefferpunkt liegt, verursacht der Angriff zusätzlich 1W8 Schaden."
+                },
+                "giant_killer": {
+                  "name": "Riesentöter",
+                  "description": "Wenn eine große oder größere Kreatur in deiner Nähe dich angreift, nutze deine Reaktion, um sie nach ihrem Angriff anzugreifen."
+                },
+                "horde_breaker": {
+                  "name": "Hordenbrecher",
+                  "description": "Führe einmal in jedem deiner Züge einen zusätzlichen Waffenangriff gegen eine andere Kreatur in der Nähe deines ursprünglichen Ziels aus."
+                }
+              }
+            }
+          }
+        },
+        "Defensive Tactics": {
+          "choices": {
+            "defensive_tactics": {
+              "options": {
+                "escape_the_horde": {
+                  "name": "Der Horde entkommen",
+                  "description": "Gelegenheitsangriffe gegen dich erfolgen mit Nachteil."
+                },
+                "multiattack_defense": {
+                  "name": "Verteidigung gegen Mehrfachangriffe",
+                  "description": "Wenn dich eine Kreatur mit einem Angriff trifft, erhältst du für den Rest des Zuges einen Bonus von +4 auf deine RK gegen alle späteren Angriffe dieser Kreatur."
+                },
+                "steel_will": {
+                  "name": "Stählerner Wille",
+                  "description": "Erhalte Vorteil bei Rettungswürfen dagegen, verängstigt zu werden."
+                }
+              }
+            }
+          }
+        },
+        "Multiattack": {
+          "choices": {
+            "multiattack": {
+              "options": {
+                "volley": {
+                  "name": "Salve",
+                  "description": "Nutze deine Aktion, um einen Fernkampfangriff gegen beliebig viele Kreaturen in einem kleinen Bereich in Reichweite auszuführen."
+                },
+                "whirlwind_attack": {
+                  "name": "Wirbelwindangriff",
+                  "description": "Nutze deine Aktion, um Nahkampfangriffe gegen eine beliebige Anzahl von Kreaturen in einem Umkreis von {{distance:5ft|dat}} um dich herum durchzuführen."
+                }
+              }
+            }
+          }
+        },
+        "Superior Hunter's Defense": {
+          "choices": {
+            "superior_hunters_defense": {
+              "options": {
+                "evasion": {
+                  "name": "Entrinnen",
+                  "description": "Erleide keinen Schaden bei einem erfolgreichen Geschicklichkeitsrettungswurf, der normalerweise den halben Schaden verursachen würde."
+                },
+                "stand_against_the_tide": {
+                  "name": "Gegen die Flut stehen",
+                  "description": "Wenn eine feindliche Kreatur dich mit einem Nahkampfangriff verfehlt, leite diesen Angriff gegen eine andere Kreatur um."
+                },
+                "uncanny_dodge": {
+                  "name": "Unheimliches Ausweichen",
+                  "description": "Wenn dich ein Angreifer trifft, den du sehen kannst, nutze deine Reaktion, um den Schaden des Angriffs zu halbieren."
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "raceTraits": {
+    "Tool Proficiency": {
+      "choices": {
+        "artisan_tool": {
+          "options": {
+            "smiths_tools": {
+              "name": "Schmiedewerkzeug",
+              "description": "Erhalte Übung im Umgang mit Schmiedewerkzeug."
+            },
+            "brewers_supplies": {
+              "name": "Brauerbedarf",
+              "description": "Erhalte Übung im Umgang mit Brauerbedarf."
+            },
+            "masons_tools": {
+              "name": "Maurerwerkzeuge",
+              "description": "Erhalte Übung im Umgang mit Maurerwerkzeugen."
+            }
+          }
+        }
+      }
+    }
+  },
+  "feats": {
+    "Magic Initiate": {
+      "choices": {
+        "spell_class": {
+          "options": {
+            "bard": {
+              "name": "Barde",
+              "description": "Wähle Barde als Ursprungsklasse für die Zaubertricks und den Zauber dieses Talents."
+            },
+            "cleric": {
+              "name": "Kleriker",
+              "description": "Wähle Kleriker als Ursprungsklasse für die Zaubertricks und den Zauber dieses Talents."
+            },
+            "druid": {
+              "name": "Druide",
+              "description": "Wähle Druide als Ursprungsklasse für die Zaubertricks und den Zauber dieses Talents."
+            },
+            "sorcerer": {
+              "name": "Zauberer",
+              "description": "Wähle Zauberer als Ursprungsklasse für die Zaubertricks und den Zauber dieses Talents."
+            },
+            "warlock": {
+              "name": "Hexenmeister",
+              "description": "Wähle Hexenmeister als Ursprungsklasse für die Zaubertricks und den Zauber dieses Talents."
+            },
+            "wizard": {
+              "name": "Magier",
+              "description": "Wähle Magier als Ursprungsklasse für die Zaubertricks und den Zauber dieses Talents."
+            }
+          }
+        }
+      }
+    },
+    "Martial Adept": {
+      "choices": {
+        "maneuver_dc_ability": {
+          "options": {
+            "strength": {
+              "name": "Stärke",
+              "description": "Verwende Stärke, um den Rettungswurf-SG für deine Manöver zu berechnen."
+            },
+            "dexterity": {
+              "name": "Geschicklichkeit",
+              "description": "Verwende Geschicklichkeit, um den Rettungswurf-SG für deine Manöver zu berechnen."
+            }
+          }
+        }
+      }
+    },
+    "Weapon Master": {
+      "choices": {
+        "ability": {
+          "options": {
+            "strength": {
+              "name": "Stärke",
+              "description": "Erhöhe deinen Stärkewert für dieses Kunststück."
+            },
+            "dexterity": {
+              "name": "Geschicklichkeit",
+              "description": "Erhöhe deinen Geschicklichkeitswert für dieses Kunststück."
+            }
+          }
+        }
+      }
+    }
+  }
+}
