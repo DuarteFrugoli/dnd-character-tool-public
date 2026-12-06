@@ -2808,6 +2808,24 @@
   "@accountCloudSection": {
     "description": "Account screen section with the cloud sync options."
   },
+  "accountDelete": "Delete account",
+  "@accountDelete": {"description": "Account screen: deletes the account. Also the confirm button."},
+  "accountDeleteTitle": "Delete your account?",
+  "@accountDeleteTitle": {"description": "Delete account dialog: title."},
+  "accountDeleteErases": "This permanently deletes your account, the cloud copy of your characters and packs, what you published in the library, and your likes, favorites and reports.",
+  "@accountDeleteErases": {"description": "Delete account dialog: what is erased."},
+  "accountDeleteKeeps": "Characters and packs saved on this device stay here. Anything that is only in the cloud is lost.",
+  "@accountDeleteKeeps": {"description": "Delete account dialog: what stays on the device."},
+  "accountDeleteSubscription": "Deleting the account doesn't cancel your subscription. Cancel it in Google Play, or you will keep being charged.",
+  "@accountDeleteSubscription": {"description": "Delete account dialog: shown with an active subscription."},
+  "accountDeleteUnderstood": "I understand that this can't be undone.",
+  "@accountDeleteUnderstood": {"description": "Delete account dialog: checkbox that enables the button."},
+  "accountDeleteFailed": "The account could not be deleted. Check your connection and try again.",
+  "@accountDeleteFailed": {"description": "Delete account dialog: the account was not deleted."},
+  "accountDeleted": "Account deleted",
+  "@accountDeleted": {"description": "Message after the account is deleted."},
+  "privacyPolicy": "Privacy policy",
+  "@privacyPolicy": {"description": "Opens the privacy policy page."},
   "@syncAttentionTooltip": {"description": "Tooltip of the sync warning icon on a character card."},
   "homebrewLabel": "Homebrew",
   "@homebrewLabel": {
@@ -3667,10 +3685,6 @@
       }
     }
   },
-  "libraryManagePublication": "Library publication",
-  "@libraryManagePublication": {
-    "description": "Homebrew library (docs/HOMEBREW_SPEC.md, \"Biblioteca\")."
-  },
   "libraryOpenPage": "See in the library",
   "@libraryOpenPage": {
     "description": "Homebrew library (docs/HOMEBREW_SPEC.md, \"Biblioteca\")."
@@ -3695,7 +3709,7 @@
   "@libraryPublishCover": {
     "description": "Homebrew library (docs/HOMEBREW_SPEC.md, \"Biblioteca\")."
   },
-  "libraryPublishCoverHint": "Optional. A square image; without one, the library draws a cover for the pack.",
+  "libraryPublishCoverHint": "Optional. A square image shown in My packs and in the library; without one, the app draws a cover. Changing the cover makes a new version of the pack.",
   "@libraryPublishCoverHint": {
     "description": "Homebrew library (docs/HOMEBREW_SPEC.md, \"Biblioteca\")."
   },
@@ -3760,10 +3774,6 @@
   "@libraryUnpublish": {
     "description": "Homebrew library (docs/HOMEBREW_SPEC.md, \"Biblioteca\")."
   },
-  "libraryUnpublishBody": "The pack leaves the library. Players who downloaded it keep their copy.",
-  "@libraryUnpublishBody": {
-    "description": "Homebrew library (docs/HOMEBREW_SPEC.md, \"Biblioteca\")."
-  },
   "libraryUnpublished": "The pack left the library.",
   "@libraryUnpublished": {
     "description": "Homebrew library (docs/HOMEBREW_SPEC.md, \"Biblioteca\")."
@@ -3776,7 +3786,7 @@
   "@libraryDownloadLimit": {
     "description": "Homebrew library (docs/HOMEBREW_SPEC.md, \"Biblioteca\")."
   },
-  "libraryPublishDailyLimit": "You published many new packs today. Try again tomorrow.",
+  "libraryPublishDailyLimit": "You already made 10 publications today, counting new packs and new versions. Try again tomorrow.",
   "@libraryPublishDailyLimit": {
     "description": "Homebrew library (docs/HOMEBREW_SPEC.md, \"Biblioteca\")."
   },
@@ -3884,6 +3894,10 @@
         "type": "String"
       }
     }
+  },
+  "libraryDiffCover": "New cover",
+  "@libraryDiffCover": {
+    "description": "Update summary line when a library pack changed its cover (docs/HOMEBREW_SPEC.md, \"Biblioteca\")."
   },
   "libraryDiffNone": "Only texts or translations changed.",
   "@libraryDiffNone": {
@@ -4129,6 +4143,27 @@
   "libraryModerationAuthorBanned": "Author banned",
   "@libraryModerationAuthorBanned": {
     "description": "Homebrew library moderation (docs/HOMEBREW_SPEC.md, \"Biblioteca\")."
+  },
+  "libraryRemoveFromDevice": "Remove from this device",
+  "@libraryRemoveFromDevice": {
+    "description": "Homebrew library pack page (docs/HOMEBREW_SPEC.md, \"Biblioteca\")."
+  },
+  "libraryDelete": "Delete from library",
+  "@libraryDelete": {
+    "description": "Homebrew library pack page (docs/HOMEBREW_SPEC.md, \"Biblioteca\")."
+  },
+  "libraryDeleteBody": "The pack leaves the library for good, with its likes and downloads. People who downloaded it keep their copy. To confirm, type the name of the pack: {name}",
+  "@libraryDeleteBody": {
+    "description": "Homebrew library pack page (docs/HOMEBREW_SPEC.md, \"Biblioteca\").",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "libraryDeleteNameLabel": "Pack name",
+  "@libraryDeleteNameLabel": {
+    "description": "Homebrew library pack page (docs/HOMEBREW_SPEC.md, \"Biblioteca\")."
   },
   "homebrewSectionSubclasses": "Subclasses",
   "@homebrewSectionSubclasses": {

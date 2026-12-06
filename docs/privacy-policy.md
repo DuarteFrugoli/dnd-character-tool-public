@@ -5,38 +5,146 @@ permalink: /privacy-policy
 
 # Privacy Policy
 
-Last updated: May 6, 2026
+Last updated: December 6, 2026 · [Português](privacy-policy-pt)
 
-D&D Character Tool is developed by Pedro Henrique Duarte Frugoli.
+DnD Character Tool ("the app") is developed by Pedro Henrique Duarte Frugoli
+("the developer"), who is responsible for the data described here. The app
+creates and manages characters for tabletop role-playing games.
 
-This app is a character creation and management tool for tabletop role-playing games.
+## In short
 
-## Data Collection
+- Without an account, your characters and homebrew packs stay on your device.
+- With an account and the Adventurer plan, they are also stored in the cloud,
+  so that you can use them on your other devices.
+- What you publish in the homebrew library is public.
+- The app has no ads and no usage analytics, and the developer does not sell
+  your data.
+- You can [delete your account](account-deletion) and its data at any time.
 
-D&D Character Tool does not collect, store, transmit, sell, or share personal user data.
+## Data the app collects
 
-The app works locally on the user's device. Character information created inside the app is stored only on the user's device and is not sent to the developer or to any external server.
+**Without an account.** Characters, photos and packs are not sent anywhere. The
+app still uses the internet to show the homebrew library and the subscription
+prices. For that, the servers receive technical data such as the IP address,
+and the subscription service (RevenueCat) creates a random identifier and
+receives the app version, the device model, the system version, the language
+and the country of the store.
 
-## Internet Access
+**When you sign in with Google.** Your name, e-mail address, profile photo
+address and Google account identifier. They identify your account and show
+your profile in the app. The app does not receive your Google password.
 
-The current version of the app does not require an account, login, cloud synchronization, or online database.
+**When you subscribe to the Adventurer plan.** Which plan you have, when it
+renews or ends, and the purchase history in this app. The payment is made by
+Google Play: the app and the developer never receive your card or payment data.
 
-## Third-Party Services
+**Cloud copy (Adventurer plan).** Your characters, with their photos and notes,
+your homebrew packs, and a random identifier of the app on each device, used
+to know which device made a change. You can turn off "Sync automatically" on the
+account screen.
 
-The current version of the app does not use third-party analytics, advertising SDKs, crash reporting SDKs, or payment services.
+**Homebrew library.**
 
-If third-party services are added in the future, this Privacy Policy will be updated to describe what data may be collected and how it is used.
+- Packs you publish: their content, cover, date and author name. The author
+  name starts as the name of your Google account, and you can change it in the
+  pack before publishing.
+- Packs you download, like or add to favorites, and authors you block.
+- Reports you send, with the reason and what you write. Moderators do not see
+  your name or e-mail in the report.
+- The terms of use you accepted and, if it happens, a ban.
 
-## Data Retention and Deletion
+**Your photos.** The app only reads the image you choose for a character or a
+cover. A cover becomes public when you publish the pack.
 
-Because the app stores data locally on the user's device, users can delete their data by deleting characters inside the app, clearing the app data, or uninstalling the app.
+## What is public
 
-## Children's Privacy
+Published packs, with their cover and author name, can be seen by anyone,
+including people without an account, and downloaded by anyone with an account.
+The number of likes and downloads is public, but not who they came from. Your
+e-mail, photo, characters and favorites are never shown to other people.
 
-The app is not designed to collect personal information from children.
+## What the data is used for
+
+The data is used only to make the app work: signing in, keeping your data in
+the cloud, recognizing your subscription, running the library, answering
+reports, preventing abuse and keeping the service secure. It is processed to
+provide the service you asked for, to meet legal obligations, and for the
+legitimate interest of keeping the library safe.
+
+## Who processes the data
+
+The app uses these services, which process data on behalf of the app or under
+their own policies:
+
+| Service | What for | Policy |
+| --- | --- | --- |
+| Supabase | Accounts, cloud copy and library, on servers in the United States | [supabase.com/privacy](https://supabase.com/privacy) |
+| Google | Sign-in and Google Play payments | [policies.google.com/privacy](https://policies.google.com/privacy) |
+| RevenueCat | Status of the subscription | [revenuecat.com/privacy](https://www.revenuecat.com/privacy) |
+| Resend | E-mail alerts to the moderators about reported packs | [resend.com/legal/privacy-policy](https://resend.com/legal/privacy-policy) |
+
+These services may store data outside your country. Data may also be disclosed
+when the law requires it. It is not shared with anyone else.
+
+Android may include the app's data in the backup of your Google account, if you
+turned that backup on in your device. The developer has no access to it.
+
+## How long the data is kept
+
+- **Account:** until you delete it.
+- **Cloud copy:** while the plan is active. After it ends, the copy can still be
+  read and downloaded for 90 days, and after that it may be deleted. Characters
+  and packs on your device are not affected.
+- **Published packs:** until you take them out of the library or delete your
+  account. Covers replaced by a new version are kept for at least 90 days, so
+  that reports can be reviewed.
+- **Server logs and backups:** up to 30 days.
+
+## Account deletion
+
+You can delete your account in the app, under **Account > Delete account**, or
+through the [account deletion page](account-deletion), without the app. This
+deletes your sign-in, cloud copy, published packs and covers, likes, favorites,
+downloads, reports and blocks, and asks RevenueCat to delete your data.
+
+Three things remain:
+
+- Characters and packs saved on your own device, which you remove by deleting
+  them or by uninstalling the app.
+- Copies of your packs that other people had already downloaded.
+- To prevent abuse, the record of moderation actions, with an internal
+  identifier and without your name or e-mail; and, only for accounts banned
+  from the library, an irreversible code (hash) made from the Google account
+  identifier, so that the ban stays valid.
+
+Google keeps its own record of your purchases. Deleting the account does not
+cancel the subscription: cancel it in Google Play.
+
+## Your rights
+
+You can ask to access, correct, export or delete your data, and ask questions
+about how it is used. Most of it can be done in the app: you can edit and delete
+characters and packs, export a backup in the settings, take packs out of the
+library and delete the account. For anything else, write to the contact below.
+You may also complain to the data protection authority of your country.
+
+## Security
+
+Data travels encrypted (HTTPS), and each account can only read its own
+characters and packs in the cloud. No system is completely secure; if an
+incident affects your data, you will be informed as the law requires.
+
+## Children
+
+The app is not directed to children under 13, and the developer does not
+knowingly collect data from them. If you believe a child created an account,
+write to the contact below so that it can be deleted.
+
+## Changes to this policy
+
+When this policy changes, the date at the top changes too. Important changes are
+announced in the app.
 
 ## Contact
 
-For privacy-related questions, contact:
-
-pedroduartefrugoli@gmail.com
+Pedro Henrique Duarte Frugoli: pedroduartefrugoli@gmail.com
