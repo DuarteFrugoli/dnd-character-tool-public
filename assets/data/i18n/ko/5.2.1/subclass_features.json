@@ -180,7 +180,7 @@
     },
     "Light Domain": {
       "Light Domain Spells": {
-        "name": "빛 도메인의 주문",
+        "name": "빛 권역 주문",
         "description": "도메인 주문이 항상 준비되어 있습니다."
       },
       "Warding Flare": {
@@ -202,7 +202,7 @@
     },
     "Trickery Domain": {
       "Trickery Domain Spells": {
-        "name": "속임수 도메인의 주문",
+        "name": "기만 권역 주문",
         "description": "도메인 주문이 항상 준비되어 있습니다."
       },
       "Blessing of the Trickster": {
@@ -224,7 +224,7 @@
     },
     "War Domain": {
       "War Domain Spells": {
-        "name": "전쟁 도메인의 주문",
+        "name": "전쟁 권역 주문",
         "description": "도메인 주문이 항상 준비되어 있습니다."
       },
       "War Priest": {
@@ -248,7 +248,7 @@
   "Druid": {
     "Circle of the Land": {
       "Circle of the Land Spells": {
-        "name": "대지의 서클 주문",
+        "name": "대지의 회합 주문",
         "description": "긴 휴식을 마칠 때마다 건조, 극지, 온대, 열대 중 하나를 선택합니다. 선택한 지역의 현재 레벨 이하 주문은 항상 준비됩니다. 건조: 레벨 3 흐릿해지기, 불타는 손, 화염 화살; 5 화염구; 7 역병; 9 돌벽. 극지: 3 안개 구름, 인간형 포박, 서리 광선; 5 진눈깨비 폭풍; 7 얼음 폭풍; 9 냉기의 원뿔. 온대: 3 안개 걸음, 전격의 손아귀, 수면; 5 번개 화살; 7 이동의 자유; 9 나무를 통한 이동. 열대: 3 산성 물보라, 질병 광선, 거미줄; 5 악취 구름; 7 변신; 9 곤충 역병."
       },
       "Land's Aid": {
@@ -274,7 +274,7 @@
         "description": "야생 변신의 도전 지수 한도가 드루이드 레벨을 셋으로 나눈 값이 됩니다. 방어도가 향상되고 그 레벨의 세 배만큼 임시 히트 포인트를 얻습니다."
       },
       "Circle of the Moon Spells": {
-        "name": "달의 원 주문",
+        "name": "달의 회합 주문",
         "description": "원의 주문이 항상 준비되어 있으며 야생 변신 중에도 시전할 수 있습니다."
       },
       "Improved Circle Forms": {
@@ -292,7 +292,7 @@
     },
     "Circle of the Sea": {
       "Circle of the Sea Spells": {
-        "name": "바다의 원 주문",
+        "name": "바다의 회합 주문",
         "description": "원의 주문이 항상 준비되어 있습니다."
       },
       "Wrath of the Sea": {

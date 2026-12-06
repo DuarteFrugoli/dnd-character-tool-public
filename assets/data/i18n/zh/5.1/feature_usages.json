@@ -46,10 +46,10 @@
       "name": "术法点"
     },
     "mystic_arcanum": {
-      "name": "秘法奥秘"
+      "name": "玄奥秘法"
     },
     "eldritch_master": {
-      "name": "异界大师"
+      "name": "邪术大师"
     },
     "arcane_recovery": {
       "name": "奥术恢复"
@@ -79,10 +79,10 @@
       "name": "神圣光轮"
     },
     "undying_sentinel": {
-      "name": "不朽哨卫"
+      "name": "不灭哨卫"
     },
     "elder_champion": {
-      "name": "远古勇士"
+      "name": "古贤勇士"
     },
     "tides_of_chaos": {
       "name": "混沌之潮"
@@ -106,7 +106,7 @@
       "name": "熵能守护"
     },
     "benign_transposition": {
-      "name": "良性传送"
+      "name": "善意换位"
     },
     "portent": {
       "name": "预兆"
@@ -115,7 +115,7 @@
       "name": "本能魅惑"
     },
     "illusory_self": {
-      "name": "幻象自我"
+      "name": "幻影分身"
     },
     "shapechanger": {
       "name": "变形者"

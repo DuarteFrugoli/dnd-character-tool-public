@@ -476,7 +476,7 @@
     },
     "Arcane Tradition": {
       "name": "Arkane Tradition",
-      "description": "Du entscheidest dich für eine arkane Tradition und prägst deine Magieausübung durch eine der folgenden Schulen: Abschwörung, Beschwörung, Wahrsagerei, Verzauberung, Evokation, Illusion, Nekromantie oder Transmutation."
+      "description": "Du entscheidest dich für eine arkane Tradition und prägst deine Magieausübung durch eine der folgenden Schulen: Bannmagie, Beschwörung, Erkenntnismagie, Verzauberung, Hervorrufung, Illusion, Nekromantie oder Verwandlung."
     },
     "Ability Score Improvement": {
       "name": "Attributswertverbesserung",

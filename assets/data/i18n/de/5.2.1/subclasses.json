@@ -199,8 +199,8 @@
   },
   "Wizard": {
     "Evoker": {
-      "name": "Evokator",
-      "description": "Spezialisiere dich auf Evokationsmagie. Lenke zerstörerische Zauber um Verbündete herum und verstärke den Schaden deiner Evokationen."
+      "name": "Hervorrufer",
+      "description": "Spezialisiere dich auf Hervorrufungsmagie. Lenke zerstörerische Zauber um Verbündete herum und verstärke den Schaden deiner Hervorrufungen."
     },
     "Abjurer": {
       "name": "Bannwirker",

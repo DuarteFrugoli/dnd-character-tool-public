@@ -9,6 +9,7 @@ Public pages of [DnD Character Tool](https://play.google.com/store/apps/details?
 an app for creating and managing D&D 5e (2014) and 5.5e (2024) characters.
 
 - [Privacy Policy](privacy-policy)
+- [Terms of Use of the Homebrew Library](terms-of-use)
 - [Translations](https://github.com/DuarteFrugoli/dnd-character-tool-public):
   fixes and improvements to the app's translations are welcome.
 

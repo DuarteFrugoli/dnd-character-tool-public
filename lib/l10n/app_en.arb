@@ -1303,6 +1303,14 @@
   "@featuresLoadError": { "description": "Features tab error state." },
 
   "hintSearch": "Search...",
+  "listSearchTooltip": "Search",
+  "@listSearchTooltip": {
+    "description": "Character and homebrew lists: button that opens the search."
+  },
+  "listSearchClose": "Close search",
+  "@listSearchClose": {
+    "description": "Character and homebrew lists: button that closes the search."
+  },
   "@hintSearch": { "description": "Generic search hint." },
 
   "labelFeatureName": "Name",
@@ -1591,8 +1599,6 @@
   "@inventoryCustomDamageDice": { "description": "Custom item field label for weapon damage dice." },
   "inventoryCustomDamageType": "Damage type",
   "@inventoryCustomDamageType": { "description": "Custom item field label for weapon damage type." },
-  "inventoryCustomWeaponProperties": "Properties (comma-separated)",
-  "@inventoryCustomWeaponProperties": { "description": "Custom item field label for comma-separated weapon properties." },
   "inventoryCustomRangeNormal": "Normal range",
   "@inventoryCustomRangeNormal": { "description": "Custom item field label for normal weapon range." },
   "inventoryCustomRangeLong": "Long range",
@@ -2465,7 +2471,7 @@
   "@settingsBackupSection": { "description": "Settings section header for backup actions." },
   "settingsBackupExportTitle": "Export backup",
   "@settingsBackupExportTitle": { "description": "Settings tile title for exporting a backup file." },
-  "settingsBackupExportSubtitle": "Save all characters in a backup file.",
+  "settingsBackupExportSubtitle": "Save all characters and homebrew packs in a backup file.",
   "@settingsBackupExportSubtitle": { "description": "Settings tile subtitle for exporting a backup file." },
   "settingsBackupExporting": "Creating backup...",
   "@settingsBackupExporting": { "description": "Progress text shown while exporting a backup." },
@@ -2628,6 +2634,42 @@
   "@whatsNew303ImportBody": {
     "description": "3.0.3 release notice."
   },
+  "whatsNew320Summary": "Homebrew is here: use items, spells, feats, species and backgrounds made by other players on your sheets. The new Adventurer plan brings the cloud and your own packs.",
+  "@whatsNew320Summary": {
+    "description": "3.2.0 release notice."
+  },
+  "whatsNew320TabsTitle": "Characters and Homebrew tabs",
+  "@whatsNew320TabsTitle": {
+    "description": "3.2.0 release notice."
+  },
+  "whatsNew320TabsBody": "The home screen has a bottom bar with two tabs. Swipe sideways to switch; the bar hides while you scroll down.",
+  "@whatsNew320TabsBody": {
+    "description": "3.2.0 release notice."
+  },
+  "whatsNew320HomebrewTitle": "Homebrew packs",
+  "@whatsNew320HomebrewTitle": {
+    "description": "3.2.0 release notice."
+  },
+  "whatsNew320HomebrewBody": "Open a .dndbrew file from WhatsApp or your files, or use Import file. Its items, spells, feats, species and backgrounds join the lists with a Homebrew tag. Importing is free and needs no account.",
+  "@whatsNew320HomebrewBody": {
+    "description": "3.2.0 release notice."
+  },
+  "whatsNew320EffectsTitle": "Bonuses on the sheet",
+  "@whatsNew320EffectsTitle": {
+    "description": "3.2.0 release notice."
+  },
+  "whatsNew320EffectsBody": "Feats and magic items add their bonuses by themselves: AC, initiative, saving throws, skills, speed and hit points. Resistances and senses appear in the new Defenses and senses panel.",
+  "@whatsNew320EffectsBody": {
+    "description": "3.2.0 release notice."
+  },
+  "whatsNew320PlanTitle": "Adventurer plan",
+  "@whatsNew320PlanTitle": {
+    "description": "3.2.0 release notice."
+  },
+  "whatsNew320PlanBody": "Subscribe to keep characters, photos and homebrew in the cloud on all your devices, and to create and edit your own packs. Everything on your device stays yours, with or without the plan.",
+  "@whatsNew320PlanBody": {
+    "description": "3.2.0 release notice."
+  },
   "exportFileError": "Could not export the character file.",
   "@exportFileError": {
     "description": "Character export failed to open or complete native sharing."
@@ -2689,11 +2731,9 @@
   "@settingsLocalBackupSaveError": {
     "description": "On-device backup history and optional sharing before character updates."
   },
-  "syncSectionTitle": "Account and cloud",
   "@syncSectionTitle": {"description": "Settings: section for the account and cloud sync."},
   "syncSignIn": "Sign in with Google",
   "@syncSignIn": {"description": "Settings: button to sign in with a Google account."},
-  "syncSignInSubtitle": "Keep your characters on all your devices with Sync.",
   "@syncSignInSubtitle": {"description": "Settings: what signing in is for."},
   "syncSignedInAs": "Signed in as {email}",
   "@syncSignedInAs": {"description": "Settings: account currently signed in.", "placeholders": {"email": {"type": "String"}}},
@@ -2715,8 +2755,8 @@
   "@syncLastResult": {"description": "Settings: result of the last sync; time is already formatted.", "placeholders": {"time": {"type": "String"}, "uploaded": {"type": "int"}, "downloaded": {"type": "int"}}},
   "syncNeedsAttention": "Characters needing your attention: {count}",
   "@syncNeedsAttention": {"description": "Settings: characters in conflict waiting for the player.", "placeholders": {"count": {"type": "int"}}},
-  "syncNoSubscription": "No active Sync subscription on this account.",
-  "@syncNoSubscription": {"description": "Settings: the account has no active Sync subscription."},
+  "syncNoSubscription": "This account has no active Adventurer plan.",
+  "@syncNoSubscription": {"description": "Account screen: the account has no active Adventurer plan."},
   "syncLimitReached": "The cloud keeps up to 300 characters; some were not uploaded.",
   "@syncLimitReached": {"description": "Settings: the account reached the 300-character cloud limit."},
   "syncFailed": "Could not sync. Check your connection and try again.",
@@ -2756,5 +2796,1695 @@
   "syncUpdateBody": "The cloud copy of \"{name}\" was saved by a newer version of the app. Update it to download this copy.",
   "@syncUpdateBody": {"description": "Dialog: the cloud copy was saved by a newer app version.", "placeholders": {"name": {"type": "String"}}},
   "syncAttentionTooltip": "Sync needs your attention",
-  "@syncAttentionTooltip": {"description": "Tooltip of the sync warning icon on a character card."}
+  "accountTitle": "Account",
+  "@accountTitle": {
+    "description": "Title of the account screen and tooltip of the account button."
+  },
+  "accountSignedOutBody": "Your characters are saved on this device for free. Sign in with Google to subscribe to the Adventurer plan: characters and homebrew in the cloud, on all your devices, and your own homebrew packs.",
+  "@accountSignedOutBody": {
+    "description": "Account screen when signed out: why to sign in."
+  },
+  "accountCloudSection": "Cloud",
+  "@accountCloudSection": {
+    "description": "Account screen section with the cloud sync options."
+  },
+  "@syncAttentionTooltip": {"description": "Tooltip of the sync warning icon on a character card."},
+  "homebrewLabel": "Homebrew",
+  "@homebrewLabel": {
+    "description": "Short label marking homebrew content (badge, inventory tab)."
+  },
+  "navCharacters": "Characters",
+  "@navCharacters": {
+    "description": "Bottom navigation tab with the character list."
+  },
+  "homebrewEmptyTitle": "No homebrew yet",
+  "@homebrewEmptyTitle": {
+    "description": "Homebrew tab with no packs installed."
+  },
+  "homebrewEmptyBody": "Homebrew packs add items, spells and feats made by other players. Open a .dndbrew file someone sent you, or import one here.",
+  "@homebrewEmptyBody": {
+    "description": "Homebrew tab with no packs installed: what packs are and how to get one."
+  },
+  "homebrewImport": "Import file",
+  "@homebrewImport": {
+    "description": "Button that picks a .dndbrew file to import."
+  },
+  "settingsImportFile": "Import file",
+  "@settingsImportFile": {
+    "description": "Settings row that imports a .dndchar, .dndbackup or .dndbrew file, chosen by its extension."
+  },
+  "importFileUnsupported": "Choose a .dndchar, .dndbackup or .dndbrew file.",
+  "@importFileUnsupported": {
+    "description": "The picked file is not a character, backup or homebrew pack."
+  },
+  "backupHomebrewImported": "{count, plural, =1{1 homebrew pack installed.} other{{count} homebrew packs installed.}}",
+  "@backupHomebrewImported": {
+    "description": "After importing a backup: how many homebrew packs it installed.",
+    "placeholders": { "count": { "type": "int" } }
+  },
+  "homebrewItemsCount": "{count, plural, =1{1 item} other{{count} items}}",
+  "@homebrewItemsCount": {
+    "description": "Number of items in a homebrew pack.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "homebrewSpellsCount": "{count, plural, =1{1 spell} other{{count} spells}}",
+  "@homebrewSpellsCount": {
+    "description": "Number of spells in a homebrew pack.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "homebrewFeatsCount": "{count, plural, =1{1 feat} other{{count} feats}}",
+  "@homebrewFeatsCount": {
+    "description": "Number of feats in a homebrew pack.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "homebrewBy": "by {author}",
+  "@homebrewBy": {
+    "description": "Author of a homebrew pack.",
+    "placeholders": {
+      "author": {
+        "type": "String"
+      }
+    }
+  },
+  "homebrewUseInCharacters": "Use in characters",
+  "@homebrewUseInCharacters": {
+    "description": "Switch that turns a homebrew pack on or off."
+  },
+  "homebrewInstalled": "“{name}” installed.",
+  "@homebrewInstalled": {
+    "description": "A homebrew pack was installed.",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "homebrewUpdated": "“{name}” updated.",
+  "@homebrewUpdated": {
+    "description": "A newer version of an installed homebrew pack replaced the old one.",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "homebrewConflictTitle": "Installed, but turned off",
+  "@homebrewConflictTitle": {
+    "description": "A homebrew pack was installed but left off because of name clashes."
+  },
+  "homebrewConflictBody": "Another active pack already uses these names: {names}. Turn that pack off to use this one.",
+  "@homebrewConflictBody": {
+    "description": "Why an installed homebrew pack stays off.",
+    "placeholders": {
+      "names": {
+        "type": "String"
+      }
+    }
+  },
+  "homebrewEnableConflict": "Can't turn on: another active pack already uses {names}.",
+  "@homebrewEnableConflict": {
+    "description": "A homebrew pack cannot be turned on because of name clashes.",
+    "placeholders": {
+      "names": {
+        "type": "String"
+      }
+    }
+  },
+  "homebrewErrorNotAPack": "This file is not a homebrew pack.",
+  "@homebrewErrorNotAPack": {
+    "description": "Import error: the file is not a homebrew pack."
+  },
+  "homebrewErrorNewerFormat": "This pack needs a newer version of the app. Update the app to open it.",
+  "@homebrewErrorNewerFormat": {
+    "description": "Import error: the pack needs a newer app."
+  },
+  "homebrewErrorTooLarge": "This pack is too large (up to 2 MB and 500 entries).",
+  "@homebrewErrorTooLarge": {
+    "description": "Import error: the pack is over the size limits."
+  },
+  "homebrewErrorInvalid": "This pack has an invalid field: {field}.",
+  "@homebrewErrorInvalid": {
+    "description": "Import error: a field of the pack is missing or wrong; field is the technical path.",
+    "placeholders": {
+      "field": {
+        "type": "String"
+      }
+    }
+  },
+  "homebrewErrorDuplicate": "This pack repeats the name “{name}”.",
+  "@homebrewErrorDuplicate": {
+    "description": "Import error: the pack repeats a name.",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "homebrewErrorOfficial": "“{name}” is the name of official content. Homebrew can't reuse official names.",
+  "@homebrewErrorOfficial": {
+    "description": "Import error: an entry uses the name of official content.",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "homebrewErrorOlder": "A newer version of this pack is already installed.",
+  "@homebrewErrorOlder": {
+    "description": "Import error: a newer version of the pack is installed."
+  },
+  "homebrewRemove": "Remove pack",
+  "@homebrewRemove": {
+    "description": "Button that removes a homebrew pack from this device."
+  },
+  "homebrewRemoveTitle": "Remove “{name}”?",
+  "@homebrewRemoveTitle": {
+    "description": "Confirmation title before removing a homebrew pack.",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "homebrewRemoveBody": "Characters keep the spells, feats and items they already have from it.",
+  "@homebrewRemoveBody": {
+    "description": "Confirmation body before removing a homebrew pack."
+  },
+  "homebrewIncomingPrompt": "Import this homebrew pack?",
+  "@homebrewIncomingPrompt": {
+    "description": "Asked when a .dndbrew file is opened from another app."
+  },
+  "homebrewVersionLanguage": "Version {version} · {language}",
+  "@homebrewVersionLanguage": {
+    "description": "Version number and language code of a homebrew pack.",
+    "placeholders": {
+      "version": {
+        "type": "int"
+      },
+      "language": {
+        "type": "String"
+      }
+    }
+  },
+  "homebrewSectionItems": "Items",
+  "@homebrewSectionItems": {
+    "description": "Section of a homebrew pack with its items."
+  },
+  "homebrewSectionSpells": "Spells",
+  "@homebrewSectionSpells": {
+    "description": "Section of a homebrew pack with its spells."
+  },
+  "homebrewSectionFeats": "Feats",
+  "@homebrewSectionFeats": {
+    "description": "Section of a homebrew pack with its feats."
+  },
+  "sectionDefensesSenses": "Defenses and senses",
+  "@sectionDefensesSenses": {
+    "description": "Sheet section with resistances, immunities, senses and extra proficiencies from feats and items."
+  },
+  "defensesResistances": "Resistances",
+  "@defensesResistances": {
+    "description": "Damage types the character resists."
+  },
+  "defensesImmunities": "Immunities",
+  "@defensesImmunities": {
+    "description": "Damage types the character is immune to."
+  },
+  "defensesConditionImmunities": "Condition immunities",
+  "@defensesConditionImmunities": {
+    "description": "Conditions the character is immune to."
+  },
+  "defensesSenses": "Senses",
+  "@defensesSenses": {
+    "description": "Special senses with their range."
+  },
+  "defensesOtherProficiencies": "Other proficiencies",
+  "@defensesOtherProficiencies": {
+    "description": "Tool, weapon, armor and language proficiencies granted by feats or items."
+  },
+  "senseDarkvision": "Darkvision",
+  "@senseDarkvision": {
+    "description": "Darkvision sense."
+  },
+  "senseBlindsight": "Blindsight",
+  "@senseBlindsight": {
+    "description": "Blindsight sense."
+  },
+  "senseTremorsense": "Tremorsense",
+  "@senseTremorsense": {
+    "description": "Tremorsense sense."
+  },
+  "senseTruesight": "Truesight",
+  "@senseTruesight": {
+    "description": "Truesight sense."
+  },
+  "statHpEffectsBonus": "+{bonus} from feats and items",
+  "@statHpEffectsBonus": {
+    "description": "Below the editable maximum Hit Points: extra Hit Points from feat and item effects, added on top.",
+    "placeholders": {
+      "bonus": {
+        "type": "int"
+      }
+    }
+  },
+  "homebrewCreatePack": "Create pack",
+  "@homebrewCreatePack": {
+    "description": "Button that starts a new homebrew pack."
+  },
+  "homebrewEditPack": "Edit pack",
+  "@homebrewEditPack": {
+    "description": "Title of the pack editor and its menu action."
+  },
+  "homebrewPackNameField": "Pack name",
+  "@homebrewPackNameField": {
+    "description": "Pack editor field."
+  },
+  "homebrewDescriptionField": "Description",
+  "@homebrewDescriptionField": {
+    "description": "Editor field for descriptions."
+  },
+  "homebrewEditionField": "Edition",
+  "@homebrewEditionField": {
+    "description": "Pack editor field: D&D edition."
+  },
+  "homebrewLanguageField": "Language",
+  "@homebrewLanguageField": {
+    "description": "Pack editor field: language the pack is written in."
+  },
+  "homebrewAuthorField": "Author name",
+  "@homebrewAuthorField": {
+    "description": "Pack editor field."
+  },
+  "homebrewEditionLocked": "The edition can’t change after entries are added.",
+  "@homebrewEditionLocked": {
+    "description": "Why the edition cannot change."
+  },
+  "homebrewAdd": "Add",
+  "@homebrewAdd": {
+    "description": "Button that adds an entry to a pack section."
+  },
+  "homebrewNoEntries": "Nothing here yet.",
+  "@homebrewNoEntries": {
+    "description": "Empty pack section."
+  },
+  "homebrewDiscardTitle": "Discard changes?",
+  "@homebrewDiscardTitle": {
+    "description": "Leaving an editor with unsaved changes."
+  },
+  "homebrewDiscardBody": "Changes that weren’t saved will be lost.",
+  "@homebrewDiscardBody": {
+    "description": "Leaving an editor with unsaved changes."
+  },
+  "homebrewDeleteEntry": "Delete entry",
+  "@homebrewDeleteEntry": {
+    "description": "Removes an entry from the pack being edited."
+  },
+  "homebrewSaved": "“{name}” saved.",
+  "@homebrewSaved": {
+    "description": "A pack was saved in the editor.",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "homebrewExport": "Export file",
+  "@homebrewExport": {
+    "description": "Shares an own pack as a .dndbrew file."
+  },
+  "homebrewRequired": "Required",
+  "@homebrewRequired": {
+    "description": "Validation of an empty required field."
+  },
+  "homebrewItemTypeField": "Type",
+  "@homebrewItemTypeField": {
+    "description": "Item editor field."
+  },
+  "homebrewCategoryOptional": "Category (optional)",
+  "@homebrewCategoryOptional": {
+    "description": "Item editor field."
+  },
+  "homebrewRarityField": "Rarity",
+  "@homebrewRarityField": {
+    "description": "Item editor field."
+  },
+  "homebrewNone": "None",
+  "@homebrewNone": {
+    "description": "Option meaning no value."
+  },
+  "homebrewMaterialField": "Material components (optional)",
+  "@homebrewMaterialField": {
+    "description": "Spell editor field."
+  },
+  "homebrewHigherLevelsField": "At higher levels (optional)",
+  "@homebrewHigherLevelsField": {
+    "description": "Spell editor field."
+  },
+  "homebrewDamageRollField": "Damage roll, e.g. 2d6 (optional)",
+  "@homebrewDamageRollField": {
+    "description": "Spell editor field: damage dice."
+  },
+  "homebrewSpellAttackField": "Spell attack roll",
+  "@homebrewSpellAttackField": {
+    "description": "Spell editor switch."
+  },
+  "homebrewInvalidDice": "Use dice like 1d8 or 2d6+3.",
+  "@homebrewInvalidDice": {
+    "description": "Validation of a dice formula."
+  },
+  "homebrewFeatCategoryField": "Category",
+  "@homebrewFeatCategoryField": {
+    "description": "Feat editor field."
+  },
+  "featCategoryOrigin": "Origin",
+  "@featCategoryOrigin": {
+    "description": "Feat category."
+  },
+  "featCategoryGeneral": "General",
+  "@featCategoryGeneral": {
+    "description": "Feat category."
+  },
+  "featCategoryFightingStyle": "Fighting Style",
+  "@featCategoryFightingStyle": {
+    "description": "Feat category."
+  },
+  "featCategoryEpicBoon": "Epic Boon",
+  "@featCategoryEpicBoon": {
+    "description": "Feat category."
+  },
+  "homebrewMinLevelField": "Minimum level (optional)",
+  "@homebrewMinLevelField": {
+    "description": "Feat editor field."
+  },
+  "homebrewAbilityPrereqField": "Minimum ability score (optional)",
+  "@homebrewAbilityPrereqField": {
+    "description": "Feat editor field: one ability score at least a value."
+  },
+  "homebrewRepeatableField": "Can be taken more than once",
+  "@homebrewRepeatableField": {
+    "description": "Feat editor switch."
+  },
+  "homebrewAbilityIncreaseField": "Ability score increase (optional)",
+  "@homebrewAbilityIncreaseField": {
+    "description": "Feat editor section."
+  },
+  "homebrewAbilityIncreaseHint": "The player picks one of the marked abilities.",
+  "@homebrewAbilityIncreaseHint": {
+    "description": "Feat editor: how the ability increase works."
+  },
+  "homebrewEffectsTitle": "Automatic effects",
+  "@homebrewEffectsTitle": {
+    "description": "Editor section with automatic effects."
+  },
+  "homebrewEffectsHint": "The sheet applies these on its own.",
+  "@homebrewEffectsHint": {
+    "description": "What automatic effects do."
+  },
+  "homebrewAddEffect": "Add effect",
+  "@homebrewAddEffect": {
+    "description": "Button that adds an automatic effect."
+  },
+  "homebrewSectionRaces": "Races",
+  "@homebrewSectionRaces": {
+    "description": "Pack editor: section of 2014 races."
+  },
+  "homebrewSectionSpecies": "Species",
+  "@homebrewSectionSpecies": {
+    "description": "Pack editor: section of 2024 species."
+  },
+  "homebrewSectionBackgrounds": "Backgrounds",
+  "@homebrewSectionBackgrounds": {
+    "description": "Pack editor: section of backgrounds."
+  },
+  "homebrewRacesCount": "{count, plural, =1{1 race} other{{count} races}}",
+  "@homebrewRacesCount": {
+    "description": "Number of races in a 2014 pack.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "homebrewSpeciesCount": "{count, plural, =1{1 species} other{{count} species}}",
+  "@homebrewSpeciesCount": {
+    "description": "Number of species in a 2024 pack.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "homebrewBackgroundsCount": "{count, plural, =1{1 background} other{{count} backgrounds}}",
+  "@homebrewBackgroundsCount": {
+    "description": "Number of backgrounds in a pack.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "homebrewTraitOfficialHint": "Leave it empty to use the official text of a trait with this name, such as Darkvision.",
+  "@homebrewTraitOfficialHint": {
+    "description": "Trait form: helper under the text field."
+  },
+  "homebrewTraitOfficialText": "Official text",
+  "@homebrewTraitOfficialText": {
+    "description": "Trait list: a trait that uses the official text."
+  },
+  "homebrewAbilityIncreasesField": "Ability score increases",
+  "@homebrewAbilityIncreasesField": {
+    "description": "2014 race form: ability score increases."
+  },
+  "homebrewLanguagesListField": "Languages, separated by commas",
+  "@homebrewLanguagesListField": {
+    "description": "2014 race form: fixed languages."
+  },
+  "homebrewExtraLanguagesField": "Languages the player chooses",
+  "@homebrewExtraLanguagesField": {
+    "description": "Race and background forms: number of languages the player picks."
+  },
+  "homebrewToolChoice": "{category} (player's choice)",
+  "@homebrewToolChoice": {
+    "description": "Background form: a tool the player picks from a category.",
+    "placeholders": {
+      "category": {
+        "type": "String"
+      }
+    }
+  },
+  "homebrewToolsField": "Tools (up to {count})",
+  "@homebrewToolsField": {
+    "description": "2014 background form: tools.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "homebrewEquipmentTitle": "Equipment",
+  "@homebrewEquipmentTitle": {
+    "description": "Background form: equipment section."
+  },
+  "homebrewGoldField": "Gold (GP)",
+  "@homebrewGoldField": {
+    "description": "Background form: starting gold."
+  },
+  "homebrewPickExactly": "Choose {count}.",
+  "@homebrewPickExactly": {
+    "description": "Form error: pick exactly this many.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "homebrewEntryTrait": "Trait",
+  "@homebrewEntryTrait": {
+    "description": "Title of the trait form."
+  },
+  "homebrewChoicesTitle": "Player choices",
+  "@homebrewChoicesTitle": {
+    "description": "Homebrew editor: section of choices the player makes on gaining a feat, trait or subclass feature."
+  },
+  "homebrewChoicesHint": "What the player picks on gaining this. Skills, tools, languages and spells go to the sheet; options you write are recorded.",
+  "@homebrewChoicesHint": {
+    "description": "Homebrew editor: explains player choices."
+  },
+  "homebrewAddChoice": "Add choice",
+  "@homebrewAddChoice": {
+    "description": "Homebrew editor: button that adds a player choice."
+  },
+  "homebrewChoiceCountField": "How many the player picks",
+  "@homebrewChoiceCountField": {
+    "description": "Player choice form: how many options the player picks."
+  },
+  "homebrewChoiceSkill": "Skill",
+  "@homebrewChoiceSkill": {
+    "description": "Kind of player choice: a skill proficiency."
+  },
+  "homebrewChoiceExpertise": "Expertise in a skill",
+  "@homebrewChoiceExpertise": {
+    "description": "Kind of player choice: expertise in a skill the character is proficient in."
+  },
+  "homebrewChoiceTool": "Tool",
+  "@homebrewChoiceTool": {
+    "description": "Kind of player choice: a tool proficiency."
+  },
+  "homebrewChoiceLanguage": "Language",
+  "@homebrewChoiceLanguage": {
+    "description": "Kind of player choice: a language."
+  },
+  "homebrewChoiceCantrip": "Cantrip",
+  "@homebrewChoiceCantrip": {
+    "description": "Kind of player choice: a cantrip."
+  },
+  "homebrewChoiceSpell": "Spell",
+  "@homebrewChoiceSpell": {
+    "description": "Kind of player choice: a spell of a set level, always prepared."
+  },
+  "homebrewChoiceOption": "Options you write",
+  "@homebrewChoiceOption": {
+    "description": "Kind of player choice: options the author writes; only recorded on the sheet."
+  },
+  "homebrewChoiceSkillsHint": "Leave all unmarked to allow any skill.",
+  "@homebrewChoiceSkillsHint": {
+    "description": "Player choice form: no skill marked means any skill."
+  },
+  "homebrewChoiceClassesHint": "Leave all unmarked to allow spells of any class.",
+  "@homebrewChoiceClassesHint": {
+    "description": "Player choice form: no class marked means spells of any class."
+  },
+  "homebrewChoiceOptionsField": "Options",
+  "@homebrewChoiceOptionsField": {
+    "description": "Player choice form: list of options the author writes."
+  },
+  "homebrewAddChoiceOption": "Add option",
+  "@homebrewAddChoiceOption": {
+    "description": "Player choice form: button that adds an option."
+  },
+  "homebrewChoiceNeedsOptions": "Write at least two options.",
+  "@homebrewChoiceNeedsOptions": {
+    "description": "Player choice form: error when fewer than two options."
+  },
+  "homebrewChoiceTooFew": "List at least as many as the player picks.",
+  "@homebrewChoiceTooFew": {
+    "description": "Player choice form: error when the list is shorter than the number the player picks."
+  },
+  "homebrewChoiceTraitNeedsText": "Write the trait text to ask the player for choices.",
+  "@homebrewChoiceTraitNeedsText": {
+    "description": "Trait form: choices need the trait text (official traits keep their own choices)."
+  },
+  "homebrewTranslationsTitle": "Translations",
+  "@homebrewTranslationsTitle": {
+    "description": "Homebrew editor: section with the languages the pack is translated to."
+  },
+  "homebrewTranslationsHint": "Add the pack texts in other languages. Rules and numbers are the same in all of them; whatever is not translated shows in the original language.",
+  "@homebrewTranslationsHint": {
+    "description": "Homebrew editor: explains pack translations."
+  },
+  "homebrewTranslationPickLanguage": "Translate to",
+  "@homebrewTranslationPickLanguage": {
+    "description": "Homebrew editor: title of the dialog that picks the language of a new translation."
+  },
+  "homebrewTranslationProgress": "{done} of {total} entries translated",
+  "@homebrewTranslationProgress": {
+    "description": "Homebrew translation: how many entries have all their texts translated.",
+    "placeholders": {
+      "done": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "homebrewTranslationTitle": "Translation: {language}",
+  "@homebrewTranslationTitle": {
+    "description": "Homebrew translation screen title; language is its native name, e.g. Español.",
+    "placeholders": {
+      "language": {
+        "type": "String"
+      }
+    }
+  },
+  "homebrewTranslationOriginal": "Original",
+  "@homebrewTranslationOriginal": {
+    "description": "Homebrew translation: label before the text in the original language."
+  },
+  "homebrewTranslationRemove": "Remove translation",
+  "@homebrewTranslationRemove": {
+    "description": "Homebrew translation: button that removes the translation."
+  },
+  "homebrewTranslationRemoveBody": "Remove the translation ({language}) from this pack?",
+  "@homebrewTranslationRemoveBody": {
+    "description": "Homebrew translation: confirmation to remove it; language is its native name.",
+    "placeholders": {
+      "language": {
+        "type": "String"
+      }
+    }
+  },
+  "homebrewTranslationNotYet": "Not translated yet",
+  "@homebrewTranslationNotYet": {
+    "description": "Homebrew translation: entry without a translated name."
+  },
+  "homebrewSectionPack": "Pack",
+  "@homebrewSectionPack": {
+    "description": "Homebrew translation: section with the pack name and description."
+  },
+  "homebrewSectionTraits": "Traits",
+  "@homebrewSectionTraits": {
+    "description": "Homebrew translation: section with the species traits."
+  },
+  "homebrewTabMine": "My packs",
+  "@homebrewTabMine": {
+    "description": "Homebrew tab: sub-tab with the packs on this device."
+  },
+  "homebrewTabLibrary": "Library",
+  "@homebrewTabLibrary": {
+    "description": "Homebrew tab: sub-tab with the public library of packs."
+  },
+  "librarySearchHint": "Search the library",
+  "@librarySearchHint": {
+    "description": "Homebrew library (docs/HOMEBREW_SPEC.md, \"Biblioteca\")."
+  },
+  "libraryFilters": "Filters",
+  "@libraryFilters": {
+    "description": "Homebrew library (docs/HOMEBREW_SPEC.md, \"Biblioteca\")."
+  },
+  "libraryFiltersClear": "Clear filters",
+  "@libraryFiltersClear": {
+    "description": "Homebrew library (docs/HOMEBREW_SPEC.md, \"Biblioteca\")."
+  },
+  "libraryShowResults": "Show results",
+  "@libraryShowResults": {
+    "description": "Homebrew library (docs/HOMEBREW_SPEC.md, \"Biblioteca\")."
+  },
+  "librarySortRecent": "Newest",
+  "@librarySortRecent": {
+    "description": "Homebrew library (docs/HOMEBREW_SPEC.md, \"Biblioteca\")."
+  },
+  "librarySortLikes": "Most liked",
+  "@librarySortLikes": {
+    "description": "Homebrew library (docs/HOMEBREW_SPEC.md, \"Biblioteca\")."
+  },
+  "librarySortDownloads": "Most downloaded",
+  "@librarySortDownloads": {
+    "description": "Homebrew library (docs/HOMEBREW_SPEC.md, \"Biblioteca\")."
+  },
+  "libraryPeriodWeek": "This week",
+  "@libraryPeriodWeek": {
+    "description": "Homebrew library (docs/HOMEBREW_SPEC.md, \"Biblioteca\")."
+  },
+  "libraryPeriodMonth": "This month",
+  "@libraryPeriodMonth": {
+    "description": "Homebrew library (docs/HOMEBREW_SPEC.md, \"Biblioteca\")."
+  },
+  "libraryPeriodYear": "This year",
+  "@libraryPeriodYear": {
+    "description": "Homebrew library (docs/HOMEBREW_SPEC.md, \"Biblioteca\")."
+  },
+  "libraryPeriodAll": "All time",
+  "@libraryPeriodAll": {
+    "description": "Homebrew library (docs/HOMEBREW_SPEC.md, \"Biblioteca\")."
+  },
+  "libraryFilterMine": "My lists",
+  "@libraryFilterMine": {
+    "description": "Homebrew library (docs/HOMEBREW_SPEC.md, \"Biblioteca\")."
+  },
+  "libraryMineLiked": "Liked",
+  "@libraryMineLiked": {
+    "description": "Homebrew library (docs/HOMEBREW_SPEC.md, \"Biblioteca\")."
+  },
+  "libraryMineFavorites": "Favorites",
+  "@libraryMineFavorites": {
+    "description": "Homebrew library (docs/HOMEBREW_SPEC.md, \"Biblioteca\")."
+  },
+  "libraryMineDownloaded": "Downloaded",
+  "@libraryMineDownloaded": {
+    "description": "Homebrew library (docs/HOMEBREW_SPEC.md, \"Biblioteca\")."
+  },
+  "libraryFilterEdition": "Edition",
+  "@libraryFilterEdition": {
+    "description": "Homebrew library (docs/HOMEBREW_SPEC.md, \"Biblioteca\")."
+  },
+  "libraryFilterLanguage": "Language",
+  "@libraryFilterLanguage": {
+    "description": "Homebrew library (docs/HOMEBREW_SPEC.md, \"Biblioteca\")."
+  },
+  "libraryFilterContent": "Content",
+  "@libraryFilterContent": {
+    "description": "Homebrew library (docs/HOMEBREW_SPEC.md, \"Biblioteca\")."
+  },
+  "libraryFilterSubclassesOf": "Subclasses for",
+  "@libraryFilterSubclassesOf": {
+    "description": "Homebrew library (docs/HOMEBREW_SPEC.md, \"Biblioteca\")."
+  },
+  "libraryFilterItemTypes": "Item types",
+  "@libraryFilterItemTypes": {
+    "description": "Homebrew library (docs/HOMEBREW_SPEC.md, \"Biblioteca\")."
+  },
+  "libraryFilterSpellClasses": "Spells for",
+  "@libraryFilterSpellClasses": {
+    "description": "Homebrew library (docs/HOMEBREW_SPEC.md, \"Biblioteca\")."
+  },
+  "libraryFilterSpellSchools": "Spell schools",
+  "@libraryFilterSpellSchools": {
+    "description": "Homebrew library (docs/HOMEBREW_SPEC.md, \"Biblioteca\")."
+  },
+  "libraryFilterFeatCategories": "Feat categories",
+  "@libraryFilterFeatCategories": {
+    "description": "Homebrew library (docs/HOMEBREW_SPEC.md, \"Biblioteca\")."
+  },
+  "libraryEmptyTitle": "The library is just opening",
+  "@libraryEmptyTitle": {
+    "description": "Homebrew library (docs/HOMEBREW_SPEC.md, \"Biblioteca\")."
+  },
+  "libraryEmptyBody": "No packs have been published yet. Create yours and be the first to share it.",
+  "@libraryEmptyBody": {
+    "description": "Homebrew library (docs/HOMEBREW_SPEC.md, \"Biblioteca\")."
+  },
+  "libraryNoResults": "No packs match this search.",
+  "@libraryNoResults": {
+    "description": "Homebrew library (docs/HOMEBREW_SPEC.md, \"Biblioteca\")."
+  },
+  "libraryError": "Couldn't reach the library. Check your connection.",
+  "@libraryError": {
+    "description": "Homebrew library (docs/HOMEBREW_SPEC.md, \"Biblioteca\")."
+  },
+  "libraryRetry": "Try again",
+  "@libraryRetry": {
+    "description": "Homebrew library (docs/HOMEBREW_SPEC.md, \"Biblioteca\")."
+  },
+  "libraryNotFound": "This pack is no longer in the library.",
+  "@libraryNotFound": {
+    "description": "Homebrew library (docs/HOMEBREW_SPEC.md, \"Biblioteca\")."
+  },
+  "libraryInstalled": "Installed",
+  "@libraryInstalled": {
+    "description": "Homebrew library (docs/HOMEBREW_SPEC.md, \"Biblioteca\")."
+  },
+  "libraryUpdateAvailable": "Update available",
+  "@libraryUpdateAvailable": {
+    "description": "Homebrew library (docs/HOMEBREW_SPEC.md, \"Biblioteca\")."
+  },
+  "libraryDownload": "Download",
+  "@libraryDownload": {
+    "description": "Homebrew library (docs/HOMEBREW_SPEC.md, \"Biblioteca\")."
+  },
+  "libraryUpdateTo": "Update to v{version}",
+  "@libraryUpdateTo": {
+    "description": "Homebrew library (docs/HOMEBREW_SPEC.md, \"Biblioteca\").",
+    "placeholders": {
+      "version": {
+        "type": "int"
+      }
+    }
+  },
+  "libraryYourPack": "Your pack",
+  "@libraryYourPack": {
+    "description": "Homebrew library (docs/HOMEBREW_SPEC.md, \"Biblioteca\")."
+  },
+  "libraryVersionUpdated": "Version {version} · updated {date}",
+  "@libraryVersionUpdated": {
+    "description": "Homebrew library (docs/HOMEBREW_SPEC.md, \"Biblioteca\").",
+    "placeholders": {
+      "version": {
+        "type": "int"
+      },
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "libraryWhatsNew": "What's new in version {version}",
+  "@libraryWhatsNew": {
+    "description": "Homebrew library (docs/HOMEBREW_SPEC.md, \"Biblioteca\").",
+    "placeholders": {
+      "version": {
+        "type": "int"
+      }
+    }
+  },
+  "libraryLike": "Like",
+  "@libraryLike": {
+    "description": "Homebrew library (docs/HOMEBREW_SPEC.md, \"Biblioteca\")."
+  },
+  "libraryUnlike": "Remove like",
+  "@libraryUnlike": {
+    "description": "Homebrew library (docs/HOMEBREW_SPEC.md, \"Biblioteca\")."
+  },
+  "libraryLikeNeedsDownload": "Download the pack from the library to like it.",
+  "@libraryLikeNeedsDownload": {
+    "description": "Homebrew library (docs/HOMEBREW_SPEC.md, \"Biblioteca\")."
+  },
+  "libraryFavorite": "Add to favorites",
+  "@libraryFavorite": {
+    "description": "Homebrew library (docs/HOMEBREW_SPEC.md, \"Biblioteca\")."
+  },
+  "libraryUnfavorite": "Remove from favorites",
+  "@libraryUnfavorite": {
+    "description": "Homebrew library (docs/HOMEBREW_SPEC.md, \"Biblioteca\")."
+  },
+  "libraryFavoriteAdded": "Added to your favorites.",
+  "@libraryFavoriteAdded": {
+    "description": "Homebrew library (docs/HOMEBREW_SPEC.md, \"Biblioteca\")."
+  },
+  "libraryFavoriteRemoved": "Removed from your favorites.",
+  "@libraryFavoriteRemoved": {
+    "description": "Homebrew library (docs/HOMEBREW_SPEC.md, \"Biblioteca\")."
+  },
+  "libraryFavoriteNeedsSignIn": "Sign in to your account to keep favorites.",
+  "@libraryFavoriteNeedsSignIn": {
+    "description": "Homebrew library (docs/HOMEBREW_SPEC.md, \"Biblioteca\")."
+  },
+  "libraryHiddenStatus": "Hidden from the library while reports are reviewed.",
+  "@libraryHiddenStatus": {
+    "description": "Homebrew library (docs/HOMEBREW_SPEC.md, \"Biblioteca\")."
+  },
+  "libraryPublish": "Publish to the library",
+  "@libraryPublish": {
+    "description": "Homebrew library (docs/HOMEBREW_SPEC.md, \"Biblioteca\")."
+  },
+  "libraryPublishVersion": "Publish version {version}",
+  "@libraryPublishVersion": {
+    "description": "Homebrew library (docs/HOMEBREW_SPEC.md, \"Biblioteca\").",
+    "placeholders": {
+      "version": {
+        "type": "int"
+      }
+    }
+  },
+  "libraryManagePublication": "Library publication",
+  "@libraryManagePublication": {
+    "description": "Homebrew library (docs/HOMEBREW_SPEC.md, \"Biblioteca\")."
+  },
+  "libraryOpenPage": "See in the library",
+  "@libraryOpenPage": {
+    "description": "Homebrew library (docs/HOMEBREW_SPEC.md, \"Biblioteca\")."
+  },
+  "libraryPublishedStatus": "In the library · version {version} · downloads: {downloads}",
+  "@libraryPublishedStatus": {
+    "description": "Homebrew library (docs/HOMEBREW_SPEC.md, \"Biblioteca\").",
+    "placeholders": {
+      "version": {
+        "type": "int"
+      },
+      "downloads": {
+        "type": "int"
+      }
+    }
+  },
+  "libraryPublishTitle": "Publish to the library",
+  "@libraryPublishTitle": {
+    "description": "Homebrew library (docs/HOMEBREW_SPEC.md, \"Biblioteca\")."
+  },
+  "libraryPublishCover": "Cover",
+  "@libraryPublishCover": {
+    "description": "Homebrew library (docs/HOMEBREW_SPEC.md, \"Biblioteca\")."
+  },
+  "libraryPublishCoverHint": "Optional. A square image; without one, the library draws a cover for the pack.",
+  "@libraryPublishCoverHint": {
+    "description": "Homebrew library (docs/HOMEBREW_SPEC.md, \"Biblioteca\")."
+  },
+  "libraryPublishPickCover": "Choose image",
+  "@libraryPublishPickCover": {
+    "description": "Homebrew library (docs/HOMEBREW_SPEC.md, \"Biblioteca\")."
+  },
+  "libraryPublishRemoveCover": "Remove image",
+  "@libraryPublishRemoveCover": {
+    "description": "Homebrew library (docs/HOMEBREW_SPEC.md, \"Biblioteca\")."
+  },
+  "libraryPublishCoverFailed": "Couldn't use this image. Try another one.",
+  "@libraryPublishCoverFailed": {
+    "description": "Homebrew library (docs/HOMEBREW_SPEC.md, \"Biblioteca\")."
+  },
+  "libraryPublishNotes": "What's new (optional)",
+  "@libraryPublishNotes": {
+    "description": "Homebrew library (docs/HOMEBREW_SPEC.md, \"Biblioteca\")."
+  },
+  "libraryPublishNotesHint": "Tell players what changed in this version.",
+  "@libraryPublishNotesHint": {
+    "description": "Homebrew library (docs/HOMEBREW_SPEC.md, \"Biblioteca\")."
+  },
+  "libraryPublishConfirm": "I made this content or have permission to share it, and I understand anyone will be able to see it in the library.",
+  "@libraryPublishConfirm": {
+    "description": "Homebrew library (docs/HOMEBREW_SPEC.md, \"Biblioteca\")."
+  },
+  "libraryPublishAction": "Publish",
+  "@libraryPublishAction": {
+    "description": "Homebrew library (docs/HOMEBREW_SPEC.md, \"Biblioteca\")."
+  },
+  "libraryPublishDone": "{name} is in the library.",
+  "@libraryPublishDone": {
+    "description": "Homebrew library (docs/HOMEBREW_SPEC.md, \"Biblioteca\").",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "libraryPublishOlder": "This version is already in the library. Save a change in the editor to publish a new one.",
+  "@libraryPublishOlder": {
+    "description": "Homebrew library (docs/HOMEBREW_SPEC.md, \"Biblioteca\")."
+  },
+  "libraryPublishLimit": "You have reached the limit of 100 packs in the library.",
+  "@libraryPublishLimit": {
+    "description": "Homebrew library (docs/HOMEBREW_SPEC.md, \"Biblioteca\")."
+  },
+  "libraryPublishRemoved": "Moderation removed this pack from the library.",
+  "@libraryPublishRemoved": {
+    "description": "Homebrew library (docs/HOMEBREW_SPEC.md, \"Biblioteca\")."
+  },
+  "libraryPublishInvalid": "The library didn't accept this pack.",
+  "@libraryPublishInvalid": {
+    "description": "Homebrew library (docs/HOMEBREW_SPEC.md, \"Biblioteca\")."
+  },
+  "libraryPublishFailed": "Couldn't reach the library. Check your connection and try again.",
+  "@libraryPublishFailed": {
+    "description": "Homebrew library (docs/HOMEBREW_SPEC.md, \"Biblioteca\")."
+  },
+  "libraryUnpublish": "Remove from the library",
+  "@libraryUnpublish": {
+    "description": "Homebrew library (docs/HOMEBREW_SPEC.md, \"Biblioteca\")."
+  },
+  "libraryUnpublishBody": "The pack leaves the library. Players who downloaded it keep their copy.",
+  "@libraryUnpublishBody": {
+    "description": "Homebrew library (docs/HOMEBREW_SPEC.md, \"Biblioteca\")."
+  },
+  "libraryUnpublished": "The pack left the library.",
+  "@libraryUnpublished": {
+    "description": "Homebrew library (docs/HOMEBREW_SPEC.md, \"Biblioteca\")."
+  },
+  "libraryNeedsSignIn": "Sign in to download and like packs. It is free.",
+  "@libraryNeedsSignIn": {
+    "description": "Homebrew library (docs/HOMEBREW_SPEC.md, \"Biblioteca\")."
+  },
+  "libraryDownloadLimit": "You downloaded many new packs today. Try again tomorrow.",
+  "@libraryDownloadLimit": {
+    "description": "Homebrew library (docs/HOMEBREW_SPEC.md, \"Biblioteca\")."
+  },
+  "libraryPublishDailyLimit": "You published many new packs today. Try again tomorrow.",
+  "@libraryPublishDailyLimit": {
+    "description": "Homebrew library (docs/HOMEBREW_SPEC.md, \"Biblioteca\")."
+  },
+  "libraryNameLocked": "\"{name}\" is already in the library with this name. Published names don't change, so characters keep finding the entry; translations can.",
+  "@libraryNameLocked": {
+    "description": "Homebrew library updates (docs/HOMEBREW_SPEC.md, \"Biblioteca\").",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "libraryPublishNamesHint": "Once published, the original names of the entries no longer change, so characters keep finding them. Translations can change.",
+  "@libraryPublishNamesHint": {
+    "description": "Homebrew library updates (docs/HOMEBREW_SPEC.md, \"Biblioteca\")."
+  },
+  "libraryUpdatesInstalled": "{count, plural, =1{1 library pack was updated} other{{count} library packs were updated}}",
+  "@libraryUpdatesInstalled": {
+    "description": "Homebrew library updates (docs/HOMEBREW_SPEC.md, \"Biblioteca\").",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "libraryUpdatesWaiting": "{count, plural, =1{1 update is waiting} other{{count} updates are waiting}}",
+  "@libraryUpdatesWaiting": {
+    "description": "Homebrew library updates (docs/HOMEBREW_SPEC.md, \"Biblioteca\").",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "libraryRestored": "{count, plural, =1{1 library pack from the backup was downloaded again} other{{count} library packs from the backup were downloaded again}}",
+  "@libraryRestored": {
+    "description": "Homebrew library updates (docs/HOMEBREW_SPEC.md, \"Biblioteca\").",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "libraryRestoring": "{count, plural, =1{1 library pack is downloading again.} other{{count} library packs are downloading again.}}",
+  "@libraryRestoring": {
+    "description": "Homebrew library updates (docs/HOMEBREW_SPEC.md, \"Biblioteca\").",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "libraryRestoreNeedsSignIn": "{count, plural, =1{1 library pack will download again when you sign in.} other{{count} library packs will download again when you sign in.}}",
+  "@libraryRestoreNeedsSignIn": {
+    "description": "Homebrew library updates (docs/HOMEBREW_SPEC.md, \"Biblioteca\").",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "libraryUpdatesSee": "See",
+  "@libraryUpdatesSee": {
+    "description": "Homebrew library updates (docs/HOMEBREW_SPEC.md, \"Biblioteca\")."
+  },
+  "libraryUpdatesTitle": "Library updates",
+  "@libraryUpdatesTitle": {
+    "description": "Homebrew library updates (docs/HOMEBREW_SPEC.md, \"Biblioteca\")."
+  },
+  "libraryUpdateVersions": "Version {from} → {to}",
+  "@libraryUpdateVersions": {
+    "description": "Homebrew library updates (docs/HOMEBREW_SPEC.md, \"Biblioteca\").",
+    "placeholders": {
+      "from": {
+        "type": "int"
+      },
+      "to": {
+        "type": "int"
+      }
+    }
+  },
+  "libraryDiffAdded": "New: {names}",
+  "@libraryDiffAdded": {
+    "description": "Homebrew library updates (docs/HOMEBREW_SPEC.md, \"Biblioteca\").",
+    "placeholders": {
+      "names": {
+        "type": "String"
+      }
+    }
+  },
+  "libraryDiffChanged": "Changed: {names}",
+  "@libraryDiffChanged": {
+    "description": "Homebrew library updates (docs/HOMEBREW_SPEC.md, \"Biblioteca\").",
+    "placeholders": {
+      "names": {
+        "type": "String"
+      }
+    }
+  },
+  "libraryDiffRemoved": "Removed: {names}",
+  "@libraryDiffRemoved": {
+    "description": "Homebrew library updates (docs/HOMEBREW_SPEC.md, \"Biblioteca\").",
+    "placeholders": {
+      "names": {
+        "type": "String"
+      }
+    }
+  },
+  "libraryDiffNone": "Only texts or translations changed.",
+  "@libraryDiffNone": {
+    "description": "Homebrew library updates (docs/HOMEBREW_SPEC.md, \"Biblioteca\")."
+  },
+  "libraryUpdateTurnedOff": "Installed turned off: these names clash with another pack: {names}",
+  "@libraryUpdateTurnedOff": {
+    "description": "Homebrew library updates (docs/HOMEBREW_SPEC.md, \"Biblioteca\").",
+    "placeholders": {
+      "names": {
+        "type": "String"
+      }
+    }
+  },
+  "libraryUpdatePinned": "Kept in this version",
+  "@libraryUpdatePinned": {
+    "description": "Homebrew library updates (docs/HOMEBREW_SPEC.md, \"Biblioteca\")."
+  },
+  "libraryUpdateNeedsSignIn": "Sign in to update",
+  "@libraryUpdateNeedsSignIn": {
+    "description": "Homebrew library updates (docs/HOMEBREW_SPEC.md, \"Biblioteca\")."
+  },
+  "libraryUpdateInstall": "Update",
+  "@libraryUpdateInstall": {
+    "description": "Homebrew library updates (docs/HOMEBREW_SPEC.md, \"Biblioteca\")."
+  },
+  "libraryUpdateInstallAll": "Update all",
+  "@libraryUpdateInstallAll": {
+    "description": "Homebrew library updates (docs/HOMEBREW_SPEC.md, \"Biblioteca\")."
+  },
+  "libraryKeepVersion": "Keep this version",
+  "@libraryKeepVersion": {
+    "description": "Homebrew library updates (docs/HOMEBREW_SPEC.md, \"Biblioteca\")."
+  },
+  "libraryKeepVersionHint": "Library updates wait until you install them. Useful during a campaign.",
+  "@libraryKeepVersionHint": {
+    "description": "Homebrew library updates (docs/HOMEBREW_SPEC.md, \"Biblioteca\")."
+  },
+  "libraryTermsTitle": "Library terms of use",
+  "@libraryTermsTitle": {
+    "description": "Homebrew library moderation (docs/HOMEBREW_SPEC.md, \"Biblioteca\")."
+  },
+  "libraryTermsIntro": "Before publishing, agree to the library rules:",
+  "@libraryTermsIntro": {
+    "description": "Homebrew library moderation (docs/HOMEBREW_SPEC.md, \"Biblioteca\")."
+  },
+  "libraryTermsRules": "• Publish only content you made or have permission to share.\n• Don't copy text from official books or from other people's work.\n• No offensive, hateful or sexual content, spam or ads.\n• Names of published entries don't change, so characters keep working.\n• Reported packs may be hidden or removed, and repeated violations lead to a ban.",
+  "@libraryTermsRules": {
+    "description": "Homebrew library moderation (docs/HOMEBREW_SPEC.md, \"Biblioteca\")."
+  },
+  "libraryTermsRead": "Read the full terms",
+  "@libraryTermsRead": {
+    "description": "Homebrew library moderation (docs/HOMEBREW_SPEC.md, \"Biblioteca\")."
+  },
+  "libraryTermsAccept": "I agree",
+  "@libraryTermsAccept": {
+    "description": "Homebrew library moderation (docs/HOMEBREW_SPEC.md, \"Biblioteca\")."
+  },
+  "libraryTermsOutdated": "The terms of use were updated. Read and accept them again to publish.",
+  "@libraryTermsOutdated": {
+    "description": "Homebrew library moderation (docs/HOMEBREW_SPEC.md, \"Biblioteca\")."
+  },
+  "libraryBanned": "Your account can no longer publish or report in the library.",
+  "@libraryBanned": {
+    "description": "Homebrew library moderation (docs/HOMEBREW_SPEC.md, \"Biblioteca\")."
+  },
+  "libraryReport": "Report",
+  "@libraryReport": {
+    "description": "Homebrew library moderation (docs/HOMEBREW_SPEC.md, \"Biblioteca\")."
+  },
+  "libraryReportTitle": "Report this pack",
+  "@libraryReportTitle": {
+    "description": "Homebrew library moderation (docs/HOMEBREW_SPEC.md, \"Biblioteca\")."
+  },
+  "libraryReportThirdParty": "Third-party content",
+  "@libraryReportThirdParty": {
+    "description": "Homebrew library moderation (docs/HOMEBREW_SPEC.md, \"Biblioteca\")."
+  },
+  "libraryReportThirdPartyHint": "Copied from an official book or from someone else's work",
+  "@libraryReportThirdPartyHint": {
+    "description": "Homebrew library moderation (docs/HOMEBREW_SPEC.md, \"Biblioteca\")."
+  },
+  "libraryReportOffensive": "Offensive or inappropriate",
+  "@libraryReportOffensive": {
+    "description": "Homebrew library moderation (docs/HOMEBREW_SPEC.md, \"Biblioteca\")."
+  },
+  "libraryReportSpam": "Spam or advertising",
+  "@libraryReportSpam": {
+    "description": "Homebrew library moderation (docs/HOMEBREW_SPEC.md, \"Biblioteca\")."
+  },
+  "libraryReportBroken": "Doesn't work",
+  "@libraryReportBroken": {
+    "description": "Homebrew library moderation (docs/HOMEBREW_SPEC.md, \"Biblioteca\")."
+  },
+  "libraryReportOther": "Other",
+  "@libraryReportOther": {
+    "description": "Homebrew library moderation (docs/HOMEBREW_SPEC.md, \"Biblioteca\")."
+  },
+  "libraryReportDetails": "Details (optional)",
+  "@libraryReportDetails": {
+    "description": "Homebrew library moderation (docs/HOMEBREW_SPEC.md, \"Biblioteca\")."
+  },
+  "libraryReportSend": "Send report",
+  "@libraryReportSend": {
+    "description": "Homebrew library moderation (docs/HOMEBREW_SPEC.md, \"Biblioteca\")."
+  },
+  "libraryReportSent": "Thanks. A moderator will review this pack.",
+  "@libraryReportSent": {
+    "description": "Homebrew library moderation (docs/HOMEBREW_SPEC.md, \"Biblioteca\")."
+  },
+  "libraryReportAlready": "You already reported this version of the pack.",
+  "@libraryReportAlready": {
+    "description": "Homebrew library moderation (docs/HOMEBREW_SPEC.md, \"Biblioteca\")."
+  },
+  "libraryReportLimit": "You reached today's report limit. Try again tomorrow.",
+  "@libraryReportLimit": {
+    "description": "Homebrew library moderation (docs/HOMEBREW_SPEC.md, \"Biblioteca\")."
+  },
+  "libraryBlockAuthor": "Block author",
+  "@libraryBlockAuthor": {
+    "description": "Homebrew library moderation (docs/HOMEBREW_SPEC.md, \"Biblioteca\")."
+  },
+  "libraryBlockTitle": "Block {name}?",
+  "@libraryBlockTitle": {
+    "description": "Homebrew library moderation (docs/HOMEBREW_SPEC.md, \"Biblioteca\").",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "libraryBlockBody": "Packs by this author leave your library lists. Packs you already downloaded stay. You can unblock them in Blocked authors.",
+  "@libraryBlockBody": {
+    "description": "Homebrew library moderation (docs/HOMEBREW_SPEC.md, \"Biblioteca\")."
+  },
+  "libraryBlocked": "{name} blocked",
+  "@libraryBlocked": {
+    "description": "Homebrew library moderation (docs/HOMEBREW_SPEC.md, \"Biblioteca\").",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "libraryBlockedAuthors": "Blocked authors",
+  "@libraryBlockedAuthors": {
+    "description": "Homebrew library moderation (docs/HOMEBREW_SPEC.md, \"Biblioteca\")."
+  },
+  "libraryBlockedEmpty": "You haven't blocked anyone.",
+  "@libraryBlockedEmpty": {
+    "description": "Homebrew library moderation (docs/HOMEBREW_SPEC.md, \"Biblioteca\")."
+  },
+  "libraryUnblock": "Unblock",
+  "@libraryUnblock": {
+    "description": "Homebrew library moderation (docs/HOMEBREW_SPEC.md, \"Biblioteca\")."
+  },
+  "libraryModeration": "Moderation",
+  "@libraryModeration": {
+    "description": "Homebrew library moderation (docs/HOMEBREW_SPEC.md, \"Biblioteca\")."
+  },
+  "libraryModerationEmpty": "No reports to review.",
+  "@libraryModerationEmpty": {
+    "description": "Homebrew library moderation (docs/HOMEBREW_SPEC.md, \"Biblioteca\")."
+  },
+  "libraryModerationReports": "{count, plural, =1{1 report} other{{count} reports}}",
+  "@libraryModerationReports": {
+    "description": "Homebrew library moderation (docs/HOMEBREW_SPEC.md, \"Biblioteca\").",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "libraryModerationVisible": "Visible",
+  "@libraryModerationVisible": {
+    "description": "Homebrew library moderation (docs/HOMEBREW_SPEC.md, \"Biblioteca\")."
+  },
+  "libraryModerationHidden": "Hidden",
+  "@libraryModerationHidden": {
+    "description": "Homebrew library moderation (docs/HOMEBREW_SPEC.md, \"Biblioteca\")."
+  },
+  "libraryModerationRemoved": "Removed",
+  "@libraryModerationRemoved": {
+    "description": "Homebrew library moderation (docs/HOMEBREW_SPEC.md, \"Biblioteca\")."
+  },
+  "libraryModerationOpenPage": "Open pack page",
+  "@libraryModerationOpenPage": {
+    "description": "Homebrew library moderation (docs/HOMEBREW_SPEC.md, \"Biblioteca\")."
+  },
+  "libraryModerationKeep": "Keep",
+  "@libraryModerationKeep": {
+    "description": "Homebrew library moderation (docs/HOMEBREW_SPEC.md, \"Biblioteca\")."
+  },
+  "libraryModerationHide": "Hide",
+  "@libraryModerationHide": {
+    "description": "Homebrew library moderation (docs/HOMEBREW_SPEC.md, \"Biblioteca\")."
+  },
+  "libraryModerationRemove": "Remove",
+  "@libraryModerationRemove": {
+    "description": "Homebrew library moderation (docs/HOMEBREW_SPEC.md, \"Biblioteca\")."
+  },
+  "libraryModerationRestore": "Restore",
+  "@libraryModerationRestore": {
+    "description": "Homebrew library moderation (docs/HOMEBREW_SPEC.md, \"Biblioteca\")."
+  },
+  "libraryModerationRemoveBody": "The pack leaves the library for good and the author can't publish it again. People who downloaded it keep their copy.",
+  "@libraryModerationRemoveBody": {
+    "description": "Homebrew library moderation (docs/HOMEBREW_SPEC.md, \"Biblioteca\")."
+  },
+  "libraryModerationBan": "Ban author",
+  "@libraryModerationBan": {
+    "description": "Homebrew library moderation (docs/HOMEBREW_SPEC.md, \"Biblioteca\")."
+  },
+  "libraryModerationUnban": "Lift ban",
+  "@libraryModerationUnban": {
+    "description": "Homebrew library moderation (docs/HOMEBREW_SPEC.md, \"Biblioteca\")."
+  },
+  "libraryModerationBanBody": "The author can no longer publish or report, and all their packs leave the library.",
+  "@libraryModerationBanBody": {
+    "description": "Homebrew library moderation (docs/HOMEBREW_SPEC.md, \"Biblioteca\")."
+  },
+  "libraryModerationNote": "Note (optional)",
+  "@libraryModerationNote": {
+    "description": "Homebrew library moderation (docs/HOMEBREW_SPEC.md, \"Biblioteca\")."
+  },
+  "libraryModerationDone": "Done",
+  "@libraryModerationDone": {
+    "description": "Homebrew library moderation (docs/HOMEBREW_SPEC.md, \"Biblioteca\")."
+  },
+  "libraryModerationReporterCount": "{count, plural, =1{This person sent 1 report} other{This person sent {count} reports}}",
+  "@libraryModerationReporterCount": {
+    "description": "Homebrew library moderation (docs/HOMEBREW_SPEC.md, \"Biblioteca\").",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "libraryModerationResolved": "Resolved",
+  "@libraryModerationResolved": {
+    "description": "Homebrew library moderation (docs/HOMEBREW_SPEC.md, \"Biblioteca\")."
+  },
+  "libraryModerationAuthorBanned": "Author banned",
+  "@libraryModerationAuthorBanned": {
+    "description": "Homebrew library moderation (docs/HOMEBREW_SPEC.md, \"Biblioteca\")."
+  },
+  "homebrewSectionSubclasses": "Subclasses",
+  "@homebrewSectionSubclasses": {
+    "description": "Pack editor and pack details: section of subclasses."
+  },
+  "homebrewSubclassesCount": "{count, plural, =1{1 subclass} other{{count} subclasses}}",
+  "@homebrewSubclassesCount": {
+    "description": "Number of subclasses in a pack.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "homebrewEntrySubclassFeature": "Subclass feature",
+  "@homebrewEntrySubclassFeature": {
+    "description": "Pack editor: title of the form of one subclass feature."
+  },
+  "homebrewSubclassFeaturesField": "Features by class level",
+  "@homebrewSubclassFeaturesField": {
+    "description": "Subclass form: list of its features, each at a class level."
+  },
+  "homebrewSubclassSpellsField": "Subclass spells",
+  "@homebrewSubclassSpellsField": {
+    "description": "Subclass form: spells the subclass always has prepared."
+  },
+  "homebrewSubclassSpellsHint": "Always prepared from the class level shown, like domain and oath spells.",
+  "@homebrewSubclassSpellsHint": {
+    "description": "Subclass form, 2024 packs: how subclass spells work."
+  },
+  "homebrewSubclassSpellsHint2014": "Always prepared, like domain and oath spells; each one joins once the character has spell slots of its level.",
+  "@homebrewSubclassSpellsHint2014": {
+    "description": "Subclass form, 2014 packs: how subclass spells work."
+  },
+  "homebrewSubclassSpellsUnsupported": "{className} subclasses do not bring spells of their own here; describe them in a feature.",
+  "@homebrewSubclassSpellsUnsupported": {
+    "description": "Subclass form: the class cannot have subclass spells.",
+    "placeholders": {
+      "className": {
+        "type": "String"
+      }
+    }
+  },
+  "homebrewPickSpell": "Choose a spell",
+  "@homebrewPickSpell": {
+    "description": "Title of the dialog that picks a spell for a subclass."
+  },
+  "homebrewSubclassNeedsFeature": "Add at least one feature.",
+  "@homebrewSubclassNeedsFeature": {
+    "description": "Subclass form: error when it has no feature."
+  },
+  "homebrewFeatureTooEarly": "{className} chooses its subclass at level {level}; this feature must come at that level or later.",
+  "@homebrewFeatureTooEarly": {
+    "description": "Subclass form: a feature comes before the level at which the class picks its subclass.",
+    "placeholders": {
+      "className": {
+        "type": "String"
+      },
+      "level": {
+        "type": "int"
+      }
+    }
+  },
+  "homebrewEntryLineage": "Lineage",
+  "@homebrewEntryLineage": {
+    "description": "Title of the 2024 lineage form."
+  },
+  "homebrewBackgroundEquipmentHint": "Players take this equipment and gold, or {gold} GP instead.",
+  "@homebrewBackgroundEquipmentHint": {
+    "description": "2024 background form: how equipment works.",
+    "placeholders": {
+      "gold": {
+        "type": "int"
+      }
+    }
+  },
+  "homebrewInvalidValue": "Invalid value.",
+  "@homebrewInvalidValue": {
+    "description": "Form error: the value is not accepted."
+  },
+  "homebrewEffectBonus": "Bonus",
+  "@homebrewEffectBonus": {
+    "description": "Effect kind."
+  },
+  "homebrewEffectProficiency": "Proficiency",
+  "@homebrewEffectProficiency": {
+    "description": "Effect kind."
+  },
+  "homebrewEffectResistance": "Resistance",
+  "@homebrewEffectResistance": {
+    "description": "Effect kind."
+  },
+  "homebrewEffectImmunity": "Immunity",
+  "@homebrewEffectImmunity": {
+    "description": "Effect kind."
+  },
+  "homebrewEffectConditionImmunity": "Condition immunity",
+  "@homebrewEffectConditionImmunity": {
+    "description": "Effect kind."
+  },
+  "homebrewEffectSense": "Sense",
+  "@homebrewEffectSense": {
+    "description": "Effect kind."
+  },
+  "homebrewEffectResource": "Use counter",
+  "@homebrewEffectResource": {
+    "description": "Effect kind: a use counter of a feat."
+  },
+  "homebrewEffectTypeField": "Kind",
+  "@homebrewEffectTypeField": {
+    "description": "Effect editor field: kind of effect."
+  },
+  "homebrewEffectTargetField": "Applies to",
+  "@homebrewEffectTargetField": {
+    "description": "Effect editor field: what the effect changes."
+  },
+  "homebrewEffectValueField": "Value",
+  "@homebrewEffectValueField": {
+    "description": "Effect editor field."
+  },
+  "homebrewEffectWhenField": "Only while",
+  "@homebrewEffectWhenField": {
+    "description": "Effect editor: conditions for the effect."
+  },
+  "homebrewEffectNameField": "Name (in English, as in the rules)",
+  "@homebrewEffectNameField": {
+    "description": "Effect editor: tool, weapon, armor or language name in English as in the rules."
+  },
+  "effectSpellSaveDc": "Spell save DC",
+  "@effectSpellSaveDc": {
+    "description": "Effect target."
+  },
+  "effectSpellAttack": "Spell attack",
+  "@effectSpellAttack": {
+    "description": "Effect target."
+  },
+  "effectWeaponAttack": "Weapon attack",
+  "@effectWeaponAttack": {
+    "description": "Effect target."
+  },
+  "effectWeaponDamage": "Weapon damage",
+  "@effectWeaponDamage": {
+    "description": "Effect target."
+  },
+  "effectHpPerLevel": "Max HP per level",
+  "@effectHpPerLevel": {
+    "description": "Effect target."
+  },
+  "effectAllSaves": "All saving throws",
+  "@effectAllSaves": {
+    "description": "Effect target."
+  },
+  "effectAllSkills": "All skills",
+  "@effectAllSkills": {
+    "description": "Effect target."
+  },
+  "effectSaveOf": "{ability} saving throw",
+  "@effectSaveOf": {
+    "description": "Effect target: one saving throw.",
+    "placeholders": {
+      "ability": {
+        "type": "String"
+      }
+    }
+  },
+  "effectSkill": "Skill",
+  "@effectSkill": {
+    "description": "Proficiency target kind."
+  },
+  "effectExpertise": "Expertise",
+  "@effectExpertise": {
+    "description": "Proficiency target kind."
+  },
+  "effectSave": "Saving throw",
+  "@effectSave": {
+    "description": "Proficiency target kind."
+  },
+  "effectTool": "Tool",
+  "@effectTool": {
+    "description": "Proficiency target kind."
+  },
+  "effectWeapon": "Weapon",
+  "@effectWeapon": {
+    "description": "Proficiency target kind."
+  },
+  "effectArmor": "Armor",
+  "@effectArmor": {
+    "description": "Proficiency target kind."
+  },
+  "effectLanguage": "Language",
+  "@effectLanguage": {
+    "description": "Proficiency target kind."
+  },
+  "valueFixed": "Number",
+  "@valueFixed": {
+    "description": "Effect value kind: a plain number."
+  },
+  "valueHalfProficiency": "Half proficiency bonus",
+  "@valueHalfProficiency": {
+    "description": "Effect value kind."
+  },
+  "valueAbilityModifier": "{ability} modifier",
+  "@valueAbilityModifier": {
+    "description": "Effect value kind.",
+    "placeholders": {
+      "ability": {
+        "type": "String"
+      }
+    }
+  },
+  "whenWearingArmor": "Wearing armor",
+  "@whenWearingArmor": {
+    "description": "Effect condition."
+  },
+  "whenNoArmor": "No armor",
+  "@whenNoArmor": {
+    "description": "Effect condition."
+  },
+  "whenNoShield": "No shield",
+  "@whenNoShield": {
+    "description": "Effect condition."
+  },
+  "homebrewCounterNameField": "Counter name",
+  "@homebrewCounterNameField": {
+    "description": "Use counter editor field."
+  },
+  "homebrewUsesField": "Uses",
+  "@homebrewUsesField": {
+    "description": "Use counter editor field."
+  },
+  "homebrewRechargeField": "Recharges on",
+  "@homebrewRechargeField": {
+    "description": "Use counter editor field."
+  },
+  "rechargeShortRest": "Short rest",
+  "@rechargeShortRest": {
+    "description": "Recharge option."
+  },
+  "rechargeLongRest": "Long rest",
+  "@rechargeLongRest": {
+    "description": "Recharge option."
+  },
+  "homebrewRangeDistance": "Distance",
+  "@homebrewRangeDistance": {
+    "description": "Spell editor: range kind \"a distance\", and the distance field."
+  },
+  "homebrewRangeCustom": "Free text",
+  "@homebrewRangeCustom": {
+    "description": "Spell editor: range kept as free text (packs made before the range picker)."
+  },
+  "homebrewAreaField": "Area",
+  "@homebrewAreaField": {
+    "description": "Spell editor: optional area of a spell with range Self (cone, sphere...)."
+  },
+  "homebrewAreaSizeField": "Area size",
+  "@homebrewAreaSizeField": {
+    "description": "Spell editor: size of that area, in the unit setting."
+  },
+  "homebrewPickClass": "Pick at least one class.",
+  "@homebrewPickClass": {
+    "description": "Spell editor: shown under the class chips when none is selected."
+  },
+  "homebrewAllClasses": "All classes",
+  "@homebrewAllClasses": {
+    "description": "Spell editor: chip that marks every spellcasting class at once."
+  },
+  "weaponPropertyAmmunition": "Ammunition",
+  "@weaponPropertyAmmunition": {
+    "description": "Weapon property from the rules, shown on weapons and picked in the weapon forms."
+  },
+  "weaponPropertyFinesse": "Finesse",
+  "@weaponPropertyFinesse": {
+    "description": "Weapon property from the rules, shown on weapons and picked in the weapon forms."
+  },
+  "weaponPropertyHeavy": "Heavy",
+  "@weaponPropertyHeavy": {
+    "description": "Weapon property from the rules, shown on weapons and picked in the weapon forms."
+  },
+  "weaponPropertyLight": "Light",
+  "@weaponPropertyLight": {
+    "description": "Weapon property from the rules, shown on weapons and picked in the weapon forms."
+  },
+  "weaponPropertyLoading": "Loading",
+  "@weaponPropertyLoading": {
+    "description": "Weapon property from the rules, shown on weapons and picked in the weapon forms."
+  },
+  "weaponPropertyReach": "Reach",
+  "@weaponPropertyReach": {
+    "description": "Weapon property from the rules, shown on weapons and picked in the weapon forms."
+  },
+  "weaponPropertySpecial": "Special",
+  "@weaponPropertySpecial": {
+    "description": "Weapon property from the rules, shown on weapons and picked in the weapon forms."
+  },
+  "weaponPropertyThrown": "Thrown",
+  "@weaponPropertyThrown": {
+    "description": "Weapon property from the rules, shown on weapons and picked in the weapon forms."
+  },
+  "weaponPropertyTwoHanded": "Two-Handed",
+  "@weaponPropertyTwoHanded": {
+    "description": "Weapon property from the rules, shown on weapons and picked in the weapon forms."
+  },
+  "weaponPropertyVersatile": "Versatile",
+  "@weaponPropertyVersatile": {
+    "description": "Weapon property from the rules, shown on weapons and picked in the weapon forms."
+  },
+  "subscriptionPlanName": "Adventurer",
+  "@subscriptionPlanName": {"description": "Name of the paid plan (Aventureiro / Adventurer)."},
+  "subscriptionTitle": "Subscription",
+  "@subscriptionTitle": {"description": "Title of the subscription screen."},
+  "subscriptionSection": "Plan",
+  "@subscriptionSection": {"description": "Account screen: header of the plan section."},
+  "subscriptionBenefitCloud": "Characters, photos and homebrew packs in the cloud, on all your devices",
+  "@subscriptionBenefitCloud": {"description": "Subscription screen: first benefit."},
+  "subscriptionBenefitHomebrew": "Create and edit your own homebrew packs",
+  "@subscriptionBenefitHomebrew": {"description": "Subscription screen: second benefit."},
+  "subscriptionBenefitKeep": "Everything already on your device stays yours, with or without a subscription",
+  "@subscriptionBenefitKeep": {"description": "Subscription screen: reassurance that nothing is lost without the plan."},
+  "subscriptionMonthly": "Monthly",
+  "@subscriptionMonthly": {"description": "Subscription screen: monthly plan label."},
+  "subscriptionAnnual": "Annual",
+  "@subscriptionAnnual": {"description": "Subscription screen: annual plan label."},
+  "subscriptionPerMonth": "{price}/month",
+  "@subscriptionPerMonth": {"description": "Subscription screen: monthly price; price is already formatted by the store.", "placeholders": {"price": {"type": "String"}}},
+  "subscriptionPerYear": "{price}/year",
+  "@subscriptionPerYear": {"description": "Subscription screen: annual price; price is already formatted by the store.", "placeholders": {"price": {"type": "String"}}},
+  "subscriptionAnnualEquivalent": "Same as {price}/month",
+  "@subscriptionAnnualEquivalent": {"description": "Subscription screen: annual price spread over 12 months.", "placeholders": {"price": {"type": "String"}}},
+  "subscriptionSubscribe": "Subscribe",
+  "@subscriptionSubscribe": {"description": "Subscription screen: buy button."},
+  "subscriptionRestore": "Restore purchases",
+  "@subscriptionRestore": {"description": "Subscription screen: restore purchases button."},
+  "subscriptionRenewalNote": "Renews automatically. Cancel anytime in Google Play.",
+  "@subscriptionRenewalNote": {"description": "Subscription screen: renewal and cancellation note."},
+  "subscriptionSignInFirst": "To subscribe, you'll sign in with your Google account. The plan belongs to your account and works on all your devices.",
+  "@subscriptionSignInFirst": {"description": "Subscription screen when signed out."},
+  "subscriptionActiveTitle": "Adventurer plan active",
+  "@subscriptionActiveTitle": {"description": "Subscription screen and account screen: the plan is active."},
+  "subscriptionRenewsOn": "Renews on {date}",
+  "@subscriptionRenewsOn": {"description": "Subscription status: next renewal; date is already formatted.", "placeholders": {"date": {"type": "String"}}},
+  "subscriptionEndsOn": "Ends on {date}",
+  "@subscriptionEndsOn": {"description": "Subscription status: canceled, ends on date; date is already formatted.", "placeholders": {"date": {"type": "String"}}},
+  "subscriptionNone": "No subscription",
+  "@subscriptionNone": {"description": "Account screen: the account has no plan."},
+  "subscriptionSeePlans": "See plans",
+  "@subscriptionSeePlans": {"description": "Account screen: opens the subscription screen."},
+  "subscriptionManage": "Manage subscription",
+  "@subscriptionManage": {"description": "Subscription screen: opens the Google Play subscription page."},
+  "subscriptionBillingIssue": "There is a problem with your payment. Update your payment method in Google Play.",
+  "@subscriptionBillingIssue": {"description": "Subscription status: payment problem at the store."},
+  "subscriptionConfirming": "Confirming your purchase…",
+  "@subscriptionConfirming": {"description": "Subscription screen: waiting for the server to record the purchase."},
+  "subscriptionPending": "Payment pending. The plan unlocks as soon as Google Play confirms it.",
+  "@subscriptionPending": {"description": "Subscription screen: the store payment is pending."},
+  "subscriptionFailed": "Could not finish. Check your connection and try again.",
+  "@subscriptionFailed": {"description": "Subscription screen: purchase or restore failed."},
+  "subscriptionUnavailable": "Plans are not available right now. Try again later.",
+  "@subscriptionUnavailable": {"description": "Subscription screen: this build or the store has no plans to sell."}
 }

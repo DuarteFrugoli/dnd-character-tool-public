@@ -28,10 +28,10 @@
       "name": "기"
     },
     "divine_sense": {
-      "name": "신성 감각"
+      "name": "신성 감지"
     },
     "lay_on_hands": {
-      "name": "안수 치료"
+      "name": "안수"
     },
     "paladin_channel_divinity": {
       "name": "신성 변환"
@@ -43,13 +43,13 @@
       "name": "행운의 한 수"
     },
     "sorcery_points": {
-      "name": "소서리 포인트"
+      "name": "소서러 포인트"
     },
     "mystic_arcanum": {
-      "name": "신비한 비술"
+      "name": "신비 비전"
     },
     "eldritch_master": {
-      "name": "섬뜩한 주인"
+      "name": "비전의 달인"
     },
     "arcane_recovery": {
       "name": "비전 회복"
@@ -73,10 +73,10 @@
       "name": "우월성 주사위"
     },
     "wholeness_of_body": {
-      "name": "신체 완전성"
+      "name": "육체의 온전함"
     },
     "holy_nimbus": {
-      "name": "성스러운 후광"
+      "name": "신성한 후광"
     },
     "undying_sentinel": {
       "name": "불멸의 파수꾼"
@@ -88,7 +88,7 @@
       "name": "혼돈의 물결"
     },
     "fey_presence": {
-      "name": "페이의 현존"
+      "name": "페이의 존재감"
     },
     "misty_escape": {
       "name": "안개 탈출"
@@ -97,7 +97,7 @@
       "name": "어둠의 혼미"
     },
     "dark_ones_own_luck": {
-      "name": "어둠의 존재의 행운"
+      "name": "어둠의 행운"
     },
     "hurl_through_hell": {
       "name": "지옥으로 내던지기"
@@ -106,16 +106,16 @@
       "name": "엔트로피 수호"
     },
     "benign_transposition": {
-      "name": "온건한 전이"
+      "name": "무해한 전위"
     },
     "portent": {
-      "name": "전조"
+      "name": "예조"
     },
     "instinctive_charm": {
       "name": "본능적 매혹"
     },
     "illusory_self": {
-      "name": "환영 자아"
+      "name": "환영 분신"
     },
     "shapechanger": {
       "name": "변신자"

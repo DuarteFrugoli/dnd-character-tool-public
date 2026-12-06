@@ -19,55 +19,55 @@
   },
   "Bard": {
     "College of Lore": {
-      "name": "지식의 대학",
+      "name": "전승 학파",
       "description": "여러 전통의 지식을 모읍니다. 추가 기술을 얻고, 날카로운 말로 적을 방해하며, 바드 주문 목록 밖의 주문을 발견합니다."
     },
     "College of Dance": {
-      "name": "춤의 대학",
+      "name": "춤 학파",
       "description": "움직임과 비무장 전투로 아군을 고무합니다."
     },
     "College of Glamour": {
-      "name": "매혹의 대학",
+      "name": "매혹 학파",
       "description": "고무적인 공연에 페이의 매혹 마법을 엮어 넣습니다."
     },
     "College of Valor": {
-      "name": "용기의 대학",
+      "name": "용맹 학파",
       "description": "무기, 갑옷, 주문 시전을 결합합니다."
     }
   },
   "Cleric": {
     "Life Domain": {
-      "name": "생명의 영역",
+      "name": "생명 권역",
       "description": "신성한 힘으로 생명을 보호하고 회복합니다. 이 영역은 치유 주문을 제공하고 치유를 강화하며 위험에 처한 아군을 지키는 데 도움이 됩니다."
     },
     "Light Domain": {
-      "name": "빛의 도메인",
+      "name": "빛 권역",
       "description": "신성한 빛으로 아군을 지키고 적을 불태웁니다."
     },
     "Trickery Domain": {
-      "name": "속임수 도메인",
+      "name": "기만 권역",
       "description": "속임수와 신성한 분신을 사용합니다."
     },
     "War Domain": {
-      "name": "전쟁 도메인",
+      "name": "전쟁 권역",
       "description": "신성한 힘을 무예의 힘으로 바꿉니다."
     }
   },
   "Druid": {
     "Circle of the Land": {
-      "name": "대지의 원",
+      "name": "대지의 회합",
       "description": "선택한 지형에서 마법을 끌어옵니다. 긴 휴식 후 대지를 바꾸어 해당 원의 주문을 얻을 수 있고, 이후 자연에 기반한 보호와 안식처를 얻습니다."
     },
     "Circle of the Moon": {
-      "name": "달의 원",
+      "name": "달의 회합",
       "description": "강력한 야수 변신에 특화됩니다."
     },
     "Circle of the Sea": {
-      "name": "바다의 원",
+      "name": "바다의 회합",
       "description": "폭풍과 거센 파도의 힘을 다룹니다."
     },
     "Circle of the Stars": {
-      "name": "별의 원",
+      "name": "별의 회합",
       "description": "별자리를 읽고 천상의 형태를 취합니다."
     }
   },

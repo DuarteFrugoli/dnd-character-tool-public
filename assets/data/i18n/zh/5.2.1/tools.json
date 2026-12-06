@@ -51,7 +51,7 @@
     "name": "木雕师的工具"
   },
   "Disguise Kit": {
-    "name": "伪装套件"
+    "name": "易容工具"
   },
   "Forgery Kit": {
     "name": "伪造工具"
@@ -69,7 +69,7 @@
     "name": "三龙赌注"
   },
   "Herbalism Kit": {
-    "name": "草药学套件"
+    "name": "草药工具"
   },
   "Bagpipes": {
     "name": "风笛"
@@ -105,9 +105,9 @@
     "name": "航海工具"
   },
   "Poisoner's Kit": {
-    "name": "制毒工具包"
+    "name": "制毒工具"
   },
   "Thieves' Tools": {
-    "name": "盗贼的工具"
+    "name": "盗贼工具"
   }
 }

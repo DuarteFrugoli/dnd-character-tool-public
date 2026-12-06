@@ -802,7 +802,7 @@
   },
   "Nondetection": {
     "name": "Unauffindbarkeit",
-    "description": "Für die Dauer versteckst du ein Ziel, das du berührst, vor Wahrsagungsmagie. Das Ziel kann eine willige Kreatur oder ein Ort oder ein Objekt sein, das in keiner Dimension größer als {{distance:10ft}} ist. Das Ziel kann nicht durch Wahrsagungsmagie anvisiert oder durch magische Wahrsagesensoren wahrgenommen werden.",
+    "description": "Für die Dauer versteckst du ein Ziel, das du berührst, vor Erkenntnismagie. Das Ziel kann eine willige Kreatur oder ein Ort oder ein Objekt sein, das in keiner Dimension größer als {{distance:10ft}} ist. Das Ziel kann nicht durch Erkenntnismagie anvisiert oder durch magische Wahrsagesensoren wahrgenommen werden.",
     "higherLevels": null,
     "material": "Eine Prise Diamantstaub im Wert von 25 GM wird über das Ziel gestreut und der Zauber verbraucht"
   },
@@ -1560,7 +1560,7 @@
   },
   "Mind Blank": {
     "name": "Gedankenleere",
-    "description": "Bis zum Ende des Zaubers ist eine willige Kreatur, die du berührst, immun gegen psychischen Schaden, jeden Effekt, der ihre Gefühle wahrnimmt oder ihre Gedanken liest, Wahrsagungszauber und den Zustand „Verzaubert“. Der Zauber vereitelt sogar Wunschzauber und Zauber oder Effekte ähnlicher Macht, die dazu dienen, den Geist des Ziels zu beeinflussen oder Informationen über das Ziel zu erhalten.",
+    "description": "Bis zum Ende des Zaubers ist eine willige Kreatur, die du berührst, immun gegen psychischen Schaden, jeden Effekt, der ihre Gefühle wahrnimmt oder ihre Gedanken liest, Erkenntniszauber und den Zustand „Verzaubert“. Der Zauber vereitelt sogar Wunschzauber und Zauber oder Effekte ähnlicher Macht, die dazu dienen, den Geist des Ziels zu beeinflussen oder Informationen über das Ziel zu erhalten.",
     "higherLevels": null
   },
   "Power Word Stun": {

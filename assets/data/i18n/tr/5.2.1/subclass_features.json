@@ -996,8 +996,8 @@
   "Wizard": {
     "Evoker": {
       "Evocation Savant": {
-        "name": "Çağırma Ustası",
-        "description": "Büyü kitabına ücretsiz iki seviye 1 veya 2 Büyücü Çağırma büyüsü ekle. Bu sınıfta yeni yuva seviyesine eriştiğinde yapabildiğin seviyede bir Büyücü Çağırma büyüsünü ücretsiz ekle."
+        "name": "Yıkım Ustası",
+        "description": "Büyü kitabına ücretsiz iki seviye 1 veya 2 Büyücü Yıkım büyüsü ekle. Bu sınıfta yeni yuva seviyesine eriştiğinde yapabildiğin seviyede bir Büyücü Yıkım büyüsünü ücretsiz ekle."
       },
       "Potent Cantrip": {
         "name": "Güçlü Basit Büyü",
@@ -1005,11 +1005,11 @@
       },
       "Sculpt Spells": {
         "name": "Büyüleri Şekillendir",
-        "description": "Görebildiğin yaratıkları etkileyen Çağırma büyüsü yaptığında en fazla 1 + büyü seviyesi kadarını seç. Kurtarma atışlarında otomatik başarılı olur ve başarı normalde hasarı yarıya indirecekse hiç hasar almazlar."
+        "description": "Görebildiğin yaratıkları etkileyen Yıkım büyüsü yaptığında en fazla 1 + büyü seviyesi kadarını seç. Kurtarma atışlarında otomatik başarılı olur ve başarı normalde hasarı yarıya indirecekse hiç hasar almazlar."
       },
       "Empowered Evocation": {
-        "name": "Güçlendirilmiş Çağırma",
-        "description": "Yaptığın Büyücü Çağırma büyüsünün bir hasar atışına Zekâ değiştiricini ekle."
+        "name": "Güçlendirilmiş Yıkım",
+        "description": "Yaptığın Büyücü Yıkım büyüsünün bir hasar atışına Zekâ değiştiricini ekle."
       },
       "Overchannel": {
         "name": "Aşırı Kanalize Et",

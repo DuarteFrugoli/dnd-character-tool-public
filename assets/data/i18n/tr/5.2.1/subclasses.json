@@ -199,8 +199,8 @@
   },
   "Wizard": {
     "Evoker": {
-      "name": "Çağırma Büyücüsü",
-      "description": "Çağırma okulunun büyülerinde uzmanlaş. Yıkıcı büyüleri müttefiklerinden uzak tutacak şekilde biçimlendir ve bu büyülerin hasarını artır."
+      "name": "Yıkım Büyücüsü",
+      "description": "Yıkım okulunun büyülerinde uzmanlaş. Yıkıcı büyüleri müttefiklerinden uzak tutacak şekilde biçimlendir ve bu büyülerin hasarını artır."
     },
     "Abjurer": {
       "name": "Koruma Büyücüsü",

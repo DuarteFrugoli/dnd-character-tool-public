@@ -353,7 +353,7 @@
     "Eldritch Knight": {
       "Spellcasting": {
         "name": "Zauberwirken",
-        "description": "Wenn du die 3. Stufe erreichst, ergänzt du dein kriegerisches Können um die Fähigkeit, Zauber zu wirken. Intelligenz ist dein Zauberattribut für deine Magierzauber. Du kennst zwei Magier-Zaubertricks und drei Magierzauber des 1. Grades, von denen mindestens zwei aus den Schulen der Abschwörung oder Evokation stammen müssen."
+        "description": "Wenn du die 3. Stufe erreichst, ergänzt du dein kriegerisches Können um die Fähigkeit, Zauber zu wirken. Intelligenz ist dein Zauberattribut für deine Magierzauber. Du kennst zwei Magier-Zaubertricks und drei Magierzauber des 1. Grades, von denen mindestens zwei aus den Schulen der Bannmagie oder Hervorrufung stammen müssen."
       },
       "Weapon Bond": {
         "name": "Waffenbindung",
@@ -704,20 +704,20 @@
   "Wizard": {
     "School of Abjuration": {
       "Abjuration Savant": {
-        "name": "Abschwörungsgelehrter",
-        "description": "Sobald du diese Schule auf der 2. Stufe wählst, werden das Gold und die Zeit, die du aufwenden musst, um einen Abschwörungszauber in dein Zauberbuch zu kopieren, halbiert."
+        "name": "Gelehrter der Bannmagie",
+        "description": "Sobald du diese Schule auf der 2. Stufe wählst, werden das Gold und die Zeit, die du aufwenden musst, um einen Bannzauber in dein Zauberbuch zu kopieren, halbiert."
       },
       "Arcane Ward": {
         "name": "Arkaner Schutz",
-        "description": "Wenn du ab der 2. Stufe einen Abschwörungszauber des 1. Grades oder höher wirkst, kannst du gleichzeitig einen magischen Schutz auf dir erschaffen, der anhält, bis du eine lange Rast beendet hast. Der Schutz hat Trefferpunkte in Höhe des Doppelten deiner Magierstufe + deines Intelligenzmodifikators. Immer wenn du Schaden erleidest, erleidet stattdessen der Schutz den Schaden. Wenn dieser Schaden den Schutz auf 0 Trefferpunkte reduziert, erleidest du den verbleibenden Schaden."
+        "description": "Wenn du ab der 2. Stufe einen Bannzauber des 1. Grades oder höher wirkst, kannst du gleichzeitig einen magischen Schutz auf dir erschaffen, der anhält, bis du eine lange Rast beendet hast. Der Schutz hat Trefferpunkte in Höhe des Doppelten deiner Magierstufe + deines Intelligenzmodifikators. Immer wenn du Schaden erleidest, erleidet stattdessen der Schutz den Schaden. Wenn dieser Schaden den Schutz auf 0 Trefferpunkte reduziert, erleidest du den verbleibenden Schaden."
       },
       "Projected Ward": {
         "name": "Projizierter Schutz",
         "description": "Ab der 6. Stufe kannst du, wenn eine Kreatur, die du innerhalb von {{distance:30ft|dat}} um dich sehen kannst, Schaden erleidet, mit deiner Reaktion deinen Arkanen Schutz diesen Schaden absorbieren lassen. Wenn dieser Schaden den Schutz auf 0 Trefferpunkte reduziert, erleidet die geschützte Kreatur den verbleibenden Schaden."
       },
       "Improved Abjuration": {
-        "name": "Verbesserte Abschwörung",
-        "description": "Wenn du ab der 10. Stufe einen Abschwörungszauber wirkst, der beim Wirken einen Attributswurf erfordert (wie bei Gegenzauber und Magie bannen), addierst du deinen Übungsbonus zu diesem Attributswurf."
+        "name": "Verbesserte Bannmagie",
+        "description": "Wenn du ab der 10. Stufe einen Bannzauber wirkst, der beim Wirken einen Attributswurf erfordert (wie bei Gegenzauber und Magie bannen), addierst du deinen Übungsbonus zu diesem Attributswurf."
       },
       "Spell Resistance": {
         "name": "Zauberresistenz",
@@ -748,16 +748,16 @@
     },
     "School of Divination": {
       "Divination Savant": {
-        "name": "Wahrsagungsgelehrter",
-        "description": "Sobald du diese Schule auf der 2. Stufe wählst, werden das Gold und die Zeit, die du aufwenden musst, um einen Wahrsagungszauber in dein Zauberbuch zu kopieren, halbiert."
+        "name": "Gelehrter der Erkenntnismagie",
+        "description": "Sobald du diese Schule auf der 2. Stufe wählst, werden das Gold und die Zeit, die du aufwenden musst, um einen Erkenntniszauber in dein Zauberbuch zu kopieren, halbiert."
       },
       "Portent": {
         "name": "Vorzeichen",
         "description": "Ab der 2. Stufe würfelst du nach einer langen Rast zwei W20 und notierst die gewürfelten Zahlen. Du kannst jeden Angriffswurf, Rettungswurf oder Attributswurf, den du oder eine Kreatur, die du sehen kannst, ablegt, durch einen dieser Vorhersagewürfe ersetzen. Du musst dich vor dem Wurf dafür entscheiden und kannst einen Wurf auf diese Weise nur einmal pro Zug ersetzen. Jeder Vorhersagewurf kann nur einmal verwendet werden. Wenn du eine lange Rast beendest, verlierst du alle ungenutzten Vorhersagewürfe."
       },
       "Expert Divination": {
-        "name": "Erfahrene Wahrsagung",
-        "description": "Wenn du ab der 6. Stufe einen Wahrsagungszauber des 2. Grades oder höher mit einem Zauberplatz wirkst, erhältst du einen verbrauchten Zauberplatz zurück. Der zurückerhaltene Platz muss von einem niedrigeren Grad als der gewirkte Zauber sein und darf höchstens vom 5. Grad sein."
+        "name": "Erfahrene Erkenntnismagie",
+        "description": "Wenn du ab der 6. Stufe einen Erkenntniszauber des 2. Grades oder höher mit einem Zauberplatz wirkst, erhältst du einen verbrauchten Zauberplatz zurück. Der zurückerhaltene Platz muss von einem niedrigeren Grad als der gewirkte Zauber sein und darf höchstens vom 5. Grad sein."
       },
       "The Third Eye": {
         "name": "Das Dritte Auge",
@@ -792,20 +792,20 @@
     },
     "School of Evocation": {
       "Evocation Savant": {
-        "name": "Evokationsgelehrter",
-        "description": "Sobald du diese Schule auf der 2. Stufe wählst, werden das Gold und die Zeit, die du aufwenden musst, um einen Evokationszauber in dein Zauberbuch zu kopieren, halbiert."
+        "name": "Gelehrter der Hervorrufung",
+        "description": "Sobald du diese Schule auf der 2. Stufe wählst, werden das Gold und die Zeit, die du aufwenden musst, um einen Hervorrufungszauber in dein Zauberbuch zu kopieren, halbiert."
       },
       "Sculpt Spells": {
         "name": "Zauber formen",
-        "description": "Wenn du ab der 2. Stufe einen Evokationszauber wirkst, der andere Kreaturen betrifft, die du sehen kannst, kannst du eine Anzahl von ihnen auswählen, die 1 + dem Grad des Zaubers entspricht. Die ausgewählten Kreaturen bestehen ihre Rettungswürfe gegen den Zauber automatisch und erleiden keinen Schaden, wenn sie bei einem erfolgreichen Rettungswurf normalerweise den halben Schaden erleiden würden."
+        "description": "Wenn du ab der 2. Stufe einen Hervorrufungszauber wirkst, der andere Kreaturen betrifft, die du sehen kannst, kannst du eine Anzahl von ihnen auswählen, die 1 + dem Grad des Zaubers entspricht. Die ausgewählten Kreaturen bestehen ihre Rettungswürfe gegen den Zauber automatisch und erleiden keinen Schaden, wenn sie bei einem erfolgreichen Rettungswurf normalerweise den halben Schaden erleiden würden."
       },
       "Potent Cantrip": {
         "name": "Starker Zaubertrick",
         "description": "Wenn einer Kreatur ab der 6. Stufe ein Rettungswurf gegen deinen Zaubertrick gelingt, erleidet die Kreatur die Hälfte des Schadens des Zaubertricks (falls vorhanden), erleidet jedoch keinen zusätzlichen Effekt des Zaubertricks."
       },
       "Empowered Evocation": {
-        "name": "Kraftvolle Evokation",
-        "description": "Ab der 10. Stufe kannst du deinen Intelligenzmodifikator zu einem Schadenswurf jedes von dir gewirkten Magier-Evokationszaubers addieren."
+        "name": "Kraftvolle Hervorrufung",
+        "description": "Ab der 10. Stufe kannst du deinen Intelligenzmodifikator zu einem Schadenswurf jedes von dir gewirkten Magier-Hervorrufungszaubers addieren."
       },
       "Overchannel": {
         "name": "Überkanalisieren",
@@ -858,24 +858,24 @@
     },
     "School of Transmutation": {
       "Transmutation Savant": {
-        "name": "Transmutationsgelehrter",
-        "description": "Sobald du diese Schule auf der 2. Stufe wählst, werden das Gold und die Zeit, die du aufwenden musst, um einen Transmutationszauber in dein Zauberbuch zu kopieren, halbiert."
+        "name": "Gelehrter der Verwandlung",
+        "description": "Sobald du diese Schule auf der 2. Stufe wählst, werden das Gold und die Zeit, die du aufwenden musst, um einen Verwandlungszauber in dein Zauberbuch zu kopieren, halbiert."
       },
       "Minor Alchemy": {
         "name": "Kleinere Alchemie",
         "description": "Ab der 2. Stufe kannst du die physikalischen Eigenschaften eines nichtmagischen Gegenstands vorübergehend verändern und ihn von einer Substanz in eine andere umwandeln. Du führst ein besonderes alchemistisches Verfahren an einem Gegenstand durch, der vollständig aus Holz, Stein (aber keinem Edelstein), Eisen, Kupfer oder Silber besteht. Pro 10 Minuten, die du mit dem Verfahren verbringst, kannst du bis zu {{volume:1cuft}} Material umwandeln. Nach 1 Stunde oder wenn du deine Konzentration verlierst, nimmt das Material wieder seine ursprüngliche Substanz an."
       },
       "Transmuter's Stone": {
-        "name": "Stein des Transmuters",
-        "description": "Ab der 6. Stufe kannst du 8 Stunden damit verbringen, einen Stein des Transmuters herzustellen, der Transmutationsmagie speichert. Eine Kreatur erhält einen Vorzug deiner Wahl, solange sich der Stein in ihrem Besitz befindet: Dunkelsicht ({{distance:60ft}}), um {{distance:10ft}} erhöhte Bewegungsrate, Übung bei Konstitutionsrettungswürfen oder Resistenz gegen Säure-, Kälte-, Feuer-, Blitz- oder Schallschaden."
+        "name": "Stein des Verwandlers",
+        "description": "Ab der 6. Stufe kannst du 8 Stunden damit verbringen, einen Stein des Verwandlers herzustellen, der Verwandlungsmagie speichert. Eine Kreatur erhält einen Vorzug deiner Wahl, solange sich der Stein in ihrem Besitz befindet: Dunkelsicht ({{distance:60ft}}), um {{distance:10ft}} erhöhte Bewegungsrate, Übung bei Konstitutionsrettungswürfen oder Resistenz gegen Säure-, Kälte-, Feuer-, Blitz- oder Schallschaden."
       },
       "Shapechanger": {
         "name": "Gestaltwandler",
         "description": "Auf der 10. Stufe fügst du den Zauber Verwandlung deinem Zauberbuch hinzu. Du kannst Verwandlung wirken, ohne einen Zauberplatz zu verbrauchen, aber du kannst dabei nur dich selbst als Ziel wählen und dich in ein Tier verwandeln, dessen Herausforderungsgrad 1 oder niedriger ist. Sobald du Verwandlung auf diese Weise gewirkt hast, kannst du dies erst wieder tun, wenn du eine kurze oder lange Rast beendet hast."
       },
       "Master Transmuter": {
-        "name": "Meistertransmuter",
-        "description": "Ab der 14. Stufe kannst du mit deiner Aktion den Vorrat an Transmutationsmagie in deinem Stein des Transmuters verbrauchen. Wenn du dies tust, wähle einen der folgenden Effekte: Große Verwandlung (Verwandlung ohne Zauberplatz wirken, hält 1 Stunde an), Allheilmittel (alle Flüche, Krankheiten und Gifte entfernen; alle Trefferpunkte wiederherstellen), Leben wiederherstellen (Tote erwecken ohne Zauberplatz wirken) oder Jugend wiederherstellen (eine berührte Kreatur bis zu 3W10 Jahre jünger erscheinen lassen)."
+        "name": "Meisterverwandler",
+        "description": "Ab der 14. Stufe kannst du mit deiner Aktion den Vorrat an Verwandlungsmagie in deinem Stein des Verwandlers verbrauchen. Wenn du dies tust, wähle einen der folgenden Effekte: Große Verwandlung (Verwandlung ohne Zauberplatz wirken, hält 1 Stunde an), Allheilmittel (alle Flüche, Krankheiten und Gifte entfernen; alle Trefferpunkte wiederherstellen), Leben wiederherstellen (Tote erwecken ohne Zauberplatz wirken) oder Jugend wiederherstellen (eine berührte Kreatur bis zu 3W10 Jahre jünger erscheinen lassen)."
       }
     }
   }

@@ -70,7 +70,7 @@
     },
     "Eldritch Knight": {
       "name": "Mystischer Ritter",
-      "description": "Eine Zauberklinge, die Kampfausbildung mit arkaner Macht verbindet. Lerne Abschwörungs- und Evokationszauber, binde Waffen an deine Hand und wirke schließlich Zauber als Bonusaktion."
+      "description": "Eine Zauberklinge, die Kampfausbildung mit arkaner Macht verbindet. Lerne Bann- und Hervorrufungszauber, binde Waffen an deine Hand und wirke schließlich Zauber als Bonusaktion."
     }
   },
   "Monk": {
@@ -151,15 +151,15 @@
   },
   "Wizard": {
     "School of Abjuration": {
-      "name": "Schule der Abschwörung",
-      "description": "Meister der Schutzmagie. „Arkaner Schutz“ absorbiert Schaden für dich, „Projizierter Schutz“ erweitert den Schutz auf Verbündete, und deine Abschwörungen sind maximal wirksam."
+      "name": "Schule der Bannmagie",
+      "description": "Meister der Schutzmagie. „Arkaner Schutz“ absorbiert Schaden für dich, „Projizierter Schutz“ erweitert den Schutz auf Verbündete, und deine Bannzauber sind maximal wirksam."
     },
     "School of Conjuration": {
       "name": "Schule der Beschwörung",
       "description": "Meister der Beschwörung und des Transports. Gutartige Transposition zum Teleportieren oder Austauschen einer Beschwörung, fokussierte Beschwörung für ununterbrochene Konzentration und langlebige beschworene Kreaturen."
     },
     "School of Divination": {
-      "name": "Schule der Wahrsagerei",
+      "name": "Schule der Erkenntnismagie",
       "description": "Seher und Orakel. Mit „Vorzeichen“ kannst du im Morgengrauen zwei W20 würfeln und damit jeden Wurf im Spiel ersetzen – was den Ausgang entscheidender Momente verändern kann."
     },
     "School of Enchantment": {
@@ -167,8 +167,8 @@
       "description": "Meister des Geistes und der Emotionen. „Hypnotischer Blick“, um eine Kreatur in jeder Runde zu betäuben, „Zweifel einflößen“, um Nachteile zu verursachen, und schließlich „Erinnerungen verändern“, um zu löschen, was Feinde erlebt haben."
     },
     "School of Evocation": {
-      "name": "Schule der Evokation",
-      "description": "Der arkane Sprengmeister. Forme Zauber, um Verbündete von deinen Flächeneffekten auszunehmen, „Starker Zaubertrick“ für halben Schaden bei Rettungswürfen und „Kraftvolle Evokation“, um einen Schadenswurf zu maximieren."
+      "name": "Schule der Hervorrufung",
+      "description": "Der arkane Sprengmeister. Forme Zauber, um Verbündete von deinen Flächeneffekten auszunehmen, „Starker Zaubertrick“ für halben Schaden bei Rettungswürfen und „Kraftvolle Hervorrufung“, um einen Schadenswurf zu maximieren."
     },
     "School of Illusion": {
       "name": "Schule der Illusion",
@@ -179,8 +179,8 @@
       "description": "Meister der Todesmagie. „Grimmige Ernte“, um Trefferpunkte zurückzuerhalten, wenn du mit Zaubern tötest, „Untote Leibeigene“ für mächtigere untote Diener und „Untote befehligen“ auf hohen Stufen."
     },
     "School of Transmutation": {
-      "name": "Schule der Transmutation",
-      "description": "Meister der Verwandlung. „Stein des Transmuters“ für dauerhafte Stärkungen, „Gestaltwandler“, um dich selbst zu verwandeln, und „Meistertransmuter“, um durch den Verbrauch deines Steins wundersame Effekte zu erzielen."
+      "name": "Schule der Verwandlung",
+      "description": "Meister der Verwandlung. „Stein des Verwandlers“ für dauerhafte Stärkungen, „Gestaltwandler“, um dich selbst zu verwandeln, und „Meisterverwandler“, um durch den Verbrauch deines Steins wundersame Effekte zu erzielen."
     }
   }
 }

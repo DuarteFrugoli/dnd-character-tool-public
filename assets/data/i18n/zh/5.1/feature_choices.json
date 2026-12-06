@@ -2,73 +2,73 @@
   "optionSources": {
     "battle_master_maneuvers": {
       "commanders_strike": {
-        "name": "指挥官的打击",
-        "description": "当您采取攻击动作时，放弃一次攻击并使用奖励动作，让可以看到或听到您的盟友使用其反应进行一次武器攻击。如果命中，则将你的优势骰子添加到攻击伤害中。"
+        "name": "指挥打击",
+        "description": "当你执行攻击动作时，你可以放弃一次攻击，并用附赠动作让一名能看见或听见你的盟友用反应进行一次武器攻击。若命中，将卓越骰加到该攻击的伤害上。"
       },
       "disarming_attack": {
-        "name": "解除攻击",
-        "description": "当你用武器攻击击中时，会消耗一个优势骰子并将其添加到伤害中。目标必须进行一次力量豁免，或者丢弃你选择的一件其持有的物品。"
+        "name": "缴械攻击",
+        "description": "当你以武器攻击命中时，消耗一颗卓越骰并将其加到伤害上。目标必须进行一次力量豁免，失败则掉落其持握的一件由你选择的物品。"
       },
       "distracting_strike": {
-        "name": "分散攻击",
-        "description": "当你用武器攻击击中时，会消耗一个优势骰子并将其添加到伤害中。如果在你的下一个回合开始之前进行，那么你以外的生物对目标进行的下一次攻击检​​定将具有优势。"
+        "name": "扰敌打击",
+        "description": "当你以武器攻击命中时，消耗一颗卓越骰并将其加到伤害上。在你的下个回合开始前，由你以外的生物对该目标进行的下一次攻击检定具有优势。"
       },
       "evasive_footwork": {
         "name": "回避步法",
-        "description": "当你移动时，你可以消耗一个优势骰子并将掷骰添加到你的AC中，直到你停止移动。"
+        "description": "当你移动时，你可以消耗一颗卓越骰，并在你停止移动前将掷骰结果加到你的AC上。"
       },
       "feinting_attack": {
         "name": "佯攻",
-        "description": "花费一个奖励动作和一个优势骰子来佯攻 {{distance:5ft}}内的生物。你在本回合的下一次攻击中拥有优势，如果这次攻击击中，则将优势骰子添加到伤害中。"
+        "description": "花费一个附赠动作和一颗卓越骰，对{{distance:5ft}}以内的一个生物佯攻。你本回合对它的下一次攻击具有优势，若该攻击命中，将卓越骰加到伤害上。"
       },
       "goading_attack": {
-        "name": "刺激攻击",
-        "description": "当你用武器攻击击中时，会消耗一个优势骰子并将其添加到伤害中。目标必须进行感知豁免，否则在对除你之外的生物的攻击中处于劣势，直到你的下回合结束。"
+        "name": "挑衅攻击",
+        "description": "当你以武器攻击命中时，消耗一颗卓越骰并将其加到伤害上。目标必须进行一次感知豁免，失败则直到你的下个回合结束前，它对你以外生物的攻击具有劣势。"
       },
       "lunging_attack": {
-        "name": "猛攻",
-        "description": "当你进行近战武器攻击时，花费一个优势骰子来将你的攻击范围增加 {{distance:5ft}}。如果攻击命中，则将优势骰子添加到伤害中。"
+        "name": "突进攻击",
+        "description": "当你进行近战武器攻击时，消耗一颗卓越骰，使该次攻击的触及增加{{distance:5ft}}。若攻击命中，将卓越骰加到伤害上。"
       },
       "maneuvering_attack": {
         "name": "机动攻击",
-        "description": "当你用武器攻击击中时，会消耗一个优势骰子并将其添加到伤害中。选择一个能看到或听到你的盟友；该盟友可以利用其反应将速度移动到其一半，而不会引发目标的借机攻击。"
+        "description": "当你以武器攻击命中时，消耗一颗卓越骰并将其加到伤害上。选择一名能看见或听见你的盟友；该盟友可以用反应移动至多其速度的一半，且不会引发目标的借机攻击。"
       },
       "menacing_attack": {
-        "name": "来势汹汹的攻击",
-        "description": "当你用武器攻击击中时，会消耗一个优势骰子并将其添加到伤害中。目标必须进行感知检定，否则就会被你吓到，直到你的下一个回合结束。"
+        "name": "恐吓攻击",
+        "description": "当你以武器攻击命中时，消耗一颗卓越骰并将其加到伤害上。目标必须进行一次感知豁免，失败则直到你的下个回合结束前对你陷入恐慌。"
       },
       "parry": {
-        "name": "招架",
-        "description": "当另一个生物通过近战攻击对你造成伤害时，使用你的反应并花费一个优势骰子来减少掷骰子+你的敏捷调整值造成的伤害。"
+        "name": "格挡",
+        "description": "当另一个生物以近战攻击对你造成伤害时，你可以用反应并消耗一颗卓越骰，使伤害减少掷骰结果 + 你的敏捷调整值。"
       },
       "precision_attack": {
         "name": "精准攻击",
-        "description": "当你进行武器攻击检定时，你可以花费一个优势骰子并将其添加到检定中。"
+        "description": "当你进行武器攻击检定时，你可以消耗一颗卓越骰并将其加到该检定上。"
       },
       "pushing_attack": {
-        "name": "推击",
-        "description": "当你用武器攻击击中时，会消耗一个优势骰子并将其添加到伤害中。如果目标很大或更小，它必须进行力量豁免，否则会被推到离你 {{distance:15ft}}远的地方。"
+        "name": "推撞攻击",
+        "description": "当你以武器攻击命中时，消耗一颗卓越骰并将其加到伤害上。若目标体型为大型或更小，它必须进行一次力量豁免，失败则被推离你至多{{distance:15ft}}。"
       },
       "rally": {
-        "name": "集会",
-        "description": "在你的回合中，花费一个奖励动作和一个优势骰子，为可以看到或听到你的盟友提供临时生命值，该生命值等于骰子掷骰+你的魅力调整值。"
+        "name": "重整士气",
+        "description": "在你的回合中，花费一个附赠动作和一颗卓越骰，给予一名能看见或听见你的盟友等于掷骰结果 + 你的魅力调整值的临时生命值。"
       },
       "riposte": {
         "name": "还击",
-        "description": "当一个生物的近战攻击没有击中你时，利用你的反应并花费一个优势骰子来对其进行近战武器攻击。如果你击中了，则将优势骰子添加到伤害中。"
+        "description": "当一个生物的近战攻击未命中你时，你可以用反应并消耗一颗卓越骰，对其进行一次近战武器攻击。若命中，将卓越骰加到伤害上。"
       },
       "sweeping_attack": {
-        "name": "横扫进攻",
-        "description": "当你用近战武器攻击击中时，会花费一个优势骰子来伤害原始目标 {{distance:5ft}}内且在你的攻击范围内的另一个生物。如果最初的攻击检定击中了第二个生物，它会受到等同于优势骰子的伤害。"
+        "name": "横扫攻击",
+        "description": "当你以近战武器攻击命中时，消耗一颗卓越骰，对原目标{{distance:5ft}}以内且在你触及范围内的另一个生物造成伤害。若原攻击检定足以命中第二个生物，它受到等于卓越骰结果的伤害。"
       },
       "trip_attack": {
-        "name": "绊倒攻击",
-        "description": "当你用武器攻击击中时，会消耗一个优势骰子并将其添加到伤害中。如果目标较大或较小，则必须进行力量豁免，否则容易摔倒。"
+        "name": "绊摔攻击",
+        "description": "当你以武器攻击命中时，消耗一颗卓越骰并将其加到伤害上。若目标体型为大型或更小，它必须进行一次力量豁免，失败则倒地。"
       }
     },
     "fighting_styles_fighter": {
       "archery": {
-        "name": "射箭",
+        "name": "箭术",
         "description": "你使用远程武器进行的攻击检定获得+2加值。"
       },
       "defense": {
@@ -77,19 +77,19 @@
       },
       "dueling": {
         "name": "决斗",
-        "description": "当你一只手挥舞近战武器而没有其他武器时，你使用该武器的伤害检定获得+2加值。"
+        "description": "当你单手持握一把近战武器且没有持握其他武器时，你用该武器造成的伤害掷骰获得+2加值。"
       },
       "great_weapon_fighting": {
-        "name": "伟大的武器战斗",
-        "description": "当您在双手持有的近战武器的伤害骰上掷出 1 或 2 时，重新掷骰子并使用新的掷骰。该武器必须具有双手或多用途属性。"
+        "name": "巨武器战斗",
+        "description": "当你以双手持握的近战武器掷伤害骰并掷出1或2时，重掷该骰并使用新的结果。该武器必须具有双手或多用属性。"
       },
       "protection": {
         "name": "保护",
-        "description": "当一个生物攻击 {{distance:5ft}}内除你之外的目标时，你可以利用你的反应对攻击检定施加不利影响。你一定拿着盾牌。"
+        "description": "当一个生物攻击你{{distance:5ft}}以内的另一个目标时，你可以用反应使该攻击检定具有劣势。你必须持握盾牌。"
       },
       "two_weapon_fighting": {
         "name": "双武器战斗",
-        "description": "当使用两种武器战斗时，将你的能力调整值添加到你的第二次武器攻击的伤害上。"
+        "description": "进行双武器战斗时，你将属性调整值加到第二次武器攻击的伤害上。"
       }
     },
     "fighting_styles_paladin": {
@@ -99,20 +99,20 @@
       },
       "dueling": {
         "name": "决斗",
-        "description": "当你一只手挥舞近战武器而没有其他武器时，你使用该武器的伤害检定获得+2加值。"
+        "description": "当你单手持握一把近战武器且没有持握其他武器时，你用该武器造成的伤害掷骰获得+2加值。"
       },
       "great_weapon_fighting": {
-        "name": "伟大的武器战斗",
-        "description": "当您在双手持有的近战武器的伤害骰上掷出 1 或 2 时，重新掷骰子并使用新的掷骰。该武器必须具有双手或多用途属性。"
+        "name": "巨武器战斗",
+        "description": "当你以双手持握的近战武器掷伤害骰并掷出1或2时，重掷该骰并使用新的结果。该武器必须具有双手或多用属性。"
       },
       "protection": {
         "name": "保护",
-        "description": "当一个生物攻击 {{distance:5ft}}内除你之外的目标时，你可以利用你的反应对攻击检定施加不利影响。你一定拿着盾牌。"
+        "description": "当一个生物攻击你{{distance:5ft}}以内的另一个目标时，你可以用反应使该攻击检定具有劣势。你必须持握盾牌。"
       }
     },
     "fighting_styles_ranger": {
       "archery": {
-        "name": "射箭",
+        "name": "箭术",
         "description": "你使用远程武器进行的攻击检定获得+2加值。"
       },
       "defense": {
@@ -121,45 +121,45 @@
       },
       "dueling": {
         "name": "决斗",
-        "description": "当你一只手挥舞近战武器而没有其他武器时，你使用该武器的伤害检定获得+2加值。"
+        "description": "当你单手持握一把近战武器且没有持握其他武器时，你用该武器造成的伤害掷骰获得+2加值。"
       },
       "two_weapon_fighting": {
         "name": "双武器战斗",
-        "description": "当使用两种武器战斗时，将你的能力调整值添加到你的第二次武器攻击的伤害上。"
+        "description": "进行双武器战斗时，你将属性调整值加到第二次武器攻击的伤害上。"
       }
     },
     "metamagic_options": {
       "careful_spell": {
-        "name": "小心咒语",
-        "description": "花费 1 个魔法点并选择达到你的魅力调整值的生物（至少 1）。被选中的生物会自动通过法术豁免检定。"
+        "name": "谨慎法术",
+        "description": "花费1点术法点，选择至多等于你魅力调整值（最少1）的生物。被选中的生物自动通过该法术的豁免检定。"
       },
       "distant_spell": {
-        "name": "遥远的咒语",
-        "description": "如果法术的范围为 {{distance:5ft}}或更大，则花费 1 个魔法点使法术的范围加倍。如果该法术具有接触范围，则其范围将变为 {{distance:30ft}}。"
+        "name": "远程法术",
+        "description": "花费1点术法点，使射程为{{distance:5ft}}或更远的法术射程加倍。如果法术射程为触碰，则变为{{distance:30ft}}。"
       },
       "empowered_spell": {
         "name": "强化法术",
-        "description": "花费 1 个魔法点来重新投掷一定数量的法术伤害骰，最多可达你的魅力调整值（最少 1）。您必须使用新卷。"
+        "description": "花费1点术法点，重掷至多等于你魅力调整值（最少1）数量的法术伤害骰。你必须使用新的结果。"
       },
       "extended_spell": {
-        "name": "扩展法术",
-        "description": "如果法术持续时间为 1 分钟或更长时间，则花费 1 个魔法点使法术持续时间加倍，最长持续时间为 24 小时。"
+        "name": "延长法术",
+        "description": "花费1点术法点，使持续时间为1分钟或更长的法术持续时间加倍，最长为24小时。"
       },
       "heightened_spell": {
-        "name": "强化法术",
-        "description": "花费 3 点魔法点使一个目标在对抗该法术的第一次豁免检定中处于劣势。"
+        "name": "升阶法术",
+        "description": "花费3点术法点，使一个目标对该法术的第一次豁免检定具有劣势。"
       },
       "quickened_spell": {
         "name": "瞬发法术",
-        "description": "花费 2 个法术点来施展施法时间为 1 个动作的法术作为奖励动作。"
+        "description": "花费2点术法点，将施法时间为1个动作的法术改为以附赠动作施放。"
       },
       "subtle_spell": {
-        "name": "微妙的咒语",
-        "description": "花费 1 个法术点来施展一个没有躯体或语言成分的法术。"
+        "name": "默发法术",
+        "description": "花费1点术法点，在没有姿势成分和言语成分的情况下施放法术。"
       },
       "twinned_spell": {
-        "name": "孪生咒语",
-        "description": "花费等于法术等级的魔法点，或者戏法 1 点，用法术来瞄准第二个生物，该法术通常只以一个生物为目标，并且没有自身范围。"
+        "name": "孪生法术",
+        "description": "花费等于法术环阶的术法点（戏法为1点），让一个通常只以一个生物为目标、且射程不是自身的法术再以第二个生物为目标。"
       }
     },
     "favored_enemies": {
@@ -205,7 +205,7 @@
       },
       "oozes": {
         "name": "软泥怪",
-        "description": "选择软泥怪作为你的宿敌类型之一。"
+        "description": "选择泥怪作为你的宿敌类型之一。"
       },
       "plants": {
         "name": "植物",
@@ -213,131 +213,131 @@
       },
       "undead": {
         "name": "不死生物",
-        "description": "选择不死生物作为你的宿敌类型之一。"
+        "description": "选择亡灵作为你的宿敌类型之一。"
       }
     },
     "favored_terrain": {
       "arctic": {
-        "name": "北极",
-        "description": "选择北极地形作为您最喜欢的地形之一。"
+        "name": "极地",
+        "description": "选择极地作为你的偏好地形之一。"
       },
       "coast": {
         "name": "海岸",
-        "description": "选择沿海地形作为您最喜欢的地形之一。"
+        "description": "选择海岸作为你的偏好地形之一。"
       },
       "desert": {
         "name": "沙漠",
-        "description": "选择沙漠地形作为您最喜欢的地形之一。"
+        "description": "选择沙漠作为你的偏好地形之一。"
       },
       "forest": {
         "name": "森林",
-        "description": "选择森林地形作为您最喜欢的地形之一。"
+        "description": "选择森林作为你的偏好地形之一。"
       },
       "grassland": {
         "name": "草原",
-        "description": "选择草原地形作为您最喜欢的地形之一。"
+        "description": "选择草原作为你的偏好地形之一。"
       },
       "mountain": {
-        "name": "山",
-        "description": "选择山地地形作为您最喜欢的地形之一。"
+        "name": "山地",
+        "description": "选择山地作为你的偏好地形之一。"
       },
       "swamp": {
         "name": "沼泽",
-        "description": "选择沼泽地形作为你最喜欢的地形之一。"
+        "description": "选择沼泽作为你的偏好地形之一。"
       },
       "underdark": {
         "name": "幽暗地域",
-        "description": "选择幽暗地域作为你最喜欢的地形之一。"
+        "description": "选择幽暗地域作为你的偏好地形之一。"
       }
     },
     "damage_types_elemental": {
       "acid": {
-        "name": "酸",
-        "description": "选择酸作为受此功能影响的损坏类型。"
+        "name": "强酸",
+        "description": "选择强酸作为此能力影响的伤害类型。"
       },
       "cold": {
-        "name": "寒冷的",
-        "description": "选择寒冷作为受此功能影响的伤害类型。"
+        "name": "冷冻",
+        "description": "选择冷冻作为此能力影响的伤害类型。"
       },
       "fire": {
-        "name": "火",
-        "description": "选择火焰作为受此功能影响的伤害类型。"
+        "name": "火焰",
+        "description": "选择火焰作为此能力影响的伤害类型。"
       },
       "lightning": {
         "name": "闪电",
-        "description": "选择闪电作为受此功能影响的损坏类型。"
+        "description": "选择闪电作为此能力影响的伤害类型。"
       },
       "thunder": {
-        "name": "雷",
-        "description": "选择雷作为受此功能影响的伤害类型。"
+        "name": "雷鸣",
+        "description": "选择雷鸣作为此能力影响的伤害类型。"
       }
     },
     "ability_scores": {
       "strength": {
         "name": "力量",
-        "description": "选择“强度”可增加此功能的能力、熟练程度或节省 DC。"
+        "description": "选择力量作为此能力的属性提升、熟练或豁免DC所用的属性。"
       },
       "dexterity": {
-        "name": "灵巧",
-        "description": "选择敏捷可以增加该功能的能力、熟练程度或节省 DC。"
+        "name": "敏捷",
+        "description": "选择敏捷作为此能力的属性提升、熟练或豁免DC所用的属性。"
       },
       "constitution": {
         "name": "体质",
-        "description": "选择体质可以增加此功能的能力、熟练度或节省 DC。"
+        "description": "选择体质作为此能力的属性提升、熟练或豁免DC所用的属性。"
       },
       "intelligence": {
         "name": "智力",
-        "description": "选择智力可以增加此功能的能力、熟练程度或节省 DC。"
+        "description": "选择智力作为此能力的属性提升、熟练或豁免DC所用的属性。"
       },
       "wisdom": {
-        "name": "智慧",
-        "description": "选择智慧可以增加此功能的能力、熟练度或节省 DC。"
+        "name": "感知",
+        "description": "选择感知作为此能力的属性提升、熟练或豁免DC所用的属性。"
       },
       "charisma": {
         "name": "魅力",
-        "description": "选择魅力可以增加此功能的能力、熟练度或节省 DC。"
+        "description": "选择魅力作为此能力的属性提升、熟练或豁免DC所用的属性。"
       }
     },
     "draconic_ancestry": {
       "black": {
-        "name": "黑色的",
-        "description": "选择黑龙血统，与酸伤害相关。"
+        "name": "黑色",
+        "description": "选择黑龙血统，对应强酸伤害。"
       },
       "blue": {
-        "name": "蓝色的",
-        "description": "选择蓝龙血统，与闪电伤害相关。"
+        "name": "蓝色",
+        "description": "选择蓝龙血统，对应闪电伤害。"
       },
       "brass": {
-        "name": "黄铜",
-        "description": "选择黄铜龙血统，与火焰伤害相关。"
+        "name": "黄铜色",
+        "description": "选择黄铜龙血统，对应火焰伤害。"
       },
       "bronze": {
-        "name": "青铜",
-        "description": "选择青铜龙血统，与闪电伤害相关。"
+        "name": "青铜色",
+        "description": "选择青铜龙血统，对应闪电伤害。"
       },
       "copper": {
-        "name": "铜",
-        "description": "选择铜龙血统，与酸伤害有关。"
+        "name": "铜色",
+        "description": "选择赤铜龙血统，对应强酸伤害。"
       },
       "gold": {
-        "name": "金子",
-        "description": "选择金龙血统，与火焰伤害相关。"
+        "name": "金色",
+        "description": "选择金龙血统，对应火焰伤害。"
       },
       "green": {
-        "name": "绿色的",
-        "description": "选择绿龙血统，与毒害相关。"
+        "name": "绿色",
+        "description": "选择绿龙血统，对应毒素伤害。"
       },
       "red": {
-        "name": "红色的",
-        "description": "选择红龙血统，与火焰伤害相关。"
+        "name": "红色",
+        "description": "选择红龙血统，对应火焰伤害。"
       },
       "silver": {
-        "name": "银",
-        "description": "选择银龙血统，与寒冷伤害相关。"
+        "name": "银色",
+        "description": "选择银龙血统，对应冷冻伤害。"
       },
       "white": {
-        "name": "白色的",
-        "description": "选择白龙血统，与寒冷伤害相关。"
+        "name": "白色",
+        "description": "选择白龙血统，对应冷冻伤害。"
       }
     },
     "eldritch_invocations_2014": {
@@ -346,11 +346,11 @@
         "description": "每次魔能爆命中造成的伤害都加上你的魅力调整值。"
       },
       "armor_of_shadows": {
-        "name": "幽影护甲",
+        "name": "暗影护甲",
         "description": "你可以随意对自己施放法师护甲，无需法术位或材料成分。"
       },
       "ascendant_step": {
-        "name": "升腾步伐",
+        "name": "升腾之步",
         "description": "你可以随意对自己施放浮空术，无需法术位或材料成分。"
       },
       "beast_speech": {
@@ -386,7 +386,7 @@
         "description": "你可以随意施放侦测魔法，无需法术位或材料成分。"
       },
       "eldritch_spear": {
-        "name": "魔能长矛",
+        "name": "邪能长枪",
         "description": "魔能爆的射程变为{{distance:300ft}}。"
       },
       "eyes_of_the_rune_keeper": {
@@ -394,11 +394,11 @@
         "description": "你可以阅读任何文字。"
       },
       "fiendish_vigor": {
-        "name": "邪魔活力",
+        "name": "恶魔活力",
         "description": "你可以随意对自己施放1环的虚假生命，无需法术位或材料成分。"
       },
       "gaze_of_two_minds": {
-        "name": "双心凝视",
+        "name": "双心之视",
         "description": "你可以用一个动作触碰一个自愿的类人生物，通过其感官感知，直到你的下个回合结束。后续回合可以继续消耗动作延长连接。你能使用其特殊感官，但连接期间对自身周围环境视为目盲且耳聋。"
       },
       "lifedrinker": {
@@ -406,11 +406,11 @@
         "description": "需要刃之魔契。契约武器命中时造成等于你魅力调整值的额外暗蚀伤害，至少为1点。"
       },
       "mask_of_many_faces": {
-        "name": "千面之术",
+        "name": "千面面具",
         "description": "你可以随意施放易容术，无需法术位。"
       },
       "master_of_myriad_forms": {
-        "name": "万形之主",
+        "name": "万形大师",
         "description": "你可以随意施放变身术，无需法术位。"
       },
       "minions_of_chaos": {
@@ -426,11 +426,11 @@
         "description": "你可以随意施放无声幻象，无需法术位或材料成分。"
       },
       "one_with_shadows": {
-        "name": "融身幽影",
+        "name": "与影合一",
         "description": "在微光或黑暗中，你可以用一个动作隐形，直到你移动、执行动作或反应。"
       },
       "otherworldly_leap": {
-        "name": "异界跃步",
+        "name": "异界跳跃",
         "description": "你可以随意对自己施放跳跃术，无需法术位或材料成分。"
       },
       "repelling_blast": {
@@ -450,11 +450,11 @@
         "description": "消耗邪术师法术位施放灾祸术，每次长休可使用一次。"
       },
       "thirsting_blade": {
-        "name": "饥渴之刃",
+        "name": "嗜血之刃",
         "description": "需要刃之魔契。执行攻击动作时，你可以用契约武器攻击两次，而非一次。"
       },
       "visions_of_distant_realms": {
-        "name": "遥远国度之景",
+        "name": "远界幻象",
         "description": "你可以随意施放秘法眼，无需法术位。"
       },
       "voice_of_the_chain_master": {
@@ -466,7 +466,7 @@
         "description": "你可以随意施放死者交谈，无需法术位。"
       },
       "witch_sight": {
-        "name": "女巫视界",
+        "name": "巫眼",
         "description": "你能看见{{distance:30ft}}内视线所及的变形生物，以及被幻术或变化魔法隐藏的生物的真实形态。"
       }
     },
@@ -621,15 +621,15 @@
             "options": {
               "pact_of_the_chain": {
                 "name": "链之契约",
-                "description": "你学会把寻找熟悉作为一种仪式。当你施放它时，你可以选择一个普通的魔宠或以下特殊形态之一：小鬼、伪龙、卡西特或精灵。"
+                "description": "你以仪式形式学会寻获魔宠。施放时，你可以选择普通魔宠，或以下特殊形态之一：小恶魔、伪龙、夸塞魔或妖精。"
               },
               "pact_of_the_blade": {
-                "name": "刀锋契约",
-                "description": "在你的空手上创造一件契约武器，或者将一件魔法武器绑定为你的契约武器。"
+                "name": "刃之契约",
+                "description": "在你空着的手中创造一把契约武器，或将一把魔法武器绑定为你的契约武器。"
               },
               "pact_of_the_tome": {
-                "name": "圣典契约",
-                "description": "从任何职业的法术列表中获得一本带有三个戏法的暗影之书。"
+                "name": "书之契约",
+                "description": "你获得一本暗影之书，其中写有从任意职业法术列表中选出的三个戏法。"
               }
             }
           }
@@ -646,11 +646,11 @@
               "options": {
                 "strength": {
                   "name": "力量",
-                  "description": "使用力量来计算你的动作的豁免DC。"
+                  "description": "用力量计算你战技的豁免DC。"
                 },
                 "dexterity": {
-                  "name": "灵巧",
-                  "description": "使用敏捷来计算你的机动的豁免DC。"
+                  "name": "敏捷",
+                  "description": "用敏捷计算你战技的豁免DC。"
                 }
               }
             }
@@ -666,15 +666,15 @@
               "options": {
                 "colossus_slayer": {
                   "name": "巨像杀手",
-                  "description": "在你的每个回合中，当你用武器攻击击中低于其最大生命值的生物时，该攻击会造成额外的 1d8 点伤害。"
+                  "description": "在你的每个回合中限一次，当你以武器攻击命中一个生命值低于上限的生物时，该攻击额外造成1d8点伤害。"
                 },
                 "giant_killer": {
                   "name": "巨人杀手",
-                  "description": "当你附近的大型或更大的生物攻击你时，在它攻击后使用你的反应来攻击它。"
+                  "description": "当你附近一个大型或更大的生物攻击你时，你可以在它攻击后用反应攻击它。"
                 },
                 "horde_breaker": {
-                  "name": "部落破坏者",
-                  "description": "在你的每个回合中，对你原来目标附近的不同生物进行一次额外的武器攻击。"
+                  "name": "破群者",
+                  "description": "在你的每个回合中限一次，对原目标附近的另一个生物进行一次额外的武器攻击。"
                 }
               }
             }
@@ -685,16 +685,16 @@
             "defensive_tactics": {
               "options": {
                 "escape_the_horde": {
-                  "name": "逃离部落",
-                  "description": "对你的机会攻击是在不利的情况下进行的。"
+                  "name": "逃离群敌",
+                  "description": "针对你的借机攻击具有劣势。"
                 },
                 "multiattack_defense": {
                   "name": "多重攻击防御",
-                  "description": "当一个生物攻击你时，你在接下来的回合中对抗该生物之后的所有攻击获得+4的AC加值。"
+                  "description": "当一个生物以攻击命中你时，在该回合剩余时间内，你对抗该生物之后所有攻击的AC获得+4加值。"
                 },
                 "steel_will": {
                   "name": "钢铁意志",
-                  "description": "在对抗恐惧的豁免检定中获得优势。"
+                  "description": "你对抗恐慌的豁免检定具有优势。"
                 }
               }
             }
@@ -705,12 +705,12 @@
             "multiattack": {
               "options": {
                 "volley": {
-                  "name": "截击",
-                  "description": "使用你的行动对范围内小范围内任意数量的生物进行远程攻击。"
+                  "name": "齐射",
+                  "description": "你可以用动作对射程内一个小区域中任意数量的生物进行远程攻击。"
                 },
                 "whirlwind_attack": {
                   "name": "旋风攻击",
-                  "description": "使用你的动作对你 {{distance:5ft}}内任意数量的生物进行近战攻击。"
+                  "description": "你可以用动作对你{{distance:5ft}}以内任意数量的生物进行近战攻击。"
                 }
               }
             }
@@ -722,15 +722,15 @@
               "options": {
                 "evasion": {
                   "name": "闪避",
-                  "description": "成功的敏捷豁免检定不会造成通常造成一半伤害的伤害。"
+                  "description": "当你成功通过一次通常只受一半伤害的敏捷豁免检定时，你不受伤害。"
                 },
                 "stand_against_the_tide": {
-                  "name": "逆流而上",
-                  "description": "当敌对生物的近战攻击错过你时，将攻击转向另一个生物。"
+                  "name": "中流砥柱",
+                  "description": "当一个敌对生物的近战攻击未命中你时，你可以将该攻击转向另一个生物。"
                 },
                 "uncanny_dodge": {
-                  "name": "不可思议的闪避",
-                  "description": "当您看到的攻击者击中您时，请利用您的反应将攻击的伤害减半。"
+                  "name": "直觉闪避",
+                  "description": "当一个你能看见的攻击者命中你时，你可以用反应使该攻击的伤害减半。"
                 }
               }
             }
@@ -746,15 +746,15 @@
           "options": {
             "smiths_tools": {
               "name": "铁匠工具",
-              "description": "熟练使用史密斯的工具。"
+              "description": "你获得铁匠工具的熟练。"
             },
             "brewers_supplies": {
-              "name": "酿酒者用品",
-              "description": "熟练使用啤酒厂的用品。"
+              "name": "酿酒工具",
+              "description": "你获得酿酒工具的熟练。"
             },
             "masons_tools": {
               "name": "石匠工具",
-              "description": "熟练使用梅森的工具。"
+              "description": "你获得石匠工具的熟练。"
             }
           }
         }
@@ -767,28 +767,28 @@
         "spell_class": {
           "options": {
             "bard": {
-              "name": "诗人",
-              "description": "选择吟游诗人作为该专长的戏法和法术的源职业。"
+              "name": "吟游诗人",
+              "description": "此专长的戏法和法术从吟游诗人法术列表中选择。"
             },
             "cleric": {
               "name": "牧师",
-              "description": "选择牧师作为该专长的戏法和法术的源职业。"
+              "description": "此专长的戏法和法术从牧师法术列表中选择。"
             },
             "druid": {
               "name": "德鲁伊",
-              "description": "选择德鲁伊作为该专长的戏法和法术的源职业。"
+              "description": "此专长的戏法和法术从德鲁伊法术列表中选择。"
             },
             "sorcerer": {
-              "name": "巫师",
-              "description": "选择巫师作为该专长的戏法和法术的源职业。"
+              "name": "术士",
+              "description": "此专长的戏法和法术从术士法术列表中选择。"
             },
             "warlock": {
-              "name": "术士",
-              "description": "选择术士作为该专长的戏法和法术的源职业。"
+              "name": "邪术师",
+              "description": "此专长的戏法和法术从邪术师法术列表中选择。"
             },
             "wizard": {
-              "name": "向导",
-              "description": "选择巫师作为该专长的戏法和法术的源职业。"
+              "name": "法师",
+              "description": "此专长的戏法和法术从法师法术列表中选择。"
             }
           }
         }
@@ -800,11 +800,11 @@
           "options": {
             "strength": {
               "name": "力量",
-              "description": "使用力量来计算你的动作的豁免DC。"
+              "description": "用力量计算你战技的豁免DC。"
             },
             "dexterity": {
-              "name": "灵巧",
-              "description": "使用敏捷来计算你的机动的豁免DC。"
+              "name": "敏捷",
+              "description": "用敏捷计算你战技的豁免DC。"
             }
           }
         }
@@ -816,11 +816,11 @@
           "options": {
             "strength": {
               "name": "力量",
-              "description": "增加此专长的力量得分。"
+              "description": "通过此专长提高你的力量值。"
             },
             "dexterity": {
-              "name": "灵巧",
-              "description": "提高此专长的敏捷得分。"
+              "name": "敏捷",
+              "description": "通过此专长提高你的敏捷值。"
             }
           }
         }

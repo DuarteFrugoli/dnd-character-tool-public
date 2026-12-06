@@ -996,8 +996,8 @@
   "Wizard": {
     "Evoker": {
       "Evocation Savant": {
-        "name": "Evokationsgelehrter",
-        "description": "Füge deinem Zauberbuch kostenlos zwei Evokationszauber für Magier des 1. oder 2. Grades hinzu. Wann immer du in dieser Klasse Zugang zu einem neuen Zauberplatzgrad erhältst, füge kostenlos einen wirkbaren Evokationszauber für Magier hinzu."
+        "name": "Meister der Hervorrufung",
+        "description": "Füge deinem Zauberbuch kostenlos zwei Hervorrufungszauber für Magier des 1. oder 2. Grades hinzu. Wann immer du in dieser Klasse Zugang zu einem neuen Zauberplatzgrad erhältst, füge kostenlos einen wirkbaren Hervorrufungszauber für Magier hinzu."
       },
       "Potent Cantrip": {
         "name": "Mächtiger Zaubertrick",
@@ -1005,11 +1005,11 @@
       },
       "Sculpt Spells": {
         "name": "Zauber formen",
-        "description": "Wenn du einen Evokationszauber auf sichtbare Kreaturen wirkst, wähle bis zu 1 + Zaubergrad Ziele. Sie bestehen automatisch ihre Rettungswürfe und erleiden keinen Schaden, falls Erfolg ihn normalerweise halbieren würde."
+        "description": "Wenn du einen Hervorrufungszauber auf sichtbare Kreaturen wirkst, wähle bis zu 1 + Zaubergrad Ziele. Sie bestehen automatisch ihre Rettungswürfe und erleiden keinen Schaden, falls Erfolg ihn normalerweise halbieren würde."
       },
       "Empowered Evocation": {
-        "name": "Verstärkte Evokation",
-        "description": "Addiere deinen Intelligenzmodifikator zu einem Schadenswurf eines von dir gewirkten Evokationszaubers für Magier."
+        "name": "Verstärkte Hervorrufung",
+        "description": "Addiere deinen Intelligenzmodifikator zu einem Schadenswurf eines von dir gewirkten Hervorrufungszaubers für Magier."
       },
       "Overchannel": {
         "name": "Überkanalisieren",

@@ -1520,7 +1520,7 @@
         "poisoners_kit": {
           "options": {
             "poisoner_s_kit": {
-              "name": "制毒工具包"
+              "name": "制毒工具"
             }
           }
         }
@@ -1994,7 +1994,7 @@
             "tool": {
               "options": {
                 "herbalism_kit": {
-                  "name": "草药学套件"
+                  "name": "草药工具"
                 }
               }
             }
@@ -2009,10 +2009,10 @@
             "tools": {
               "options": {
                 "disguise_kit": {
-                  "name": "伪装套件"
+                  "name": "易容工具"
                 },
                 "poisoners_kit": {
-                  "name": "制毒工具包"
+                  "name": "制毒工具"
                 }
               }
             }
