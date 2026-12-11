@@ -46,8 +46,10 @@ account screen.
 **Homebrew library.**
 
 - Packs you publish: their content, cover, date and author name. The author
-  name starts as the name of your Google account, and you can change it in the
-  pack before publishing.
+  name is the nickname you choose: it is unique, does not have to be your real
+  name, and you can change it every 30 days. The app never uses the name of your
+  Google account for this. After a change, your old nickname stays reserved for
+  you for 90 days.
 - Packs you download, like or add to favorites, and authors you block.
 - Reports you send, with the reason and what you write. Moderators do not see
   your name or e-mail in the report.

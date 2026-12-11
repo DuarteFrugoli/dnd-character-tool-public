@@ -2818,8 +2818,6 @@
   "@accountPublications": {"description": "Account screen: opens the list of packs the player published in the library."},
   "accountPublicationsEmpty": "You haven't published any packs yet. Open one of your packs in Homebrew and tap Publish to the library.",
   "@accountPublicationsEmpty": {"description": "Empty list of published packs. Uses the names of the Homebrew tab and of the publish button."},
-  "accountAuthorNameHint": "Shown on the new packs you create. Existing packs don't change.",
-  "@accountAuthorNameHint": {"description": "Dialog to choose the author name of new homebrew packs."},
   "accountDelete": "Delete account",
   "@accountDelete": {"description": "Account screen: deletes the account. Also the confirm button."},
   "accountDeleteTitle": "Delete your account?",
@@ -4030,6 +4028,22 @@
   "@libraryReportLimit": {
     "description": "Homebrew library moderation (docs/HOMEBREW_SPEC.md, \"Biblioteca\")."
   },
+  "libraryNickname": "Nickname",
+  "@libraryNickname": {"description": "Label of the nickname of the account in the homebrew library (account screen and field)."},
+  "libraryNicknameChoose": "Choose your nickname",
+  "@libraryNicknameChoose": {"description": "Title of the dialog and button to choose the nickname for the first time."},
+  "libraryNicknameBody": "The author name of your packs, shown to everyone. Nobody else can have the same one, and it doesn't have to be your real name.",
+  "@libraryNicknameBody": {"description": "Explains the nickname in its dialog."},
+  "libraryNicknameRules": "Use 3 to 24 letters or numbers, with single spaces, dots, hyphens or underscores between them.",
+  "@libraryNicknameRules": {"description": "Error: the typed nickname breaks the rules."},
+  "libraryNicknameLimit": "You can change it every 30 days.",
+  "@libraryNicknameLimit": {"description": "Under the nickname field: how often it can change."},
+  "libraryNicknameTaken": "This nickname isn't available. Try another one.",
+  "@libraryNicknameTaken": {"description": "Error: someone else has the nickname, or it is reserved."},
+  "libraryNicknameChangeOn": "You can change it again on {date}.",
+  "@libraryNicknameChangeOn": {"description": "The nickname cannot change before this date.", "placeholders": {"date": {"type": "String"}}},
+  "libraryNicknamePublic": "Everyone sees this name in the library.",
+  "@libraryNicknamePublic": {"description": "Under the author name when creating or publishing a pack."},
   "libraryBlockAuthor": "Block author",
   "@libraryBlockAuthor": {
     "description": "Homebrew library moderation (docs/HOMEBREW_SPEC.md, \"Biblioteca\")."

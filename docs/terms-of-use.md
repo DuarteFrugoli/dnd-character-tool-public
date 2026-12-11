@@ -5,7 +5,7 @@ permalink: /terms-of-use
 
 # Terms of Use of the Homebrew Library
 
-Version 1. Last updated: December 6, 2026
+Version 1. Last updated: December 11, 2026
 
 D&D Character Tool is developed by Pedro Henrique Duarte Frugoli. These terms
 apply to the homebrew library of the app: the place where players publish
@@ -20,6 +20,9 @@ them before your first publication, and again whenever their version changes.
 
 - Downloading, liking, adding to favorites, reporting and blocking need an
   account (sign-in with Google). Publishing also needs the Adventurer plan.
+- Your packs show the nickname you choose, which nobody else can use. Do not
+  use a nickname to pass for another person, the app or its moderators, or one
+  that breaks the rules below.
 - You are responsible for what is published with your account.
 - If the law of your country requires it, you need the permission of a parent
   or guardian to publish.

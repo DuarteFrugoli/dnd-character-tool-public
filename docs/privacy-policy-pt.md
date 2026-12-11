@@ -47,8 +47,10 @@ aparelho, usado para saber qual deles fez uma mudança. Você pode desligar
 **Biblioteca de homebrew.**
 
 - Os pacotes que você publica: conteúdo, capa, data e nome do autor. O nome do
-  autor começa como o nome da sua conta Google, e você pode mudá-lo no pacote
-  antes de publicar.
+  autor é o apelido que você escolhe: ele é único, não precisa ser o seu nome
+  real e pode ser trocado a cada 30 dias. O app nunca usa o nome da sua conta
+  Google para isso. Depois de uma troca, o apelido antigo fica reservado para
+  você por 90 dias.
 - Os pacotes que você baixa, curte ou favorita e os autores que você bloqueia.
 - As denúncias que você envia, com o motivo e o que você escrever. A moderação
   não vê o seu nome nem o seu e-mail na denúncia.
