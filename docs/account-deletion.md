@@ -12,9 +12,9 @@ Duarte Frugoli.
 
 ## Without the app
 
-[**Request account deletion by e-mail**](mailto:pedroduartefrugoli@gmail.com?subject=Delete%20my%20DnD%20Character%20Tool%20account&body=Please%20delete%20my%20DnD%20Character%20Tool%20account%20and%20its%20data.)
+[**Request account deletion by e-mail**](mailto:support@charactertool.app?subject=Delete%20my%20DnD%20Character%20Tool%20account&body=Please%20delete%20my%20DnD%20Character%20Tool%20account%20and%20its%20data.)
 
-Write to pedroduartefrugoli@gmail.com from the Google account you use in the app,
+Write to support@charactertool.app from the Google account you use in the app,
 with the subject "Delete my DnD Character Tool account". The e-mail address is how
 we know the account is yours. You will get a reply when it is done, within 30
 days.
@@ -68,9 +68,9 @@ Henrique Duarte Frugoli.
 
 ## Sem o app
 
-[**Pedir a exclusão da conta por e-mail**](mailto:pedroduartefrugoli@gmail.com?subject=Excluir%20minha%20conta%20do%20DnD%20Character%20Tool&body=Por%20favor%2C%20excluam%20minha%20conta%20do%20DnD%20Character%20Tool%20e%20os%20dados%20dela.)
+[**Pedir a exclusão da conta por e-mail**](mailto:support@charactertool.app?subject=Excluir%20minha%20conta%20do%20DnD%20Character%20Tool&body=Por%20favor%2C%20excluam%20minha%20conta%20do%20DnD%20Character%20Tool%20e%20os%20dados%20dela.)
 
-Escreva para pedroduartefrugoli@gmail.com a partir da conta Google que você usa
+Escreva para support@charactertool.app a partir da conta Google que você usa
 no app, com o assunto "Excluir minha conta do DnD Character Tool". É pelo
 endereço de e-mail que sabemos que a conta é sua. Você recebe uma resposta quando
 a exclusão terminar, em até 30 dias.

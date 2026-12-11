@@ -147,4 +147,4 @@ announced in the app.
 
 ## Contact
 
-Pedro Henrique Duarte Frugoli: pedroduartefrugoli@gmail.com
+Pedro Henrique Duarte Frugoli: support@charactertool.app

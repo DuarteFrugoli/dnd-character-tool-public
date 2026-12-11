@@ -91,4 +91,4 @@ of Wizards of the Coast LLC.
 
 ## Contact
 
-pedroduartefrugoli@gmail.com
+support@charactertool.app
