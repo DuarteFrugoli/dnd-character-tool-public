@@ -1314,6 +1314,7 @@
   "libraryError": "Не удалось подключиться к библиотеке. Проверьте соединение.",
   "libraryRetry": "Повторить",
   "libraryNotFound": "Этого пакета больше нет в библиотеке.",
+  "libraryShareMessage": "Посмотрите этот пакет хоумбрю в DnD Character Tool:",
   "libraryInstalled": "Установлен",
   "libraryUpdateAvailable": "Доступно обновление",
   "libraryDownload": "Скачать",

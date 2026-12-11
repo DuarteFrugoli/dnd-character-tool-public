@@ -4268,6 +4268,7 @@
   "libraryError": "Kütüphaneye ulaşılamadı. Bağlantını kontrol et.",
   "libraryRetry": "Tekrar dene",
   "libraryNotFound": "Bu paket artık kütüphanede değil.",
+  "libraryShareMessage": "DnD Character Tool'daki bu homebrew paketine göz at:",
   "libraryInstalled": "Yüklü",
   "libraryUpdateAvailable": "Güncelleme var",
   "libraryDownload": "İndir",

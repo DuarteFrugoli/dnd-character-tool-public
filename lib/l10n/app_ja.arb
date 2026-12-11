@@ -1312,6 +1312,7 @@
   "libraryError": "ライブラリに接続できませんでした。接続を確認してください。",
   "libraryRetry": "再試行",
   "libraryNotFound": "このパックはもうライブラリにありません。",
+  "libraryShareMessage": "DnD Character Toolのホームブリューパックを見てみて：",
   "libraryInstalled": "インストール済み",
   "libraryUpdateAvailable": "アップデートあり",
   "libraryDownload": "ダウンロード",

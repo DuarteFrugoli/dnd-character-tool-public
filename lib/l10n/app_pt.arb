@@ -1314,6 +1314,7 @@
   "libraryError": "Não foi possível acessar a biblioteca. Verifique sua conexão.",
   "libraryRetry": "Tentar de novo",
   "libraryNotFound": "Este pacote não está mais na biblioteca.",
+  "libraryShareMessage": "Olha este pacote de homebrew no DnD Character Tool:",
   "libraryInstalled": "Instalado",
   "libraryUpdateAvailable": "Atualização disponível",
   "libraryDownload": "Baixar",

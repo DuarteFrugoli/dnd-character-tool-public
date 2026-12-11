@@ -1314,6 +1314,7 @@
   "libraryError": "Impossible d'accéder à la bibliothèque. Vérifiez votre connexion.",
   "libraryRetry": "Réessayer",
   "libraryNotFound": "Ce pack n'est plus dans la bibliothèque.",
+  "libraryShareMessage": "Découvrez ce pack homebrew dans DnD Character Tool :",
   "libraryInstalled": "Installé",
   "libraryUpdateAvailable": "Mise à jour disponible",
   "libraryDownload": "Télécharger",

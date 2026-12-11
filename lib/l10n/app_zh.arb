@@ -1313,6 +1313,7 @@
   "libraryError": "无法连接资料库。请检查网络连接。",
   "libraryRetry": "重试",
   "libraryNotFound": "此内容包已不在资料库中。",
+  "libraryShareMessage": "来看看 DnD Character Tool 里的这个自制内容包：",
   "libraryInstalled": "已安装",
   "libraryUpdateAvailable": "有可用更新",
   "libraryDownload": "下载",

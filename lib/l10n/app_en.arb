@@ -3590,6 +3590,8 @@
   "@libraryNotFound": {
     "description": "Homebrew library (docs/HOMEBREW_SPEC.md, \"Biblioteca\")."
   },
+  "libraryShareMessage": "Check out this homebrew pack in DnD Character Tool:",
+  "@libraryShareMessage": {"description": "First line of the text shared with the link of a library pack; the pack name comes in the next line."},
   "libraryInstalled": "Installed",
   "@libraryInstalled": {
     "description": "Homebrew library (docs/HOMEBREW_SPEC.md, \"Biblioteca\")."

@@ -1314,6 +1314,7 @@
   "libraryError": "라이브러리에 연결할 수 없어요. 연결을 확인하세요.",
   "libraryRetry": "다시 시도",
   "libraryNotFound": "이 팩은 더 이상 라이브러리에 없어요.",
+  "libraryShareMessage": "DnD Character Tool의 홈브루 팩을 확인해 보세요:",
   "libraryInstalled": "설치됨",
   "libraryUpdateAvailable": "업데이트 있음",
   "libraryDownload": "다운로드",

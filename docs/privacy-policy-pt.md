@@ -6,7 +6,7 @@ lang: pt-BR
 
 # Política de Privacidade
 
-Última atualização: 6 de dezembro de 2026 · [English](privacy-policy)
+Última atualização: 11 de dezembro de 2026 · [English](privacy-policy)
 
 O DnD Character Tool ("o app") é desenvolvido por Pedro Henrique Duarte Frugoli
 ("o desenvolvedor"), responsável (controlador) pelos dados descritos aqui. O app
@@ -83,6 +83,7 @@ políticas:
 | Google | Login e pagamentos do Google Play | [policies.google.com/privacy](https://policies.google.com/privacy) |
 | RevenueCat | Situação da assinatura | [revenuecat.com/privacy](https://www.revenuecat.com/privacy) |
 | Resend | Alertas por e-mail à moderação sobre pacotes denunciados | [resend.com/legal/privacy-policy](https://resend.com/legal/privacy-policy) |
+| Cloudflare | Páginas web dos pacotes compartilhados por link, cujas visitas levam o endereço IP, e entrega dos e-mails enviados ao contato abaixo | [cloudflare.com/privacypolicy](https://www.cloudflare.com/privacypolicy/) |
 
 Esses serviços podem guardar dados fora do seu país. Os dados também podem ser
 informados quando a lei exigir. Eles não são compartilhados com mais ninguém.
