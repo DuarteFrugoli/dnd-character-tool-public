@@ -2634,7 +2634,7 @@
   "@whatsNew303ImportBody": {
     "description": "3.0.3 release notice."
   },
-  "whatsNew320Summary": "Homebrew is here: use items, spells, feats, species and backgrounds made by other players on your sheets. The new Adventurer plan brings the cloud and your own packs.",
+  "whatsNew320Summary": "Homebrew is here, with a library of packs made by players. Download them for free and use everything on your sheets.",
   "@whatsNew320Summary": {
     "description": "3.2.0 release notice."
   },
@@ -2646,11 +2646,15 @@
   "@whatsNew320TabsBody": {
     "description": "3.2.0 release notice."
   },
+  "whatsNew320LibraryTitle": "Homebrew library",
+  "@whatsNew320LibraryTitle": {"description": "What's new in 3.2.0: the homebrew library."},
+  "whatsNew320LibraryBody": "Search packs by edition, class and type of content. Downloading is free with an account, updates arrive by themselves, and any pack can be shared by link.",
+  "@whatsNew320LibraryBody": {"description": "What's new in 3.2.0: the homebrew library."},
   "whatsNew320HomebrewTitle": "Homebrew packs",
   "@whatsNew320HomebrewTitle": {
     "description": "3.2.0 release notice."
   },
-  "whatsNew320HomebrewBody": "Open a .dndbrew file from WhatsApp or your files, or use Import file. Its items, spells, feats, species and backgrounds join the lists with a Homebrew tag. Importing is free and needs no account.",
+  "whatsNew320HomebrewBody": "Items, spells, feats, species, backgrounds and subclasses join the lists with a Homebrew tag. You can also open a .dndbrew file from WhatsApp or your files, for free and without an account.",
   "@whatsNew320HomebrewBody": {
     "description": "3.2.0 release notice."
   },
@@ -2666,7 +2670,7 @@
   "@whatsNew320PlanTitle": {
     "description": "3.2.0 release notice."
   },
-  "whatsNew320PlanBody": "Subscribe to keep characters, photos and homebrew in the cloud on all your devices, and to create and edit your own packs. Everything on your device stays yours, with or without the plan.",
+  "whatsNew320PlanBody": "Subscribe to keep characters, photos and homebrew in the cloud on all your devices, and to create and publish your own packs. Everything on your device stays yours, with or without the plan.",
   "@whatsNew320PlanBody": {
     "description": "3.2.0 release notice."
   },
@@ -4478,12 +4482,26 @@
   "@subscriptionTitle": {"description": "Title of the subscription screen."},
   "subscriptionSection": "Plan",
   "@subscriptionSection": {"description": "Account screen: header of the plan section."},
-  "subscriptionBenefitCloud": "Characters, photos and homebrew packs in the cloud, on all your devices",
-  "@subscriptionBenefitCloud": {"description": "Subscription screen: first benefit."},
-  "subscriptionBenefitHomebrew": "Create and edit your own homebrew packs",
-  "@subscriptionBenefitHomebrew": {"description": "Subscription screen: second benefit."},
-  "subscriptionBenefitKeep": "Everything already on your device stays yours, with or without a subscription",
-  "@subscriptionBenefitKeep": {"description": "Subscription screen: reassurance that nothing is lost without the plan."},
+  "subscriptionTagline": "Characters safe, homebrew at the table.",
+  "@subscriptionTagline": {"description": "Subscription screen: one line under the plan name."},
+  "subscriptionBenefitCloudTitle": "Everything in the cloud",
+  "@subscriptionBenefitCloudTitle": {"description": "Subscription screen: cloud benefit, title."},
+  "subscriptionBenefitCloud": "Characters, photos and homebrew packs stay in sync on all your devices. New phone? Sign in and keep playing.",
+  "@subscriptionBenefitCloud": {"description": "Subscription screen: cloud benefit."},
+  "subscriptionBenefitCreateTitle": "Create your own homebrew",
+  "@subscriptionBenefitCreateTitle": {"description": "Subscription screen: homebrew editor benefit, title."},
+  "subscriptionBenefitCreate": "Fill in a form and use it on your sheets, with bonuses that add themselves.",
+  "@subscriptionBenefitCreate": {"description": "Subscription screen: homebrew editor benefit. The kinds of content are shown below the text."},
+  "subscriptionBenefitPublishTitle": "Publish in the library",
+  "@subscriptionBenefitPublishTitle": {"description": "Subscription screen: publishing benefit, title."},
+  "subscriptionBenefitPublish": "Share your packs with other players. Those who downloaded them get your new versions by themselves.",
+  "@subscriptionBenefitPublish": {"description": "Subscription screen: publishing benefit."},
+  "subscriptionFreeTitle": "Free for everyone",
+  "@subscriptionFreeTitle": {"description": "Subscription screen: title of what stays free."},
+  "subscriptionFree": "Unlimited characters, all the game content, and downloading and using homebrew. What is on your device stays yours, with or without a subscription.",
+  "@subscriptionFree": {"description": "Subscription screen: what stays free."},
+  "subscriptionSave": "Save {percent}%",
+  "@subscriptionSave": {"description": "Badge of the annual plan: saving over 12 months of the monthly plan.", "placeholders": {"percent": {"type": "int"}}},
   "subscriptionMonthly": "Monthly",
   "@subscriptionMonthly": {"description": "Subscription screen: monthly plan label."},
   "subscriptionAnnual": "Annual",
