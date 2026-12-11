@@ -2790,7 +2790,9 @@
       }
     }
   },
-  "cloudAllHere": "Everything in the cloud is already on this device.",
+  "cloudDownloadedCopies": "Characters that changed here came as copies, with {suffix} in the name: {count}",
+  "@cloudDownloadedCopies": {"description": "Second line of the cloudDownload result. suffix is syncCloudCopySuffix, for example (cloud).", "placeholders": {"count": {"type": "int"}, "suffix": {"type": "String"}}},
+  "cloudAllHere": "Nothing else to download from the cloud.",
   "@cloudAllHere": {
     "description": "Result of cloudDownload when there was nothing left to download."
   },
