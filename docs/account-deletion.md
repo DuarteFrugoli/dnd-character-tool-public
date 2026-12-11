@@ -22,7 +22,7 @@ days.
 ## In the app
 
 1. Open the app and tap the account button at the top.
-2. Tap **Delete account**.
+2. Tap the menu (⋮) at the top and then **Delete account**.
 3. Read what is deleted, confirm and tap **Delete account**. It is deleted right
    away.
 
@@ -78,7 +78,7 @@ a exclusão terminar, em até 30 dias.
 ## Pelo app
 
 1. Abra o app e toque no botão da conta, no topo.
-2. Toque em **Excluir conta**.
+2. Toque no menu (⋮), no topo, e depois em **Excluir conta**.
 3. Leia o que é apagado, confirme e toque em **Excluir conta**. A exclusão é
    na hora.
 
