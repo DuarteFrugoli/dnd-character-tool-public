@@ -2812,6 +2812,14 @@
   "@accountCloudSection": {
     "description": "Account screen section with the cloud sync options."
   },
+  "accountManage": "Manage account",
+  "@accountManage": {"description": "Account screen: opens the screen with sign out and delete account."},
+  "accountPublications": "My publications",
+  "@accountPublications": {"description": "Account screen: opens the list of packs the player published in the library."},
+  "accountPublicationsEmpty": "You haven't published any packs yet. Open one of your packs in Homebrew and tap Publish to the library.",
+  "@accountPublicationsEmpty": {"description": "Empty list of published packs. Uses the names of the Homebrew tab and of the publish button."},
+  "accountAuthorNameHint": "Shown on the new packs you create. Existing packs don't change.",
+  "@accountAuthorNameHint": {"description": "Dialog to choose the author name of new homebrew packs."},
   "accountDelete": "Delete account",
   "@accountDelete": {"description": "Account screen: deletes the account. Also the confirm button."},
   "accountDeleteTitle": "Delete your account?",
@@ -4035,7 +4043,7 @@
       }
     }
   },
-  "libraryBlockBody": "Packs by this author leave your library lists. Packs you already downloaded stay. You can unblock them in Blocked authors.",
+  "libraryBlockBody": "Packs by this author leave your library lists. Packs you already downloaded stay. You can unblock them in Account > Blocked authors.",
   "@libraryBlockBody": {
     "description": "Homebrew library moderation (docs/HOMEBREW_SPEC.md, \"Biblioteca\")."
   },
