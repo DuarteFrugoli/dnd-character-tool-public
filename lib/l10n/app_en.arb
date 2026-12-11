@@ -2761,6 +2761,47 @@
   "@syncNeedsAttention": {"description": "Settings: characters in conflict waiting for the player.", "placeholders": {"count": {"type": "int"}}},
   "syncNoSubscription": "This account has no active Adventurer plan.",
   "@syncNoSubscription": {"description": "Account screen: the account has no active Adventurer plan."},
+  "cloudEndedTitle": "Nothing new goes to the cloud",
+  "@cloudEndedTitle": {
+    "description": "Account screen, cloud section: the plan ended, so nothing is uploaded any more."
+  },
+  "cloudEndedBody": "Your plan ended on {ended}. Changes made on this device now stay only on it. What is already in the cloud can be downloaded until {until}.",
+  "@cloudEndedBody": {
+    "description": "Under cloudEndedTitle. ended and until are dates.",
+    "placeholders": {
+      "ended": {
+        "type": "String"
+      },
+      "until": {
+        "type": "String"
+      }
+    }
+  },
+  "cloudDownload": "Download from the cloud",
+  "@cloudDownload": {
+    "description": "Button: brings the cloud copy to this device after the plan ended."
+  },
+  "cloudDownloaded": "Downloaded from the cloud: {count}",
+  "@cloudDownloaded": {
+    "description": "Result of cloudDownload: how many characters and homebrew packs came down.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "cloudAllHere": "Everything in the cloud is already on this device.",
+  "@cloudAllHere": {
+    "description": "Result of cloudDownload when there was nothing left to download."
+  },
+  "cloudNoPlanTitle": "The cloud is part of the Adventurer plan",
+  "@cloudNoPlanTitle": {
+    "description": "Account screen, cloud section, for an account without the Adventurer plan."
+  },
+  "cloudNoPlanBody": "This account does not have the plan, so nothing is sent. Your characters and packs stay only on this device; to keep a copy, export a backup in Settings.",
+  "@cloudNoPlanBody": {
+    "description": "Under cloudNoPlanTitle."
+  },
   "syncLimitReached": "The cloud keeps up to 300 characters; some were not uploaded.",
   "@syncLimitReached": {"description": "Settings: the account reached the 300-character cloud limit."},
   "syncFailed": "Could not sync. Check your connection and try again.",
