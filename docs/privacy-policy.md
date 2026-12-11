@@ -103,7 +103,7 @@ turned that backup on in your device. The developer has no access to it.
 
 ## Account deletion
 
-You can delete your account in the app, under **Account > ⋮ > Delete account**, or
+You can delete your account in the app, under **Account > Delete account**, or
 through the [account deletion page](account-deletion), without the app. This
 deletes your sign-in, cloud copy, published packs and covers, likes, favorites,
 downloads, reports and blocks, and asks RevenueCat to delete your data.

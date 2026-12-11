@@ -104,7 +104,7 @@ ligou esse backup no aparelho. O desenvolvedor não tem acesso a ele.
 
 ## Exclusão da conta
 
-Você pode excluir a conta no app, em **Conta > ⋮ > Excluir conta**, ou pela
+Você pode excluir a conta no app, em **Conta > Excluir conta**, ou pela
 [página de exclusão de conta](account-deletion), sem o app. Isso apaga o seu
 login, a cópia na nuvem, os pacotes publicados e as capas, as curtidas, os
 favoritos, os downloads, as denúncias e os bloqueios, e pede ao RevenueCat que
