@@ -3112,18 +3112,6 @@
       }
     }
   },
-  "spellDetailLevelSchool": "{ordinal}. seviye {school}",
-  "@spellDetailLevelSchool": {
-    "description": "Spell level + school descriptor.",
-    "placeholders": {
-      "ordinal": {
-        "type": "String"
-      },
-      "school": {
-        "type": "String"
-      }
-    }
-  },
   "spellDetailCantrip": "{school} sihirbazlığı",
   "@spellDetailCantrip": {
     "description": "Cantrip school descriptor.",
@@ -4087,6 +4075,7 @@
   "cloudAllHere": "Buluttan indirilecek başka bir şey yok.",
   "cloudNoPlanTitle": "Bulut, Maceracı planının bir parçası",
   "cloudNoPlanBody": "Bu hesapta plan yok, bu yüzden hiçbir şey gönderilmiyor. Karakterlerin ve paketlerin yalnızca bu cihazda kalır; bir kopya saklamak için Ayarlar'dan yedek dışa aktar.",
+  "homebrewDuplicatedOff": "\"{name}\" orijinalle aynı adları içerdiği için kapalı olarak oluşturuldu. Kullanmak için orijinali kapat.",
   "syncLimitReached": "Bulut en fazla 300 karakter saklar; bazıları yüklenmedi.",
   "syncFailed": "Senkronize edilemedi. Bağlantını kontrol edip tekrar dene.",
   "syncSignInFailed": "Google ile oturum açılamadı.",
@@ -4305,7 +4294,7 @@
   "libraryPublish": "Kütüphanede yayımla",
   "libraryPublishVersion": "Sürüm {version} yayımla",
   "libraryOpenPage": "Kütüphanede gör",
-  "libraryPublishedStatus": "Kütüphanede · sürüm {version} · indirme: {downloads}",
+  "libraryPublishedStatus": "Kütüphanede · sürüm {version} · beğeni: {likes} · indirme: {downloads}",
   "libraryPublishTitle": "Kütüphanede yayımla",
   "libraryPublishCover": "Kapak",
   "libraryPublishCoverHint": "İsteğe bağlı. Paketlerim'de ve kütüphanede görünen kare bir görsel; görsel yoksa uygulama bir kapak çizer. Kapağı değiştirmek paketin yeni bir sürümünü oluşturur.",

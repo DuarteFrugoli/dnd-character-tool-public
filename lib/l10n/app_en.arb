@@ -2101,8 +2101,6 @@
   "@spellDetailAtHigherLevels": { "description": "Spell detail section heading: at higher levels." },
   "spellDetailClasses": "Classes: {classes}",
   "@spellDetailClasses": { "description": "Spell detail classes line.", "placeholders": { "classes": { "type": "String" } } },
-  "spellDetailLevelSchool": "{ordinal}-level {school}",
-  "@spellDetailLevelSchool": { "description": "Spell level + school descriptor.", "placeholders": { "ordinal": { "type": "String" }, "school": { "type": "String" } } },
   "spellDetailCantrip": "{school} cantrip",
   "@spellDetailCantrip": { "description": "Cantrip school descriptor.", "placeholders": { "school": { "type": "String" } } },
 
@@ -2803,6 +2801,13 @@
   "cloudNoPlanBody": "This account does not have the plan, so nothing is sent. Your characters and packs stay only on this device; to keep a copy, export a backup in Settings.",
   "@cloudNoPlanBody": {
     "description": "Under cloudNoPlanTitle."
+  },
+  "homebrewDuplicatedOff": "\"{name}\" was created turned off, because it has the same names as the original. Turn off the original to use it.",
+  "@homebrewDuplicatedOff": {
+    "description": "Snack bar after duplicating a pack that is turned on: the copy has the same entry names, and two packs with the same names cannot both be on.",
+    "placeholders": {
+      "name": { "type": "String" }
+    }
   },
   "syncLimitReached": "The cloud keeps up to 300 characters; some were not uploaded.",
   "@syncLimitReached": {"description": "Settings: the account reached the 300-character cloud limit."},
@@ -3750,11 +3755,14 @@
   "@libraryOpenPage": {
     "description": "Homebrew library (docs/HOMEBREW_SPEC.md, \"Biblioteca\")."
   },
-  "libraryPublishedStatus": "In the library · version {version} · downloads: {downloads}",
+  "libraryPublishedStatus": "In the library · version {version} · likes: {likes} · downloads: {downloads}",
   "@libraryPublishedStatus": {
     "description": "Homebrew library (docs/HOMEBREW_SPEC.md, \"Biblioteca\").",
     "placeholders": {
       "version": {
+        "type": "int"
+      },
+      "likes": {
         "type": "int"
       },
       "downloads": {
