@@ -3548,10 +3548,16 @@
   "@libraryFilterEdition": {
     "description": "Homebrew library (docs/HOMEBREW_SPEC.md, \"Biblioteca\")."
   },
-  "libraryFilterLanguage": "Language",
-  "@libraryFilterLanguage": {
-    "description": "Homebrew library (docs/HOMEBREW_SPEC.md, \"Biblioteca\")."
-  },
+  "libraryLanguagesTitle": "Which languages do you want to see packs in?",
+  "@libraryLanguagesTitle": {"description": "Library: asks which languages to show packs in."},
+  "libraryLanguagesBody": "Packs translated to them show up too. You can change this anytime.",
+  "@libraryLanguagesBody": {"description": "Under the question about languages."},
+  "libraryLanguagesAll": "All languages",
+  "@libraryLanguagesAll": {"description": "Chip: packs in every language are shown."},
+  "libraryLanguagesShowAll": "Show all languages",
+  "@libraryLanguagesShowAll": {"description": "Button: show packs in every language."},
+  "libraryOtherLanguages": "Packs in other languages: {count}",
+  "@libraryOtherLanguages": {"description": "Shown when nothing was found in the chosen languages; count may be \"30+\".", "placeholders": {"count": {"type": "String"}}},
   "libraryFilterContent": "Content",
   "@libraryFilterContent": {
     "description": "Homebrew library (docs/HOMEBREW_SPEC.md, \"Biblioteca\")."
