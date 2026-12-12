@@ -1171,6 +1171,8 @@
   "libraryLinkShare": "Link teilen",
   "libraryLinkCreate": "Link erstellen",
   "libraryLinkExpired": "Dieser Link gilt nicht mehr. Bitte die Person, die ihn geschickt hat, um einen neuen.",
+  "libraryPublishConfirmPrivate": "Ich habe diesen Inhalt erstellt oder darf ihn teilen, und ich verstehe, dass alle mit einem gültigen Link ihn sehen können.",
+  "libraryPublishEmpty": "Dieses Paket hat noch keinen Inhalt. Füge mindestens einen Gegenstand, Zauber, ein Talent, eine Spezies, einen Hintergrund oder eine Unterklasse hinzu, um es zu veröffentlichen.",
   "syncLimitReached": "Die Cloud speichert bis zu 300 Charaktere; einige wurden nicht hochgeladen.",
   "syncFailed": "Synchronisierung fehlgeschlagen. Prüfe deine Verbindung und versuche es erneut.",
   "syncSignInFailed": "Anmeldung mit Google fehlgeschlagen.",

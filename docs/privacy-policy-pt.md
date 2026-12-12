@@ -6,7 +6,7 @@ lang: pt-BR
 
 # Política de Privacidade
 
-Última atualização: 11 de dezembro de 2026 · [English](privacy-policy)
+Última atualização: 12 de dezembro de 2026 · [English](privacy-policy)
 
 O DnD Character Tool ("o app") é desenvolvido por Pedro Henrique Duarte Frugoli
 ("o desenvolvedor"), responsável (controlador) pelos dados descritos aqui. O app
@@ -17,7 +17,8 @@ cria e gerencia personagens de RPG de mesa.
 - Sem conta, seus personagens e pacotes de homebrew ficam no seu aparelho.
 - Com conta e o plano Aventureiro, eles também ficam na nuvem, para você usar
   nos seus outros aparelhos.
-- O que você publica na biblioteca de homebrew é público.
+- O que você publica na biblioteca de homebrew é público, ou visível só para
+  quem tem o link, quando você escolhe assim.
 - O app não tem anúncios nem análise de uso, e o desenvolvedor não vende os seus
   dados.
 - Você pode [excluir a conta](account-deletion) e os dados dela quando quiser.
@@ -63,7 +64,9 @@ capa. A capa se torna pública quando você publica o pacote.
 
 Os pacotes publicados, com a capa e o nome do autor, podem ser vistos por
 qualquer pessoa, até sem conta, e baixados por qualquer pessoa com conta. A
-quantidade de curtidas e downloads é pública, mas não quem curtiu ou baixou. Seu
+quantidade de curtidas e downloads é pública, mas não quem curtiu ou baixou. Um
+pacote publicado "só com link" só pode ser visto por quem abre um link válido e
+por quem já o baixou; o autor vê quantas pessoas baixaram, mas não quem. Seu
 e-mail, foto, personagens e favoritos nunca aparecem para outras pessoas.
 
 ## Para que os dados são usados

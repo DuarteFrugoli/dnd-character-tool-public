@@ -1171,6 +1171,8 @@
   "libraryLinkShare": "Partager le lien",
   "libraryLinkCreate": "Créer un lien",
   "libraryLinkExpired": "Ce lien n’est plus valable. Demandez-en un nouveau à la personne qui l’a envoyé.",
+  "libraryPublishConfirmPrivate": "J'ai créé ce contenu ou j'ai la permission de le partager, et je comprends que toute personne ayant un lien valide pourra le voir.",
+  "libraryPublishEmpty": "Ce pack n'a pas encore de contenu. Ajoutez au moins un objet, un sort, un don, une espèce, un historique ou une sous-classe pour le publier.",
   "syncLimitReached": "Le cloud conserve jusqu'à 300 personnages ; certains n'ont pas été envoyés.",
   "syncFailed": "Synchronisation impossible. Vérifiez votre connexion et réessayez.",
   "syncSignInFailed": "Connexion avec Google impossible.",

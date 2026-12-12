@@ -1171,6 +1171,8 @@
   "libraryLinkShare": "Compartir enlace",
   "libraryLinkCreate": "Crear enlace",
   "libraryLinkExpired": "Este enlace ya no vale. Pide uno nuevo a quien lo envió.",
+  "libraryPublishConfirmPrivate": "Creé este contenido o tengo permiso para compartirlo, y entiendo que cualquiera con un enlace válido podrá verlo.",
+  "libraryPublishEmpty": "Este paquete aún no tiene contenido. Añade al menos un objeto, conjuro, dote, especie, trasfondo o subclase para publicarlo.",
   "syncLimitReached": "La nube guarda hasta 300 personajes; algunos no se subieron.",
   "syncFailed": "No se pudo sincronizar. Revisa tu conexión e inténtalo de nuevo.",
   "syncSignInFailed": "No se pudo iniciar sesión con Google.",

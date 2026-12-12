@@ -4114,6 +4114,8 @@
   "libraryLinkShare": "Bağlantıyı paylaş",
   "libraryLinkCreate": "Bağlantı oluştur",
   "libraryLinkExpired": "Bu bağlantı artık geçerli değil. Gönderen kişiden yenisini iste.",
+  "libraryPublishConfirmPrivate": "Bu içeriği ben oluşturdum ya da paylaşma iznim var ve geçerli bağlantısı olan herkesin görebileceğini anlıyorum.",
+  "libraryPublishEmpty": "Bu pakette henüz içerik yok. Yayınlamak için en az bir eşya, büyü, yetenek, tür, geçmiş veya alt sınıf ekle.",
   "syncLimitReached": "Bulut en fazla 300 karakter saklar; bazıları yüklenmedi.",
   "syncFailed": "Senkronize edilemedi. Bağlantını kontrol edip tekrar dene.",
   "syncSignInFailed": "Google ile oturum açılamadı.",

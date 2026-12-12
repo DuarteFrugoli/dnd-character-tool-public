@@ -1171,6 +1171,8 @@
   "libraryLinkShare": "Compartilhar link",
   "libraryLinkCreate": "Criar link",
   "libraryLinkExpired": "Este link não vale mais. Peça um novo a quem enviou.",
+  "libraryPublishConfirmPrivate": "Eu criei este conteúdo ou tenho permissão para compartilhá-lo, e entendo que qualquer pessoa com um link válido poderá vê-lo.",
+  "libraryPublishEmpty": "Este pacote ainda não tem conteúdo. Adicione pelo menos um item, magia, talento, espécie, antecedente ou subclasse para publicá-lo.",
   "syncLimitReached": "A nuvem guarda até 300 personagens; alguns não foram enviados.",
   "syncFailed": "Não foi possível sincronizar. Confira a conexão e tente de novo.",
   "syncSignInFailed": "Não foi possível entrar com o Google.",

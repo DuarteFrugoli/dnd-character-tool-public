@@ -360,15 +360,15 @@
     "assets/data/i18n/zh/5.2.1/subclass_features.json": "fa92997f3bdb17a46061bcc212c125da978911f1d1932a557ffa8c73fe6b2e0a",
     "assets/data/i18n/zh/5.2.1/subclasses.json": "456d25ea925b7d4588c759d6c24532812021138527e1f63689fb500fbe734307",
     "assets/data/i18n/zh/5.2.1/tools.json": "1c096146fc986361e33fa33aac465df43b70da8f37e8af8cab354c4d3ff2d4af",
-    "lib/l10n/app_de.arb": "bd1bd867972693787738d1cdd01d65d094d97edc16a843d9ada8c987ef435064",
-    "lib/l10n/app_es.arb": "3f4459fcec3ba7c74dc847ba3774ad01653bc1ccda2a4a500e6598e7832a2e55",
-    "lib/l10n/app_fr.arb": "125162eefac4d5ed80aaef3f141993478c9c9dc699169e85b769bde67ef80457",
-    "lib/l10n/app_it.arb": "f4932b1fa62b168accd9dcae7da3aaece129ae63c4bbaba442f7f726c01022a8",
-    "lib/l10n/app_ja.arb": "5f012abaf6b964ea0ec5c070682c607bc30c7c165ad702bfa5fbe2e5431f04aa",
-    "lib/l10n/app_ko.arb": "8d256d5da4a42b6d3fa13b81aa140135092cffa8abcd7c64c2fdecfae8db0035",
-    "lib/l10n/app_pt.arb": "b79028d5b49a6654caca7d467f14023803294b1637fdf3c49133f88fe3b81ce3",
-    "lib/l10n/app_ru.arb": "5abb79fa96b4ba4f21e6e81992420b457016179ef78c2546990650dc3a7f4e31",
-    "lib/l10n/app_tr.arb": "03264d97c075de7052da3a3d29c79a57cf6b2bda67e92f7432ab788c33e4ca21",
-    "lib/l10n/app_zh.arb": "aae9cd3d53c33c59e8cfde65ea2b3ecdb369b211214492ecbc2425cdfdeba4d4"
+    "lib/l10n/app_de.arb": "be102700895fc4e9dbb0138b874333fd78034552351f0f5868ad094640bd9ce5",
+    "lib/l10n/app_es.arb": "2181ad3f643e0b11a2ee2c0c4f79581e653d113d34a71d20d28f558003c5dc96",
+    "lib/l10n/app_fr.arb": "784f153461c9f9810140e5c8492f27d2be8792ea6abbdfdfcfcb9d51bfb6b9c4",
+    "lib/l10n/app_it.arb": "d6850eb8f8d03e87097e82f21d4761c9d33db9f0a38785521ad8be8216fcd278",
+    "lib/l10n/app_ja.arb": "9f9f257dc71588070fa7c492fc25ca46c6eb77fb5d807fe2e2cf931cb8cde70f",
+    "lib/l10n/app_ko.arb": "80082caf031525c601ecec199e7d857f44b3d494c24f6df2686c86013bcf9b5a",
+    "lib/l10n/app_pt.arb": "ffa9a90e8862a269d499b74a9767e58c1d8c222fb802b26de3c5610a1879c3c2",
+    "lib/l10n/app_ru.arb": "23d8b7f72c580ca57e7813a66fb4de82bfdcb01cb7a6e77c22431bb42a292799",
+    "lib/l10n/app_tr.arb": "474dc086b1f91dbbb0d635c1400e5c992fc15859e8410c4ef77dc53b46d5e412",
+    "lib/l10n/app_zh.arb": "b87759bfeab30ec86f3f9d70342c661421db622864795f0761881365378c51fe"
   }
 }

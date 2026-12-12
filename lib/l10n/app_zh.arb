@@ -1170,6 +1170,8 @@
   "libraryLinkShare": "分享链接",
   "libraryLinkCreate": "创建链接",
   "libraryLinkExpired": "此链接已失效。请向发送者索取新链接。",
+  "libraryPublishConfirmPrivate": "此内容由我创作，或我有权分享，并且我了解任何拥有有效链接的人都能看到它。",
+  "libraryPublishEmpty": "此内容包还没有内容。请至少添加一个物品、法术、专长、种族、背景或子职业后再发布。",
   "syncLimitReached": "云端最多保存 300 个角色；部分角色未上传。",
   "syncFailed": "无法同步。请检查网络连接后重试。",
   "syncSignInFailed": "无法使用 Google 登录。",

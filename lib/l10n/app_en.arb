@@ -2885,6 +2885,14 @@
   "@libraryLinkCreate": {"description": "Private packs by link (docs/HOMEBREW_SPEC.md, \"Pacotes privados por link\")."},
   "libraryLinkExpired": "This link no longer works. Ask whoever sent it for a new one.",
   "@libraryLinkExpired": {"description": "Private packs by link (docs/HOMEBREW_SPEC.md, \"Pacotes privados por link\")."},
+  "libraryPublishConfirmPrivate": "I made this content or have permission to share it, and I understand anyone with a valid link will be able to see it.",
+  "@libraryPublishConfirmPrivate": {
+    "description": "Homebrew library (docs/HOMEBREW_SPEC.md, \"Biblioteca\")."
+  },
+  "libraryPublishEmpty": "This pack has no content yet. Add at least one item, spell, feat, species, background or subclass to publish it.",
+  "@libraryPublishEmpty": {
+    "description": "Homebrew library (docs/HOMEBREW_SPEC.md, \"Biblioteca\")."
+  },
   "syncLimitReached": "The cloud keeps up to 300 characters; some were not uploaded.",
   "@syncLimitReached": {"description": "Settings: the account reached the 300-character cloud limit."},
   "syncFailed": "Could not sync. Check your connection and try again.",

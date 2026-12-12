@@ -1169,6 +1169,8 @@
   "libraryLinkShare": "リンクを共有",
   "libraryLinkCreate": "リンクを作成",
   "libraryLinkExpired": "このリンクはもう使えません。送ってくれた人に新しいリンクを頼んでください。",
+  "libraryPublishConfirmPrivate": "このコンテンツは自分で作成したもの、または共有する許可を得たものであり、有効なリンクを持つ人なら誰でも見られることを理解しています。",
+  "libraryPublishEmpty": "このパックにはまだ内容がありません。公開するには、アイテム、呪文、特技、種族、背景、サブクラスのいずれかを1つ以上追加してください。",
   "syncLimitReached": "クラウドには最大300体のキャラクターを保存できます。一部はアップロードされませんでした。",
   "syncFailed": "同期できませんでした。接続を確認して、もう一度お試しください。",
   "syncSignInFailed": "Googleでログインできませんでした。",

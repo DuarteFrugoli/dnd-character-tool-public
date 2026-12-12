@@ -1171,6 +1171,8 @@
   "libraryLinkShare": "링크 공유",
   "libraryLinkCreate": "링크 만들기",
   "libraryLinkExpired": "이 링크는 더 이상 쓸 수 없어요. 보낸 사람에게 새 링크를 요청하세요.",
+  "libraryPublishConfirmPrivate": "이 콘텐츠는 제가 만들었거나 공유할 권한이 있으며, 유효한 링크가 있는 사람은 누구나 볼 수 있다는 것을 이해합니다.",
+  "libraryPublishEmpty": "이 팩에는 아직 내용이 없어요. 게시하려면 아이템, 주문, 재주, 종족, 배경, 서브클래스 중 하나 이상을 추가하세요.",
   "syncLimitReached": "클라우드에는 캐릭터를 최대 300개까지 보관합니다. 일부는 업로드되지 않았습니다.",
   "syncFailed": "동기화하지 못했습니다. 연결을 확인하고 다시 시도하세요.",
   "syncSignInFailed": "Google로 로그인하지 못했습니다.",
